@@ -210,7 +210,7 @@ const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const hid=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
 
 const ALL={};
-const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,id:m+hid(x.q+(x.c||''))};ALL[q.id]=q;return q})};
+const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,w:x.w||'',d:x.d||'',id:m+hid(x.q+(x.c||''))};ALL[q.id]=q;return q})};
 const curLv=m=>S.diff[m]&&S.diff[m]!=='auto'?+S.diff[m]:(S.lvl[m]||2);
 const adapt=(m,ok)=>{
   if(!LEVELED.includes(m)||S.diff[m]!=='auto')return '';
@@ -608,7 +608,20 @@ function hub(h){
 }
 
 /* ---------- MODULES ---------- */
-const runMod=m=>m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,3),rsNum(curLv('rs')),visItem(curLv('rs')),visItem(curLv('rs'))]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
+const weeksOf=arr=>{const g=new Map();arr.forEach(q=>{const k=q.w||'Earlier';if(!g.has(k))g.set(k,{w:k,d:q.d||'',items:[]});g.get(k).items.push(q)});return [...g.values()].sort((a,b)=>(b.d||'').localeCompare(a.d||''))};
+const latestNews=()=>{const w=weeksOf(BANK.nw);return w.length?w[0].items:[]};
+let ARCH=null;
+function newsHub(){
+  stopTimers();
+  const wk=weeksOf(BANK.nw),col=MODS.nw.col;
+  const card=(w,i,src)=>`<button class="card" style="--c:${col}" data-act="wk" data-arg="${src}:${i}"><i class="dot"></i><span><b>${w.w}</b><small>${i===0&&src==='c'?'Latest week':'Earlier week'}</small></span><em>${w.items.length} questions</em></button>`;
+  paint(head('News')+`<main class="wrap"><p class="note" style="margin:0 0 14px">A new week arrives every Monday. The last four weeks stay here; older weeks move to History.</p><div class="list">${wk.map((w,i)=>card(w,i,'c')).join('')}</div>
+  <section class="sec"><h3>History</h3><div id="arch"><p class="note">Loading…</p></div></section></main>`);
+  const showArch=()=>{const el=$('#arch');if(!el)return;const aw=weeksOf(ARCH||[]);el.innerHTML=aw.length?`<div class="list">${aw.map((w,i)=>`<button class="card" style="--c:var(--mut)" data-act="wk" data-arg="a:${i}"><i class="dot"></i><span><b>${w.w}</b><small>Archived</small></span><em>${w.items.length} questions</em></button>`).join('')}</div>`:'<p class="note">Nothing archived yet. Weeks older than a month will appear here.</p>'};
+  H={wk:a=>{const [src,i]=a.split(':'),list=src==='c'?wk:weeksOf(ARCH||[]),w=list[+i];if(w)quiz(shuffle(w.items),w.w,null,newsHub)}};
+  if(ARCH)showArch();else fetch('data/nw-archive.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(a=>{ARCH=(Array.isArray(a)?a:[]).map(x=>({mod:'nw',q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:2,w:x.w||'',d:x.d||'',id:'nw'+hid(x.q+(x.c||''))}));showArch()});
+}
+const runMod=m=>m==='nw'?newsHub():m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,3),rsNum(curLv('rs')),visItem(curLv('rs')),visItem(curLv('rs'))]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
 function runReview(){
   const d=dueIds();
   if(!d.length){
@@ -622,7 +635,7 @@ function daily(){
   stopTimers();
   const g=shuffle([...Object.values(GAMES),...Object.values(VGAMES)])[0];
   const seen=new Set(),mix=[];let gi=0;
-  [...dueIds().slice(0,3).map(id=>ALL[id]),...pickItems('gk',3),...pickItems('en',3),...pickItems('wf',2),...pickItems('rs',1),visItem(curLv('rs')),estItem(curLv('es')),...pickItems('nw',2)].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
+  [...dueIds().slice(0,3).map(id=>ALL[id]),...pickItems('gk',3),...pickItems('en',3),...pickItems('wf',2),...pickItems('rs',1),visItem(curLv('rs')),estItem(curLv('es')),...shuffle(latestNews()).slice(0,2)].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
   g.run(r=>brainEnd(r,null,()=>quiz(mix,'Daily Session',(right,n)=>{S.daily[today()]=1;save();
     const p=Math.round(right/n*100);
     paint(head('Daily Session')+`<main class="wrap"><h2 class="big">Session complete</h2><div class="stats"><div class="st"><b>${right}/${n}</b><span>questions</span></div><div class="st"><b>${p}%</b><span>accuracy</span></div><div class="st"><b>${streak()}</b><span>day streak</span></div></div>${exp('Done for today. Little and often beats long and rare — see you tomorrow.','Bugünlük bu kadar. Az ama sık çalışmak, uzun ama seyrek çalışmaktan daha etkilidir — yarın görüşürüz.')}<button class="btn" data-act="home">Home</button></main>`);H={};
@@ -687,7 +700,7 @@ function home(){
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
 const getJ=f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
 Promise.all([...FILES.map(getJ),getJ('rr')])
-  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));if(arr[FILES.indexOf('nw')][0]&&arr[FILES.indexOf('nw')][0].w)MODS.nw.sub=arr[FILES.indexOf('nw')][0].w;RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));home()})
+  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));home()})
   .catch(()=>paint('<main class="wrap"><h2 class="big">Couldn’t load the questions</h2><p class="note">Check your connection and open the app again.</p></main>'));
 }
 </script>

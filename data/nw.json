@@ -1,7 +1,77 @@
 [
-{"l":2,"q":"According to shipping data, crude oil shipments through the Strait of Hormuz in November were roughly…","o":["unchanged from before the war","about half their pre-war level","double their pre-war level","completely halted"],"a":1,"en":"The International Energy Agency said the Iran war has caused the largest-ever disruption to global oil and gas trade. Data firm Kpler put Hormuz crude flows at about 8.5 million barrels a day in November — roughly half pre-war levels.","tr":"Uluslararası Enerji Ajansı, İran savaşının küresel petrol ve gaz ticaretinde tarihin en büyük kesintisine yol açtığını açıkladı. Kpler verilerine göre Kasım’da Hürmüz’den geçen ham petrol günde yaklaşık 8,5 milyon varile, yani savaş öncesinin yarısına indi."},
-{"l":2,"q":"How much did the UK economy grow in the third quarter of 2026, according to figures reported in November?","o":["0.1%","0.3%","0.7%","1.5%"],"a":2,"en":"The UK economy grew 0.7% in Q3 — reported as its fastest pace in two years.","tr":"İngiltere ekonomisi üçüncü çeyrekte %0,7 büyüdü; bu, son iki yılın en hızlı büyümesi olarak aktarıldı."},
-{"l":2,"q":"Why is Spain holding a general election on 29 November?","o":["The king dissolved parliament after a referendum","Congress rejected the government’s housing decrees, deepening political deadlock","The prime minister resigned for health reasons","A regular four-year term ended"],"a":1,"en":"After Congress voted down Pedro Sánchez’s housing decrees, political paralysis deepened and an early vote followed. Housing and corruption concerns have weighed on the governing PSOE.","tr":"Kongre, Pedro Sánchez hükümetinin konut kararnamelerini reddedince siyasi tıkanıklık derinleşti ve erken seçime gidildi. Konut ve yolsuzluk endişeleri iktidardaki PSOE’yi zorluyor."},
-{"l":2,"q":"Which three leaders were due to hold a trilateral meeting in Asia in mid-November?","o":["Trump, Xi and Putin","Trump, Modi and Xi","Putin, Xi and Modi","Trump, Putin and Erdoğan"],"a":0,"en":"Donald Trump, Xi Jinping and Vladimir Putin were set to meet around the APEC summit, during Trump’s three-day Asia trip.","tr":"Donald Trump, Xi Jinping ve Vladimir Putin, Trump’ın üç günlük Asya gezisi sırasında APEC zirvesi çerçevesinde bir araya gelecekti."},
-{"l":2,"q":"Which party made major gains in the US midterm elections in early November 2026?","o":["Republicans","Democrats","Libertarians","Greens"],"a":1,"en":"Democrats won sweeping victories in the midterms, meaning President Trump now faces tougher scrutiny from Congress.","tr":"Demokratlar ara seçimlerde geniş bir zafer kazandı; bu da Başkan Trump’ın artık Kongre’de daha sıkı denetimle karşılaşacağı anlamına geliyor."}
+{
+"l": 2,
+"q": "According to shipping data, crude oil shipments through the Strait of Hormuz in November were roughly…",
+"o": [
+"unchanged from before the war",
+"about half their pre-war level",
+"double their pre-war level",
+"completely halted"
+],
+"a": 1,
+"en": "The International Energy Agency said the Iran war has caused the largest-ever disruption to global oil and gas trade. Data firm Kpler put Hormuz crude flows at about 8.5 million barrels a day in November — roughly half pre-war levels.",
+"tr": "Uluslararası Enerji Ajansı, İran savaşının küresel petrol ve gaz ticaretinde tarihin en büyük kesintisine yol açtığını açıkladı. Kpler verilerine göre Kasım’da Hürmüz’den geçen ham petrol günde yaklaşık 8,5 milyon varile, yani savaş öncesinin yarısına indi.",
+"w": "Mid-November 2026",
+"d": "2026-11-16"
+},
+{
+"l": 2,
+"q": "How much did the UK economy grow in the third quarter of 2026, according to figures reported in November?",
+"o": [
+"0.1%",
+"0.3%",
+"0.7%",
+"1.5%"
+],
+"a": 2,
+"en": "The UK economy grew 0.7% in Q3 — reported as its fastest pace in two years.",
+"tr": "İngiltere ekonomisi üçüncü çeyrekte %0,7 büyüdü; bu, son iki yılın en hızlı büyümesi olarak aktarıldı.",
+"w": "Mid-November 2026",
+"d": "2026-11-16"
+},
+{
+"l": 2,
+"q": "Why is Spain holding a general election on 29 November?",
+"o": [
+"The king dissolved parliament after a referendum",
+"Congress rejected the government’s housing decrees, deepening political deadlock",
+"The prime minister resigned for health reasons",
+"A regular four-year term ended"
+],
+"a": 1,
+"en": "After Congress voted down Pedro Sánchez’s housing decrees, political paralysis deepened and an early vote followed. Housing and corruption concerns have weighed on the governing PSOE.",
+"tr": "Kongre, Pedro Sánchez hükümetinin konut kararnamelerini reddedince siyasi tıkanıklık derinleşti ve erken seçime gidildi. Konut ve yolsuzluk endişeleri iktidardaki PSOE’yi zorluyor.",
+"w": "Mid-November 2026",
+"d": "2026-11-16"
+},
+{
+"l": 2,
+"q": "Which three leaders were due to hold a trilateral meeting in Asia in mid-November?",
+"o": [
+"Trump, Xi and Putin",
+"Trump, Modi and Xi",
+"Putin, Xi and Modi",
+"Trump, Putin and Erdoğan"
+],
+"a": 0,
+"en": "Donald Trump, Xi Jinping and Vladimir Putin were set to meet around the APEC summit, during Trump’s three-day Asia trip.",
+"tr": "Donald Trump, Xi Jinping ve Vladimir Putin, Trump’ın üç günlük Asya gezisi sırasında APEC zirvesi çerçevesinde bir araya gelecekti.",
+"w": "Mid-November 2026",
+"d": "2026-11-16"
+},
+{
+"l": 2,
+"q": "Which party made major gains in the US midterm elections in early November 2026?",
+"o": [
+"Republicans",
+"Democrats",
+"Libertarians",
+"Greens"
+],
+"a": 1,
+"en": "Democrats won sweeping victories in the midterms, meaning President Trump now faces tougher scrutiny from Congress.",
+"tr": "Demokratlar ara seçimlerde geniş bir zafer kazandı; bu da Başkan Trump’ın artık Kongre’de daha sıkı denetimle karşılaşacağı anlamına geliyor.",
+"w": "Mid-November 2026",
+"d": "2026-11-16"
+}
 ]
