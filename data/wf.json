@@ -466,5 +466,655 @@
 "a": 0,
 "en": "Sheepish = embarrassed after a silly mistake. Other options: sheer = complete; very steep; very thin; shrewd = clever in practical judgement; shrill = high-pitched and piercing.",
 "tr": "Sheepish = mahcup. Diğer şıklar: sheer = tamamen; sarp; ince (kumaş); shrewd = kurnaz, isabetli; shrill = tiz, kulak tırmalayan."
+},
+{
+"l": 1,
+"q": "Happening once every year",
+"o": [
+"casual",
+"annual",
+"manual",
+"actual"
+],
+"a": 1,
+"en": "Annual = happening once every year. Other options: manual = done by hand; a book of instructions; actual = real, existing in fact; casual = relaxed and informal.",
+"tr": "Annual = yıllık. Diğer şıklar: manual = elle yapılan; kullanım kılavuzu; actual = gerçek, fiilî; casual = rahat, gündelik."
+},
+{
+"l": 1,
+"q": "Slow to act or speak because you feel unsure",
+"o": [
+"hesitant",
+"resistant",
+"consistent",
+"distant"
+],
+"a": 0,
+"en": "Hesitant = slow to act or speak because you’re unsure. Other options: distant = far away; not friendly; resistant = opposing something, or not affected by it; consistent = always behaving or happening the same way.",
+"tr": "Hesitant = tereddütlü. Diğer şıklar: distant = uzak; mesafeli; resistant = direnen; dayanıklı; consistent = tutarlı."
+},
+{
+"l": 1,
+"q": "To make something better",
+"o": [
+"approve",
+"remove",
+"improve",
+"prove"
+],
+"a": 2,
+"en": "Improve = to make something better. Other options: approve = to officially agree to something; prove = to show that something is true; remove = to take something away.",
+"tr": "Improve = iyileştirmek. Diğer şıklar: approve = onaylamak; prove = kanıtlamak; remove = kaldırmak."
+},
+{
+"l": 1,
+"q": "Able to change easily to suit new situations",
+"o": [
+"flexible",
+"feasible",
+"visible",
+"fallible"
+],
+"a": 0,
+"en": "Flexible = able to change easily. Other options: feasible = possible and practical to do; visible = able to be seen; fallible = able to make mistakes.",
+"tr": "Flexible = esnek. Diğer şıklar: feasible = yapılabilir, uygulanabilir; visible = görünür; fallible = yanılabilir."
+},
+{
+"l": 1,
+"q": "Happening at exactly the same time",
+"o": [
+"simultaneous",
+"miscellaneous",
+"spontaneous",
+"instantaneous"
+],
+"a": 0,
+"en": "Simultaneous = happening at the same time. Other options: spontaneous = done suddenly, without planning; miscellaneous = of various kinds; instantaneous = happening immediately.",
+"tr": "Simultaneous = eş zamanlı. Diğer şıklar: spontaneous = kendiliğinden, plansız; miscellaneous = çeşitli, karışık; instantaneous = anlık, ani."
+},
+{
+"l": 1,
+"q": "To give someone the power or confidence to act",
+"o": [
+"embark",
+"empathise",
+"employ",
+"empower"
+],
+"a": 3,
+"en": "Empower = to give power or confidence to act. Other options: employ = to give someone paid work; to use; empathise = to understand someone’s feelings; embark = to start something new; to get on a ship.",
+"tr": "Empower = güçlendirmek, yetkilendirmek. Diğer şıklar: employ = istihdam etmek; kullanmak; empathise = empati kurmak; embark = (bir işe) girişmek; gemiye binmek."
+},
+{
+"l": 1,
+"q": "To politely say no to an offer or request",
+"o": [
+"decide",
+"define",
+"design",
+"decline"
+],
+"a": 3,
+"en": "Decline = to say no politely; to decrease. Other options: decide = to make a choice; define = to state the exact meaning of something; design = to plan how something will look or work.",
+"tr": "Decline = kibarca reddetmek; azalmak. Diğer şıklar: decide = karar vermek; define = tanımlamak; design = tasarlamak."
+},
+{
+"l": 1,
+"q": "The ability to understand and share another person’s feelings",
+"o": [
+"sympathy",
+"empathy",
+"antipathy",
+"apathy"
+],
+"a": 1,
+"en": "Empathy = understanding and sharing another person’s feelings. Other options: apathy = lack of interest or enthusiasm; sympathy = feeling sorry for someone’s trouble; antipathy = a strong dislike.",
+"tr": "Empathy = empati. Diğer şıklar: apathy = ilgisizlik, kayıtsızlık; sympathy = acıma, başsağlığı duygusu; antipathy = antipati, hoşlanmama."
+},
+{
+"l": 1,
+"q": "Lasting for ever, or for a very long time, without change",
+"o": [
+"prominent",
+"pendant",
+"pertinent",
+"permanent"
+],
+"a": 3,
+"en": "Permanent = lasting for ever or for a very long time. Other options: pertinent = directly relevant; prominent = important or well known; pendant = a piece of jewellery that hangs from a chain.",
+"tr": "Permanent = kalıcı. Diğer şıklar: pertinent = ilgili, yerinde; prominent = önde gelen, tanınmış; pendant = kolye ucu."
+},
+{
+"l": 1,
+"q": "Relating to money",
+"o": [
+"functional",
+"fictional",
+"factual",
+"financial"
+],
+"a": 3,
+"en": "Financial = relating to money. Other options: functional = practical and working well; fictional = invented, not real; factual = based on facts.",
+"tr": "Financial = finansal, mali. Diğer şıklar: functional = işlevsel; fictional = kurgusal; factual = olgusal, gerçeklere dayalı."
+},
+{
+"l": 1,
+"q": "A strong wish to achieve something",
+"o": [
+"admission",
+"addition",
+"ammunition",
+"ambition"
+],
+"a": 3,
+"en": "Ambition = a strong wish to achieve something. Other options: ammunition = bullets and shells for guns; admission = being allowed in; confessing something; addition = adding; something added.",
+"tr": "Ambition = hırs, tutku. Diğer şıklar: ammunition = cephane; admission = giriş; itiraf; addition = ekleme, ilave."
+},
+{
+"l": 1,
+"q": "To watch over and manage work or people",
+"o": [
+"overhear",
+"overlook",
+"oversleep",
+"oversee"
+],
+"a": 3,
+"en": "Oversee = to supervise. Other options: overlook = to fail to notice; overhear = to hear by accident; oversleep = to sleep longer than intended.",
+"tr": "Oversee = denetlemek, gözetmek. Diğer şıklar: overlook = gözden kaçırmak; overhear = kulak misafiri olmak; oversleep = uyuya kalmak."
+},
+{
+"l": 1,
+"q": "To fail to notice something",
+"o": [
+"overlook",
+"overrule",
+"overtake",
+"oversee"
+],
+"a": 0,
+"en": "Overlook = to fail to notice. Other options: oversee = to supervise; overtake = to pass something moving in the same direction; overrule = to reject a decision by someone with less authority.",
+"tr": "Overlook = gözden kaçırmak. Diğer şıklar: oversee = denetlemek, gözetmek; overtake = sollamak, geçmek; overrule = (kararı) bozmak, geçersiz kılmak."
+},
+{
+"l": 2,
+"q": "Easily hurt, harmed or attacked",
+"o": [
+"vulnerable",
+"valuable",
+"variable",
+"venerable"
+],
+"a": 0,
+"en": "Vulnerable = easily hurt or harmed. Other options: valuable = worth a lot; venerable = respected because of age or wisdom; variable = likely to change.",
+"tr": "Vulnerable = savunmasız, kırılgan. Diğer şıklar: valuable = değerli; venerable = saygıdeğer; variable = değişken."
+},
+{
+"l": 2,
+"q": "To help people with different views reach an agreement",
+"o": [
+"meditate",
+"medicate",
+"mediate",
+"mitigate"
+],
+"a": 2,
+"en": "Mediate = to help others reach an agreement. Other options: meditate = to think calmly and deeply; medicate = to give someone medicine; mitigate = to make less severe.",
+"tr": "Mediate = arabuluculuk yapmak. Diğer şıklar: meditate = meditasyon yapmak; medicate = ilaç vermek; mitigate = hafifletmek."
+},
+{
+"l": 2,
+"q": "Showing no interest or enthusiasm",
+"o": [
+"apathetic",
+"pathetic",
+"empathetic",
+"synthetic"
+],
+"a": 0,
+"en": "Apathetic = showing no interest or enthusiasm. Other options: empathetic = able to understand others’ feelings; pathetic = making you feel pity, or very poor in quality; synthetic = artificial, made by chemical processes.",
+"tr": "Apathetic = ilgisiz, kayıtsız. Diğer şıklar: empathetic = empatik; pathetic = acınası; berbat; synthetic = sentetik."
+},
+{
+"l": 2,
+"q": "Done suddenly, without planning",
+"o": [
+"sporadic",
+"spontaneous",
+"simultaneous",
+"superfluous"
+],
+"a": 1,
+"en": "Spontaneous = done suddenly, without planning. Other options: simultaneous = happening at the same time; sporadic = happening only occasionally; superfluous = more than is needed.",
+"tr": "Spontaneous = kendiliğinden, plansız. Diğer şıklar: simultaneous = eş zamanlı; sporadic = ara sıra olan, düzensiz; superfluous = gereksiz, fazlalık."
+},
+{
+"l": 2,
+"q": "More than is needed; unnecessary",
+"o": [
+"supercilious",
+"superlative",
+"superfluous",
+"superficial"
+],
+"a": 2,
+"en": "Superfluous = more than is needed. Other options: superficial = on the surface only; not deep; supercilious = behaving as if superior to others; superlative = of the highest quality.",
+"tr": "Superfluous = gereksiz, fazlalık. Diğer şıklar: superficial = yüzeysel; supercilious = kibirli, burnu havada; superlative = üstün, mükemmel."
+},
+{
+"l": 2,
+"q": "Happening only occasionally, not regularly",
+"o": [
+"static",
+"sporadic",
+"sardonic",
+"Socratic"
+],
+"a": 1,
+"en": "Sporadic = happening only occasionally. Other options: sardonic = mocking in a grimly humorous way; Socratic = relating to Socrates’ method of questioning; static = not moving or changing.",
+"tr": "Sporadic = ara sıra olan, düzensiz. Diğer şıklar: sardonic = alaycı; Socratic = Sokratik; static = durağan."
+},
+{
+"l": 2,
+"q": "To officially cancel a law, order or agreement",
+"o": [
+"resign",
+"reside",
+"respond",
+"rescind"
+],
+"a": 3,
+"en": "Rescind = to officially cancel. Other options: reside = to live in a place; resign = to leave a job formally; respond = to reply or react.",
+"tr": "Rescind = iptal etmek, feshetmek. Diğer şıklar: reside = ikamet etmek; resign = istifa etmek; respond = cevap vermek."
+},
+{
+"l": 2,
+"q": "A short summary at the start of a report or paper",
+"o": [
+"extract",
+"abstract",
+"abstruse",
+"abstain"
+],
+"a": 1,
+"en": "Abstract = a short summary of a paper; not concrete. Other options: abstain = to choose not to do something, e.g. vote; abstruse = difficult to understand; extract = a short passage taken from a text; to take out.",
+"tr": "Abstract = özet; soyut. Diğer şıklar: abstain = çekimser kalmak; abstruse = anlaşılması güç; extract = alıntı; çıkarmak."
+},
+{
+"l": 2,
+"q": "To choose not to vote or not to do something",
+"o": [
+"abstract",
+"abstain",
+"retain",
+"obtain"
+],
+"a": 1,
+"en": "Abstain = to choose not to do something, e.g. vote. Other options: abstract = a short summary of a paper; not concrete; obtain = to get something; retain = to keep.",
+"tr": "Abstain = çekimser kalmak. Diğer şıklar: abstract = özet; soyut; obtain = elde etmek; retain = elde tutmak."
+},
+{
+"l": 2,
+"q": "Ready to listen to and accept new ideas",
+"o": [
+"receptive",
+"deceptive",
+"respective",
+"perceptive"
+],
+"a": 0,
+"en": "Receptive = willing to listen to new ideas. Other options: deceptive = giving a false impression; perceptive = quick to notice and understand; respective = belonging to each one separately.",
+"tr": "Receptive = açık, kabule hazır. Diğer şıklar: deceptive = aldatıcı, yanıltıcı; perceptive = sezgili, kavrayışlı; respective = kendi, ilgili."
+},
+{
+"l": 2,
+"q": "Quick to notice and understand things",
+"o": [
+"persuasive",
+"perceptive",
+"pervasive",
+"receptive"
+],
+"a": 1,
+"en": "Perceptive = quick to notice and understand. Other options: receptive = willing to listen to new ideas; persuasive = good at convincing people; pervasive = spread widely through something.",
+"tr": "Perceptive = sezgili, kavrayışlı. Diğer şıklar: receptive = açık, kabule hazır; persuasive = ikna edici; pervasive = yaygın, her yere sinmiş."
+},
+{
+"l": 2,
+"q": "To praise someone formally or publicly",
+"o": [
+"command",
+"commend",
+"commence",
+"comment"
+],
+"a": 1,
+"en": "Commend = to praise formally. Other options: command = to order; comment = to give an opinion; commence = to begin.",
+"tr": "Commend = takdir etmek, övmek. Diğer şıklar: command = emretmek; comment = yorum yapmak; commence = başlamak."
+},
+{
+"l": 2,
+"q": "To begin, especially formally",
+"o": [
+"convince",
+"compensate",
+"commence",
+"commend"
+],
+"a": 2,
+"en": "Commence = to begin. Other options: commend = to praise formally; convince = to make someone believe something; compensate = to make up for a loss.",
+"tr": "Commence = başlamak. Diğer şıklar: commend = takdir etmek, övmek; convince = ikna etmek; compensate = telafi etmek, tazmin etmek."
+},
+{
+"l": 2,
+"q": "Money paid to someone for loss, injury or work",
+"o": [
+"comprehension",
+"competition",
+"compensation",
+"complication"
+],
+"a": 2,
+"en": "Compensation = money paid for loss or work. Other options: complication = something that makes a situation harder; comprehension = understanding; competition = a contest; rivalry.",
+"tr": "Compensation = tazminat; ücret. Diğer şıklar: complication = komplikasyon, zorluk; comprehension = kavrayış, anlama; competition = rekabet; yarışma."
+},
+{
+"l": 2,
+"q": "To make something impossible in advance; to rule out",
+"o": [
+"conclude",
+"preclude",
+"prelude",
+"include"
+],
+"a": 1,
+"en": "Preclude = to make impossible in advance. Other options: conclude = to end; to reach a judgement; include = to contain as part of a whole; prelude = something that comes before a more important event.",
+"tr": "Preclude = önlemek, imkânsız kılmak. Diğer şıklar: conclude = sonuçlandırmak; sonuca varmak; include = dahil etmek; prelude = başlangıç, giriş."
+},
+{
+"l": 2,
+"q": "Lasting a long time",
+"o": [
+"enquiring",
+"ensuring",
+"endearing",
+"enduring"
+],
+"a": 3,
+"en": "Enduring = lasting a long time. Other options: endearing = making people feel affection; ensuring = making certain; enquiring = showing curiosity; asking.",
+"tr": "Enduring = kalıcı, uzun soluklu. Diğer şıklar: endearing = sevimli, sempatik; ensuring = sağlamak, garanti etmek; enquiring = meraklı, soran."
+},
+{
+"l": 2,
+"q": "Making people feel affection",
+"o": [
+"encroaching",
+"enduring",
+"endearing",
+"endangering"
+],
+"a": 2,
+"en": "Endearing = making people feel affection. Other options: enduring = lasting a long time; endangering = putting at risk; encroaching = gradually taking over.",
+"tr": "Endearing = sevimli, sempatik. Diğer şıklar: enduring = kalıcı, uzun soluklu; endangering = tehlikeye atan; encroaching = yavaş yavaş tecavüz eden."
+},
+{
+"l": 2,
+"q": "To gradually take over someone else’s area, time or rights",
+"o": [
+"encroach",
+"encourage",
+"enclose",
+"enforce"
+],
+"a": 0,
+"en": "Encroach = to gradually take over someone else’s area or rights. Other options: encourage = to give support or confidence; enclose = to surround; to include in an envelope; enforce = to make people obey a rule.",
+"tr": "Encroach = (hakkına, alanına) tecavüz etmek. Diğer şıklar: encourage = cesaretlendirmek; enclose = çevrelemek; ekte göndermek; enforce = (kuralı) uygulatmak."
+},
+{
+"l": 2,
+"q": "To make someone feel less confident about doing something",
+"o": [
+"haunt",
+"vaunt",
+"daunt",
+"taunt"
+],
+"a": 2,
+"en": "Daunt = to make someone feel less confident. Other options: haunt = to keep troubling someone’s mind; to appear as a ghost; taunt = to mock or provoke; vaunt = to boast about.",
+"tr": "Daunt = gözünü korkutmak. Diğer şıklar: haunt = aklından çıkmamak; (hayalet) musallat olmak; taunt = alay etmek, kışkırtmak; vaunt = övünmek."
+},
+{
+"l": 2,
+"q": "To provoke or mock someone with insulting remarks",
+"o": [
+"haunt",
+"daunt",
+"tout",
+"taunt"
+],
+"a": 3,
+"en": "Taunt = to mock or provoke. Other options: daunt = to make someone feel less confident; haunt = to keep troubling someone’s mind; to appear as a ghost; tout = to promote something insistently.",
+"tr": "Taunt = alay etmek, kışkırtmak. Diğer şıklar: daunt = gözünü korkutmak; haunt = aklından çıkmamak; (hayalet) musallat olmak; tout = ısrarla pazarlamak."
+},
+{
+"l": 2,
+"q": "To officially reject a decision made by someone with less authority",
+"o": [
+"overreach",
+"overrule",
+"overhaul",
+"overrun"
+],
+"a": 1,
+"en": "Overrule = to reject a decision by someone with less authority. Other options: overrun = to spread over in large numbers; to go beyond a time limit; overreach = to try to do too much; overhaul = to thoroughly repair or reform.",
+"tr": "Overrule = (kararı) bozmak, geçersiz kılmak. Diğer şıklar: overrun = istila etmek; süreyi aşmak; overreach = haddini aşmak; overhaul = elden geçirmek, kapsamlı yenilemek."
+},
+{
+"l": 2,
+"q": "Clever at getting what you want, often in dishonest ways",
+"o": [
+"obvious",
+"devious",
+"devoted",
+"deviant"
+],
+"a": 1,
+"en": "Devious = clever in dishonest ways. Other options: obvious = easy to see or understand; devoted = very loving or loyal; deviant = different from what is normal or accepted.",
+"tr": "Devious = sinsi, dolambaçlı. Diğer şıklar: obvious = açık, belli; devoted = bağlı, sadık; deviant = sapkın, normdan sapan."
+},
+{
+"l": 3,
+"q": "Showing deep and solemn respect",
+"o": [
+"reverent",
+"relevant",
+"recurrent",
+"reverend"
+],
+"a": 0,
+"en": "Reverent = showing deep respect. Other options: relevant = connected to the matter at hand; recurrent = happening again and again; reverend = a title for a member of the clergy.",
+"tr": "Reverent = saygılı, hürmetkâr. Diğer şıklar: relevant = ilgili, konuyla bağlantılı; recurrent = tekrarlayan; reverend = papaz unvanı."
+},
+{
+"l": 3,
+"q": "Very talkative",
+"o": [
+"luscious",
+"ludicrous",
+"lucrative",
+"loquacious"
+],
+"a": 3,
+"en": "Loquacious = very talkative. Other options: luscious = delicious; attractive; lucrative = profitable; ludicrous = so foolish that it’s laughable.",
+"tr": "Loquacious = geveze, konuşkan. Diğer şıklar: luscious = nefis, çekici; lucrative = kârlı, kazançlı; ludicrous = gülünç, saçma."
+},
+{
+"l": 3,
+"q": "Producing a lot of money; profitable",
+"o": [
+"ludicrous",
+"lucrative",
+"lucid",
+"luxurious"
+],
+"a": 1,
+"en": "Lucrative = profitable. Other options: ludicrous = so foolish that it’s laughable; lucid = clear and easy to understand; luxurious = very comfortable and expensive.",
+"tr": "Lucrative = kârlı, kazançlı. Diğer şıklar: ludicrous = gülünç, saçma; lucid = açık, anlaşılır; luxurious = lüks."
+},
+{
+"l": 3,
+"q": "So foolish that it’s laughable",
+"o": [
+"lugubrious",
+"lucrative",
+"ludicrous",
+"luminous"
+],
+"a": 2,
+"en": "Ludicrous = so foolish that it’s laughable. Other options: lucrative = profitable; lugubrious = looking sad and gloomy; luminous = giving off light.",
+"tr": "Ludicrous = gülünç, saçma. Diğer şıklar: lucrative = kârlı, kazançlı; lugubrious = kederli, hüzünlü; luminous = parlak, ışıklı."
+},
+{
+"l": 3,
+"q": "To make someone less angry by doing something to please them",
+"o": [
+"predicate",
+"implicate",
+"placate",
+"replicate"
+],
+"a": 2,
+"en": "Placate = to make someone less angry. Other options: implicate = to show someone is involved in a crime; replicate = to copy exactly; predicate = to base something on; (grammar) the part of a sentence about the subject.",
+"tr": "Placate = yatıştırmak. Diğer şıklar: implicate = suça karıştırmak; replicate = tekrarlamak, kopyalamak; predicate = dayandırmak; yüklem."
+},
+{
+"l": 3,
+"q": "Acting as if you’re morally better than other people",
+"o": [
+"sanguine",
+"sanctimonious",
+"simultaneous",
+"salubrious"
+],
+"a": 1,
+"en": "Sanctimonious = acting morally superior. Other options: simultaneous = happening at the same time; sanguine = optimistic; salubrious = healthy; pleasant and clean.",
+"tr": "Sanctimonious = ukala, ahlak hocalığı yapan. Diğer şıklar: simultaneous = eş zamanlı; sanguine = iyimser; salubrious = sağlıklı; temiz."
+},
+{
+"l": 3,
+"q": "Optimistic, especially in a difficult situation",
+"o": [
+"saturnine",
+"sanitary",
+"sanguine",
+"salient"
+],
+"a": 2,
+"en": "Sanguine = optimistic. Other options: salient = most noticeable or important; sanitary = relating to cleanliness and health; saturnine = gloomy and serious.",
+"tr": "Sanguine = iyimser. Diğer şıklar: salient = göze çarpan, en önemli; sanitary = sıhhi, hijyenik; saturnine = asık suratlı, karamsar."
+},
+{
+"l": 3,
+"q": "Relaxed and slow, with little energy",
+"o": [
+"liquid",
+"lucid",
+"limpid",
+"languid"
+],
+"a": 3,
+"en": "Languid = relaxed and slow. Other options: lucid = clear and easy to understand; liquid = a substance that flows; limpid = clear, like water.",
+"tr": "Languid = uyuşuk, ağır. Diğer şıklar: lucid = açık, anlaşılır; liquid = sıvı; limpid = berrak."
+},
+{
+"l": 3,
+"q": "To make a tense or dangerous situation calmer",
+"o": [
+"defuse",
+"infuse",
+"refuse",
+"diffuse"
+],
+"a": 0,
+"en": "Defuse = to make a situation less tense. Other options: diffuse = spread out; not concentrated; refuse = to say no; infuse = to fill with a quality; to soak.",
+"tr": "Defuse = yatıştırmak; (bombayı) etkisiz hâle getirmek. Diğer şıklar: diffuse = dağınık, yaygın; refuse = reddetmek; infuse = aşılamak; demlemek."
+},
+{
+"l": 3,
+"q": "Spread out over a large area; not concentrated",
+"o": [
+"defuse",
+"confuse",
+"diffuse",
+"profuse"
+],
+"a": 2,
+"en": "Diffuse = spread out; not concentrated. Other options: defuse = to make a situation less tense; profuse = plentiful; confuse = to make unclear.",
+"tr": "Diffuse = dağınık, yaygın. Diğer şıklar: defuse = yatıştırmak; (bombayı) etkisiz hâle getirmek; profuse = bol; confuse = kafasını karıştırmak."
+},
+{
+"l": 3,
+"q": "Too concerned with small details and rules",
+"o": [
+"pedestrian",
+"pedagogic",
+"pathetic",
+"pedantic"
+],
+"a": 3,
+"en": "Pedantic = too concerned with small details and rules. Other options: pedestrian = dull and ordinary; a person walking; pedagogic = relating to teaching; pathetic = making you feel pity, or very poor in quality.",
+"tr": "Pedantic = ukala, kılı kırk yaran. Diğer şıklar: pedestrian = sıradan; yaya; pedagogic = pedagojik; pathetic = acınası; berbat."
+},
+{
+"l": 3,
+"q": "Ordinary and dull; lacking imagination",
+"o": [
+"perfunctory",
+"pedestrian",
+"peripheral",
+"pedantic"
+],
+"a": 1,
+"en": "Pedestrian = dull and ordinary; a person walking. Other options: pedantic = too concerned with small details and rules; perfunctory = done quickly as a routine; peripheral = of secondary importance; on the edge.",
+"tr": "Pedestrian = sıradan; yaya. Diğer şıklar: pedantic = ukala, kılı kırk yaran; perfunctory = baştan savma; peripheral = ikincil; çevresel."
+},
+{
+"l": 3,
+"q": "Done quickly as a routine, without real care or interest",
+"o": [
+"preliminary",
+"perpetual",
+"perfunctory",
+"peripheral"
+],
+"a": 2,
+"en": "Perfunctory = done quickly as a routine. Other options: peripheral = of secondary importance; on the edge; preliminary = coming before the main part; perpetual = never ending.",
+"tr": "Perfunctory = baştan savma. Diğer şıklar: peripheral = ikincil; çevresel; preliminary = ön, hazırlık niteliğinde; perpetual = sürekli, daimî."
+},
+{
+"l": 3,
+"q": "Of secondary importance; on the edge",
+"o": [
+"perennial",
+"peripheral",
+"pertinent",
+"perpetual"
+],
+"a": 1,
+"en": "Peripheral = of secondary importance; on the edge. Other options: perpetual = never ending; perennial = lasting many years; recurring; pertinent = directly relevant.",
+"tr": "Peripheral = ikincil; çevresel. Diğer şıklar: perpetual = sürekli, daimî; perennial = uzun ömürlü, her yıl tekrarlanan; pertinent = ilgili, yerinde."
+},
+{
+"l": 3,
+"q": "Directly relevant to the matter at hand",
+"o": [
+"pertinent",
+"persistent",
+"impertinent",
+"permanent"
+],
+"a": 0,
+"en": "Pertinent = directly relevant. Other options: impertinent = rude, disrespectful; permanent = lasting for ever or for a very long time; persistent = continuing firmly despite difficulty.",
+"tr": "Pertinent = ilgili, yerinde. Diğer şıklar: impertinent = küstah, saygısız; permanent = kalıcı; persistent = ısrarcı, kalıcı."
 }
 ]

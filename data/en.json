@@ -1,45 +1,1302 @@
 [
-{"l":2,"q":"Choose the closest meaning: “ubiquitous”","o":["rare and valuable","found everywhere","very old","hard to understand"],"a":1,"en":"Ubiquitous = present everywhere. “Smartphones are now ubiquitous.”","tr":"Ubiquitous = her yerde bulunan, yaygın. Örnek: “Akıllı telefonlar artık her yerde.”"},
-{"l":1,"q":"Choose the closest meaning: “to mitigate”","o":["to make worse","to make less severe","to measure carefully","to postpone"],"a":1,"en":"Mitigate = reduce the harm or seriousness of something. “We took steps to mitigate the risk.”","tr":"Mitigate = hafifletmek, azaltmak (zararı ya da ciddiyeti). Örnek: “Riski azaltmak için önlem aldık.”"},
-{"l":1,"q":"Choose the closest meaning: “candid”","o":["honest and direct","shy and quiet","carefully planned","easily angered"],"a":0,"en":"Candid = open and frank. “Thanks for your candid feedback.” Not to be confused with “candidate”.","tr":"Candid = açık sözlü, samimi. Örnek: “Açık sözlü geri bildirimin için teşekkürler.” “Candidate” (aday) ile karıştırma."},
-{"l":2,"q":"Choose the closest meaning: “to corroborate”","o":["to contradict","to confirm with evidence","to work together","to exaggerate"],"a":1,"en":"Corroborate = support a claim with more evidence. “The data corroborates the survey findings.” (“Collaborate” = work together.)","tr":"Corroborate = doğrulamak, kanıtla desteklemek. Örnek: “Veriler anket bulgularını doğruluyor.” (“Collaborate” = birlikte çalışmak.)"},
-{"l":2,"q":"Choose the closest meaning: “ambivalent”","o":["able to use both hands","having mixed feelings","very ambitious","completely certain"],"a":1,"en":"Ambivalent = feeling two opposing ways about something. “I’m ambivalent about the move.” (“Ambidextrous” = using both hands.)","tr":"Ambivalent = ikircikli, karışık duygular içinde. Örnek: “Taşınma konusunda kararsızım.” (“Ambidextrous” = iki elini de kullanabilen.)"},
-{"l":1,"q":"Choose the closest meaning: “meticulous”","o":["extremely careful about detail","quick and careless","very generous","easily distracted"],"a":0,"en":"Meticulous = showing great attention to detail. “She keeps meticulous records.”","tr":"Meticulous = titiz, çok dikkatli. Örnek: “Kayıtlarını titizlikle tutar.”"},
-{"l":1,"q":"If I ___ more time, I would learn Japanese.","o":["have","had","would have","will have"],"a":1,"en":"Second conditional: If + past simple, would + verb — for imaginary or unlikely present situations.","tr":"İkinci tip koşul cümlesi: hayali ya da şu an gerçek olmayan durumlar için “if + geçmiş zaman, would + fiil” kullanılır."},
-{"l":1,"q":"She has worked here ___ 2019.","o":["for","since","from","during"],"a":1,"en":"Since + a point in time (since 2019); for + a length of time (for five years).","tr":"Since + bir başlangıç noktası (2019’dan beri); for + süre (beş yıldır)."},
-{"l":2,"q":"I look forward to ___ from you.","o":["hear","hearing","heard","be hearing"],"a":1,"en":"Here “to” is a preposition, not part of the infinitive, so it takes -ing. Same with “used to doing” and “committed to improving”.","tr":"Buradaki “to” mastar eki değil, edat; bu yüzden fiil -ing alır. “Used to doing”, “committed to improving” da böyledir."},
-{"l":2,"q":"Neither the manager nor the employees ___ aware of the change.","o":["was","were","is","has been"],"a":1,"en":"With “neither…nor”, the verb agrees with the nearer subject — “employees”, which is plural.","tr":"“Neither…nor” yapısında fiil, kendisine en yakın özneye uyar; burada “employees” çoğul olduğu için “were” kullanılır."},
-{"l":1,"q":"The new policy will ___ every department.","o":["effect","affect","effects","affection"],"a":1,"en":"Affect is usually the verb (to influence); effect is usually the noun (the result). “The policy will affect us; its effect is clear.”","tr":"Affect genelde fiildir (etkilemek), effect genelde isimdir (etki, sonuç). “Politika bizi etkileyecek; etkisi açık.”"},
-{"l":1,"q":"___ people attended than we expected.","o":["Less","Fewer","Little","Lesser"],"a":1,"en":"Fewer for things you can count (people, emails); less for uncountable things (time, money).","tr":"Sayılabilen şeyler için fewer (insan, e-posta), sayılamayanlar için less (zaman, para) kullanılır."},
-{"l":2,"q":"I wish I ___ that email — it caused a lot of trouble.","o":["didn’t send","hadn’t sent","wouldn’t send","don’t send"],"a":1,"en":"Wish + past perfect expresses regret about the past.","tr":"Geçmişteki bir pişmanlık için “wish + past perfect (had + V3)” kullanılır."},
-{"l":3,"q":"Hardly ___ the meeting started when the fire alarm went off.","o":["did","had","has","was"],"a":1,"en":"After “hardly” at the start of a sentence, the subject and auxiliary swap: “Hardly had the meeting started when…” It’s formal and emphatic.","tr":"Cümle “hardly” ile başlarsa özne ile yardımcı fiil yer değiştirir: “Hardly had the meeting started when…” Resmî ve vurgulu bir yapıdır."},
-{"l":2,"q":"By the time we arrive, the film ___.","o":["will start","will have started","has started","starts"],"a":1,"en":"Future perfect (will have + past participle) for an action completed before a point in the future.","tr":"Gelecekteki bir andan önce tamamlanmış olacak eylemler için future perfect (will have + V3) kullanılır."},
-{"l":1,"q":"Despite ___ tired, she finished the report.","o":["being","she was","to be","be"],"a":0,"en":"Despite is followed by a noun or -ing form. With a full clause, use “although”: “Although she was tired…”","tr":"Despite’tan sonra isim ya da -ing gelir. Tam cümle kuracaksan “although” kullan: “Although she was tired…”"},
-{"l":2,"q":"Choose the closest meaning: “conundrum”","o":["a confusing, difficult problem","a formal agreement","a loud argument","a sudden change"],"a":0,"en":"Conundrum = a puzzling problem with no easy answer. “Hybrid working poses a real conundrum for office planning.”","tr":"Conundrum = içinden çıkılması zor, kafa karıştırıcı sorun. Örnek: “Hibrit çalışma, ofis planlaması için gerçek bir muamma.”"},
-{"l":2,"q":"Choose the closest meaning: “to scrutinise”","o":["to ignore","to examine very closely","to criticise publicly","to summarise"],"a":1,"en":"Scrutinise = inspect in detail. “The board will scrutinise the figures.” Noun: scrutiny.","tr":"Scrutinise = ayrıntılı incelemek, mercek altına almak. Örnek: “Yönetim kurulu rakamları inceleyecek.” İsim hâli: scrutiny."},
-{"l":2,"q":"Choose the closest meaning: “nuanced”","o":["simple and obvious","showing subtle differences","old-fashioned","strongly worded"],"a":1,"en":"Nuanced = aware of fine distinctions. “She gave a nuanced view of the results.”","tr":"Nuanced = ince ayrımları gözeten, nüanslı. Örnek: “Sonuçlar hakkında incelikli bir değerlendirme yaptı.”"},
-{"l":3,"q":"Choose the closest meaning: “to elicit”","o":["to forbid","to draw out a response or information","to choose by vote","to make illegal"],"a":1,"en":"Elicit = bring out a reaction, answer or fact. “Open questions elicit richer feedback.” Don’t confuse with “illicit” (illegal).","tr":"Elicit = (tepki, cevap, bilgi) ortaya çıkarmak, almak. Örnek: “Açık uçlu sorular daha zengin geri bildirim sağlar.” “Illicit” (yasa dışı) ile karıştırma."},
-{"l":3,"q":"Choose the closest meaning: “cogent”","o":["clear, logical and convincing","confusing and long","polite but vague","emotional and loud"],"a":0,"en":"Cogent = persuasive because it is well reasoned. “She made a cogent case for more investment.”","tr":"Cogent = mantıklı ve ikna edici. Örnek: “Daha fazla yatırım için ikna edici bir gerekçe sundu.”"},
-{"l":2,"q":"Choose the closest meaning: “complacent”","o":["eager to help","too satisfied to notice risks","angry and bitter","very confident and skilled"],"a":1,"en":"Complacent = so pleased with how things are that you stop paying attention. “High scores can make teams complacent.”","tr":"Complacent = rehavete kapılmış, kendinden fazla memnun. Örnek: “Yüksek skorlar ekipleri rehavete sokabilir.”"},
-{"l":3,"q":"Choose the closest meaning: “to delineate”","o":["to delete","to describe or mark out precisely","to delay","to delegate"],"a":1,"en":"Delineate = set out clearly. “The plan delineates each team’s responsibilities.”","tr":"Delineate = net bir şekilde tanımlamak, sınırlarını çizmek. Örnek: “Plan, her ekibin sorumluluklarını açıkça belirliyor.”"},
-{"l":3,"q":"Choose the closest meaning: “salient”","o":["salty","most noticeable or important","easily sold","slow-moving"],"a":1,"en":"Salient = standing out. “Let me summarise the salient points.”","tr":"Salient = göze çarpan, en önemli. Örnek: “Öne çıkan noktaları özetleyeyim.”"},
-{"l":1,"q":"Choose the closest meaning: “to alleviate”","o":["to make pain or a problem less severe","to lift something heavy","to raise prices","to leave quickly"],"a":0,"en":"Alleviate = ease. “Extra staff should alleviate the pressure.”","tr":"Alleviate = hafifletmek, rahatlatmak. Örnek: “Ek personel baskıyı hafifletmeli.”"},
-{"l":2,"q":"Choose the closest meaning: “inadvertently”","o":["on purpose","without intending to","very carefully","in advance"],"a":1,"en":"Inadvertently = by accident. “I inadvertently deleted the file.”","tr":"Inadvertently = istemeden, farkında olmadan. Örnek: “Dosyayı yanlışlıkla sildim.”"},
-{"l":2,"q":"Choose the closest meaning: “to reconcile” (figures or ideas)","o":["to make them consistent with each other","to count them again","to reject them","to hide them"],"a":0,"en":"Reconcile = make two things fit together. “We need to reconcile the two sets of figures.” It also means restoring friendly relations.","tr":"Reconcile = bağdaştırmak, uzlaştırmak. Örnek: “İki rakam setini birbiriyle uyumlu hâle getirmeliyiz.” Ayrıca küs olanları barıştırmak anlamına da gelir."},
-{"l":2,"q":"Choose the closest meaning: “pervasive”","o":["spreading widely through something","persuasive","temporary","hidden"],"a":0,"en":"Pervasive = present throughout, often unwelcome. “A pervasive culture of overwork.”","tr":"Pervasive = her yere sinmiş, yaygın (genelde olumsuz). Örnek: “Her yere sinmiş bir aşırı çalışma kültürü.”"},
-{"l":3,"q":"Choose the closest meaning: “fastidious”","o":["very fast","very attentive to detail and hard to please","easily bored","extremely tired"],"a":1,"en":"Fastidious = fussy about accuracy or cleanliness. “He’s fastidious about formatting.”","tr":"Fastidious = çok titiz, memnun etmesi zor. Örnek: “Biçimlendirme konusunda çok titizdir.”"},
-{"l":1,"q":"“Let’s touch base next week.” What does “touch base” mean?","o":["meet in the office","briefly get in contact","sign a contract","play a game"],"a":1,"en":"Touch base = have a quick catch-up. Common in business English.","tr":"Touch base = kısaca görüşmek, haberleşmek. İş İngilizcesinde çok yaygındır."},
-{"l":1,"q":"“Who’s going to get the ball rolling?” means…","o":["Who will start?","Who will finish?","Who will pay?","Who will decide?"],"a":0,"en":"Get the ball rolling = start an activity or discussion.","tr":"Get the ball rolling = bir işi ya da konuşmayı başlatmak."},
-{"l":1,"q":"“I’ll bring it up at the meeting.” What does “bring up” mean here?","o":["raise children","mention a topic","carry upstairs","vomit"],"a":1,"en":"Bring up = raise a subject for discussion. It can also mean raising children, but context makes it clear.","tr":"Bring up = bir konuyu açmak, gündeme getirmek. Çocuk yetiştirmek anlamı da var ama burada bağlam açık."},
-{"l":2,"q":"“We still need to iron out a few details.” What does “iron out” mean?","o":["make clothes smooth","resolve small problems","add more details","remove details"],"a":1,"en":"Iron out = sort out minor difficulties.","tr":"Iron out = küçük sorunları gidermek, pürüzleri düzeltmek."},
-{"l":2,"q":"“Can you give me a ballpark figure?” They want…","o":["an exact number","a rough estimate","a sports result","a written report"],"a":1,"en":"Ballpark figure = an approximate number, good enough to plan with.","tr":"Ballpark figure = kabaca bir tahmin, plan yapmaya yetecek yaklaşık rakam."},
-{"l":2,"q":"It’s high time we ___ a decision.","o":["make","made","will make","have made"],"a":1,"en":"“It’s (high) time + subject + past simple” says something should already be happening.","tr":"“It’s (high) time + özne + geçmiş zaman”, bir şeyin artık yapılması gerektiğini anlatır."},
-{"l":3,"q":"Not only ___ late, but he also forgot the slides.","o":["he was","was he","he is","did he be"],"a":1,"en":"When a sentence starts with “Not only”, invert the subject and verb: “Not only was he late…”","tr":"Cümle “Not only” ile başlarsa özne ve fiil yer değiştirir: “Not only was he late…”"},
-{"l":3,"q":"She suggested that he ___ a short break.","o":["takes","take","took","would taking"],"a":1,"en":"After “suggest/recommend/insist that”, formal English uses the base form (subjunctive): “that he take”. British English also allows “that he should take”.","tr":"“Suggest/recommend/insist that” yapısından sonra resmî İngilizcede fiilin yalın hâli kullanılır: “that he take”. İngiliz İngilizcesinde “that he should take” da olur."},
-{"l":3,"q":"I’d rather you ___ anyone about this yet.","o":["don’t tell","didn’t tell","not tell","won’t tell"],"a":1,"en":"“Would rather + another person + past simple” for present or future wishes: “I’d rather you didn’t tell anyone.”","tr":"Başka birinin ne yapmasını tercih ettiğini söylerken “would rather + kişi + geçmiş zaman” kullanılır: “Kimseye söylememeni tercih ederim.”"},
-{"l":1,"q":"He’s used to ___ up early.","o":["get","getting","got","be get"],"a":1,"en":"“Be used to + -ing” = be accustomed to. Compare “used to + verb” for past habits: “I used to get up late.”","tr":"“Be used to + -ing” = bir şeye alışkın olmak. Geçmişteki alışkanlık için “used to + fiil” kullanılır: “Eskiden geç kalkardım.”"},
-{"l":2,"q":"Between you and ___, I think it’s a bad idea.","o":["I","me","myself","mine"],"a":1,"en":"After a preposition (between), use the object pronoun: “between you and me”. “Between you and I” is a common mistake.","tr":"Edattan (between) sonra nesne zamiri gelir: “between you and me”. “Between you and I” sık yapılan bir hatadır."},
-{"l":1,"q":"If she had left earlier, she ___ the train.","o":["would catch","would have caught","will catch","had caught"],"a":1,"en":"Third conditional: If + past perfect, would have + past participle — for imagined past events.","tr":"Üçüncü tip koşul: geçmişte olmamış bir durumu hayal ederken “if + past perfect, would have + V3” kullanılır."},
-{"l":1,"q":"The report, ___ was published yesterday, is excellent.","o":["that","which","what","who"],"a":1,"en":"Use “which” (not “that”) in a non-defining clause — the extra information set off by commas.","tr":"Virgüllerle ayrılan, ek bilgi veren yan cümlelerde “that” değil “which” kullanılır."},
-{"l":2,"q":"Each of the candidates ___ interviewed last week.","o":["were","was","are","have been"],"a":1,"en":"“Each” is singular, so the verb is singular: “Each of the candidates was…”","tr":"“Each” tekildir, bu yüzden fiil de tekil olur: “Each of the candidates was…”"}
+{
+"l": 2,
+"q": "Choose the closest meaning: “ubiquitous”",
+"o": [
+"rare and valuable",
+"found everywhere",
+"very old",
+"hard to understand"
+],
+"a": 1,
+"en": "Ubiquitous = present everywhere. “Smartphones are now ubiquitous.”",
+"tr": "Ubiquitous = her yerde bulunan, yaygın. Örnek: “Akıllı telefonlar artık her yerde.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to mitigate”",
+"o": [
+"to make worse",
+"to make less severe",
+"to measure carefully",
+"to postpone"
+],
+"a": 1,
+"en": "Mitigate = reduce the harm or seriousness of something. “We took steps to mitigate the risk.”",
+"tr": "Mitigate = hafifletmek, azaltmak (zararı ya da ciddiyeti). Örnek: “Riski azaltmak için önlem aldık.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “candid”",
+"o": [
+"honest and direct",
+"shy and quiet",
+"carefully planned",
+"easily angered"
+],
+"a": 0,
+"en": "Candid = open and frank. “Thanks for your candid feedback.” Not to be confused with “candidate”.",
+"tr": "Candid = açık sözlü, samimi. Örnek: “Açık sözlü geri bildirimin için teşekkürler.” “Candidate” (aday) ile karıştırma."
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to corroborate”",
+"o": [
+"to contradict",
+"to confirm with evidence",
+"to work together",
+"to exaggerate"
+],
+"a": 1,
+"en": "Corroborate = support a claim with more evidence. “The data corroborates the survey findings.” (“Collaborate” = work together.)",
+"tr": "Corroborate = doğrulamak, kanıtla desteklemek. Örnek: “Veriler anket bulgularını doğruluyor.” (“Collaborate” = birlikte çalışmak.)"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “ambivalent”",
+"o": [
+"able to use both hands",
+"having mixed feelings",
+"very ambitious",
+"completely certain"
+],
+"a": 1,
+"en": "Ambivalent = feeling two opposing ways about something. “I’m ambivalent about the move.” (“Ambidextrous” = using both hands.)",
+"tr": "Ambivalent = ikircikli, karışık duygular içinde. Örnek: “Taşınma konusunda kararsızım.” (“Ambidextrous” = iki elini de kullanabilen.)"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “meticulous”",
+"o": [
+"extremely careful about detail",
+"quick and careless",
+"very generous",
+"easily distracted"
+],
+"a": 0,
+"en": "Meticulous = showing great attention to detail. “She keeps meticulous records.”",
+"tr": "Meticulous = titiz, çok dikkatli. Örnek: “Kayıtlarını titizlikle tutar.”"
+},
+{
+"l": 1,
+"q": "If I ___ more time, I would learn Japanese.",
+"o": [
+"have",
+"had",
+"would have",
+"will have"
+],
+"a": 1,
+"en": "Second conditional: If + past simple, would + verb — for imaginary or unlikely present situations.",
+"tr": "İkinci tip koşul cümlesi: hayali ya da şu an gerçek olmayan durumlar için “if + geçmiş zaman, would + fiil” kullanılır."
+},
+{
+"l": 1,
+"q": "She has worked here ___ 2019.",
+"o": [
+"for",
+"since",
+"from",
+"during"
+],
+"a": 1,
+"en": "Since + a point in time (since 2019); for + a length of time (for five years).",
+"tr": "Since + bir başlangıç noktası (2019’dan beri); for + süre (beş yıldır)."
+},
+{
+"l": 2,
+"q": "I look forward to ___ from you.",
+"o": [
+"hear",
+"hearing",
+"heard",
+"be hearing"
+],
+"a": 1,
+"en": "Here “to” is a preposition, not part of the infinitive, so it takes -ing. Same with “used to doing” and “committed to improving”.",
+"tr": "Buradaki “to” mastar eki değil, edat; bu yüzden fiil -ing alır. “Used to doing”, “committed to improving” da böyledir."
+},
+{
+"l": 2,
+"q": "Neither the manager nor the employees ___ aware of the change.",
+"o": [
+"was",
+"were",
+"is",
+"has been"
+],
+"a": 1,
+"en": "With “neither…nor”, the verb agrees with the nearer subject — “employees”, which is plural.",
+"tr": "“Neither…nor” yapısında fiil, kendisine en yakın özneye uyar; burada “employees” çoğul olduğu için “were” kullanılır."
+},
+{
+"l": 1,
+"q": "The new policy will ___ every department.",
+"o": [
+"effect",
+"affect",
+"effects",
+"affection"
+],
+"a": 1,
+"en": "Affect is usually the verb (to influence); effect is usually the noun (the result). “The policy will affect us; its effect is clear.”",
+"tr": "Affect genelde fiildir (etkilemek), effect genelde isimdir (etki, sonuç). “Politika bizi etkileyecek; etkisi açık.”"
+},
+{
+"l": 1,
+"q": "___ people attended than we expected.",
+"o": [
+"Less",
+"Fewer",
+"Little",
+"Lesser"
+],
+"a": 1,
+"en": "Fewer for things you can count (people, emails); less for uncountable things (time, money).",
+"tr": "Sayılabilen şeyler için fewer (insan, e-posta), sayılamayanlar için less (zaman, para) kullanılır."
+},
+{
+"l": 2,
+"q": "I wish I ___ that email — it caused a lot of trouble.",
+"o": [
+"didn’t send",
+"hadn’t sent",
+"wouldn’t send",
+"don’t send"
+],
+"a": 1,
+"en": "Wish + past perfect expresses regret about the past.",
+"tr": "Geçmişteki bir pişmanlık için “wish + past perfect (had + V3)” kullanılır."
+},
+{
+"l": 3,
+"q": "Hardly ___ the meeting started when the fire alarm went off.",
+"o": [
+"did",
+"had",
+"has",
+"was"
+],
+"a": 1,
+"en": "After “hardly” at the start of a sentence, the subject and auxiliary swap: “Hardly had the meeting started when…” It’s formal and emphatic.",
+"tr": "Cümle “hardly” ile başlarsa özne ile yardımcı fiil yer değiştirir: “Hardly had the meeting started when…” Resmî ve vurgulu bir yapıdır."
+},
+{
+"l": 2,
+"q": "By the time we arrive, the film ___.",
+"o": [
+"will start",
+"will have started",
+"has started",
+"starts"
+],
+"a": 1,
+"en": "Future perfect (will have + past participle) for an action completed before a point in the future.",
+"tr": "Gelecekteki bir andan önce tamamlanmış olacak eylemler için future perfect (will have + V3) kullanılır."
+},
+{
+"l": 1,
+"q": "Despite ___ tired, she finished the report.",
+"o": [
+"being",
+"she was",
+"to be",
+"be"
+],
+"a": 0,
+"en": "Despite is followed by a noun or -ing form. With a full clause, use “although”: “Although she was tired…”",
+"tr": "Despite’tan sonra isim ya da -ing gelir. Tam cümle kuracaksan “although” kullan: “Although she was tired…”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “conundrum”",
+"o": [
+"a confusing, difficult problem",
+"a formal agreement",
+"a loud argument",
+"a sudden change"
+],
+"a": 0,
+"en": "Conundrum = a puzzling problem with no easy answer. “Hybrid working poses a real conundrum for office planning.”",
+"tr": "Conundrum = içinden çıkılması zor, kafa karıştırıcı sorun. Örnek: “Hibrit çalışma, ofis planlaması için gerçek bir muamma.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to scrutinise”",
+"o": [
+"to ignore",
+"to examine very closely",
+"to criticise publicly",
+"to summarise"
+],
+"a": 1,
+"en": "Scrutinise = inspect in detail. “The board will scrutinise the figures.” Noun: scrutiny.",
+"tr": "Scrutinise = ayrıntılı incelemek, mercek altına almak. Örnek: “Yönetim kurulu rakamları inceleyecek.” İsim hâli: scrutiny."
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “nuanced”",
+"o": [
+"simple and obvious",
+"showing subtle differences",
+"old-fashioned",
+"strongly worded"
+],
+"a": 1,
+"en": "Nuanced = aware of fine distinctions. “She gave a nuanced view of the results.”",
+"tr": "Nuanced = ince ayrımları gözeten, nüanslı. Örnek: “Sonuçlar hakkında incelikli bir değerlendirme yaptı.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to elicit”",
+"o": [
+"to forbid",
+"to draw out a response or information",
+"to choose by vote",
+"to make illegal"
+],
+"a": 1,
+"en": "Elicit = bring out a reaction, answer or fact. “Open questions elicit richer feedback.” Don’t confuse with “illicit” (illegal).",
+"tr": "Elicit = (tepki, cevap, bilgi) ortaya çıkarmak, almak. Örnek: “Açık uçlu sorular daha zengin geri bildirim sağlar.” “Illicit” (yasa dışı) ile karıştırma."
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “cogent”",
+"o": [
+"clear, logical and convincing",
+"confusing and long",
+"polite but vague",
+"emotional and loud"
+],
+"a": 0,
+"en": "Cogent = persuasive because it is well reasoned. “She made a cogent case for more investment.”",
+"tr": "Cogent = mantıklı ve ikna edici. Örnek: “Daha fazla yatırım için ikna edici bir gerekçe sundu.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “complacent”",
+"o": [
+"eager to help",
+"too satisfied to notice risks",
+"angry and bitter",
+"very confident and skilled"
+],
+"a": 1,
+"en": "Complacent = so pleased with how things are that you stop paying attention. “High scores can make teams complacent.”",
+"tr": "Complacent = rehavete kapılmış, kendinden fazla memnun. Örnek: “Yüksek skorlar ekipleri rehavete sokabilir.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to delineate”",
+"o": [
+"to delete",
+"to describe or mark out precisely",
+"to delay",
+"to delegate"
+],
+"a": 1,
+"en": "Delineate = set out clearly. “The plan delineates each team’s responsibilities.”",
+"tr": "Delineate = net bir şekilde tanımlamak, sınırlarını çizmek. Örnek: “Plan, her ekibin sorumluluklarını açıkça belirliyor.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “salient”",
+"o": [
+"salty",
+"most noticeable or important",
+"easily sold",
+"slow-moving"
+],
+"a": 1,
+"en": "Salient = standing out. “Let me summarise the salient points.”",
+"tr": "Salient = göze çarpan, en önemli. Örnek: “Öne çıkan noktaları özetleyeyim.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to alleviate”",
+"o": [
+"to make pain or a problem less severe",
+"to lift something heavy",
+"to raise prices",
+"to leave quickly"
+],
+"a": 0,
+"en": "Alleviate = ease. “Extra staff should alleviate the pressure.”",
+"tr": "Alleviate = hafifletmek, rahatlatmak. Örnek: “Ek personel baskıyı hafifletmeli.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “inadvertently”",
+"o": [
+"on purpose",
+"without intending to",
+"very carefully",
+"in advance"
+],
+"a": 1,
+"en": "Inadvertently = by accident. “I inadvertently deleted the file.”",
+"tr": "Inadvertently = istemeden, farkında olmadan. Örnek: “Dosyayı yanlışlıkla sildim.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to reconcile” (figures or ideas)",
+"o": [
+"to make them consistent with each other",
+"to count them again",
+"to reject them",
+"to hide them"
+],
+"a": 0,
+"en": "Reconcile = make two things fit together. “We need to reconcile the two sets of figures.” It also means restoring friendly relations.",
+"tr": "Reconcile = bağdaştırmak, uzlaştırmak. Örnek: “İki rakam setini birbiriyle uyumlu hâle getirmeliyiz.” Ayrıca küs olanları barıştırmak anlamına da gelir."
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “pervasive”",
+"o": [
+"spreading widely through something",
+"persuasive",
+"temporary",
+"hidden"
+],
+"a": 0,
+"en": "Pervasive = present throughout, often unwelcome. “A pervasive culture of overwork.”",
+"tr": "Pervasive = her yere sinmiş, yaygın (genelde olumsuz). Örnek: “Her yere sinmiş bir aşırı çalışma kültürü.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “fastidious”",
+"o": [
+"very fast",
+"very attentive to detail and hard to please",
+"easily bored",
+"extremely tired"
+],
+"a": 1,
+"en": "Fastidious = fussy about accuracy or cleanliness. “He’s fastidious about formatting.”",
+"tr": "Fastidious = çok titiz, memnun etmesi zor. Örnek: “Biçimlendirme konusunda çok titizdir.”"
+},
+{
+"l": 1,
+"q": "“Let’s touch base next week.” What does “touch base” mean?",
+"o": [
+"meet in the office",
+"briefly get in contact",
+"sign a contract",
+"play a game"
+],
+"a": 1,
+"en": "Touch base = have a quick catch-up. Common in business English.",
+"tr": "Touch base = kısaca görüşmek, haberleşmek. İş İngilizcesinde çok yaygındır."
+},
+{
+"l": 1,
+"q": "“Who’s going to get the ball rolling?” means…",
+"o": [
+"Who will start?",
+"Who will finish?",
+"Who will pay?",
+"Who will decide?"
+],
+"a": 0,
+"en": "Get the ball rolling = start an activity or discussion.",
+"tr": "Get the ball rolling = bir işi ya da konuşmayı başlatmak."
+},
+{
+"l": 1,
+"q": "“I’ll bring it up at the meeting.” What does “bring up” mean here?",
+"o": [
+"raise children",
+"mention a topic",
+"carry upstairs",
+"vomit"
+],
+"a": 1,
+"en": "Bring up = raise a subject for discussion. It can also mean raising children, but context makes it clear.",
+"tr": "Bring up = bir konuyu açmak, gündeme getirmek. Çocuk yetiştirmek anlamı da var ama burada bağlam açık."
+},
+{
+"l": 2,
+"q": "“We still need to iron out a few details.” What does “iron out” mean?",
+"o": [
+"make clothes smooth",
+"resolve small problems",
+"add more details",
+"remove details"
+],
+"a": 1,
+"en": "Iron out = sort out minor difficulties.",
+"tr": "Iron out = küçük sorunları gidermek, pürüzleri düzeltmek."
+},
+{
+"l": 2,
+"q": "“Can you give me a ballpark figure?” They want…",
+"o": [
+"an exact number",
+"a rough estimate",
+"a sports result",
+"a written report"
+],
+"a": 1,
+"en": "Ballpark figure = an approximate number, good enough to plan with.",
+"tr": "Ballpark figure = kabaca bir tahmin, plan yapmaya yetecek yaklaşık rakam."
+},
+{
+"l": 2,
+"q": "It’s high time we ___ a decision.",
+"o": [
+"make",
+"made",
+"will make",
+"have made"
+],
+"a": 1,
+"en": "“It’s (high) time + subject + past simple” says something should already be happening.",
+"tr": "“It’s (high) time + özne + geçmiş zaman”, bir şeyin artık yapılması gerektiğini anlatır."
+},
+{
+"l": 3,
+"q": "Not only ___ late, but he also forgot the slides.",
+"o": [
+"he was",
+"was he",
+"he is",
+"did he be"
+],
+"a": 1,
+"en": "When a sentence starts with “Not only”, invert the subject and verb: “Not only was he late…”",
+"tr": "Cümle “Not only” ile başlarsa özne ve fiil yer değiştirir: “Not only was he late…”"
+},
+{
+"l": 3,
+"q": "She suggested that he ___ a short break.",
+"o": [
+"takes",
+"take",
+"took",
+"would taking"
+],
+"a": 1,
+"en": "After “suggest/recommend/insist that”, formal English uses the base form (subjunctive): “that he take”. British English also allows “that he should take”.",
+"tr": "“Suggest/recommend/insist that” yapısından sonra resmî İngilizcede fiilin yalın hâli kullanılır: “that he take”. İngiliz İngilizcesinde “that he should take” da olur."
+},
+{
+"l": 3,
+"q": "I’d rather you ___ anyone about this yet.",
+"o": [
+"don’t tell",
+"didn’t tell",
+"not tell",
+"won’t tell"
+],
+"a": 1,
+"en": "“Would rather + another person + past simple” for present or future wishes: “I’d rather you didn’t tell anyone.”",
+"tr": "Başka birinin ne yapmasını tercih ettiğini söylerken “would rather + kişi + geçmiş zaman” kullanılır: “Kimseye söylememeni tercih ederim.”"
+},
+{
+"l": 1,
+"q": "He’s used to ___ up early.",
+"o": [
+"get",
+"getting",
+"got",
+"be get"
+],
+"a": 1,
+"en": "“Be used to + -ing” = be accustomed to. Compare “used to + verb” for past habits: “I used to get up late.”",
+"tr": "“Be used to + -ing” = bir şeye alışkın olmak. Geçmişteki alışkanlık için “used to + fiil” kullanılır: “Eskiden geç kalkardım.”"
+},
+{
+"l": 2,
+"q": "Between you and ___, I think it’s a bad idea.",
+"o": [
+"I",
+"me",
+"myself",
+"mine"
+],
+"a": 1,
+"en": "After a preposition (between), use the object pronoun: “between you and me”. “Between you and I” is a common mistake.",
+"tr": "Edattan (between) sonra nesne zamiri gelir: “between you and me”. “Between you and I” sık yapılan bir hatadır."
+},
+{
+"l": 1,
+"q": "If she had left earlier, she ___ the train.",
+"o": [
+"would catch",
+"would have caught",
+"will catch",
+"had caught"
+],
+"a": 1,
+"en": "Third conditional: If + past perfect, would have + past participle — for imagined past events.",
+"tr": "Üçüncü tip koşul: geçmişte olmamış bir durumu hayal ederken “if + past perfect, would have + V3” kullanılır."
+},
+{
+"l": 1,
+"q": "The report, ___ was published yesterday, is excellent.",
+"o": [
+"that",
+"which",
+"what",
+"who"
+],
+"a": 1,
+"en": "Use “which” (not “that”) in a non-defining clause — the extra information set off by commas.",
+"tr": "Virgüllerle ayrılan, ek bilgi veren yan cümlelerde “that” değil “which” kullanılır."
+},
+{
+"l": 2,
+"q": "Each of the candidates ___ interviewed last week.",
+"o": [
+"were",
+"was",
+"are",
+"have been"
+],
+"a": 1,
+"en": "“Each” is singular, so the verb is singular: “Each of the candidates was…”",
+"tr": "“Each” tekildir, bu yüzden fiil de tekil olur: “Each of the candidates was…”"
+},
+{
+"l": 1,
+"q": "She ___ to the gym every morning.",
+"o": [
+"go",
+"goes",
+"going",
+"gone"
+],
+"a": 1,
+"en": "Present simple with he/she/it adds -s: she goes.",
+"tr": "Geniş zamanda he/she/it ile fiile -s eklenir: she goes."
+},
+{
+"l": 1,
+"q": "I ___ him yesterday.",
+"o": [
+"have seen",
+"saw",
+"see",
+"seen"
+],
+"a": 1,
+"en": "With a finished time like “yesterday”, use the past simple, not the present perfect.",
+"tr": "“Yesterday” gibi bitmiş bir zaman varsa present perfect değil, geçmiş zaman (past simple) kullanılır."
+},
+{
+"l": 1,
+"q": "This is the ___ book I’ve ever read.",
+"o": [
+"better",
+"best",
+"most good",
+"more good"
+],
+"a": 1,
+"en": "Superlative of “good” is “best”: the best book I’ve ever read.",
+"tr": "“Good” kelimesinin en üstünlük hâli “best”tir: the best book."
+},
+{
+"l": 1,
+"q": "There isn’t ___ milk left.",
+"o": [
+"some",
+"any",
+"many",
+"few"
+],
+"a": 1,
+"en": "Use “any” in negatives and questions; “milk” is uncountable, so not “many” or “few”.",
+"tr": "Olumsuz ve soru cümlelerinde “any” kullanılır; “milk” sayılamaz, bu yüzden “many” ya da “few” olmaz."
+},
+{
+"l": 1,
+"q": "He’s very interested ___ history.",
+"o": [
+"on",
+"in",
+"at",
+"for"
+],
+"a": 1,
+"en": "Interested in: the fixed preposition after “interested”.",
+"tr": "“Interested” kelimesinden sonra kalıp olarak “in” gelir."
+},
+{
+"l": 1,
+"q": "We’ve lived here ___ ten years.",
+"o": [
+"since",
+"for",
+"during",
+"from"
+],
+"a": 1,
+"en": "For + a period (ten years); since + a starting point (since 2016).",
+"tr": "For + süre (on yıldır); since + başlangıç noktası (2016’dan beri)."
+},
+{
+"l": 1,
+"q": "Choose the correct sentence.",
+"o": [
+"Me and Sarah went to the meeting.",
+"Sarah and I went to the meeting.",
+"Sarah and me went to the meeting.",
+"I and Sarah went to the meeting."
+],
+"a": 1,
+"en": "Use the subject form “I” when it’s the subject, and put the other person first: Sarah and I.",
+"tr": "Özne konumunda “I” kullanılır ve kibarlık gereği diğer kişi önce söylenir: Sarah and I."
+},
+{
+"l": 1,
+"q": "Which is correct?",
+"o": [
+"Its a good idea.",
+"It’s a good idea.",
+"Its’ a good idea.",
+"It is’ a good idea."
+],
+"a": 1,
+"en": "It’s = it is. “Its” (no apostrophe) shows possession: the team and its goals.",
+"tr": "It’s = it is. Kesme işaretsiz “its” iyelik bildirir: the team and its goals."
+},
+{
+"l": 1,
+"q": "___ coming to the workshop tomorrow?",
+"o": [
+"Whose",
+"Who’s",
+"Whos",
+"Who’se"
+],
+"a": 1,
+"en": "Who’s = who is. “Whose” asks about ownership: Whose laptop is this?",
+"tr": "Who’s = who is. “Whose” sahiplik sorar: Bu kimin dizüstü bilgisayarı?"
+},
+{
+"l": 1,
+"q": "___ presenting the results tomorrow.",
+"o": [
+"Their",
+"There",
+"They’re",
+"Theyre"
+],
+"a": 2,
+"en": "They’re = they are. Their = belonging to them; there = in that place.",
+"tr": "They’re = they are. Their = onların; there = orada."
+},
+{
+"l": 1,
+"q": "Don’t ___ your badge — you can’t get in without it.",
+"o": [
+"loose",
+"lose",
+"loss",
+"lost"
+],
+"a": 1,
+"en": "Lose (verb) = misplace; loose (adjective) = not tight.",
+"tr": "Lose (fiil) = kaybetmek; loose (sıfat) = gevşek, bol."
+},
+{
+"l": 2,
+"q": "The meeting has been ___ until Friday.",
+"o": [
+"put off",
+"put out",
+"put up",
+"put away"
+],
+"a": 0,
+"en": "Put off = postpone. Put out = extinguish; put up with = tolerate.",
+"tr": "Put off = ertelemek. Put out = söndürmek; put up with = katlanmak."
+},
+{
+"l": 2,
+"q": "Could you ___ me what time it starts?",
+"o": [
+"say",
+"tell",
+"speak",
+"talk"
+],
+"a": 1,
+"en": "Tell + person (tell me); say + thing (say something).",
+"tr": "Tell + kişi (tell me); say + söylenen şey (say something)."
+},
+{
+"l": 2,
+"q": "She denied ___ the money.",
+"o": [
+"to take",
+"taking",
+"take",
+"took"
+],
+"a": 1,
+"en": "Deny is followed by -ing: deny doing something.",
+"tr": "Deny fiilinden sonra -ing gelir: deny doing something."
+},
+{
+"l": 2,
+"q": "The more you practise, ___ you get.",
+"o": [
+"the better",
+"better",
+"the best",
+"best"
+],
+"a": 0,
+"en": "Pattern: the + comparative…, the + comparative: the more…, the better.",
+"tr": "Kalıp: the + karşılaştırma…, the + karşılaştırma: ne kadar çok…, o kadar iyi."
+},
+{
+"l": 2,
+"q": "You’d better ___ the report today.",
+"o": [
+"finish",
+"to finish",
+"finishing",
+"finished"
+],
+"a": 0,
+"en": "Had better is followed by the base form, without “to”.",
+"tr": "“Had better” kalıbından sonra “to” olmadan fiilin yalın hâli gelir."
+},
+{
+"l": 2,
+"q": "This is the office ___ I started my career.",
+"o": [
+"which",
+"where",
+"that",
+"whose"
+],
+"a": 1,
+"en": "Use “where” for places when the clause has its own subject and object: the office where I started.",
+"tr": "Yer bildiren yan cümlelerde “where” kullanılır: the office where I started."
+},
+{
+"l": 2,
+"q": "If I were you, I ___ accept the offer.",
+"o": [
+"will",
+"would",
+"am",
+"had"
+],
+"a": 1,
+"en": "Second conditional for advice: If I were you, I would…",
+"tr": "Tavsiye verirken ikinci tip koşul: If I were you, I would…"
+},
+{
+"l": 2,
+"q": "Hardly anyone ___ up on time.",
+"o": [
+"turned",
+"didn’t turn",
+"not turned",
+"turning"
+],
+"a": 0,
+"en": "“Hardly” is already negative, so don’t add another negative.",
+"tr": "“Hardly” zaten olumsuz anlam taşır; ikinci bir olumsuzluk eklenmez."
+},
+{
+"l": 2,
+"q": "Fairness is a core ___ of our policy.",
+"o": [
+"principal",
+"principle",
+"principals",
+"principled"
+],
+"a": 1,
+"en": "Principle = a basic rule or belief; principal = main, or a head of school.",
+"tr": "Principle = ilke; principal = ana, başlıca ya da okul müdürü."
+},
+{
+"l": 2,
+"q": "Can you ___ me on this contract?",
+"o": [
+"advice",
+"advise",
+"advices",
+"advising"
+],
+"a": 1,
+"en": "Advise is the verb; advice is the (uncountable) noun.",
+"tr": "Advise fiildir; advice ise sayılamayan isimdir."
+},
+{
+"l": 3,
+"q": "By the end of this year, I ___ here for a decade.",
+"o": [
+"will work",
+"will have been working",
+"have worked",
+"am working"
+],
+"a": 1,
+"en": "Future perfect continuous stresses duration up to a future point.",
+"tr": "Gelecekteki bir ana kadar süren bir eylemin süresini vurgulamak için future perfect continuous kullanılır."
+},
+{
+"l": 3,
+"q": "Had I known about the delay, I ___ earlier.",
+"o": [
+"would leave",
+"would have left",
+"left",
+"had left"
+],
+"a": 1,
+"en": "Inverted third conditional: Had I known = If I had known, so “would have left”.",
+"tr": "Devrik üçüncü tip koşul: Had I known = If I had known; bu yüzden “would have left”."
+},
+{
+"l": 3,
+"q": "Scarcely ___ the presentation when the projector failed.",
+"o": [
+"I had begun",
+"had I begun",
+"I began",
+"did I begin"
+],
+"a": 1,
+"en": "After “scarcely” at the start, invert: Scarcely had I begun… when…",
+"tr": "Cümle “scarcely” ile başlarsa devrik yapı kullanılır: Scarcely had I begun… when…"
+},
+{
+"l": 3,
+"q": "The proposal, along with the budget, ___ been approved.",
+"o": [
+"have",
+"has",
+"are",
+"were"
+],
+"a": 1,
+"en": "“Along with” doesn’t make the subject plural; the subject is “the proposal”.",
+"tr": "“Along with” özneyi çoğul yapmaz; özne “the proposal” olduğu için “has”."
+},
+{
+"l": 3,
+"q": "It’s essential that every manager ___ the training.",
+"o": [
+"completes",
+"complete",
+"completed",
+"will complete"
+],
+"a": 1,
+"en": "Formal subjunctive after “essential that”: base form. British English also allows “should complete”.",
+"tr": "“Essential that” sonrasında resmî dilde fiilin yalın hâli kullanılır. İngiliz İngilizcesinde “should complete” de olur."
+},
+{
+"l": 3,
+"q": "Only after the audit ___ the scale of the problem.",
+"o": [
+"we realised",
+"did we realise",
+"we did realise",
+"realised we"
+],
+"a": 1,
+"en": "“Only after…” at the start triggers inversion: did we realise.",
+"tr": "Cümle “Only after…” ile başlarsa devrik yapı gelir: did we realise."
+},
+{
+"l": 3,
+"q": "She is said ___ the company in 2010.",
+"o": [
+"to found",
+"to have founded",
+"founding",
+"having founded"
+],
+"a": 1,
+"en": "For a past action in this passive reporting pattern, use “to have + past participle”.",
+"tr": "Bu edilgen aktarma kalıbında geçmişteki bir eylem için “to have + V3” kullanılır."
+},
+{
+"l": 3,
+"q": "Neither of the options ___ ideal.",
+"o": [
+"are",
+"is",
+"were being",
+"be"
+],
+"a": 1,
+"en": "In formal English “neither of” takes a singular verb, though “are” is common in speech.",
+"tr": "Resmî İngilizcede “neither of” tekil fiil alır; konuşmada “are” de sık duyulur."
+},
+{
+"l": 3,
+"q": "I wish you ___ so loudly in meetings.",
+"o": [
+"don’t talk",
+"wouldn’t talk",
+"won’t talk",
+"not talk"
+],
+"a": 1,
+"en": "Wish + would expresses annoyance about someone else’s habit.",
+"tr": "Başkasının bir alışkanlığından rahatsızlık bildirirken “wish + would” kullanılır."
+},
+{
+"l": 3,
+"q": "The new tool will ___ our existing survey nicely.",
+"o": [
+"compliment",
+"complement",
+"complimentary",
+"comply"
+],
+"a": 1,
+"en": "Complement = complete or go well with; compliment = praise.",
+"tr": "Complement = tamamlamak, iyi uyum sağlamak; compliment = iltifat etmek."
+},
+{
+"l": 3,
+"q": "Please be ___ about the restructuring until it’s announced.",
+"o": [
+"discrete",
+"discreet",
+"discreetly",
+"discretion"
+],
+"a": 1,
+"en": "Discreet = careful not to reveal things; discrete = separate, distinct.",
+"tr": "Discreet = ağzı sıkı, ketum; discrete = ayrı, birbirinden bağımsız."
+},
+{
+"l": 3,
+"q": "From his tone, I ___ that he was unhappy.",
+"o": [
+"implied",
+"inferred",
+"insinuated",
+"inflicted"
+],
+"a": 1,
+"en": "The listener infers; the speaker implies.",
+"tr": "Dinleyen çıkarım yapar (infer); konuşan ima eder (imply)."
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “incentive”",
+"o": [
+"showing care and effort in your work",
+"considering the whole rather than separate parts",
+"something that motivates someone to act",
+"able to grow or expand without problems"
+],
+"a": 2,
+"en": "Incentive = something that motivates someone to act. “Bonuses are an incentive to hit targets.”",
+"tr": "Incentive = teşvik. Örnek: “Bonuses are an incentive to hit targets.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “stakeholder”",
+"o": [
+"a person or group with an interest in a project or organisation",
+"possible and practical to do",
+"strong and unlikely to fail",
+"to make something happen faster"
+],
+"a": 0,
+"en": "Stakeholder = a person or group with an interest in a project or organisation. “Keep key stakeholders informed.”",
+"tr": "Stakeholder = paydaş. Örnek: “Keep key stakeholders informed.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “feasible”",
+"o": [
+"possible and practical to do",
+"real and measurable",
+"dealing with things in a practical, realistic way",
+"to combine into one, or to make stronger"
+],
+"a": 0,
+"en": "Feasible = possible and practical to do. “Is a two-week deadline feasible?”",
+"tr": "Feasible = yapılabilir, uygulanabilir. Örnek: “Is a two-week deadline feasible?”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “tangible”",
+"o": [
+"real and measurable",
+"a person or group with an interest in a project or organisation",
+"including everything that is needed",
+"to make something happen faster"
+],
+"a": 0,
+"en": "Tangible = real and measurable. “We need tangible results.”",
+"tr": "Tangible = somut. Örnek: “We need tangible results.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “comprehensive”",
+"o": [
+"including everything that is needed",
+"a person or group with an interest in a project or organisation",
+"to make something happen faster",
+"considering the whole rather than separate parts"
+],
+"a": 0,
+"en": "Comprehensive = including everything that is needed. “A comprehensive review of the process.”",
+"tr": "Comprehensive = kapsamlı. Örnek: “A comprehensive review of the process.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “diligent”",
+"o": [
+"showing care and effort in your work",
+"to combine into one, or to make stronger",
+"including everything that is needed",
+"a standard used for comparison"
+],
+"a": 0,
+"en": "Diligent = showing care and effort in your work. “She’s a diligent analyst.”",
+"tr": "Diligent = çalışkan, özenli. Örnek: “She’s a diligent analyst.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “proactive”",
+"o": [
+"a complex, often unwelcome consequence",
+"acting in advance to deal with expected problems",
+"showing care and effort in your work",
+"the gradual loss of employees who leave and aren’t replaced"
+],
+"a": 1,
+"en": "Proactive = acting in advance to deal with expected problems. “Be proactive about risks.”",
+"tr": "Proactive = proaktif, önleyici. Örnek: “Be proactive about risks.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “bottleneck”",
+"o": [
+"real and measurable",
+"a point where progress slows because of limited capacity",
+"the gradual loss of employees who leave and aren’t replaced",
+"strong and unlikely to fail"
+],
+"a": 1,
+"en": "Bottleneck = a point where progress slows because of limited capacity. “Approvals are the main bottleneck.”",
+"tr": "Bottleneck = darboğaz. Örnek: “Approvals are the main bottleneck.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “pragmatic”",
+"o": [
+"an official order or authority to act",
+"a plan for a possible future problem",
+"acting in advance to deal with expected problems",
+"dealing with things in a practical, realistic way"
+],
+"a": 3,
+"en": "Pragmatic = dealing with things in a practical, realistic way. “We need a pragmatic solution, not a perfect one.”",
+"tr": "Pragmatic = pragmatik, gerçekçi. Örnek: “We need a pragmatic solution, not a perfect one.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to leverage”",
+"o": [
+"to make a process simpler and more efficient",
+"to use something to the greatest advantage",
+"to make something happen faster",
+"strong and unlikely to fail"
+],
+"a": 1,
+"en": "To leverage = to use something to the greatest advantage. “Let’s leverage our survey data to shape the plan.”",
+"tr": "To leverage = (bir şeyden) azami fayda sağlamak. Örnek: “Let’s leverage our survey data to shape the plan.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “benchmark”",
+"o": [
+"to provide evidence for a claim",
+"a point where progress slows because of limited capacity",
+"a standard used for comparison",
+"possible and practical to do"
+],
+"a": 2,
+"en": "Benchmark = a standard used for comparison. “Our score is above the industry benchmark.”",
+"tr": "Benchmark = kıyaslama ölçütü. Örnek: “Our score is above the industry benchmark.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “scalable”",
+"o": [
+"to use something to the greatest advantage",
+"to make a process simpler and more efficient",
+"able to grow or expand without problems",
+"a standard used for comparison"
+],
+"a": 2,
+"en": "Scalable = able to grow or expand without problems. “We need a scalable process for thousands of employees.”",
+"tr": "Scalable = ölçeklenebilir. Örnek: “We need a scalable process for thousands of employees.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “robust”",
+"o": [
+"including everything that is needed",
+"showing care and effort in your work",
+"a standard used for comparison",
+"strong and unlikely to fail"
+],
+"a": 3,
+"en": "Robust = strong and unlikely to fail. “The findings are robust across regions.”",
+"tr": "Robust = sağlam. Örnek: “The findings are robust across regions.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “holistic”",
+"o": [
+"a complex, often unwelcome consequence",
+"considering the whole rather than separate parts",
+"possible and practical to do",
+"the gradual loss of employees who leave and aren’t replaced"
+],
+"a": 1,
+"en": "Holistic = considering the whole rather than separate parts. “A holistic view of employee experience.”",
+"tr": "Holistic = bütüncül. Örnek: “A holistic view of employee experience.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to consolidate”",
+"o": [
+"a plan for a possible future problem",
+"to make something happen faster",
+"an official order or authority to act",
+"to combine into one, or to make stronger"
+],
+"a": 3,
+"en": "To consolidate = to combine into one, or to make stronger. “We consolidated three surveys into one.”",
+"tr": "To consolidate = birleştirmek; pekiştirmek. Örnek: “We consolidated three surveys into one.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to streamline”",
+"o": [
+"to provide evidence for a claim",
+"a plan for a possible future problem",
+"to make a process simpler and more efficient",
+"dealing with things in a practical, realistic way"
+],
+"a": 2,
+"en": "To streamline = to make a process simpler and more efficient. “We streamlined the onboarding process.”",
+"tr": "To streamline = sadeleştirmek, verimli hâle getirmek. Örnek: “We streamlined the onboarding process.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “contingency”",
+"o": [
+"never having happened before",
+"a complex, often unwelcome consequence",
+"to make something happen faster",
+"a plan for a possible future problem"
+],
+"a": 3,
+"en": "Contingency = a plan for a possible future problem. “Do we have a contingency plan?”",
+"tr": "Contingency = olası duruma karşı önlem. Örnek: “Do we have a contingency plan?”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “discrepancy”",
+"o": [
+"something that motivates someone to act",
+"a complex, often unwelcome consequence",
+"able to grow or expand without problems",
+"a difference between things that should match"
+],
+"a": 3,
+"en": "Discrepancy = a difference between things that should match. “There’s a discrepancy in the figures.”",
+"tr": "Discrepancy = tutarsızlık. Örnek: “There’s a discrepancy in the figures.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “attrition”",
+"o": [
+"to make a process simpler and more efficient",
+"real and measurable",
+"the gradual loss of employees who leave and aren’t replaced",
+"an official order or authority to act"
+],
+"a": 2,
+"en": "Attrition = the gradual loss of employees who leave and aren’t replaced. “Attrition rose in the third quarter.”",
+"tr": "Attrition = (çalışan) kaybı, erime. Örnek: “Attrition rose in the third quarter.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to expedite”",
+"o": [
+"strong and unlikely to fail",
+"including everything that is needed",
+"a point where progress slows because of limited capacity",
+"to make something happen faster"
+],
+"a": 3,
+"en": "To expedite = to make something happen faster. “Can we expedite the approval?”",
+"tr": "To expedite = hızlandırmak. Örnek: “Can we expedite the approval?”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “mandate”",
+"o": [
+"an official order or authority to act",
+"to combine into one, or to make stronger",
+"showing care and effort in your work",
+"strong and unlikely to fail"
+],
+"a": 0,
+"en": "Mandate = an official order or authority to act. “The team has a mandate to cut costs.”",
+"tr": "Mandate = yetki, görev. Örnek: “The team has a mandate to cut costs.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “unprecedented”",
+"o": [
+"a difference between things that should match",
+"to provide evidence for a claim",
+"dealing with things in a practical, realistic way",
+"never having happened before"
+],
+"a": 3,
+"en": "Unprecedented = never having happened before. “Demand reached unprecedented levels.”",
+"tr": "Unprecedented = eşi görülmemiş. Örnek: “Demand reached unprecedented levels.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “ramification”",
+"o": [
+"a complex, often unwelcome consequence",
+"possible and practical to do",
+"a point where progress slows because of limited capacity",
+"including everything that is needed"
+],
+"a": 0,
+"en": "Ramification = a complex, often unwelcome consequence. “Consider the legal ramifications.”",
+"tr": "Ramification = (beklenmedik) sonuç, yan etki. Örnek: “Consider the legal ramifications.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to substantiate”",
+"o": [
+"a point where progress slows because of limited capacity",
+"never having happened before",
+"something that motivates someone to act",
+"to provide evidence for a claim"
+],
+"a": 3,
+"en": "To substantiate = to provide evidence for a claim. “Can you substantiate that claim?”",
+"tr": "To substantiate = kanıtlamak, temellendirmek. Örnek: “Can you substantiate that claim?”"
+}
 ]

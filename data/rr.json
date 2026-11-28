@@ -1,42 +1,772 @@
 [
-{"l":1,"title":"Office move","text":"From Monday, the London team will move to the fourth floor of Harbour House. Desks will no longer be assigned; instead, staff can book one of 120 desks through the Workspace app up to two weeks in advance. Quiet zones are on the east side, while the west side has six meeting rooms, the largest seating twelve people. Lockers are available on a first-come, first-served basis, so please bring your own padlock. The café on the ground floor opens at 7:30 and offers a 20% discount to employees who show their staff pass. If you have accessibility needs, please contact Priya in Facilities before Friday so arrangements can be made.","qs":[
-{"q":"Which floor is the team moving to?","o":["Second","Third","Fourth","Sixth"],"a":2,"en":"The memo opens: the team moves to the fourth floor of Harbour House.","tr":"Not şöyle başlıyor: ekip Harbour House’un dördüncü katına taşınıyor."},
-{"q":"How far in advance can desks be booked?","o":["Two days","One week","Two weeks","One month"],"a":2,"en":"Desks can be booked through the Workspace app up to two weeks in advance.","tr":"Masalar Workspace uygulamasından en fazla iki hafta önceden ayrılabiliyor."},
-{"q":"How many people does the largest meeting room seat?","o":["Six","Eight","Twelve","Twenty"],"a":2,"en":"There are six meeting rooms; the largest seats twelve. “Six” is the number of rooms, not seats.","tr":"Altı toplantı odası var; en büyüğü on iki kişilik. “Altı” oda sayısı, kişi sayısı değil."},
-{"q":"Who should you contact about accessibility needs?","o":["Priya in Facilities","Your line manager","The café team","HR, before Monday"],"a":0,"en":"Contact Priya in Facilities, before Friday.","tr":"Cuma’dan önce Facilities’ten Priya ile iletişime geçmek gerekiyor."}]},
-{"l":1,"title":"Maya’s first marathon","text":"Maya signed up for her first marathon on a whim, after a friend dared her at a birthday dinner. She had sixteen weeks to prepare and had never run further than ten kilometres. Her coach, a retired PE teacher called Mr Okafor, gave her one rule: never increase your weekly distance by more than ten per cent. For the first month she ran three times a week, always slowly enough to hold a conversation. In week nine she caught a cold and missed six days, which worried her more than it should have. On race day in Valencia it rained for the first hour. She finished in four hours and twelve minutes, then immediately asked when the next one was.","qs":[
-{"q":"How many weeks did Maya have to prepare?","o":["Ten","Twelve","Sixteen","Twenty"],"a":2,"en":"She had sixteen weeks. “Ten” appears twice in the text — as kilometres and as a percentage.","tr":"On altı haftası vardı. “On” metinde iki kez geçiyor: kilometre ve yüzde olarak."},
-{"q":"What was Mr Okafor’s one rule?","o":["Always run with a friend","Never increase weekly distance by more than 10%","Run every single day","Never run in the rain"],"a":1,"en":"His rule: never increase your weekly distance by more than ten per cent.","tr":"Kuralı: haftalık mesafeyi asla yüzde ondan fazla artırmamak."},
-{"q":"Where was the race?","o":["London","Valencia","Lisbon","Berlin"],"a":1,"en":"Race day was in Valencia, and it rained for the first hour.","tr":"Yarış Valensiya’daydı ve ilk saat yağmur yağdı."},
-{"q":"What was her finishing time?","o":["3 hours 52 minutes","4 hours 2 minutes","4 hours 12 minutes","4 hours 21 minutes"],"a":2,"en":"She finished in four hours and twelve minutes.","tr":"Yarışı dört saat on iki dakikada bitirdi."}]},
-{"l":1,"title":"The green umbrella","text":"On a grey Tuesday, Tom left his umbrella on the number 38 bus. It was not just any umbrella: dark green, with a wooden handle carved like a duck’s head, it had belonged to his grandfather. Tom called the bus company’s lost property office, where a cheerful woman named Gloria told him that items usually arrived after three working days. On Friday he went to the office near Baker Street, only to find a row of seventeen green umbrellas. Gloria laughed and asked him to describe the handle. Two minutes later the duck was back in his hand. To celebrate, he bought Gloria a box of chocolates and, for the first time in years, checked the weather forecast before leaving home.","qs":[
-{"q":"Which bus did Tom leave his umbrella on?","o":["Number 18","Number 38","Number 83","Number 13"],"a":1,"en":"He left it on the number 38 bus.","tr":"Şemsiyesini 38 numaralı otobüste unuttu."},
-{"q":"What was special about the handle?","o":["It was made of silver","It was carved like a duck’s head","It had his initials on it","It was bright red"],"a":1,"en":"The wooden handle was carved like a duck’s head — that’s how he identified it.","tr":"Ahşap sapı ördek başı şeklinde oyulmuştu; şemsiyeyi bu sayede tanıdı."},
-{"q":"How many green umbrellas were at the office?","o":["Seven","Twelve","Seventeen","Thirty-eight"],"a":2,"en":"He found a row of seventeen green umbrellas.","tr":"Ofiste sıra sıra on yedi yeşil şemsiye vardı."},
-{"q":"What did Tom do for the first time in years?","o":["Took the bus","Bought an umbrella","Checked the weather forecast","Called his grandfather"],"a":2,"en":"He checked the weather forecast before leaving home.","tr":"Evden çıkmadan önce hava durumuna baktı."}]},
-{"l":2,"title":"The world’s first underground railway","text":"The London Underground is the oldest underground railway in the world. Its first section, run by the Metropolitan Railway, opened in January 1863 between Paddington and Farringdon, using steam locomotives in shallow tunnels built by digging up streets and covering them over again — a method known as “cut and cover”. Deeper tunnels came later, once tunnelling shields made it possible to bore through London clay, and electric trains replaced steam. Today the network has eleven lines and serves around 270 stations. Despite its name, more than half of the network actually runs above ground. The famous Tube map, designed by Harry Beck in 1931, ignores real distances and shows lines only as horizontals, verticals and diagonals.","qs":[
-{"q":"In which year did the first section open?","o":["1836","1863","1890","1931"],"a":1,"en":"It opened in January 1863. 1931 is when Harry Beck designed the map.","tr":"İlk bölüm Ocak 1863’te açıldı. 1931, Harry Beck’in haritayı tasarladığı yıl."},
-{"q":"What does “cut and cover” mean in the text?","o":["Boring deep tunnels through clay","Digging up streets, then covering the tunnel over","Covering stations with glass roofs","Cutting old lines and closing them"],"a":1,"en":"Early tunnels were built by digging up the street and covering it again. Deep boring came later with tunnelling shields.","tr":"İlk tüneller caddeyi kazıp tüneli yapıp üstünü yeniden kapatarak inşa edildi. Derin tüneller daha sonra tünel kalkanlarıyla açıldı."},
-{"q":"How much of the network runs above ground?","o":["Almost none","About a quarter","More than half","All of it"],"a":2,"en":"Despite the name, more than half of the network is above ground.","tr":"Adına rağmen ağın yarısından fazlası yer üstünde."},
-{"q":"What is true of Beck’s map?","o":["It shows exact distances","It ignores real distances","It shows only 1863 lines","It was never used"],"a":1,"en":"Beck’s map ignores real distances, using straight horizontals, verticals and diagonals for clarity.","tr":"Beck’in haritası gerçek mesafeleri önemsemez; netlik için yalnızca yatay, dikey ve çapraz çizgiler kullanır."}]},
-{"l":2,"title":"Why sleep helps memory","text":"Sleep is not simply rest for the brain; it is when much of the day’s learning is consolidated. During deep, slow-wave sleep, the hippocampus — a seahorse-shaped structure that briefly stores new experiences — appears to “replay” recent memories, helping transfer them to the cortex for long-term storage. REM sleep, when most vivid dreaming happens, seems especially important for emotional memories and for spotting connections between ideas. In studies, people who sleep after learning a list of words usually recall more of them the next day than people who stay awake for the same period. This is one reason why cramming through the night before an exam is often counter-productive: it removes the very process that makes new information stick.","qs":[
-{"q":"What does the hippocampus do, according to the text?","o":["Controls dreaming","Briefly stores new experiences","Stores memories permanently","Regulates breathing in sleep"],"a":1,"en":"It briefly stores new experiences; long-term storage happens in the cortex.","tr":"Hipokampüs yeni deneyimleri kısa süreliğine depolar; uzun süreli depolama korteks’te olur."},
-{"q":"During which sleep stage do memories appear to be “replayed”?","o":["REM sleep","Light sleep","Deep, slow-wave sleep","Just before waking"],"a":2,"en":"Replay is linked to deep, slow-wave sleep. REM is linked to emotional memories and connections.","tr":"Tekrar oynatma derin, yavaş dalga uykusuyla ilişkili. REM ise duygusal anılar ve fikirler arası bağlantılarla ilişkili."},
-{"q":"REM sleep seems especially important for…","o":["physical recovery","emotional memories and connecting ideas","learning lists of numbers","falling asleep faster"],"a":1,"en":"The text links REM to emotional memories and spotting connections between ideas.","tr":"Metin REM uykusunu duygusal anılar ve fikirler arasındaki bağlantıları görmekle ilişkilendiriyor."},
-{"q":"Why is all-night cramming often counter-productive?","o":["It causes stress","It removes the sleep that makes learning stick","Exams start too early","Caffeine blocks memory"],"a":1,"en":"Skipping sleep removes the consolidation process that makes new information stick.","tr":"Uykuyu atlamak, yeni bilgiyi kalıcı kılan pekiştirme sürecini ortadan kaldırır."}]},
-{"l":2,"title":"Survey results at Norland Logistics","text":"The annual engagement survey at Norland Logistics closed with a response rate of 78%, up from 71% last year. Overall engagement held steady at 64%. The biggest improvement was in “career development”, which rose nine points after the company launched a mentoring programme in March. However, scores for “workload” fell six points, with warehouse teams in the North region reporting the lowest results. Comments frequently mentioned short-staffing during the peak season. Leadership has committed to sharing results with every team by the end of the month, and each manager will run a one-hour action-planning session. A follow-up pulse survey is planned for April to check whether the changes are working.","qs":[
-{"q":"What was this year’s response rate?","o":["64%","71%","78%","87%"],"a":2,"en":"78%, up from 71%. 64% is the engagement score, not the response rate.","tr":"%78; geçen yıl %71’di. %64 katılım oranı değil, bağlılık skoru."},
-{"q":"Which area improved the most?","o":["Workload","Career development","Pay and benefits","Leadership"],"a":1,"en":"Career development rose nine points after the mentoring programme launched.","tr":"Mentorluk programının başlamasının ardından kariyer gelişimi dokuz puan arttı."},
-{"q":"Who reported the lowest workload scores?","o":["Office staff in London","Drivers in the South","Warehouse teams in the North","New joiners"],"a":2,"en":"Warehouse teams in the North region reported the lowest workload results.","tr":"İş yükü konusunda en düşük sonuçları Kuzey bölgesindeki depo ekipleri verdi."},
-{"q":"When is the follow-up pulse survey?","o":["March","At the end of the month","April","Next year"],"a":2,"en":"A pulse survey is planned for April. March is when the mentoring programme launched.","tr":"Nabız anketi Nisan’da planlanıyor. Mart, mentorluk programının başladığı ay."}]},
-{"l":3,"title":"The distributed mind of the octopus","text":"Octopuses are among the most intelligent invertebrates, yet their intelligence is organised very differently from ours. An octopus has around 500 million neurons, but roughly two-thirds of them are located in its arms rather than its central brain, allowing each arm to explore and react with a surprising degree of independence. In laboratories, octopuses have learned to unscrew jar lids, navigate mazes and recognise individual keepers. They can also change the colour and texture of their skin in a fraction of a second using specialised cells called chromatophores — remarkable, given that most species are thought to be colour-blind. Perhaps the greatest puzzle is their short life: many species live only one or two years, leaving little time to put such a capable mind to use.","qs":[
-{"q":"Where are most of an octopus’s neurons?","o":["In its central brain","In its arms","In its skin","Spread evenly through its body"],"a":1,"en":"Roughly two-thirds of its neurons are in its arms, which lets each arm act with some independence.","tr":"Nöronlarının yaklaşık üçte ikisi kollarında; bu da her kolun bir ölçüde bağımsız hareket etmesini sağlıyor."},
-{"q":"What are chromatophores used for?","o":["Seeing in the dark","Changing skin colour","Breathing underwater","Storing memories"],"a":1,"en":"Chromatophores are specialised skin cells used to change colour.","tr":"Kromatoforlar, renk değiştirmeye yarayan özel deri hücreleri."},
-{"q":"Why is the colour change described as remarkable?","o":["It takes hours","Most species are thought to be colour-blind","Only males can do it","It happens only at night"],"a":1,"en":"They change colour so precisely even though most species are thought to be colour-blind.","tr":"Çoğu türün renk körü olduğu düşünülmesine rağmen bu kadar hassas renk değiştirebiliyorlar."},
-{"q":"How long do many octopus species live?","o":["Only one or two years","About ten years","Around 50 years","Over a century"],"a":0,"en":"Many species live just one or two years — the “greatest puzzle” the text mentions.","tr":"Birçok tür yalnızca bir iki yıl yaşıyor; metnin “en büyük bilmece” dediği şey bu."}]},
-{"l":3,"title":"Steering with interest rates","text":"When prices across an economy rise persistently, central banks usually respond by raising interest rates. Higher rates make mortgages and business loans more expensive, so households tend to spend less and firms postpone investment. With demand cooling, businesses find it harder to raise prices, and inflation gradually slows. The catch is timing: economists often estimate that a change in interest rates takes between one and two years to have its full effect. This lag means a central bank must act on forecasts rather than current data, a little like steering a large ship whose rudder responds slowly. Raise rates too far and the economy may tip into recession; too little, and inflation can become entrenched as people come to expect rising prices.","qs":[
-{"q":"How do higher interest rates bring inflation down?","o":["By cutting taxes","By cooling spending and investment","By printing less money directly","By raising wages"],"a":1,"en":"Borrowing gets dearer, so households spend less and firms invest less; with weaker demand, prices rise more slowly.","tr":"Borçlanma pahalılaşır; haneler daha az harcar, şirketler yatırımı erteler. Talep zayıflayınca fiyatlar daha yavaş artar."},
-{"q":"How long does a rate change take to have its full effect?","o":["A few days","About three months","One to two years","Five years or more"],"a":2,"en":"Economists often estimate one to two years.","tr":"İktisatçılar bunun genellikle bir ila iki yıl sürdüğünü tahmin ediyor."},
-{"q":"What does the ship comparison illustrate?","o":["Banks are slow to make decisions","Policy works with a delay, so it must be based on forecasts","Inflation moves like waves","Economies are hard to measure"],"a":1,"en":"Like a slow rudder, rates act with a lag — so central banks must steer by forecasts, not today’s data.","tr":"Yavaş tepki veren bir dümen gibi faiz de gecikmeli etki eder; bu yüzden merkez bankaları bugünkü veriye değil tahminlere göre yön verir."},
-{"q":"What is the risk of raising rates too little?","o":["A recession","Inflation becoming entrenched","Banks running out of money","House prices falling"],"a":1,"en":"Too little, and people start expecting rising prices, so inflation becomes entrenched. Raising too far risks recession.","tr":"Yetersiz artışta insanlar fiyatların artmaya devam edeceğini bekler ve enflasyon kalıcılaşır. Fazla artış ise durgunluk riski taşır."}]}
+{
+"l": 1,
+"title": "Office move",
+"text": "From Monday, the London team will move to the fourth floor of Harbour House. Desks will no longer be assigned; instead, staff can book one of 120 desks through the Workspace app up to two weeks in advance. Quiet zones are on the east side, while the west side has six meeting rooms, the largest seating twelve people. Lockers are available on a first-come, first-served basis, so please bring your own padlock. The café on the ground floor opens at 7:30 and offers a 20% discount to employees who show their staff pass. If you have accessibility needs, please contact Priya in Facilities before Friday so arrangements can be made.",
+"qs": [
+{
+"q": "Which floor is the team moving to?",
+"o": [
+"Second",
+"Third",
+"Fourth",
+"Sixth"
+],
+"a": 2,
+"en": "The memo opens: the team moves to the fourth floor of Harbour House.",
+"tr": "Not şöyle başlıyor: ekip Harbour House’un dördüncü katına taşınıyor."
+},
+{
+"q": "How far in advance can desks be booked?",
+"o": [
+"Two days",
+"One week",
+"Two weeks",
+"One month"
+],
+"a": 2,
+"en": "Desks can be booked through the Workspace app up to two weeks in advance.",
+"tr": "Masalar Workspace uygulamasından en fazla iki hafta önceden ayrılabiliyor."
+},
+{
+"q": "How many people does the largest meeting room seat?",
+"o": [
+"Six",
+"Eight",
+"Twelve",
+"Twenty"
+],
+"a": 2,
+"en": "There are six meeting rooms; the largest seats twelve. “Six” is the number of rooms, not seats.",
+"tr": "Altı toplantı odası var; en büyüğü on iki kişilik. “Altı” oda sayısı, kişi sayısı değil."
+},
+{
+"q": "Who should you contact about accessibility needs?",
+"o": [
+"Priya in Facilities",
+"Your line manager",
+"The café team",
+"HR, before Monday"
+],
+"a": 0,
+"en": "Contact Priya in Facilities, before Friday.",
+"tr": "Cuma’dan önce Facilities’ten Priya ile iletişime geçmek gerekiyor."
+}
+]
+},
+{
+"l": 1,
+"title": "Maya’s first marathon",
+"text": "Maya signed up for her first marathon on a whim, after a friend dared her at a birthday dinner. She had sixteen weeks to prepare and had never run further than ten kilometres. Her coach, a retired PE teacher called Mr Okafor, gave her one rule: never increase your weekly distance by more than ten per cent. For the first month she ran three times a week, always slowly enough to hold a conversation. In week nine she caught a cold and missed six days, which worried her more than it should have. On race day in Valencia it rained for the first hour. She finished in four hours and twelve minutes, then immediately asked when the next one was.",
+"qs": [
+{
+"q": "How many weeks did Maya have to prepare?",
+"o": [
+"Ten",
+"Twelve",
+"Sixteen",
+"Twenty"
+],
+"a": 2,
+"en": "She had sixteen weeks. “Ten” appears twice in the text — as kilometres and as a percentage.",
+"tr": "On altı haftası vardı. “On” metinde iki kez geçiyor: kilometre ve yüzde olarak."
+},
+{
+"q": "What was Mr Okafor’s one rule?",
+"o": [
+"Always run with a friend",
+"Never increase weekly distance by more than 10%",
+"Run every single day",
+"Never run in the rain"
+],
+"a": 1,
+"en": "His rule: never increase your weekly distance by more than ten per cent.",
+"tr": "Kuralı: haftalık mesafeyi asla yüzde ondan fazla artırmamak."
+},
+{
+"q": "Where was the race?",
+"o": [
+"London",
+"Valencia",
+"Lisbon",
+"Berlin"
+],
+"a": 1,
+"en": "Race day was in Valencia, and it rained for the first hour.",
+"tr": "Yarış Valensiya’daydı ve ilk saat yağmur yağdı."
+},
+{
+"q": "What was her finishing time?",
+"o": [
+"3 hours 52 minutes",
+"4 hours 2 minutes",
+"4 hours 12 minutes",
+"4 hours 21 minutes"
+],
+"a": 2,
+"en": "She finished in four hours and twelve minutes.",
+"tr": "Yarışı dört saat on iki dakikada bitirdi."
+}
+]
+},
+{
+"l": 1,
+"title": "The green umbrella",
+"text": "On a grey Tuesday, Tom left his umbrella on the number 38 bus. It was not just any umbrella: dark green, with a wooden handle carved like a duck’s head, it had belonged to his grandfather. Tom called the bus company’s lost property office, where a cheerful woman named Gloria told him that items usually arrived after three working days. On Friday he went to the office near Baker Street, only to find a row of seventeen green umbrellas. Gloria laughed and asked him to describe the handle. Two minutes later the duck was back in his hand. To celebrate, he bought Gloria a box of chocolates and, for the first time in years, checked the weather forecast before leaving home.",
+"qs": [
+{
+"q": "Which bus did Tom leave his umbrella on?",
+"o": [
+"Number 18",
+"Number 38",
+"Number 83",
+"Number 13"
+],
+"a": 1,
+"en": "He left it on the number 38 bus.",
+"tr": "Şemsiyesini 38 numaralı otobüste unuttu."
+},
+{
+"q": "What was special about the handle?",
+"o": [
+"It was made of silver",
+"It was carved like a duck’s head",
+"It had his initials on it",
+"It was bright red"
+],
+"a": 1,
+"en": "The wooden handle was carved like a duck’s head — that’s how he identified it.",
+"tr": "Ahşap sapı ördek başı şeklinde oyulmuştu; şemsiyeyi bu sayede tanıdı."
+},
+{
+"q": "How many green umbrellas were at the office?",
+"o": [
+"Seven",
+"Twelve",
+"Seventeen",
+"Thirty-eight"
+],
+"a": 2,
+"en": "He found a row of seventeen green umbrellas.",
+"tr": "Ofiste sıra sıra on yedi yeşil şemsiye vardı."
+},
+{
+"q": "What did Tom do for the first time in years?",
+"o": [
+"Took the bus",
+"Bought an umbrella",
+"Checked the weather forecast",
+"Called his grandfather"
+],
+"a": 2,
+"en": "He checked the weather forecast before leaving home.",
+"tr": "Evden çıkmadan önce hava durumuna baktı."
+}
+]
+},
+{
+"l": 2,
+"title": "The world’s first underground railway",
+"text": "The London Underground is the oldest underground railway in the world. Its first section, run by the Metropolitan Railway, opened in January 1863 between Paddington and Farringdon, using steam locomotives in shallow tunnels built by digging up streets and covering them over again — a method known as “cut and cover”. Deeper tunnels came later, once tunnelling shields made it possible to bore through London clay, and electric trains replaced steam. Today the network has eleven lines and serves around 270 stations. Despite its name, more than half of the network actually runs above ground. The famous Tube map, designed by Harry Beck in 1931, ignores real distances and shows lines only as horizontals, verticals and diagonals.",
+"qs": [
+{
+"q": "In which year did the first section open?",
+"o": [
+"1836",
+"1863",
+"1890",
+"1931"
+],
+"a": 1,
+"en": "It opened in January 1863. 1931 is when Harry Beck designed the map.",
+"tr": "İlk bölüm Ocak 1863’te açıldı. 1931, Harry Beck’in haritayı tasarladığı yıl."
+},
+{
+"q": "What does “cut and cover” mean in the text?",
+"o": [
+"Boring deep tunnels through clay",
+"Digging up streets, then covering the tunnel over",
+"Covering stations with glass roofs",
+"Cutting old lines and closing them"
+],
+"a": 1,
+"en": "Early tunnels were built by digging up the street and covering it again. Deep boring came later with tunnelling shields.",
+"tr": "İlk tüneller caddeyi kazıp tüneli yapıp üstünü yeniden kapatarak inşa edildi. Derin tüneller daha sonra tünel kalkanlarıyla açıldı."
+},
+{
+"q": "How much of the network runs above ground?",
+"o": [
+"Almost none",
+"About a quarter",
+"More than half",
+"All of it"
+],
+"a": 2,
+"en": "Despite the name, more than half of the network is above ground.",
+"tr": "Adına rağmen ağın yarısından fazlası yer üstünde."
+},
+{
+"q": "What is true of Beck’s map?",
+"o": [
+"It shows exact distances",
+"It ignores real distances",
+"It shows only 1863 lines",
+"It was never used"
+],
+"a": 1,
+"en": "Beck’s map ignores real distances, using straight horizontals, verticals and diagonals for clarity.",
+"tr": "Beck’in haritası gerçek mesafeleri önemsemez; netlik için yalnızca yatay, dikey ve çapraz çizgiler kullanır."
+}
+]
+},
+{
+"l": 2,
+"title": "Why sleep helps memory",
+"text": "Sleep is not simply rest for the brain; it is when much of the day’s learning is consolidated. During deep, slow-wave sleep, the hippocampus — a seahorse-shaped structure that briefly stores new experiences — appears to “replay” recent memories, helping transfer them to the cortex for long-term storage. REM sleep, when most vivid dreaming happens, seems especially important for emotional memories and for spotting connections between ideas. In studies, people who sleep after learning a list of words usually recall more of them the next day than people who stay awake for the same period. This is one reason why cramming through the night before an exam is often counter-productive: it removes the very process that makes new information stick.",
+"qs": [
+{
+"q": "What does the hippocampus do, according to the text?",
+"o": [
+"Controls dreaming",
+"Briefly stores new experiences",
+"Stores memories permanently",
+"Regulates breathing in sleep"
+],
+"a": 1,
+"en": "It briefly stores new experiences; long-term storage happens in the cortex.",
+"tr": "Hipokampüs yeni deneyimleri kısa süreliğine depolar; uzun süreli depolama korteks’te olur."
+},
+{
+"q": "During which sleep stage do memories appear to be “replayed”?",
+"o": [
+"REM sleep",
+"Light sleep",
+"Deep, slow-wave sleep",
+"Just before waking"
+],
+"a": 2,
+"en": "Replay is linked to deep, slow-wave sleep. REM is linked to emotional memories and connections.",
+"tr": "Tekrar oynatma derin, yavaş dalga uykusuyla ilişkili. REM ise duygusal anılar ve fikirler arası bağlantılarla ilişkili."
+},
+{
+"q": "REM sleep seems especially important for…",
+"o": [
+"physical recovery",
+"emotional memories and connecting ideas",
+"learning lists of numbers",
+"falling asleep faster"
+],
+"a": 1,
+"en": "The text links REM to emotional memories and spotting connections between ideas.",
+"tr": "Metin REM uykusunu duygusal anılar ve fikirler arasındaki bağlantıları görmekle ilişkilendiriyor."
+},
+{
+"q": "Why is all-night cramming often counter-productive?",
+"o": [
+"It causes stress",
+"It removes the sleep that makes learning stick",
+"Exams start too early",
+"Caffeine blocks memory"
+],
+"a": 1,
+"en": "Skipping sleep removes the consolidation process that makes new information stick.",
+"tr": "Uykuyu atlamak, yeni bilgiyi kalıcı kılan pekiştirme sürecini ortadan kaldırır."
+}
+]
+},
+{
+"l": 2,
+"title": "Survey results at Norland Logistics",
+"text": "The annual engagement survey at Norland Logistics closed with a response rate of 78%, up from 71% last year. Overall engagement held steady at 64%. The biggest improvement was in “career development”, which rose nine points after the company launched a mentoring programme in March. However, scores for “workload” fell six points, with warehouse teams in the North region reporting the lowest results. Comments frequently mentioned short-staffing during the peak season. Leadership has committed to sharing results with every team by the end of the month, and each manager will run a one-hour action-planning session. A follow-up pulse survey is planned for April to check whether the changes are working.",
+"qs": [
+{
+"q": "What was this year’s response rate?",
+"o": [
+"64%",
+"71%",
+"78%",
+"87%"
+],
+"a": 2,
+"en": "78%, up from 71%. 64% is the engagement score, not the response rate.",
+"tr": "%78; geçen yıl %71’di. %64 katılım oranı değil, bağlılık skoru."
+},
+{
+"q": "Which area improved the most?",
+"o": [
+"Workload",
+"Career development",
+"Pay and benefits",
+"Leadership"
+],
+"a": 1,
+"en": "Career development rose nine points after the mentoring programme launched.",
+"tr": "Mentorluk programının başlamasının ardından kariyer gelişimi dokuz puan arttı."
+},
+{
+"q": "Who reported the lowest workload scores?",
+"o": [
+"Office staff in London",
+"Drivers in the South",
+"Warehouse teams in the North",
+"New joiners"
+],
+"a": 2,
+"en": "Warehouse teams in the North region reported the lowest workload results.",
+"tr": "İş yükü konusunda en düşük sonuçları Kuzey bölgesindeki depo ekipleri verdi."
+},
+{
+"q": "When is the follow-up pulse survey?",
+"o": [
+"March",
+"At the end of the month",
+"April",
+"Next year"
+],
+"a": 2,
+"en": "A pulse survey is planned for April. March is when the mentoring programme launched.",
+"tr": "Nabız anketi Nisan’da planlanıyor. Mart, mentorluk programının başladığı ay."
+}
+]
+},
+{
+"l": 3,
+"title": "The distributed mind of the octopus",
+"text": "Octopuses are among the most intelligent invertebrates, yet their intelligence is organised very differently from ours. An octopus has around 500 million neurons, but roughly two-thirds of them are located in its arms rather than its central brain, allowing each arm to explore and react with a surprising degree of independence. In laboratories, octopuses have learned to unscrew jar lids, navigate mazes and recognise individual keepers. They can also change the colour and texture of their skin in a fraction of a second using specialised cells called chromatophores — remarkable, given that most species are thought to be colour-blind. Perhaps the greatest puzzle is their short life: many species live only one or two years, leaving little time to put such a capable mind to use.",
+"qs": [
+{
+"q": "Where are most of an octopus’s neurons?",
+"o": [
+"In its central brain",
+"In its arms",
+"In its skin",
+"Spread evenly through its body"
+],
+"a": 1,
+"en": "Roughly two-thirds of its neurons are in its arms, which lets each arm act with some independence.",
+"tr": "Nöronlarının yaklaşık üçte ikisi kollarında; bu da her kolun bir ölçüde bağımsız hareket etmesini sağlıyor."
+},
+{
+"q": "What are chromatophores used for?",
+"o": [
+"Seeing in the dark",
+"Changing skin colour",
+"Breathing underwater",
+"Storing memories"
+],
+"a": 1,
+"en": "Chromatophores are specialised skin cells used to change colour.",
+"tr": "Kromatoforlar, renk değiştirmeye yarayan özel deri hücreleri."
+},
+{
+"q": "Why is the colour change described as remarkable?",
+"o": [
+"It takes hours",
+"Most species are thought to be colour-blind",
+"Only males can do it",
+"It happens only at night"
+],
+"a": 1,
+"en": "They change colour so precisely even though most species are thought to be colour-blind.",
+"tr": "Çoğu türün renk körü olduğu düşünülmesine rağmen bu kadar hassas renk değiştirebiliyorlar."
+},
+{
+"q": "How long do many octopus species live?",
+"o": [
+"Only one or two years",
+"About ten years",
+"Around 50 years",
+"Over a century"
+],
+"a": 0,
+"en": "Many species live just one or two years — the “greatest puzzle” the text mentions.",
+"tr": "Birçok tür yalnızca bir iki yıl yaşıyor; metnin “en büyük bilmece” dediği şey bu."
+}
+]
+},
+{
+"l": 3,
+"title": "Steering with interest rates",
+"text": "When prices across an economy rise persistently, central banks usually respond by raising interest rates. Higher rates make mortgages and business loans more expensive, so households tend to spend less and firms postpone investment. With demand cooling, businesses find it harder to raise prices, and inflation gradually slows. The catch is timing: economists often estimate that a change in interest rates takes between one and two years to have its full effect. This lag means a central bank must act on forecasts rather than current data, a little like steering a large ship whose rudder responds slowly. Raise rates too far and the economy may tip into recession; too little, and inflation can become entrenched as people come to expect rising prices.",
+"qs": [
+{
+"q": "How do higher interest rates bring inflation down?",
+"o": [
+"By cutting taxes",
+"By cooling spending and investment",
+"By printing less money directly",
+"By raising wages"
+],
+"a": 1,
+"en": "Borrowing gets dearer, so households spend less and firms invest less; with weaker demand, prices rise more slowly.",
+"tr": "Borçlanma pahalılaşır; haneler daha az harcar, şirketler yatırımı erteler. Talep zayıflayınca fiyatlar daha yavaş artar."
+},
+{
+"q": "How long does a rate change take to have its full effect?",
+"o": [
+"A few days",
+"About three months",
+"One to two years",
+"Five years or more"
+],
+"a": 2,
+"en": "Economists often estimate one to two years.",
+"tr": "İktisatçılar bunun genellikle bir ila iki yıl sürdüğünü tahmin ediyor."
+},
+{
+"q": "What does the ship comparison illustrate?",
+"o": [
+"Banks are slow to make decisions",
+"Policy works with a delay, so it must be based on forecasts",
+"Inflation moves like waves",
+"Economies are hard to measure"
+],
+"a": 1,
+"en": "Like a slow rudder, rates act with a lag — so central banks must steer by forecasts, not today’s data.",
+"tr": "Yavaş tepki veren bir dümen gibi faiz de gecikmeli etki eder; bu yüzden merkez bankaları bugünkü veriye değil tahminlere göre yön verir."
+},
+{
+"q": "What is the risk of raising rates too little?",
+"o": [
+"A recession",
+"Inflation becoming entrenched",
+"Banks running out of money",
+"House prices falling"
+],
+"a": 1,
+"en": "Too little, and people start expecting rising prices, so inflation becomes entrenched. Raising too far risks recession.",
+"tr": "Yetersiz artışta insanlar fiyatların artmaya devam edeceğini bekler ve enflasyon kalıcılaşır. Fazla artış ise durgunluk riski taşır."
+}
+]
+},
+{
+"l": 1,
+"title": "Team lunch",
+"text": "To celebrate the end of the project, Sam is organising a team lunch for fourteen people next Thursday. She has booked a table at Lucca, an Italian restaurant five minutes from the office, for 12:30. The budget is £25 per person, which the company will cover. Two people on the team are vegetarian and one needs gluten-free food, so Sam has already called the restaurant to check the menu. Because the restaurant asks for final numbers two days in advance, everyone needs to confirm by Tuesday. Anyone who wants to bring a partner is welcome, but they will need to pay for their own meal.",
+"qs": [
+{
+"q": "How many people is the lunch for?",
+"o": [
+"Twelve",
+"Fourteen",
+"Twenty-five",
+"Thirty"
+],
+"a": 1,
+"en": "Sam is organising lunch for fourteen people. 12:30 is the time, £25 the budget.",
+"tr": "Sam on dört kişilik bir öğle yemeği düzenliyor. 12:30 saat, 25 £ ise bütçe."
+},
+{
+"q": "What kind of restaurant is Lucca?",
+"o": [
+"Turkish",
+"French",
+"Italian",
+"Japanese"
+],
+"a": 2,
+"en": "Lucca is an Italian restaurant five minutes from the office.",
+"tr": "Lucca, ofise beş dakika uzaklıkta bir İtalyan restoranı."
+},
+{
+"q": "By when must people confirm?",
+"o": [
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday morning"
+],
+"a": 1,
+"en": "Final numbers are due two days in advance, so by Tuesday.",
+"tr": "Kesin sayı iki gün önceden isteniyor; yani Salı’ya kadar."
+},
+{
+"q": "Who pays for partners’ meals?",
+"o": [
+"The company",
+"Sam",
+"The partners themselves",
+"The restaurant"
+],
+"a": 2,
+"en": "Partners are welcome but pay for their own meals.",
+"tr": "Eşler/partnerler gelebilir ama yemeklerini kendileri öder."
+}
+]
+},
+{
+"l": 2,
+"title": "The Pomodoro Technique",
+"text": "The Pomodoro Technique is a time-management method developed by Francesco Cirillo in the late 1980s, when he was a university student. It takes its name from the tomato-shaped kitchen timer he used — “pomodoro” is Italian for tomato. The method is simple: choose a task, set a timer for 25 minutes and work on nothing else until it rings. Then take a short break of about five minutes. After four of these focused intervals, take a longer break of 15 to 30 minutes. Supporters say the technique works because a fixed, short deadline makes it easier to start, while regular breaks reduce mental fatigue. Critics point out that 25 minutes can be too short for deep creative work, and many people adjust the timings to suit themselves.",
+"qs": [
+{
+"q": "Who developed the technique?",
+"o": [
+"A kitchen designer",
+"Francesco Cirillo",
+"An Italian chef",
+"A team of psychologists"
+],
+"a": 1,
+"en": "Francesco Cirillo developed it in the late 1980s as a university student.",
+"tr": "Tekniği 1980’lerin sonunda üniversite öğrencisiyken Francesco Cirillo geliştirdi."
+},
+{
+"q": "Where does the name come from?",
+"o": [
+"An Italian city",
+"A tomato-shaped kitchen timer",
+"Cirillo’s surname",
+"A type of pasta"
+],
+"a": 1,
+"en": "“Pomodoro” means tomato — the shape of the timer he used.",
+"tr": "“Pomodoro” İtalyanca domates demek; kullandığı zamanlayıcı domates şeklindeydi."
+},
+{
+"q": "How long is each focused work interval?",
+"o": [
+"15 minutes",
+"25 minutes",
+"30 minutes",
+"45 minutes"
+],
+"a": 1,
+"en": "Each interval is 25 minutes, followed by a short break of about five.",
+"tr": "Her çalışma aralığı 25 dakika; ardından yaklaşık beş dakikalık kısa mola."
+},
+{
+"q": "What is one criticism mentioned?",
+"o": [
+"It needs special software",
+"25 minutes may be too short for deep creative work",
+"It only works for students",
+"Breaks make people lazy"
+],
+"a": 1,
+"en": "Critics say 25 minutes can be too short for deep creative work.",
+"tr": "Eleştirmenlere göre 25 dakika derin yaratıcı işler için kısa kalabiliyor."
+}
+]
+},
+{
+"l": 2,
+"title": "How supermarkets are laid out",
+"text": "Supermarket layouts are rarely accidental. Everyday essentials such as milk and bread are often placed towards the back of the store, so shoppers walk past many other products to reach them. Fresh fruit and flowers usually greet customers near the entrance, creating an impression of freshness and quality. On the shelves, the most profitable brands tend to sit at eye level, while cheaper own-brand items are often lower down. For years, sweets and snacks were placed beside the tills to tempt shoppers while they queued. In England, rules introduced in 2022 now restrict larger stores from placing foods high in fat, sugar or salt at checkouts and store entrances.",
+"qs": [
+{
+"q": "Why are essentials like milk often placed at the back?",
+"o": [
+"They need refrigeration",
+"So shoppers pass many other products",
+"Because they are cheap",
+"To reduce queues"
+],
+"a": 1,
+"en": "Placing them at the back makes shoppers walk past other products.",
+"tr": "Arka tarafa konmaları, müşterinin diğer ürünlerin önünden geçmesini sağlıyor."
+},
+{
+"q": "What is usually near the entrance?",
+"o": [
+"Frozen food",
+"Fresh fruit and flowers",
+"Sweets",
+"Cleaning products"
+],
+"a": 1,
+"en": "Fresh fruit and flowers near the entrance create an impression of freshness.",
+"tr": "Girişteki taze meyve ve çiçekler tazelik ve kalite izlenimi yaratıyor."
+},
+{
+"q": "Where do the most profitable brands tend to sit?",
+"o": [
+"On the bottom shelf",
+"At eye level",
+"Near the tills",
+"At the back"
+],
+"a": 1,
+"en": "The most profitable brands tend to sit at eye level; own-brand items are often lower.",
+"tr": "En kârlı markalar genelde göz hizasında; market markaları çoğu zaman daha aşağıda."
+},
+{
+"q": "What do the 2022 rules in England restrict?",
+"o": [
+"Opening hours",
+"Placing high fat, sugar or salt foods at checkouts and entrances",
+"Selling own-brand goods",
+"Store sizes"
+],
+"a": 1,
+"en": "Larger stores can no longer place foods high in fat, sugar or salt at checkouts and entrances.",
+"tr": "Büyük mağazalar artık yağ, şeker ya da tuz oranı yüksek gıdaları kasalarda ve girişlerde sergileyemiyor."
+}
+]
+},
+{
+"l": 3,
+"title": "Bletchley Park",
+"text": "During the Second World War, Bletchley Park, a country estate in Buckinghamshire, became the centre of Britain’s codebreaking effort. Its staff worked on German messages encrypted with the Enigma machine, whose settings changed every day. Alan Turing played a key role in designing the “bombe”, an electromechanical device that helped find those daily settings. Later, engineer Tommy Flowers built Colossus, often described as the world’s first programmable electronic digital computer, to attack a different and more complex German cipher known as Lorenz. By the end of the war, around 10,000 people worked at Bletchley, roughly three-quarters of them women. Their work remained secret for decades, and many could not tell even their families what they had done.",
+"qs": [
+{
+"q": "Where is Bletchley Park?",
+"o": [
+"Kent",
+"Buckinghamshire",
+"Oxfordshire",
+"London"
+],
+"a": 1,
+"en": "Bletchley Park is a country estate in Buckinghamshire.",
+"tr": "Bletchley Park, Buckinghamshire’da bir kır malikânesi."
+},
+{
+"q": "What did the “bombe” help to find?",
+"o": [
+"Spies",
+"The daily Enigma settings",
+"Submarine locations",
+"Lorenz messages"
+],
+"a": 1,
+"en": "Turing’s bombe helped find Enigma’s daily settings.",
+"tr": "Turing’in tasarladığı bombe, Enigma’nın günlük ayarlarını bulmaya yardım etti."
+},
+{
+"q": "Colossus was built to attack which cipher?",
+"o": [
+"Enigma",
+"Lorenz",
+"Morse",
+"Purple"
+],
+"a": 1,
+"en": "Colossus targeted the Lorenz cipher — not Enigma, a common mix-up.",
+"tr": "Colossus, Enigma’yı değil Lorenz şifresini çözmek için yapıldı; bu sık karıştırılır."
+},
+{
+"q": "Roughly what share of Bletchley’s staff were women by the end of the war?",
+"o": [
+"A quarter",
+"Half",
+"Three-quarters",
+"Almost none"
+],
+"a": 2,
+"en": "About three-quarters of the roughly 10,000 staff were women.",
+"tr": "Yaklaşık 10.000 çalışanın kabaca dörtte üçü kadındı."
+}
+]
+},
+{
+"l": 2,
+"title": "A complaint email",
+"text": "Dear Customer Services, I am writing about order 4471, a black office chair costing £189. The first chair arrived on 3 March with a broken wheel. I returned it, and the replacement arrived on 12 March — but it was grey, not black. I have now spent two weeks without a usable chair and taken two days off work to wait for deliveries. I no longer want a replacement. Please refund the full £189 to my original card within 14 days. I would also appreciate a contribution towards the return postage of £12.50 that I paid. If I do not hear from you within this period, I will raise the matter with my card provider. Yours faithfully, Daniel Price.",
+"qs": [
+{
+"q": "What was wrong with the first chair?",
+"o": [
+"Wrong colour",
+"A broken wheel",
+"It never arrived",
+"It was too small"
+],
+"a": 1,
+"en": "The first chair arrived with a broken wheel; the replacement was the wrong colour.",
+"tr": "İlk sandalye kırık bir tekerlekle geldi; yenisi ise yanlış renkteydi."
+},
+{
+"q": "What colour was the replacement?",
+"o": [
+"Black",
+"Grey",
+"Blue",
+"White"
+],
+"a": 1,
+"en": "The replacement was grey instead of black.",
+"tr": "Yeni gelen sandalye siyah yerine griydi."
+},
+{
+"q": "What does Daniel ask for?",
+"o": [
+"Another replacement",
+"A full refund",
+"A discount voucher",
+"A phone call"
+],
+"a": 1,
+"en": "He wants a full £189 refund to his original card, not a replacement.",
+"tr": "Değişim değil, 189 £’un tamamının kartına iadesini istiyor."
+},
+{
+"q": "What will he do if he gets no reply in 14 days?",
+"o": [
+"Post a bad review",
+"Raise it with his card provider",
+"Visit the shop",
+"Contact a lawyer"
+],
+"a": 1,
+"en": "He’ll raise the matter with his card provider.",
+"tr": "Konuyu kart sağlayıcısına (bankasına) taşıyacak."
+}
+]
+},
+{
+"l": 3,
+"title": "How long does a habit take?",
+"text": "It is often said that a new habit takes 21 days to form, but research suggests the reality is more varied. In a widely cited 2009 study, Phillippa Lally and colleagues at University College London asked volunteers to adopt a new daily behaviour, such as drinking water with lunch or going for a short run. On average it took 66 days for the behaviour to become automatic, but the range was enormous — from 18 days to an estimated 254. Simpler habits generally formed faster than more demanding ones. Encouragingly, missing a single day did not significantly set people back. The researchers concluded that consistency over time matters far more than perfection, and that people should expect habit-building to take a couple of months rather than a few weeks.",
+"qs": [
+{
+"q": "On average, how long did it take for behaviours to become automatic?",
+"o": [
+"21 days",
+"45 days",
+"66 days",
+"254 days"
+],
+"a": 2,
+"en": "The average was 66 days. 21 days is the popular myth; 254 was the upper end.",
+"tr": "Ortalama 66 gün sürdü. 21 gün yaygın bir efsane; 254 ise üst sınırdı."
+},
+{
+"q": "Where were the researchers based?",
+"o": [
+"Oxford",
+"University College London",
+"Harvard",
+"Cambridge"
+],
+"a": 1,
+"en": "Phillippa Lally and colleagues were at University College London.",
+"tr": "Phillippa Lally ve ekibi University College London’daydı."
+},
+{
+"q": "What happened when people missed a single day?",
+"o": [
+"They had to restart",
+"It didn’t significantly set them back",
+"They gave up",
+"The habit formed faster"
+],
+"a": 1,
+"en": "Missing one day did not significantly set people back.",
+"tr": "Tek bir gün atlamak insanları belirgin biçimde geriletmedi."
+},
+{
+"q": "What was the main conclusion?",
+"o": [
+"Habits form in three weeks",
+"Consistency matters more than perfection",
+"Only simple habits can be formed",
+"Exercise habits are easiest"
+],
+"a": 1,
+"en": "Consistency over time matters far more than perfection.",
+"tr": "Zaman içinde düzenli olmak, kusursuz olmaktan çok daha önemli."
+}
+]
+}
 ]

@@ -1,34 +1,761 @@
 [
-{"l":2,"c":"Team A: 120 people, 75% engaged. Team B: 80 people, 60% engaged.","q":"What percentage of the combined group is engaged?","o":["67.5%","69%","70%","72%"],"a":1,"en":"Engaged people = 90 + 48 = 138 out of 200 = 69%. Simply averaging 75% and 60% (67.5%) ignores the different team sizes.","tr":"Bağlı çalışan sayısı = 90 + 48 = 138, toplam 200 → %69. %75 ile %60’ın düz ortalamasını almak (%67,5) ekip büyüklüklerindeki farkı göz ardı eder."},
-{"l":1,"q":"A price rises by 20% and then falls by 20%. What is the overall change?","o":["No change","−4%","+4%","−2%"],"a":1,"en":"100 → 120 → 96: a net fall of 4%. The 20% fall applies to a bigger base than the 20% rise.","tr":"100 → 120 → 96: net %4 düşüş. %20’lik düşüş, %20’lik artıştan daha büyük bir taban üzerinden hesaplanır."},
-{"l":1,"q":"1,200 people were invited to a survey and 780 responded. What is the response rate?","o":["60%","62.5%","65%","68%"],"a":2,"en":"780 ÷ 1,200 = 0.65 = 65%. Quick check: 10% of 1,200 is 120, so 780 is 6.5 × 120.","tr":"780 ÷ 1.200 = 0,65 = %65. Hızlı kontrol: 1.200’ün %10’u 120; 780 ise 6,5 × 120."},
-{"l":1,"q":"What comes next? 2, 6, 12, 20, 30, …","o":["40","42","44","36"],"a":1,"en":"The gaps grow by 2: +4, +6, +8, +10, so next is +12 → 42.","tr":"Aradaki farklar 2’şer artıyor: +4, +6, +8, +10; sıradaki +12 → 42."},
-{"l":2,"q":"What comes next? 5, 11, 23, 47, …","o":["94","95","96","71"],"a":1,"en":"Each number is doubled plus one: 47 × 2 + 1 = 95.","tr":"Her sayı iki katının bir fazlası: 47 × 2 + 1 = 95."},
-{"l":2,"c":"All employees who completed the training received a certificate. Maria received a certificate.","q":"Statement: Maria completed the training.","o":["True","False","Cannot say"],"a":2,"en":"The passage says everyone who completed the training got a certificate — not that only they did. Maria may have got one another way.","tr":"Metin, eğitimi tamamlayan herkesin sertifika aldığını söylüyor; sadece onların aldığını değil. Maria sertifikayı başka bir yolla almış olabilir."},
-{"l":1,"c":"The company’s revenue grew in each of the last three years, although profits fell in 2025.","q":"Statement: Profits grew in every one of the last three years.","o":["True","False","Cannot say"],"a":1,"en":"The passage says profits fell in 2025, so they did not grow every year. Revenue and profit are different measures.","tr":"Metne göre kâr 2025’te düştü; yani her yıl artmadı. Gelir ve kâr farklı ölçütlerdir."},
-{"l":2,"c":"The library opens at 9am on weekdays and 10am on Saturdays. It is closed on Sundays.","q":"Statement: The library closes at 6pm on weekdays.","o":["True","False","Cannot say"],"a":2,"en":"The passage gives opening times only; closing times are never mentioned.","tr":"Metin sadece açılış saatlerini veriyor; kapanış saatlerinden hiç söz edilmiyor."},
-{"l":1,"q":"All bloops are razzies, and all razzies are lazzies. Which must be true?","o":["All lazzies are bloops","All bloops are lazzies","Some razzies are not bloops","No lazzies are bloops"],"a":1,"en":"Bloops sit inside razzies, which sit inside lazzies — so every bloop is a lazzie. The reverse isn’t guaranteed.","tr":"Bloop’lar razzie’lerin, razzie’ler de lazzie’lerin içinde; dolayısıyla her bloop bir lazzie’dir. Tersi garanti değildir."},
-{"l":1,"q":"Tom is taller than Anna. Anna is taller than Ben. Ben is taller than Clara. Who is the second shortest?","o":["Anna","Ben","Clara","Tom"],"a":1,"en":"Tallest to shortest: Tom, Anna, Ben, Clara. Second shortest is Ben.","tr":"Uzundan kısaya: Tom, Anna, Ben, Clara. Sondan ikinci Ben."},
-{"l":3,"q":"What is the angle between the hour and minute hands at 3:15?","o":["0°","7.5°","15°","22.5°"],"a":1,"en":"The minute hand is at 90°. The hour hand has moved a quarter of the way from 3 to 4: 90° + 7.5° = 97.5°. Difference: 7.5°.","tr":"Yelkovan 90°’de. Akrep 3’ten 4’e giden yolun dörtte birini almış: 90° + 7,5° = 97,5°. Fark: 7,5°."},
-{"l":1,"c":"Q1 sales: £240k. Q2 sales: £300k.","q":"By what percentage did sales grow from Q1 to Q2?","o":["20%","25%","30%","60%"],"a":1,"en":"Growth = 60 ÷ 240 = 25%. Always divide by the starting value, not the end value (60 ÷ 300 = 20% is the common trap).","tr":"Büyüme = 60 ÷ 240 = %25. Her zaman başlangıç değerine böl, bitiş değerine değil (60 ÷ 300 = %20 sık düşülen tuzak)."},
-{"l":1,"q":"A team’s headcount fell from 80 to 68. What is the percentage decrease?","o":["12%","15%","17.6%","18%"],"a":1,"en":"The fall is 12 people; 12 ÷ 80 = 15%.","tr":"Düşüş 12 kişi; 12 ÷ 80 = %15."},
-{"l":2,"q":"3 people can process 90 surveys in 2 hours. At the same rate, how many can 5 people process in 3 hours?","o":["150","200","225","270"],"a":2,"en":"Rate per person per hour = 90 ÷ (3 × 2) = 15. So 5 × 3 × 15 = 225.","tr":"Kişi başı saatlik hız = 90 ÷ (3 × 2) = 15. Dolayısıyla 5 × 3 × 15 = 225."},
-{"l":2,"c":"Response rates — London: 72% of 250 staff. Paris: 64% of 150 staff. Madrid: 80% of 100 staff.","q":"How many people responded in total?","o":["346","356","366","372"],"a":1,"en":"London 180 + Paris 96 + Madrid 80 = 356.","tr":"Londra 180 + Paris 96 + Madrid 80 = 356."},
-{"l":2,"q":"£1,000 is invested at 5% a year, compounded annually. What is it worth after 2 years?","o":["£1,100.00","£1,102.50","£1,105.00","£1,110.25"],"a":1,"en":"Year 1: £1,050. Year 2: £1,050 × 1.05 = £1,102.50. The extra £2.50 is interest earned on interest.","tr":"1. yıl: 1.050 £. 2. yıl: 1.050 × 1,05 = 1.102,50 £. Fazladan 2,50 £ faizin faizidir."},
-{"l":2,"q":"After a 30% discount, an item costs £84. What was the original price?","o":["£109.20","£112","£120","£126"],"a":2,"en":"£84 is 70% of the original: 84 ÷ 0.7 = £120. Adding 30% back to £84 (£109.20) is the trap.","tr":"84 £, orijinal fiyatın %70’i: 84 ÷ 0,7 = 120 £. 84’e %30 eklemek (109,20 £) tuzaktır."},
-{"l":1,"q":"If £1 = €1.15, how many pounds is €230?","o":["£184","£200","£264.50","£215"],"a":1,"en":"Divide euros by the rate: 230 ÷ 1.15 = £200.","tr":"Euroyu kura böl: 230 ÷ 1,15 = 200 £."},
-{"l":3,"q":"An engagement score rises from 60% to 66%. This rise is…","o":["6 percentage points, a 10% relative increase","6% in relative terms","10 percentage points","66% higher"],"a":0,"en":"The difference is 6 percentage points; relative to the starting 60, that’s a 10% increase. Mixing the two is a classic reporting error.","tr":"Fark 6 yüzde puan; başlangıç değeri 60’a göre bu %10’luk bir artış. İkisini karıştırmak raporlamada klasik bir hatadır."},
-{"l":2,"q":"The average of five numbers is 12. Four of them are 10, 14, 9 and 15. What is the fifth?","o":["10","11","12","13"],"a":2,"en":"Total must be 5 × 12 = 60. The four add up to 48, so the fifth is 12.","tr":"Toplam 5 × 12 = 60 olmalı. Dördünün toplamı 48, yani beşinci sayı 12."},
-{"l":1,"q":"What comes next? 1, 4, 9, 16, 25, …","o":["30","34","36","49"],"a":2,"en":"These are square numbers: 1², 2², 3²… Next is 6² = 36.","tr":"Bunlar kare sayılar: 1², 2², 3²… Sıradaki 6² = 36."},
-{"l":2,"q":"What comes next? 3, 4, 7, 11, 18, 29, …","o":["40","43","47","58"],"a":2,"en":"Each term is the sum of the two before it: 18 + 29 = 47.","tr":"Her terim kendinden önceki iki terimin toplamı: 18 + 29 = 47."},
-{"l":2,"q":"What comes next? 2, 3, 5, 7, 11, 13, …","o":["15","16","17","19"],"a":2,"en":"These are prime numbers. 15 is 3 × 5, so the next prime is 17.","tr":"Bunlar asal sayılar. 15 = 3 × 5 olduğundan sıradaki asal sayı 17."},
-{"l":3,"q":"What comes next? 1, 2, 6, 24, 120, …","o":["240","600","720","840"],"a":2,"en":"Multiply by 2, 3, 4, 5, then 6: 120 × 6 = 720. These are factorials (1!, 2!, 3!…).","tr":"Sırayla 2, 3, 4, 5 ve 6 ile çarpılıyor: 120 × 6 = 720. Bunlar faktöriyeller (1!, 2!, 3!…)."},
-{"l":3,"q":"Which letter comes next? A, C, F, J, O, …","o":["S","T","U","V"],"a":2,"en":"Gaps grow by one: +2, +3, +4, +5, so next is +6. O is the 15th letter; 15 + 6 = 21 → U.","tr":"Aralıklar birer artıyor: +2, +3, +4, +5; sıradaki +6. O 15. harf; 15 + 6 = 21 → U."},
-{"l":3,"c":"Since the new hybrid policy began, office attendance has averaged three days a week. Before the policy, it averaged four.","q":"Statement: The hybrid policy caused attendance to fall.","o":["True","False","Cannot say"],"a":2,"en":"The passage shows attendance fell after the policy started, but not that the policy caused it. Timing alone doesn’t prove cause.","tr":"Metin, politikadan sonra katılımın düştüğünü gösteriyor ama düşüşe politikanın neden olduğunu söylemiyor. Zamanlama tek başına nedensellik kanıtı değildir."},
-{"l":1,"c":"All managers must complete the leadership course by June. Sam is a manager.","q":"Statement: Sam must complete the leadership course by June.","o":["True","False","Cannot say"],"a":0,"en":"The rule applies to all managers, and Sam is a manager — so it follows directly.","tr":"Kural tüm yöneticiler için geçerli ve Sam bir yönetici; dolayısıyla doğrudan sonuç çıkar."},
-{"l":1,"c":"The museum is free for children under 12. Adults pay £15, and visitors over 65 pay £10.","q":"Statement: A 70-year-old pays £15.","o":["True","False","Cannot say"],"a":1,"en":"Over-65s pay £10, so a 70-year-old pays £10, not £15.","tr":"65 yaş üstü 10 £ ödüyor; yani 70 yaşındaki biri 15 £ değil 10 £ öder."},
-{"l":3,"c":"Most survey respondents preferred flexible hours. Some respondents also wanted more training.","q":"Statement: Some respondents who preferred flexible hours also wanted more training.","o":["True","False","Cannot say"],"a":2,"en":"The two groups might overlap, but the passage never says they do. The training group could be entirely in the minority who didn’t prefer flexible hours.","tr":"İki grup kesişiyor olabilir ama metin bunu söylemiyor. Eğitim isteyenlerin tamamı, esnek saati tercih etmeyen azınlıkta da olabilir."},
-{"l":2,"q":"If it rains, the match is cancelled. The match was not cancelled. What follows?","o":["It rained","It did not rain","The match was moved","Nothing can be concluded"],"a":1,"en":"If rain always cancels the match, and the match wasn’t cancelled, it can’t have rained. (Logic calls this modus tollens.)","tr":"Yağmur her zaman maçı iptal ettiriyorsa ve maç iptal edilmediyse, yağmur yağmamış olmalı. (Mantıkta buna modus tollens denir.)"},
-{"l":2,"c":"Five people — Ali, Bea, Cem, Dan and Eda — sit in a row. Ali is in the middle. Bea is directly to Ali’s left. Cem is at the far right.","q":"Who could be sitting at the far left?","o":["Bea","Cem","Dan or Eda","Ali or Bea"],"a":2,"en":"Seats 1–5: Bea 2, Ali 3, Cem 5. That leaves seats 1 and 4 for Dan and Eda, in either order.","tr":"Koltuklar 1–5: Bea 2, Ali 3, Cem 5. Geriye 1 ve 4 numaralı koltuklar Dan ve Eda için kalıyor; sıraları fark etmez."},
-{"l":2,"q":"Some cats are black. All black things absorb heat well. Which must be true?","o":["All cats absorb heat well","Some cats absorb heat well","No cats absorb heat well","All black things are cats"],"a":1,"en":"The black cats are black things, so at least those cats absorb heat well. Nothing is said about the other cats.","tr":"Siyah kediler siyah şeylerdir; dolayısıyla en azından bu kediler ısıyı iyi emer. Diğer kediler hakkında bir şey söylenmiyor."}
+{
+"l": 2,
+"c": "Team A: 120 people, 75% engaged. Team B: 80 people, 60% engaged.",
+"q": "What percentage of the combined group is engaged?",
+"o": [
+"67.5%",
+"69%",
+"70%",
+"72%"
+],
+"a": 1,
+"en": "Engaged people = 90 + 48 = 138 out of 200 = 69%. Simply averaging 75% and 60% (67.5%) ignores the different team sizes.",
+"tr": "Bağlı çalışan sayısı = 90 + 48 = 138, toplam 200 → %69. %75 ile %60’ın düz ortalamasını almak (%67,5) ekip büyüklüklerindeki farkı göz ardı eder."
+},
+{
+"l": 1,
+"q": "A price rises by 20% and then falls by 20%. What is the overall change?",
+"o": [
+"No change",
+"−4%",
+"+4%",
+"−2%"
+],
+"a": 1,
+"en": "100 → 120 → 96: a net fall of 4%. The 20% fall applies to a bigger base than the 20% rise.",
+"tr": "100 → 120 → 96: net %4 düşüş. %20’lik düşüş, %20’lik artıştan daha büyük bir taban üzerinden hesaplanır."
+},
+{
+"l": 1,
+"q": "1,200 people were invited to a survey and 780 responded. What is the response rate?",
+"o": [
+"60%",
+"62.5%",
+"65%",
+"68%"
+],
+"a": 2,
+"en": "780 ÷ 1,200 = 0.65 = 65%. Quick check: 10% of 1,200 is 120, so 780 is 6.5 × 120.",
+"tr": "780 ÷ 1.200 = 0,65 = %65. Hızlı kontrol: 1.200’ün %10’u 120; 780 ise 6,5 × 120."
+},
+{
+"l": 1,
+"q": "What comes next? 2, 6, 12, 20, 30, …",
+"o": [
+"40",
+"42",
+"44",
+"36"
+],
+"a": 1,
+"en": "The gaps grow by 2: +4, +6, +8, +10, so next is +12 → 42.",
+"tr": "Aradaki farklar 2’şer artıyor: +4, +6, +8, +10; sıradaki +12 → 42."
+},
+{
+"l": 2,
+"q": "What comes next? 5, 11, 23, 47, …",
+"o": [
+"94",
+"95",
+"96",
+"71"
+],
+"a": 1,
+"en": "Each number is doubled plus one: 47 × 2 + 1 = 95.",
+"tr": "Her sayı iki katının bir fazlası: 47 × 2 + 1 = 95."
+},
+{
+"l": 2,
+"c": "All employees who completed the training received a certificate. Maria received a certificate.",
+"q": "Statement: Maria completed the training.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "The passage says everyone who completed the training got a certificate — not that only they did. Maria may have got one another way.",
+"tr": "Metin, eğitimi tamamlayan herkesin sertifika aldığını söylüyor; sadece onların aldığını değil. Maria sertifikayı başka bir yolla almış olabilir."
+},
+{
+"l": 1,
+"c": "The company’s revenue grew in each of the last three years, although profits fell in 2025.",
+"q": "Statement: Profits grew in every one of the last three years.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "The passage says profits fell in 2025, so they did not grow every year. Revenue and profit are different measures.",
+"tr": "Metne göre kâr 2025’te düştü; yani her yıl artmadı. Gelir ve kâr farklı ölçütlerdir."
+},
+{
+"l": 2,
+"c": "The library opens at 9am on weekdays and 10am on Saturdays. It is closed on Sundays.",
+"q": "Statement: The library closes at 6pm on weekdays.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "The passage gives opening times only; closing times are never mentioned.",
+"tr": "Metin sadece açılış saatlerini veriyor; kapanış saatlerinden hiç söz edilmiyor."
+},
+{
+"l": 1,
+"q": "All bloops are razzies, and all razzies are lazzies. Which must be true?",
+"o": [
+"All lazzies are bloops",
+"All bloops are lazzies",
+"Some razzies are not bloops",
+"No lazzies are bloops"
+],
+"a": 1,
+"en": "Bloops sit inside razzies, which sit inside lazzies — so every bloop is a lazzie. The reverse isn’t guaranteed.",
+"tr": "Bloop’lar razzie’lerin, razzie’ler de lazzie’lerin içinde; dolayısıyla her bloop bir lazzie’dir. Tersi garanti değildir."
+},
+{
+"l": 1,
+"q": "Tom is taller than Anna. Anna is taller than Ben. Ben is taller than Clara. Who is the second shortest?",
+"o": [
+"Anna",
+"Ben",
+"Clara",
+"Tom"
+],
+"a": 1,
+"en": "Tallest to shortest: Tom, Anna, Ben, Clara. Second shortest is Ben.",
+"tr": "Uzundan kısaya: Tom, Anna, Ben, Clara. Sondan ikinci Ben."
+},
+{
+"l": 3,
+"q": "What is the angle between the hour and minute hands at 3:15?",
+"o": [
+"0°",
+"7.5°",
+"15°",
+"22.5°"
+],
+"a": 1,
+"en": "The minute hand is at 90°. The hour hand has moved a quarter of the way from 3 to 4: 90° + 7.5° = 97.5°. Difference: 7.5°.",
+"tr": "Yelkovan 90°’de. Akrep 3’ten 4’e giden yolun dörtte birini almış: 90° + 7,5° = 97,5°. Fark: 7,5°."
+},
+{
+"l": 1,
+"c": "Q1 sales: £240k. Q2 sales: £300k.",
+"q": "By what percentage did sales grow from Q1 to Q2?",
+"o": [
+"20%",
+"25%",
+"30%",
+"60%"
+],
+"a": 1,
+"en": "Growth = 60 ÷ 240 = 25%. Always divide by the starting value, not the end value (60 ÷ 300 = 20% is the common trap).",
+"tr": "Büyüme = 60 ÷ 240 = %25. Her zaman başlangıç değerine böl, bitiş değerine değil (60 ÷ 300 = %20 sık düşülen tuzak)."
+},
+{
+"l": 1,
+"q": "A team’s headcount fell from 80 to 68. What is the percentage decrease?",
+"o": [
+"12%",
+"15%",
+"17.6%",
+"18%"
+],
+"a": 1,
+"en": "The fall is 12 people; 12 ÷ 80 = 15%.",
+"tr": "Düşüş 12 kişi; 12 ÷ 80 = %15."
+},
+{
+"l": 2,
+"q": "3 people can process 90 surveys in 2 hours. At the same rate, how many can 5 people process in 3 hours?",
+"o": [
+"150",
+"200",
+"225",
+"270"
+],
+"a": 2,
+"en": "Rate per person per hour = 90 ÷ (3 × 2) = 15. So 5 × 3 × 15 = 225.",
+"tr": "Kişi başı saatlik hız = 90 ÷ (3 × 2) = 15. Dolayısıyla 5 × 3 × 15 = 225."
+},
+{
+"l": 2,
+"c": "Response rates — London: 72% of 250 staff. Paris: 64% of 150 staff. Madrid: 80% of 100 staff.",
+"q": "How many people responded in total?",
+"o": [
+"346",
+"356",
+"366",
+"372"
+],
+"a": 1,
+"en": "London 180 + Paris 96 + Madrid 80 = 356.",
+"tr": "Londra 180 + Paris 96 + Madrid 80 = 356."
+},
+{
+"l": 2,
+"q": "£1,000 is invested at 5% a year, compounded annually. What is it worth after 2 years?",
+"o": [
+"£1,100.00",
+"£1,102.50",
+"£1,105.00",
+"£1,110.25"
+],
+"a": 1,
+"en": "Year 1: £1,050. Year 2: £1,050 × 1.05 = £1,102.50. The extra £2.50 is interest earned on interest.",
+"tr": "1. yıl: 1.050 £. 2. yıl: 1.050 × 1,05 = 1.102,50 £. Fazladan 2,50 £ faizin faizidir."
+},
+{
+"l": 2,
+"q": "After a 30% discount, an item costs £84. What was the original price?",
+"o": [
+"£109.20",
+"£112",
+"£120",
+"£126"
+],
+"a": 2,
+"en": "£84 is 70% of the original: 84 ÷ 0.7 = £120. Adding 30% back to £84 (£109.20) is the trap.",
+"tr": "84 £, orijinal fiyatın %70’i: 84 ÷ 0,7 = 120 £. 84’e %30 eklemek (109,20 £) tuzaktır."
+},
+{
+"l": 1,
+"q": "If £1 = €1.15, how many pounds is €230?",
+"o": [
+"£184",
+"£200",
+"£264.50",
+"£215"
+],
+"a": 1,
+"en": "Divide euros by the rate: 230 ÷ 1.15 = £200.",
+"tr": "Euroyu kura böl: 230 ÷ 1,15 = 200 £."
+},
+{
+"l": 3,
+"q": "An engagement score rises from 60% to 66%. This rise is…",
+"o": [
+"6 percentage points, a 10% relative increase",
+"6% in relative terms",
+"10 percentage points",
+"66% higher"
+],
+"a": 0,
+"en": "The difference is 6 percentage points; relative to the starting 60, that’s a 10% increase. Mixing the two is a classic reporting error.",
+"tr": "Fark 6 yüzde puan; başlangıç değeri 60’a göre bu %10’luk bir artış. İkisini karıştırmak raporlamada klasik bir hatadır."
+},
+{
+"l": 2,
+"q": "The average of five numbers is 12. Four of them are 10, 14, 9 and 15. What is the fifth?",
+"o": [
+"10",
+"11",
+"12",
+"13"
+],
+"a": 2,
+"en": "Total must be 5 × 12 = 60. The four add up to 48, so the fifth is 12.",
+"tr": "Toplam 5 × 12 = 60 olmalı. Dördünün toplamı 48, yani beşinci sayı 12."
+},
+{
+"l": 1,
+"q": "What comes next? 1, 4, 9, 16, 25, …",
+"o": [
+"30",
+"34",
+"36",
+"49"
+],
+"a": 2,
+"en": "These are square numbers: 1², 2², 3²… Next is 6² = 36.",
+"tr": "Bunlar kare sayılar: 1², 2², 3²… Sıradaki 6² = 36."
+},
+{
+"l": 2,
+"q": "What comes next? 3, 4, 7, 11, 18, 29, …",
+"o": [
+"40",
+"43",
+"47",
+"58"
+],
+"a": 2,
+"en": "Each term is the sum of the two before it: 18 + 29 = 47.",
+"tr": "Her terim kendinden önceki iki terimin toplamı: 18 + 29 = 47."
+},
+{
+"l": 2,
+"q": "What comes next? 2, 3, 5, 7, 11, 13, …",
+"o": [
+"15",
+"16",
+"17",
+"19"
+],
+"a": 2,
+"en": "These are prime numbers. 15 is 3 × 5, so the next prime is 17.",
+"tr": "Bunlar asal sayılar. 15 = 3 × 5 olduğundan sıradaki asal sayı 17."
+},
+{
+"l": 3,
+"q": "What comes next? 1, 2, 6, 24, 120, …",
+"o": [
+"240",
+"600",
+"720",
+"840"
+],
+"a": 2,
+"en": "Multiply by 2, 3, 4, 5, then 6: 120 × 6 = 720. These are factorials (1!, 2!, 3!…).",
+"tr": "Sırayla 2, 3, 4, 5 ve 6 ile çarpılıyor: 120 × 6 = 720. Bunlar faktöriyeller (1!, 2!, 3!…)."
+},
+{
+"l": 3,
+"q": "Which letter comes next? A, C, F, J, O, …",
+"o": [
+"S",
+"T",
+"U",
+"V"
+],
+"a": 2,
+"en": "Gaps grow by one: +2, +3, +4, +5, so next is +6. O is the 15th letter; 15 + 6 = 21 → U.",
+"tr": "Aralıklar birer artıyor: +2, +3, +4, +5; sıradaki +6. O 15. harf; 15 + 6 = 21 → U."
+},
+{
+"l": 3,
+"c": "Since the new hybrid policy began, office attendance has averaged three days a week. Before the policy, it averaged four.",
+"q": "Statement: The hybrid policy caused attendance to fall.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "The passage shows attendance fell after the policy started, but not that the policy caused it. Timing alone doesn’t prove cause.",
+"tr": "Metin, politikadan sonra katılımın düştüğünü gösteriyor ama düşüşe politikanın neden olduğunu söylemiyor. Zamanlama tek başına nedensellik kanıtı değildir."
+},
+{
+"l": 1,
+"c": "All managers must complete the leadership course by June. Sam is a manager.",
+"q": "Statement: Sam must complete the leadership course by June.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "The rule applies to all managers, and Sam is a manager — so it follows directly.",
+"tr": "Kural tüm yöneticiler için geçerli ve Sam bir yönetici; dolayısıyla doğrudan sonuç çıkar."
+},
+{
+"l": 1,
+"c": "The museum is free for children under 12. Adults pay £15, and visitors over 65 pay £10.",
+"q": "Statement: A 70-year-old pays £15.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "Over-65s pay £10, so a 70-year-old pays £10, not £15.",
+"tr": "65 yaş üstü 10 £ ödüyor; yani 70 yaşındaki biri 15 £ değil 10 £ öder."
+},
+{
+"l": 3,
+"c": "Most survey respondents preferred flexible hours. Some respondents also wanted more training.",
+"q": "Statement: Some respondents who preferred flexible hours also wanted more training.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "The two groups might overlap, but the passage never says they do. The training group could be entirely in the minority who didn’t prefer flexible hours.",
+"tr": "İki grup kesişiyor olabilir ama metin bunu söylemiyor. Eğitim isteyenlerin tamamı, esnek saati tercih etmeyen azınlıkta da olabilir."
+},
+{
+"l": 2,
+"q": "If it rains, the match is cancelled. The match was not cancelled. What follows?",
+"o": [
+"It rained",
+"It did not rain",
+"The match was moved",
+"Nothing can be concluded"
+],
+"a": 1,
+"en": "If rain always cancels the match, and the match wasn’t cancelled, it can’t have rained. (Logic calls this modus tollens.)",
+"tr": "Yağmur her zaman maçı iptal ettiriyorsa ve maç iptal edilmediyse, yağmur yağmamış olmalı. (Mantıkta buna modus tollens denir.)"
+},
+{
+"l": 2,
+"c": "Five people — Ali, Bea, Cem, Dan and Eda — sit in a row. Ali is in the middle. Bea is directly to Ali’s left. Cem is at the far right.",
+"q": "Who could be sitting at the far left?",
+"o": [
+"Bea",
+"Cem",
+"Dan or Eda",
+"Ali or Bea"
+],
+"a": 2,
+"en": "Seats 1–5: Bea 2, Ali 3, Cem 5. That leaves seats 1 and 4 for Dan and Eda, in either order.",
+"tr": "Koltuklar 1–5: Bea 2, Ali 3, Cem 5. Geriye 1 ve 4 numaralı koltuklar Dan ve Eda için kalıyor; sıraları fark etmez."
+},
+{
+"l": 2,
+"q": "Some cats are black. All black things absorb heat well. Which must be true?",
+"o": [
+"All cats absorb heat well",
+"Some cats absorb heat well",
+"No cats absorb heat well",
+"All black things are cats"
+],
+"a": 1,
+"en": "The black cats are black things, so at least those cats absorb heat well. Nothing is said about the other cats.",
+"tr": "Siyah kediler siyah şeylerdir; dolayısıyla en azından bu kediler ısıyı iyi emer. Diğer kediler hakkında bir şey söylenmiyor."
+},
+{
+"l": 1,
+"c": "Every employee in the finance team works from the office on Tuesdays. Leila is in the finance team.",
+"q": "Statement: Leila works from the office on Tuesdays.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "The rule covers every finance team member, and Leila is one.",
+"tr": "Kural finans ekibindeki herkesi kapsıyor ve Leila da bu ekipte."
+},
+{
+"l": 1,
+"c": "The training is open to all staff, but places are limited to 30.",
+"q": "Statement: Anyone who applies is guaranteed a place.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "Places are limited to 30, so not every applicant is guaranteed one.",
+"tr": "Kontenjan 30 kişiyle sınırlı; yani başvuran herkesin yer bulması garanti değil."
+},
+{
+"l": 1,
+"c": "The report must be signed by either the director or her deputy before it is published.",
+"q": "Statement: The report can be published with only the deputy’s signature.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "Either signature is enough, so the deputy’s alone is fine.",
+"tr": "İki imzadan biri yeterli; dolayısıyla sadece yardımcısının imzası da olur."
+},
+{
+"l": 2,
+"c": "Sales of electric cars rose by 40% last year. Sales of petrol cars fell.",
+"q": "Statement: More electric cars than petrol cars were sold last year.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "We only know the direction of change, not actual numbers. Petrol sales could still be far higher.",
+"tr": "Sadece değişimin yönünü biliyoruz, gerçek sayıları değil. Benzinli satışlar hâlâ çok daha yüksek olabilir."
+},
+{
+"l": 2,
+"c": "The firm’s three largest clients account for 60% of revenue. The largest alone accounts for 25%.",
+"q": "Statement: The second and third largest clients together account for 35% of revenue.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "60% − 25% = 35%.",
+"tr": "%60 − %25 = %35."
+},
+{
+"l": 2,
+"c": "Applicants must have either a degree or five years’ relevant experience. Tom has no degree.",
+"q": "Statement: Tom cannot be accepted.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "Tom might still qualify through five years’ experience — we aren’t told.",
+"tr": "Tom beş yıllık deneyimle yine de şartı karşılayabilir; bu bilgi verilmiyor."
+},
+{
+"l": 2,
+"c": "The café is open every day except Monday, from 8am to 4pm.",
+"q": "Statement: You can buy a coffee there at 5pm on a Wednesday.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "It closes at 4pm every day it opens.",
+"tr": "Açık olduğu her gün 16:00’da kapanıyor."
+},
+{
+"l": 3,
+"c": "No project that went over budget was delivered on time. Project Atlas was delivered on time.",
+"q": "Statement: Project Atlas did not go over budget.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "If it had gone over budget, it couldn’t have been on time. It was on time, so it stayed within budget.",
+"tr": "Bütçeyi aşsaydı zamanında teslim edilemezdi. Zamanında teslim edildiğine göre bütçeyi aşmamış."
+},
+{
+"l": 3,
+"c": "Some managers attended the workshop. Everyone who attended received a handbook.",
+"q": "Statement: Some managers received a handbook.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "The managers who attended are among those who received a handbook.",
+"tr": "Atölyeye katılan yöneticiler, el kitabı alanların arasında."
+},
+{
+"l": 3,
+"c": "Some managers attended the workshop. Everyone who attended received a handbook.",
+"q": "Statement: All managers received a handbook.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "Only the managers who attended are guaranteed a handbook; we know nothing about the rest.",
+"tr": "Sadece katılan yöneticilerin el kitabı aldığı kesin; diğerleri hakkında bilgi yok."
+},
+{
+"l": 1,
+"q": "All roses are flowers, and some flowers fade quickly. What follows?",
+"o": [
+"All roses fade quickly",
+"Some roses fade quickly",
+"Nothing certain about roses fading",
+"No roses fade quickly"
+],
+"a": 2,
+"en": "The quick-fading flowers might not include any roses, so nothing about roses follows.",
+"tr": "Çabuk solan çiçeklerin arasında hiç gül olmayabilir; bu yüzden güller hakkında kesin bir sonuç çıkmaz."
+},
+{
+"l": 1,
+"q": "Ann is older than Ben. Cara is younger than Ben. Dev is older than Ann. Who is the youngest?",
+"o": [
+"Ann",
+"Ben",
+"Cara",
+"Dev"
+],
+"a": 2,
+"en": "Oldest to youngest: Dev, Ann, Ben, Cara.",
+"tr": "Büyükten küçüğe: Dev, Ann, Ben, Cara."
+},
+{
+"l": 1,
+"q": "Which is the odd one out? Apple, banana, carrot, mango",
+"o": [
+"Apple",
+"Banana",
+"Carrot",
+"Mango"
+],
+"a": 2,
+"en": "Carrot is a vegetable; the others are fruits.",
+"tr": "Havuç bir sebze; diğerleri meyve."
+},
+{
+"l": 1,
+"c": "Department headcounts — Sales: 45, Operations: 120, Finance: 35.",
+"q": "What share of the total headcount is Operations?",
+"o": [
+"55%",
+"60%",
+"65%",
+"120%"
+],
+"a": 1,
+"en": "Total = 200; 120 ÷ 200 = 60%.",
+"tr": "Toplam = 200; 120 ÷ 200 = %60."
+},
+{
+"l": 2,
+"q": "A is north of B. C is east of B. In which direction is A from C?",
+"o": [
+"North-east",
+"North-west",
+"South-west",
+"South-east"
+],
+"a": 1,
+"en": "From C, you go west to reach B, then north to reach A — so A is north-west of C.",
+"tr": "C’den B’ye gitmek için batıya, oradan A’ya gitmek için kuzeye gidilir; yani A, C’nin kuzeybatısında."
+},
+{
+"l": 2,
+"q": "If today is Wednesday, what day will it be in 100 days?",
+"o": [
+"Thursday",
+"Friday",
+"Saturday",
+"Wednesday"
+],
+"a": 1,
+"en": "100 = 14 weeks + 2 days, so two days after Wednesday: Friday.",
+"tr": "100 = 14 hafta + 2 gün; Çarşamba’dan iki gün sonra: Cuma."
+},
+{
+"l": 2,
+"q": "A train leaves at 22:45 and the journey takes 3 hours 40 minutes. When does it arrive?",
+"o": [
+"01:25",
+"02:25",
+"02:05",
+"01:45"
+],
+"a": 1,
+"en": "22:45 + 3 h = 01:45, + 40 min = 02:25.",
+"tr": "22:45 + 3 saat = 01:45, + 40 dakika = 02:25."
+},
+{
+"l": 2,
+"q": "Which is the odd one out? 9, 16, 25, 30, 36",
+"o": [
+"9",
+"25",
+"30",
+"36"
+],
+"a": 2,
+"en": "All the others are square numbers (3², 4², 5², 6²).",
+"tr": "Diğerlerinin hepsi kare sayı (3², 4², 5², 6²)."
+},
+{
+"l": 2,
+"q": "Book is to reading as fork is to…",
+"o": [
+"kitchen",
+"eating",
+"knife",
+"metal"
+],
+"a": 1,
+"en": "A book is used for reading; a fork is used for eating.",
+"tr": "Kitap okumak için, çatal yemek için kullanılır."
+},
+{
+"l": 2,
+"q": "8 people meet and everyone shakes hands once with everyone else. How many handshakes?",
+"o": [
+"16",
+"28",
+"56",
+"64"
+],
+"a": 1,
+"en": "Each pair shakes once: 8 × 7 ÷ 2 = 28.",
+"tr": "Her ikili bir kez tokalaşır: 8 × 7 ÷ 2 = 28."
+},
+{
+"l": 3,
+"q": "Three boxes are labelled Apples, Oranges and Mixed — and every label is wrong. You may take one fruit from one box. Which box should you choose to relabel all three correctly?",
+"o": [
+"Apples",
+"Oranges",
+"Mixed",
+"It can’t be done"
+],
+"a": 2,
+"en": "The “Mixed” box must contain only one fruit. If you draw an apple, it’s the Apples box; the box labelled Oranges can’t be oranges, so it’s Mixed, and the last one is Oranges.",
+"tr": "“Mixed” etiketli kutuda tek tür meyve olmalı. Elma çekersen o kutu Apples’tır; Oranges etiketli kutu portakal olamayacağı için Mixed’dir; sonuncusu da Oranges olur."
+},
+{
+"l": 3,
+"q": "In a group of 30, 18 speak English and 15 speak French. Everyone speaks at least one. How many speak both?",
+"o": [
+"3",
+"5",
+"12",
+"15"
+],
+"a": 0,
+"en": "18 + 15 = 33, which is 3 more than 30 — those 3 are counted twice, so they speak both.",
+"tr": "18 + 15 = 33; bu sayı 30’dan 3 fazla. Bu 3 kişi iki kez sayılmış, yani iki dili de konuşuyorlar."
+},
+{
+"l": 3,
+"q": "A bat and a ball cost £1.10 in total. The bat costs £1.00 more than the ball. How much is the ball?",
+"o": [
+"10p",
+"5p",
+"£1.00",
+"1p"
+],
+"a": 1,
+"en": "If the ball is 5p, the bat is £1.05 and together they make £1.10. The intuitive 10p would make the total £1.20.",
+"tr": "Top 5p ise sopa 1,05 £ olur, toplam 1,10 £ eder. Akla ilk gelen 10p’de toplam 1,20 £ olurdu."
+},
+{
+"l": 3,
+"q": "5 machines make 5 widgets in 5 minutes. How long would 100 machines take to make 100 widgets?",
+"o": [
+"1 minute",
+"5 minutes",
+"20 minutes",
+"100 minutes"
+],
+"a": 1,
+"en": "Each machine makes one widget in 5 minutes, so 100 machines make 100 widgets in 5 minutes.",
+"tr": "Her makine bir parçayı 5 dakikada yapıyor; 100 makine de 100 parçayı 5 dakikada yapar."
+},
+{
+"l": 3,
+"q": "Which is the odd one out? Mercury, Venus, Moon, Mars",
+"o": [
+"Mercury",
+"Venus",
+"Moon",
+"Mars"
+],
+"a": 2,
+"en": "The Moon is a natural satellite; the others are planets.",
+"tr": "Ay bir doğal uydu; diğerleri gezegen."
+},
+{
+"l": 3,
+"q": "How many squares of any size are there on a standard 8 × 8 chessboard?",
+"o": [
+"64",
+"120",
+"204",
+"256"
+],
+"a": 2,
+"en": "Add up squares of each size: 8² + 7² + … + 1² = 204.",
+"tr": "Her boyuttaki kareleri topla: 8² + 7² + … + 1² = 204."
+}
 ]

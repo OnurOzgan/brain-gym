@@ -1,51 +1,1367 @@
 [
-{"l":2,"q":"Which planet has the most confirmed moons?","o":["Jupiter","Saturn","Uranus","Neptune"],"a":1,"en":"Saturn has well over 200 confirmed moons — far more than Jupiter, its closest rival. Most are small, irregular bodies found in recent telescope surveys.","tr":"Satürn’ün 200’ü aşkın doğrulanmış uydusu var; en yakın rakibi Jüpiter’den çok daha fazla. Çoğu, son yıllardaki teleskop taramalarında bulunan küçük, düzensiz gök cisimleri."},
-{"l":2,"q":"Who painted “The Garden of Earthly Delights”?","o":["Pieter Bruegel","Jan van Eyck","Hieronymus Bosch","Albrecht Dürer"],"a":2,"en":"Hieronymus Bosch painted this triptych around 1490–1510. It hangs in the Prado in Madrid.","tr":"Hieronymus Bosch bu üç panelli eseri yaklaşık 1490–1510 yılları arasında yaptı. Madrid’deki Prado Müzesi’nde sergileniyor."},
-{"l":1,"q":"Which treaty formally ended the First World War between Germany and the Allies?","o":["Treaty of Versailles","Treaty of Paris","Treaty of Westphalia","Treaty of Lausanne"],"a":0,"en":"Signed in June 1919, the Treaty of Versailles imposed reparations and territorial losses on Germany. Lausanne (1923) settled matters with Turkey instead.","tr":"Haziran 1919’da imzalanan Versay Antlaşması Almanya’ya savaş tazminatı ve toprak kaybı getirdi. Lozan (1923) ise Türkiye ile ilgili meseleleri çözen antlaşmadır."},
-{"l":1,"q":"What is the smallest country in the world by area?","o":["Monaco","San Marino","Liechtenstein","Vatican City"],"a":3,"en":"Vatican City covers about 0.44 km². Monaco is second at around 2 km².","tr":"Vatikan yaklaşık 0,44 km² büyüklüğünde. İkinci sıradaki Monako yaklaşık 2 km²."},
-{"l":2,"q":"What is the chemical symbol for tungsten?","o":["Tu","W","Tn","Ts"],"a":1,"en":"W comes from “wolfram”, tungsten’s older name — still used in German, and in Turkish as “volfram”.","tr":"W, tungstenin eski adı olan “wolfram”dan gelir; bu ad Almancada ve Türkçede “volfram” olarak hâlâ kullanılır."},
-{"l":1,"q":"Who wrote “The Wealth of Nations” (1776)?","o":["John Maynard Keynes","Adam Smith","David Ricardo","Karl Marx"],"a":1,"en":"Adam Smith’s book is often seen as the foundation of modern economics, introducing the division of labour and the “invisible hand”.","tr":"Adam Smith’in bu kitabı modern iktisadın temeli sayılır; iş bölümü ve “görünmez el” fikirlerini ortaya koyar."},
-{"l":2,"q":"What is the longest river in Europe?","o":["Danube","Rhine","Volga","Dnieper"],"a":2,"en":"The Volga runs about 3,530 km through Russia into the Caspian Sea. The Danube, at about 2,850 km, is second.","tr":"Volga, Rusya boyunca yaklaşık 3.530 km akıp Hazar Denizi’ne dökülür. Yaklaşık 2.850 km ile Tuna ikinci sıradadır."},
-{"l":1,"q":"In which year did the Berlin Wall fall?","o":["1987","1989","1991","1993"],"a":1,"en":"The Wall fell on 9 November 1989. Germany reunified less than a year later, in October 1990.","tr":"Berlin Duvarı 9 Kasım 1989’da yıkıldı. Almanya bir yıldan kısa süre sonra, Ekim 1990’da yeniden birleşti."},
-{"l":1,"q":"Which organ produces insulin?","o":["Liver","Kidney","Pancreas","Spleen"],"a":2,"en":"Insulin is made by beta cells in the pancreas. It lets cells take in glucose from the blood.","tr":"İnsülin, pankreastaki beta hücreleri tarafından üretilir. Hücrelerin kandaki glikozu almasını sağlar."},
-{"l":1,"q":"What is the capital of Canada?","o":["Toronto","Montreal","Vancouver","Ottawa"],"a":3,"en":"Ottawa was chosen in 1857, partly as a compromise between English- and French-speaking Canada. Toronto is the largest city.","tr":"Ottawa 1857’de, kısmen İngilizce ve Fransızca konuşan Kanada arasında bir uzlaşma olarak seçildi. En büyük şehir ise Toronto’dur."},
-{"l":1,"q":"Who developed the theory of general relativity?","o":["Isaac Newton","Niels Bohr","Albert Einstein","Max Planck"],"a":2,"en":"Einstein published general relativity in 1915. It describes gravity as the curving of space and time by mass.","tr":"Einstein genel göreliliği 1915’te yayımladı. Kütleçekimini, kütlenin uzay ve zamanı bükmesi olarak açıklar."},
-{"l":1,"q":"Which city was the capital of the Byzantine Empire?","o":["Rome","Athens","Constantinople","Ravenna"],"a":2,"en":"Constantinople (today’s Istanbul) was the Byzantine capital for over 1,100 years, until the Ottoman conquest in 1453.","tr":"Konstantinopolis (bugünkü İstanbul), 1453’teki Osmanlı fethine kadar 1.100 yılı aşkın süre Bizans’ın başkentiydi."},
-{"l":2,"q":"What is the largest desert in the world?","o":["Sahara","Arabian","Gobi","Antarctica"],"a":3,"en":"A desert is defined by very low precipitation, not heat. Antarctica is the largest; the Sahara is the largest hot desert.","tr":"Çöl, sıcaklıkla değil çok az yağışla tanımlanır. En büyük çöl Antarktika’dır; Sahra ise en büyük sıcak çöldür."},
-{"l":3,"q":"Which country has the most time zones, including its territories?","o":["Russia","USA","France","China"],"a":2,"en":"Thanks to overseas territories from the Pacific to the Caribbean, France spans 12 time zones — more than any other country.","tr":"Pasifik’ten Karayipler’e uzanan denizaşırı toprakları sayesinde Fransa 12 saat dilimine yayılır; bu, tüm ülkeler arasında en fazlasıdır."},
-{"l":1,"q":"Which composer wrote “The Four Seasons”?","o":["J. S. Bach","Antonio Vivaldi","G. F. Handel","W. A. Mozart"],"a":1,"en":"Vivaldi’s Four Seasons is a set of four violin concertos published in 1725, each depicting a season.","tr":"Vivaldi’nin Dört Mevsim’i, 1725’te yayımlanan ve her biri bir mevsimi anlatan dört keman konçertosundan oluşur."},
-{"l":1,"q":"To bring inflation down, a central bank typically…","o":["raises interest rates","cuts interest rates","prints more money","lowers taxes"],"a":0,"en":"Higher rates make borrowing more expensive, cooling spending and demand. Taxes are set by governments, not central banks.","tr":"Faiz artışı borçlanmayı pahalılaştırır, harcamayı ve talebi yavaşlatır. Vergileri merkez bankaları değil hükümetler belirler."},
-{"l":1,"q":"Which of the Seven Wonders of the Ancient World still largely survives?","o":["Colossus of Rhodes","Great Pyramid of Giza","Lighthouse of Alexandria","Hanging Gardens of Babylon"],"a":1,"en":"The Great Pyramid of Giza, built around 2560 BC, is the only ancient wonder still standing. The Temple of Artemis at Ephesus — in today’s Turkey — was another.","tr":"Yaklaşık MÖ 2560’ta inşa edilen Giza Büyük Piramidi, hâlâ ayakta olan tek antik harikadır. Bugünkü Türkiye’deki Efes Artemis Tapınağı da bu harikalardan biriydi."},
-{"l":2,"q":"Which blood type is the universal donor for red blood cells?","o":["AB positive","A negative","O negative","B positive"],"a":2,"en":"O negative red cells carry no A, B or RhD antigens, so almost anyone can receive them in an emergency.","tr":"O negatif alyuvarlar A, B veya RhD antijeni taşımaz; bu yüzden acil durumlarda neredeyse herkese verilebilir."},
-{"l":2,"q":"Who first proposed the theory of continental drift?","o":["Charles Darwin","Alfred Wegener","Charles Lyell","James Hutton"],"a":1,"en":"Alfred Wegener proposed in 1912 that the continents had once been joined and slowly drifted apart. Plate tectonics later explained how.","tr":"Alfred Wegener 1912’de kıtaların bir zamanlar birleşik olduğunu ve yavaşça ayrıldığını öne sürdü. Bunun nasıl olduğunu daha sonra levha tektoniği açıkladı."},
-{"l":1,"q":"Which language has the most native speakers?","o":["English","Spanish","Mandarin Chinese","Hindi"],"a":2,"en":"Mandarin Chinese has the most native speakers. English has the most speakers overall once second-language users are counted.","tr":"En çok anadil konuşanı olan dil Mandarin Çincesidir. İkinci dil olarak konuşanlar da sayılınca toplamda en çok konuşulan dil İngilizcedir."},
-{"l":1,"q":"What is the hardest naturally occurring substance?","o":["Quartz","Diamond","Granite","Titanium"],"a":1,"en":"Diamond, a form of pure carbon, scores 10 — the top — on the Mohs hardness scale.","tr":"Saf karbonun bir formu olan elmas, Mohs sertlik ölçeğinde en üst değer olan 10’u alır."},
-{"l":2,"q":"Who wrote “One Hundred Years of Solitude”?","o":["Jorge Luis Borges","Gabriel García Márquez","Pablo Neruda","Mario Vargas Llosa"],"a":1,"en":"Gabriel García Márquez published it in 1967. It’s a landmark of magical realism; he won the Nobel Prize in Literature in 1982.","tr":"Gabriel García Márquez bu romanı 1967’de yayımladı. Büyülü gerçekçiliğin başyapıtlarından biridir; yazar 1982’de Nobel Edebiyat Ödülü’nü aldı."},
-{"l":1,"q":"Which civilisation built Machu Picchu?","o":["Aztec","Maya","Inca","Olmec"],"a":2,"en":"The Inca built Machu Picchu in the Peruvian Andes in the 15th century.","tr":"Machu Picchu, 15. yüzyılda İnkalar tarafından Peru’daki And Dağları’nda inşa edildi."},
-{"l":1,"q":"Which gas makes up most of Earth’s atmosphere?","o":["Oxygen","Nitrogen","Carbon dioxide","Argon"],"a":1,"en":"Nitrogen makes up about 78% of the air; oxygen about 21%. Carbon dioxide is well under 1%.","tr":"Havanın yaklaşık %78’i azot, %21’i oksijendir. Karbondioksit ise %1’in çok altındadır."},
-{"l":2,"q":"In which year was Magna Carta sealed?","o":["1066","1215","1415","1688"],"a":1,"en":"King John sealed Magna Carta at Runnymede in 1215. It established that the king, too, was subject to the law.","tr":"Kral John, Magna Carta’yı 1215’te Runnymede’de mühürledi. Belge, kralın da yasalara tabi olduğu ilkesini ortaya koydu."},
-{"l":1,"q":"Which philosopher wrote “The Republic”?","o":["Aristotle","Socrates","Plato","Epicurus"],"a":2,"en":"Plato wrote The Republic around 375 BC. Socrates wrote nothing himself — he appears as a character in Plato’s dialogues.","tr":"Platon Devlet’i yaklaşık MÖ 375’te yazdı. Sokrates hiçbir şey yazmadı; Platon’un diyaloglarında bir karakter olarak yer alır."},
-{"l":2,"q":"Roughly how fast does light travel in a vacuum?","o":["3,000 km/s","30,000 km/s","300,000 km/s","3,000,000 km/s"],"a":2,"en":"Light travels at about 300,000 km per second (299,792 km/s exactly). Sunlight takes about 8 minutes to reach Earth.","tr":"Işık boşlukta saniyede yaklaşık 300.000 km yol alır (tam olarak 299.792 km/s). Güneş ışığı Dünya’ya yaklaşık 8 dakikada ulaşır."},
-{"l":2,"q":"Which country overtook China in 2023 as the world’s most populous, according to the UN?","o":["Indonesia","India","USA","Nigeria"],"a":1,"en":"UN estimates showed India’s population passing China’s in 2023, at over 1.4 billion people.","tr":"BM tahminlerine göre Hindistan’ın nüfusu 2023’te 1,4 milyarı aşarak Çin’i geçti."},
-{"l":2,"q":"Where is the deepest known point in the world’s oceans?","o":["Puerto Rico Trench","Java Trench","Challenger Deep, Mariana Trench","Tonga Trench"],"a":2,"en":"The Challenger Deep in the western Pacific is nearly 11,000 m deep — deeper than Everest is tall.","tr":"Batı Pasifik’teki Challenger Çukuru yaklaşık 11.000 m derinliğindedir; Everest’in yüksekliğinden daha fazla."},
-{"l":3,"q":"Who formulated the three laws of planetary motion?","o":["Nicolaus Copernicus","Galileo Galilei","Johannes Kepler","Tycho Brahe"],"a":2,"en":"Johannes Kepler published his laws between 1609 and 1619, using Tycho Brahe’s observations. The first states that planets move in ellipses.","tr":"Johannes Kepler bu yasaları 1609–1619 arasında, Tycho Brahe’nin gözlemlerini kullanarak yayımladı. Birinci yasa gezegenlerin elips yörüngelerde döndüğünü söyler."},
-{"l":1,"q":"What is the currency of Switzerland?","o":["Euro","Swiss franc","Krone","Swiss mark"],"a":1,"en":"Switzerland uses the Swiss franc (CHF) and is not in the EU or the eurozone.","tr":"İsviçre, İsviçre frangı (CHF) kullanır; AB’nin ve euro bölgesinin üyesi değildir."},
-{"l":1,"q":"Which painter cut off part of his own ear in 1888?","o":["Paul Gauguin","Vincent van Gogh","Claude Monet","Edgar Degas"],"a":1,"en":"Van Gogh injured his ear in Arles in December 1888, after a row with his friend Paul Gauguin.","tr":"Van Gogh, Aralık 1888’de Arles’da arkadaşı Paul Gauguin ile tartıştıktan sonra kulağını yaraladı."},
-{"l":3,"q":"The Peace of Westphalia (1648) ended which conflict?","o":["The Hundred Years’ War","The Thirty Years’ War","The Seven Years’ War","The War of the Spanish Succession"],"a":1,"en":"Westphalia ended the Thirty Years’ War in Central Europe. It’s often seen as the start of the modern idea of state sovereignty.","tr":"Vestfalya Barışı, Orta Avrupa’daki Otuz Yıl Savaşları’nı sona erdirdi. Modern devlet egemenliği fikrinin başlangıcı olarak görülür."},
-{"l":1,"q":"What is the longest bone in the human body?","o":["Tibia","Humerus","Femur","Spine"],"a":2,"en":"The femur (thigh bone) is the longest and strongest bone in the body.","tr":"Uyluk kemiği (femur), vücudun en uzun ve en güçlü kemiğidir."},
-{"l":2,"q":"Which economist wrote “The General Theory of Employment, Interest and Money” (1936)?","o":["Milton Friedman","John Maynard Keynes","Friedrich Hayek","Adam Smith"],"a":1,"en":"Keynes argued that governments can boost demand during recessions — the basis of Keynesian economics.","tr":"Keynes, hükümetlerin durgunluk dönemlerinde talebi canlandırabileceğini savundu; Keynesyen iktisadın temeli budur."},
-{"l":1,"q":"What is the capital of Australia?","o":["Sydney","Melbourne","Canberra","Perth"],"a":2,"en":"Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.","tr":"Canberra, rakip şehirler Sidney ve Melbourne arasında bir uzlaşma olarak özel olarak inşa edildi."},
-{"l":2,"q":"Which mountain range is traditionally seen as the boundary between Europe and Asia?","o":["Caucasus","Urals","Carpathians","Altai"],"a":1,"en":"The Ural Mountains, running north–south through Russia, are the conventional dividing line between Europe and Asia.","tr":"Rusya’yı kuzeyden güneye kesen Ural Dağları, Avrupa ile Asya arasındaki geleneksel sınır kabul edilir."},
-{"l":2,"q":"The Pareto principle is better known as…","o":["the 50/50 rule","the 80/20 rule","the rule of thirds","the 10,000-hour rule"],"a":1,"en":"It suggests roughly 80% of effects come from 20% of causes — e.g. 80% of sales from 20% of customers.","tr":"Sonuçların kabaca %80’inin nedenlerin %20’sinden geldiğini söyler; örneğin satışların %80’i müşterilerin %20’sinden gelir."},
-{"l":2,"q":"Who was the first woman to win a Nobel Prize?","o":["Rosalind Franklin","Marie Curie","Ada Lovelace","Florence Nightingale"],"a":1,"en":"Marie Curie shared the Physics prize in 1903, then won Chemistry alone in 1911 — the first person to win in two sciences.","tr":"Marie Curie 1903’te Fizik ödülünü paylaştı, 1911’de Kimya ödülünü tek başına aldı; iki farklı bilim dalında ödül alan ilk kişi oldu."},
-{"l":1,"q":"Which particle carries a negative electric charge?","o":["Proton","Neutron","Electron","Photon"],"a":2,"en":"Electrons are negative, protons positive, and neutrons have no charge. Photons are particles of light.","tr":"Elektronlar negatif, protonlar pozitif yüklüdür; nötronların yükü yoktur. Fotonlar ise ışık parçacıklarıdır."},
-{"l":2,"q":"Which city hosted the first modern Olympic Games in 1896?","o":["Paris","London","Athens","Rome"],"a":2,"en":"Athens hosted the first modern Games in 1896, honouring the ancient Olympics’ Greek origins.","tr":"İlk modern Olimpiyat Oyunları, antik olimpiyatların Yunan kökenine saygıyla 1896’da Atina’da düzenlendi."},
-{"l":2,"q":"What was the supercontinent that began breaking up around 200 million years ago?","o":["Gondwana","Laurasia","Pangaea","Rodinia"],"a":2,"en":"Pangaea split first into Laurasia (north) and Gondwana (south), which later broke into today’s continents.","tr":"Pangea önce kuzeyde Lavrasya ve güneyde Gondvana olarak ikiye ayrıldı; bunlar da sonra bugünkü kıtalara bölündü."},
-{"l":1,"q":"Which composer kept writing major works after becoming almost completely deaf?","o":["Chopin","Beethoven","Haydn","Schubert"],"a":1,"en":"Beethoven was nearly deaf when he wrote his Ninth Symphony, first performed in 1824.","tr":"Beethoven, ilk kez 1824’te seslendirilen Dokuzuncu Senfoni’yi yazdığında neredeyse tamamen sağırdı."},
-{"l":1,"q":"Which country gave the Statue of Liberty to the United States?","o":["United Kingdom","France","Spain","Netherlands"],"a":1,"en":"France gave the statue as a gift of friendship; it was dedicated in New York in 1886.","tr":"Heykel, Fransa’nın dostluk hediyesiydi; 1886’da New York’ta açıldı."},
-{"l":3,"q":"Hagia Sophia was completed in 537 as a cathedral under which emperor?","o":["Constantine the Great","Justinian I","Theodosius II","Basil II"],"a":1,"en":"Justinian I rebuilt Hagia Sophia in just under six years. Its dome was an engineering marvel of the age.","tr":"I. Justinianus, Ayasofya’yı altı yıldan kısa sürede yeniden inşa ettirdi. Kubbesi döneminin mühendislik harikasıydı."},
-{"l":3,"q":"Which planet rotates on its side, with an axial tilt of about 98°?","o":["Neptune","Saturn","Uranus","Mars"],"a":2,"en":"Uranus’s extreme tilt — probably from an ancient collision — gives each pole about 42 years of continuous sunlight, then 42 of darkness.","tr":"Uranüs’ün aşırı eğikliği muhtemelen eski bir çarpışmadan kaynaklanır; her kutup yaklaşık 42 yıl kesintisiz güneş, ardından 42 yıl karanlık yaşar."},
-{"l":3,"q":"In economics, “stagflation” combines which two conditions?","o":["Low inflation and high growth","Stagnant growth and high inflation","Falling prices and high unemployment","High interest rates and a strong currency"],"a":1,"en":"Stagflation means weak growth and high unemployment alongside high inflation — hard to fix, since tools for one tend to worsen the other. The 1970s oil shocks are the classic case.","tr":"Stagflasyon, düşük büyüme ve yüksek işsizliğin yüksek enflasyonla bir arada olmasıdır. Birini düzelten araçlar diğerini kötüleştirdiği için çözmesi zordur; klasik örnek 1970’lerin petrol şoklarıdır."},
-{"l":3,"q":"Which treaty, signed in 1992, created the European Union?","o":["Treaty of Rome","Maastricht Treaty","Lisbon Treaty","Schengen Agreement"],"a":1,"en":"The Maastricht Treaty created the EU in 1993 and paved the way for the euro. The Treaty of Rome (1957) founded the earlier European Economic Community.","tr":"Maastricht Antlaşması 1993’te AB’yi kurdu ve euroya giden yolu açtı. Roma Antlaşması (1957) ise daha önceki Avrupa Ekonomik Topluluğu’nu kurmuştu."},
-{"l":2,"q":"How many bones does an adult human skeleton have?","o":["186","206","226","256"],"a":1,"en":"Adults have 206 bones. Babies are born with around 300, many of which fuse as they grow.","tr":"Yetişkinlerde 206 kemik vardır. Bebekler yaklaşık 300 kemikle doğar; bunların çoğu büyüdükçe kaynaşır."}
+{
+"l": 2,
+"q": "Which planet has the most confirmed moons?",
+"o": [
+"Jupiter",
+"Saturn",
+"Uranus",
+"Neptune"
+],
+"a": 1,
+"en": "Saturn has well over 200 confirmed moons — far more than Jupiter, its closest rival. Most are small, irregular bodies found in recent telescope surveys.",
+"tr": "Satürn’ün 200’ü aşkın doğrulanmış uydusu var; en yakın rakibi Jüpiter’den çok daha fazla. Çoğu, son yıllardaki teleskop taramalarında bulunan küçük, düzensiz gök cisimleri."
+},
+{
+"l": 2,
+"q": "Who painted “The Garden of Earthly Delights”?",
+"o": [
+"Pieter Bruegel",
+"Jan van Eyck",
+"Hieronymus Bosch",
+"Albrecht Dürer"
+],
+"a": 2,
+"en": "Hieronymus Bosch painted this triptych around 1490–1510. It hangs in the Prado in Madrid.",
+"tr": "Hieronymus Bosch bu üç panelli eseri yaklaşık 1490–1510 yılları arasında yaptı. Madrid’deki Prado Müzesi’nde sergileniyor."
+},
+{
+"l": 1,
+"q": "Which treaty formally ended the First World War between Germany and the Allies?",
+"o": [
+"Treaty of Versailles",
+"Treaty of Paris",
+"Treaty of Westphalia",
+"Treaty of Lausanne"
+],
+"a": 0,
+"en": "Signed in June 1919, the Treaty of Versailles imposed reparations and territorial losses on Germany. Lausanne (1923) settled matters with Turkey instead.",
+"tr": "Haziran 1919’da imzalanan Versay Antlaşması Almanya’ya savaş tazminatı ve toprak kaybı getirdi. Lozan (1923) ise Türkiye ile ilgili meseleleri çözen antlaşmadır."
+},
+{
+"l": 1,
+"q": "What is the smallest country in the world by area?",
+"o": [
+"Monaco",
+"San Marino",
+"Liechtenstein",
+"Vatican City"
+],
+"a": 3,
+"en": "Vatican City covers about 0.44 km². Monaco is second at around 2 km².",
+"tr": "Vatikan yaklaşık 0,44 km² büyüklüğünde. İkinci sıradaki Monako yaklaşık 2 km²."
+},
+{
+"l": 2,
+"q": "What is the chemical symbol for tungsten?",
+"o": [
+"Tu",
+"W",
+"Tn",
+"Ts"
+],
+"a": 1,
+"en": "W comes from “wolfram”, tungsten’s older name — still used in German, and in Turkish as “volfram”.",
+"tr": "W, tungstenin eski adı olan “wolfram”dan gelir; bu ad Almancada ve Türkçede “volfram” olarak hâlâ kullanılır."
+},
+{
+"l": 1,
+"q": "Who wrote “The Wealth of Nations” (1776)?",
+"o": [
+"John Maynard Keynes",
+"Adam Smith",
+"David Ricardo",
+"Karl Marx"
+],
+"a": 1,
+"en": "Adam Smith’s book is often seen as the foundation of modern economics, introducing the division of labour and the “invisible hand”.",
+"tr": "Adam Smith’in bu kitabı modern iktisadın temeli sayılır; iş bölümü ve “görünmez el” fikirlerini ortaya koyar."
+},
+{
+"l": 2,
+"q": "What is the longest river in Europe?",
+"o": [
+"Danube",
+"Rhine",
+"Volga",
+"Dnieper"
+],
+"a": 2,
+"en": "The Volga runs about 3,530 km through Russia into the Caspian Sea. The Danube, at about 2,850 km, is second.",
+"tr": "Volga, Rusya boyunca yaklaşık 3.530 km akıp Hazar Denizi’ne dökülür. Yaklaşık 2.850 km ile Tuna ikinci sıradadır."
+},
+{
+"l": 1,
+"q": "In which year did the Berlin Wall fall?",
+"o": [
+"1987",
+"1989",
+"1991",
+"1993"
+],
+"a": 1,
+"en": "The Wall fell on 9 November 1989. Germany reunified less than a year later, in October 1990.",
+"tr": "Berlin Duvarı 9 Kasım 1989’da yıkıldı. Almanya bir yıldan kısa süre sonra, Ekim 1990’da yeniden birleşti."
+},
+{
+"l": 1,
+"q": "Which organ produces insulin?",
+"o": [
+"Liver",
+"Kidney",
+"Pancreas",
+"Spleen"
+],
+"a": 2,
+"en": "Insulin is made by beta cells in the pancreas. It lets cells take in glucose from the blood.",
+"tr": "İnsülin, pankreastaki beta hücreleri tarafından üretilir. Hücrelerin kandaki glikozu almasını sağlar."
+},
+{
+"l": 1,
+"q": "What is the capital of Canada?",
+"o": [
+"Toronto",
+"Montreal",
+"Vancouver",
+"Ottawa"
+],
+"a": 3,
+"en": "Ottawa was chosen in 1857, partly as a compromise between English- and French-speaking Canada. Toronto is the largest city.",
+"tr": "Ottawa 1857’de, kısmen İngilizce ve Fransızca konuşan Kanada arasında bir uzlaşma olarak seçildi. En büyük şehir ise Toronto’dur."
+},
+{
+"l": 1,
+"q": "Who developed the theory of general relativity?",
+"o": [
+"Isaac Newton",
+"Niels Bohr",
+"Albert Einstein",
+"Max Planck"
+],
+"a": 2,
+"en": "Einstein published general relativity in 1915. It describes gravity as the curving of space and time by mass.",
+"tr": "Einstein genel göreliliği 1915’te yayımladı. Kütleçekimini, kütlenin uzay ve zamanı bükmesi olarak açıklar."
+},
+{
+"l": 1,
+"q": "Which city was the capital of the Byzantine Empire?",
+"o": [
+"Rome",
+"Athens",
+"Constantinople",
+"Ravenna"
+],
+"a": 2,
+"en": "Constantinople (today’s Istanbul) was the Byzantine capital for over 1,100 years, until the Ottoman conquest in 1453.",
+"tr": "Konstantinopolis (bugünkü İstanbul), 1453’teki Osmanlı fethine kadar 1.100 yılı aşkın süre Bizans’ın başkentiydi."
+},
+{
+"l": 2,
+"q": "What is the largest desert in the world?",
+"o": [
+"Sahara",
+"Arabian",
+"Gobi",
+"Antarctica"
+],
+"a": 3,
+"en": "A desert is defined by very low precipitation, not heat. Antarctica is the largest; the Sahara is the largest hot desert.",
+"tr": "Çöl, sıcaklıkla değil çok az yağışla tanımlanır. En büyük çöl Antarktika’dır; Sahra ise en büyük sıcak çöldür."
+},
+{
+"l": 3,
+"q": "Which country has the most time zones, including its territories?",
+"o": [
+"Russia",
+"USA",
+"France",
+"China"
+],
+"a": 2,
+"en": "Thanks to overseas territories from the Pacific to the Caribbean, France spans 12 time zones — more than any other country.",
+"tr": "Pasifik’ten Karayipler’e uzanan denizaşırı toprakları sayesinde Fransa 12 saat dilimine yayılır; bu, tüm ülkeler arasında en fazlasıdır."
+},
+{
+"l": 1,
+"q": "Which composer wrote “The Four Seasons”?",
+"o": [
+"J. S. Bach",
+"Antonio Vivaldi",
+"G. F. Handel",
+"W. A. Mozart"
+],
+"a": 1,
+"en": "Vivaldi’s Four Seasons is a set of four violin concertos published in 1725, each depicting a season.",
+"tr": "Vivaldi’nin Dört Mevsim’i, 1725’te yayımlanan ve her biri bir mevsimi anlatan dört keman konçertosundan oluşur."
+},
+{
+"l": 1,
+"q": "To bring inflation down, a central bank typically…",
+"o": [
+"raises interest rates",
+"cuts interest rates",
+"prints more money",
+"lowers taxes"
+],
+"a": 0,
+"en": "Higher rates make borrowing more expensive, cooling spending and demand. Taxes are set by governments, not central banks.",
+"tr": "Faiz artışı borçlanmayı pahalılaştırır, harcamayı ve talebi yavaşlatır. Vergileri merkez bankaları değil hükümetler belirler."
+},
+{
+"l": 1,
+"q": "Which of the Seven Wonders of the Ancient World still largely survives?",
+"o": [
+"Colossus of Rhodes",
+"Great Pyramid of Giza",
+"Lighthouse of Alexandria",
+"Hanging Gardens of Babylon"
+],
+"a": 1,
+"en": "The Great Pyramid of Giza, built around 2560 BC, is the only ancient wonder still standing. The Temple of Artemis at Ephesus — in today’s Turkey — was another.",
+"tr": "Yaklaşık MÖ 2560’ta inşa edilen Giza Büyük Piramidi, hâlâ ayakta olan tek antik harikadır. Bugünkü Türkiye’deki Efes Artemis Tapınağı da bu harikalardan biriydi."
+},
+{
+"l": 2,
+"q": "Which blood type is the universal donor for red blood cells?",
+"o": [
+"AB positive",
+"A negative",
+"O negative",
+"B positive"
+],
+"a": 2,
+"en": "O negative red cells carry no A, B or RhD antigens, so almost anyone can receive them in an emergency.",
+"tr": "O negatif alyuvarlar A, B veya RhD antijeni taşımaz; bu yüzden acil durumlarda neredeyse herkese verilebilir."
+},
+{
+"l": 2,
+"q": "Who first proposed the theory of continental drift?",
+"o": [
+"Charles Darwin",
+"Alfred Wegener",
+"Charles Lyell",
+"James Hutton"
+],
+"a": 1,
+"en": "Alfred Wegener proposed in 1912 that the continents had once been joined and slowly drifted apart. Plate tectonics later explained how.",
+"tr": "Alfred Wegener 1912’de kıtaların bir zamanlar birleşik olduğunu ve yavaşça ayrıldığını öne sürdü. Bunun nasıl olduğunu daha sonra levha tektoniği açıkladı."
+},
+{
+"l": 1,
+"q": "Which language has the most native speakers?",
+"o": [
+"English",
+"Spanish",
+"Mandarin Chinese",
+"Hindi"
+],
+"a": 2,
+"en": "Mandarin Chinese has the most native speakers. English has the most speakers overall once second-language users are counted.",
+"tr": "En çok anadil konuşanı olan dil Mandarin Çincesidir. İkinci dil olarak konuşanlar da sayılınca toplamda en çok konuşulan dil İngilizcedir."
+},
+{
+"l": 1,
+"q": "What is the hardest naturally occurring substance?",
+"o": [
+"Quartz",
+"Diamond",
+"Granite",
+"Titanium"
+],
+"a": 1,
+"en": "Diamond, a form of pure carbon, scores 10 — the top — on the Mohs hardness scale.",
+"tr": "Saf karbonun bir formu olan elmas, Mohs sertlik ölçeğinde en üst değer olan 10’u alır."
+},
+{
+"l": 2,
+"q": "Who wrote “One Hundred Years of Solitude”?",
+"o": [
+"Jorge Luis Borges",
+"Gabriel García Márquez",
+"Pablo Neruda",
+"Mario Vargas Llosa"
+],
+"a": 1,
+"en": "Gabriel García Márquez published it in 1967. It’s a landmark of magical realism; he won the Nobel Prize in Literature in 1982.",
+"tr": "Gabriel García Márquez bu romanı 1967’de yayımladı. Büyülü gerçekçiliğin başyapıtlarından biridir; yazar 1982’de Nobel Edebiyat Ödülü’nü aldı."
+},
+{
+"l": 1,
+"q": "Which civilisation built Machu Picchu?",
+"o": [
+"Aztec",
+"Maya",
+"Inca",
+"Olmec"
+],
+"a": 2,
+"en": "The Inca built Machu Picchu in the Peruvian Andes in the 15th century.",
+"tr": "Machu Picchu, 15. yüzyılda İnkalar tarafından Peru’daki And Dağları’nda inşa edildi."
+},
+{
+"l": 1,
+"q": "Which gas makes up most of Earth’s atmosphere?",
+"o": [
+"Oxygen",
+"Nitrogen",
+"Carbon dioxide",
+"Argon"
+],
+"a": 1,
+"en": "Nitrogen makes up about 78% of the air; oxygen about 21%. Carbon dioxide is well under 1%.",
+"tr": "Havanın yaklaşık %78’i azot, %21’i oksijendir. Karbondioksit ise %1’in çok altındadır."
+},
+{
+"l": 2,
+"q": "In which year was Magna Carta sealed?",
+"o": [
+"1066",
+"1215",
+"1415",
+"1688"
+],
+"a": 1,
+"en": "King John sealed Magna Carta at Runnymede in 1215. It established that the king, too, was subject to the law.",
+"tr": "Kral John, Magna Carta’yı 1215’te Runnymede’de mühürledi. Belge, kralın da yasalara tabi olduğu ilkesini ortaya koydu."
+},
+{
+"l": 1,
+"q": "Which philosopher wrote “The Republic”?",
+"o": [
+"Aristotle",
+"Socrates",
+"Plato",
+"Epicurus"
+],
+"a": 2,
+"en": "Plato wrote The Republic around 375 BC. Socrates wrote nothing himself — he appears as a character in Plato’s dialogues.",
+"tr": "Platon Devlet’i yaklaşık MÖ 375’te yazdı. Sokrates hiçbir şey yazmadı; Platon’un diyaloglarında bir karakter olarak yer alır."
+},
+{
+"l": 2,
+"q": "Roughly how fast does light travel in a vacuum?",
+"o": [
+"3,000 km/s",
+"30,000 km/s",
+"300,000 km/s",
+"3,000,000 km/s"
+],
+"a": 2,
+"en": "Light travels at about 300,000 km per second (299,792 km/s exactly). Sunlight takes about 8 minutes to reach Earth.",
+"tr": "Işık boşlukta saniyede yaklaşık 300.000 km yol alır (tam olarak 299.792 km/s). Güneş ışığı Dünya’ya yaklaşık 8 dakikada ulaşır."
+},
+{
+"l": 2,
+"q": "Which country overtook China in 2023 as the world’s most populous, according to the UN?",
+"o": [
+"Indonesia",
+"India",
+"USA",
+"Nigeria"
+],
+"a": 1,
+"en": "UN estimates showed India’s population passing China’s in 2023, at over 1.4 billion people.",
+"tr": "BM tahminlerine göre Hindistan’ın nüfusu 2023’te 1,4 milyarı aşarak Çin’i geçti."
+},
+{
+"l": 2,
+"q": "Where is the deepest known point in the world’s oceans?",
+"o": [
+"Puerto Rico Trench",
+"Java Trench",
+"Challenger Deep, Mariana Trench",
+"Tonga Trench"
+],
+"a": 2,
+"en": "The Challenger Deep in the western Pacific is nearly 11,000 m deep — deeper than Everest is tall.",
+"tr": "Batı Pasifik’teki Challenger Çukuru yaklaşık 11.000 m derinliğindedir; Everest’in yüksekliğinden daha fazla."
+},
+{
+"l": 3,
+"q": "Who formulated the three laws of planetary motion?",
+"o": [
+"Nicolaus Copernicus",
+"Galileo Galilei",
+"Johannes Kepler",
+"Tycho Brahe"
+],
+"a": 2,
+"en": "Johannes Kepler published his laws between 1609 and 1619, using Tycho Brahe’s observations. The first states that planets move in ellipses.",
+"tr": "Johannes Kepler bu yasaları 1609–1619 arasında, Tycho Brahe’nin gözlemlerini kullanarak yayımladı. Birinci yasa gezegenlerin elips yörüngelerde döndüğünü söyler."
+},
+{
+"l": 1,
+"q": "What is the currency of Switzerland?",
+"o": [
+"Euro",
+"Swiss franc",
+"Krone",
+"Swiss mark"
+],
+"a": 1,
+"en": "Switzerland uses the Swiss franc (CHF) and is not in the EU or the eurozone.",
+"tr": "İsviçre, İsviçre frangı (CHF) kullanır; AB’nin ve euro bölgesinin üyesi değildir."
+},
+{
+"l": 1,
+"q": "Which painter cut off part of his own ear in 1888?",
+"o": [
+"Paul Gauguin",
+"Vincent van Gogh",
+"Claude Monet",
+"Edgar Degas"
+],
+"a": 1,
+"en": "Van Gogh injured his ear in Arles in December 1888, after a row with his friend Paul Gauguin.",
+"tr": "Van Gogh, Aralık 1888’de Arles’da arkadaşı Paul Gauguin ile tartıştıktan sonra kulağını yaraladı."
+},
+{
+"l": 3,
+"q": "The Peace of Westphalia (1648) ended which conflict?",
+"o": [
+"The Hundred Years’ War",
+"The Thirty Years’ War",
+"The Seven Years’ War",
+"The War of the Spanish Succession"
+],
+"a": 1,
+"en": "Westphalia ended the Thirty Years’ War in Central Europe. It’s often seen as the start of the modern idea of state sovereignty.",
+"tr": "Vestfalya Barışı, Orta Avrupa’daki Otuz Yıl Savaşları’nı sona erdirdi. Modern devlet egemenliği fikrinin başlangıcı olarak görülür."
+},
+{
+"l": 1,
+"q": "What is the longest bone in the human body?",
+"o": [
+"Tibia",
+"Humerus",
+"Femur",
+"Spine"
+],
+"a": 2,
+"en": "The femur (thigh bone) is the longest and strongest bone in the body.",
+"tr": "Uyluk kemiği (femur), vücudun en uzun ve en güçlü kemiğidir."
+},
+{
+"l": 2,
+"q": "Which economist wrote “The General Theory of Employment, Interest and Money” (1936)?",
+"o": [
+"Milton Friedman",
+"John Maynard Keynes",
+"Friedrich Hayek",
+"Adam Smith"
+],
+"a": 1,
+"en": "Keynes argued that governments can boost demand during recessions — the basis of Keynesian economics.",
+"tr": "Keynes, hükümetlerin durgunluk dönemlerinde talebi canlandırabileceğini savundu; Keynesyen iktisadın temeli budur."
+},
+{
+"l": 1,
+"q": "What is the capital of Australia?",
+"o": [
+"Sydney",
+"Melbourne",
+"Canberra",
+"Perth"
+],
+"a": 2,
+"en": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.",
+"tr": "Canberra, rakip şehirler Sidney ve Melbourne arasında bir uzlaşma olarak özel olarak inşa edildi."
+},
+{
+"l": 2,
+"q": "Which mountain range is traditionally seen as the boundary between Europe and Asia?",
+"o": [
+"Caucasus",
+"Urals",
+"Carpathians",
+"Altai"
+],
+"a": 1,
+"en": "The Ural Mountains, running north–south through Russia, are the conventional dividing line between Europe and Asia.",
+"tr": "Rusya’yı kuzeyden güneye kesen Ural Dağları, Avrupa ile Asya arasındaki geleneksel sınır kabul edilir."
+},
+{
+"l": 2,
+"q": "The Pareto principle is better known as…",
+"o": [
+"the 50/50 rule",
+"the 80/20 rule",
+"the rule of thirds",
+"the 10,000-hour rule"
+],
+"a": 1,
+"en": "It suggests roughly 80% of effects come from 20% of causes — e.g. 80% of sales from 20% of customers.",
+"tr": "Sonuçların kabaca %80’inin nedenlerin %20’sinden geldiğini söyler; örneğin satışların %80’i müşterilerin %20’sinden gelir."
+},
+{
+"l": 2,
+"q": "Who was the first woman to win a Nobel Prize?",
+"o": [
+"Rosalind Franklin",
+"Marie Curie",
+"Ada Lovelace",
+"Florence Nightingale"
+],
+"a": 1,
+"en": "Marie Curie shared the Physics prize in 1903, then won Chemistry alone in 1911 — the first person to win in two sciences.",
+"tr": "Marie Curie 1903’te Fizik ödülünü paylaştı, 1911’de Kimya ödülünü tek başına aldı; iki farklı bilim dalında ödül alan ilk kişi oldu."
+},
+{
+"l": 1,
+"q": "Which particle carries a negative electric charge?",
+"o": [
+"Proton",
+"Neutron",
+"Electron",
+"Photon"
+],
+"a": 2,
+"en": "Electrons are negative, protons positive, and neutrons have no charge. Photons are particles of light.",
+"tr": "Elektronlar negatif, protonlar pozitif yüklüdür; nötronların yükü yoktur. Fotonlar ise ışık parçacıklarıdır."
+},
+{
+"l": 2,
+"q": "Which city hosted the first modern Olympic Games in 1896?",
+"o": [
+"Paris",
+"London",
+"Athens",
+"Rome"
+],
+"a": 2,
+"en": "Athens hosted the first modern Games in 1896, honouring the ancient Olympics’ Greek origins.",
+"tr": "İlk modern Olimpiyat Oyunları, antik olimpiyatların Yunan kökenine saygıyla 1896’da Atina’da düzenlendi."
+},
+{
+"l": 2,
+"q": "What was the supercontinent that began breaking up around 200 million years ago?",
+"o": [
+"Gondwana",
+"Laurasia",
+"Pangaea",
+"Rodinia"
+],
+"a": 2,
+"en": "Pangaea split first into Laurasia (north) and Gondwana (south), which later broke into today’s continents.",
+"tr": "Pangea önce kuzeyde Lavrasya ve güneyde Gondvana olarak ikiye ayrıldı; bunlar da sonra bugünkü kıtalara bölündü."
+},
+{
+"l": 1,
+"q": "Which composer kept writing major works after becoming almost completely deaf?",
+"o": [
+"Chopin",
+"Beethoven",
+"Haydn",
+"Schubert"
+],
+"a": 1,
+"en": "Beethoven was nearly deaf when he wrote his Ninth Symphony, first performed in 1824.",
+"tr": "Beethoven, ilk kez 1824’te seslendirilen Dokuzuncu Senfoni’yi yazdığında neredeyse tamamen sağırdı."
+},
+{
+"l": 1,
+"q": "Which country gave the Statue of Liberty to the United States?",
+"o": [
+"United Kingdom",
+"France",
+"Spain",
+"Netherlands"
+],
+"a": 1,
+"en": "France gave the statue as a gift of friendship; it was dedicated in New York in 1886.",
+"tr": "Heykel, Fransa’nın dostluk hediyesiydi; 1886’da New York’ta açıldı."
+},
+{
+"l": 3,
+"q": "Hagia Sophia was completed in 537 as a cathedral under which emperor?",
+"o": [
+"Constantine the Great",
+"Justinian I",
+"Theodosius II",
+"Basil II"
+],
+"a": 1,
+"en": "Justinian I rebuilt Hagia Sophia in just under six years. Its dome was an engineering marvel of the age.",
+"tr": "I. Justinianus, Ayasofya’yı altı yıldan kısa sürede yeniden inşa ettirdi. Kubbesi döneminin mühendislik harikasıydı."
+},
+{
+"l": 3,
+"q": "Which planet rotates on its side, with an axial tilt of about 98°?",
+"o": [
+"Neptune",
+"Saturn",
+"Uranus",
+"Mars"
+],
+"a": 2,
+"en": "Uranus’s extreme tilt — probably from an ancient collision — gives each pole about 42 years of continuous sunlight, then 42 of darkness.",
+"tr": "Uranüs’ün aşırı eğikliği muhtemelen eski bir çarpışmadan kaynaklanır; her kutup yaklaşık 42 yıl kesintisiz güneş, ardından 42 yıl karanlık yaşar."
+},
+{
+"l": 3,
+"q": "In economics, “stagflation” combines which two conditions?",
+"o": [
+"Low inflation and high growth",
+"Stagnant growth and high inflation",
+"Falling prices and high unemployment",
+"High interest rates and a strong currency"
+],
+"a": 1,
+"en": "Stagflation means weak growth and high unemployment alongside high inflation — hard to fix, since tools for one tend to worsen the other. The 1970s oil shocks are the classic case.",
+"tr": "Stagflasyon, düşük büyüme ve yüksek işsizliğin yüksek enflasyonla bir arada olmasıdır. Birini düzelten araçlar diğerini kötüleştirdiği için çözmesi zordur; klasik örnek 1970’lerin petrol şoklarıdır."
+},
+{
+"l": 3,
+"q": "Which treaty, signed in 1992, created the European Union?",
+"o": [
+"Treaty of Rome",
+"Maastricht Treaty",
+"Lisbon Treaty",
+"Schengen Agreement"
+],
+"a": 1,
+"en": "The Maastricht Treaty created the EU in 1993 and paved the way for the euro. The Treaty of Rome (1957) founded the earlier European Economic Community.",
+"tr": "Maastricht Antlaşması 1993’te AB’yi kurdu ve euroya giden yolu açtı. Roma Antlaşması (1957) ise daha önceki Avrupa Ekonomik Topluluğu’nu kurmuştu."
+},
+{
+"l": 2,
+"q": "How many bones does an adult human skeleton have?",
+"o": [
+"186",
+"206",
+"226",
+"256"
+],
+"a": 1,
+"en": "Adults have 206 bones. Babies are born with around 300, many of which fuse as they grow.",
+"tr": "Yetişkinlerde 206 kemik vardır. Bebekler yaklaşık 300 kemikle doğar; bunların çoğu büyüdükçe kaynaşır."
+},
+{
+"l": 1,
+"q": "Which is the largest ocean on Earth?",
+"o": [
+"Atlantic",
+"Indian",
+"Pacific",
+"Arctic"
+],
+"a": 2,
+"en": "The Pacific covers about a third of Earth’s surface — more than all the land combined.",
+"tr": "Pasifik Okyanusu Dünya yüzeyinin yaklaşık üçte birini kaplar; tüm karaların toplamından daha büyüktür."
+},
+{
+"l": 1,
+"q": "Who painted the Mona Lisa?",
+"o": [
+"Michelangelo",
+"Raphael",
+"Leonardo da Vinci",
+"Titian"
+],
+"a": 2,
+"en": "Leonardo da Vinci painted it in the early 1500s. It hangs in the Louvre in Paris.",
+"tr": "Leonardo da Vinci tabloyu 1500’lerin başında yaptı. Paris’teki Louvre Müzesi’nde sergileniyor."
+},
+{
+"l": 1,
+"q": "How many continents are there, by the most common count?",
+"o": [
+"5",
+"6",
+"7",
+"8"
+],
+"a": 2,
+"en": "The usual count is seven: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America.",
+"tr": "Yaygın sayım yedidir: Afrika, Antarktika, Asya, Avustralya (Okyanusya), Avrupa, Kuzey Amerika ve Güney Amerika."
+},
+{
+"l": 1,
+"q": "At sea level, water boils at…",
+"o": [
+"90 °C",
+"100 °C",
+"110 °C",
+"120 °C"
+],
+"a": 1,
+"en": "100 °C at sea level. At higher altitude the air pressure is lower, so water boils at a lower temperature.",
+"tr": "Deniz seviyesinde 100 °C. Yükseklerde hava basıncı düştüğü için su daha düşük sıcaklıkta kaynar."
+},
+{
+"l": 1,
+"q": "Which planet is known as the Red Planet?",
+"o": [
+"Venus",
+"Mars",
+"Jupiter",
+"Mercury"
+],
+"a": 1,
+"en": "Mars looks red because its surface is rich in iron oxide — essentially rust.",
+"tr": "Mars’ın kırmızı görünmesinin nedeni yüzeyindeki demir oksit, yani bir tür pas."
+},
+{
+"l": 1,
+"q": "Who wrote “Romeo and Juliet”?",
+"o": [
+"Charles Dickens",
+"William Shakespeare",
+"Jane Austen",
+"Christopher Marlowe"
+],
+"a": 1,
+"en": "Shakespeare wrote the play in the 1590s.",
+"tr": "Shakespeare bu oyunu 1590’larda yazdı."
+},
+{
+"l": 1,
+"q": "Which is the largest planet in our solar system?",
+"o": [
+"Saturn",
+"Neptune",
+"Jupiter",
+"Earth"
+],
+"a": 2,
+"en": "Jupiter is so large that all the other planets could fit inside it.",
+"tr": "Jüpiter o kadar büyük ki diğer bütün gezegenler içine sığabilir."
+},
+{
+"l": 1,
+"q": "What is the largest animal that has ever lived?",
+"o": [
+"African elephant",
+"Blue whale",
+"Megalodon",
+"Argentinosaurus"
+],
+"a": 1,
+"en": "The blue whale can reach about 30 m and weigh up to around 200 tonnes — larger than any known dinosaur.",
+"tr": "Mavi balina yaklaşık 30 m uzunluğa ve 200 tona ulaşabilir; bilinen hiçbir dinozor bu kadar büyük değildi."
+},
+{
+"l": 1,
+"q": "In which country is the ancient city of Petra?",
+"o": [
+"Egypt",
+"Jordan",
+"Syria",
+"Lebanon"
+],
+"a": 1,
+"en": "Petra, carved into rose-coloured rock, is in southern Jordan.",
+"tr": "Pembe kayalara oyulmuş Petra antik kenti Ürdün’ün güneyindedir."
+},
+{
+"l": 1,
+"q": "What is the capital of Japan?",
+"o": [
+"Kyoto",
+"Osaka",
+"Tokyo",
+"Yokohama"
+],
+"a": 2,
+"en": "Tokyo has been the capital since 1868; Kyoto was the imperial capital before that.",
+"tr": "Tokyo 1868’den beri başkent; öncesinde imparatorluk başkenti Kyoto’ydu."
+},
+{
+"l": 1,
+"q": "Which strait connects the Black Sea to the Sea of Marmara?",
+"o": [
+"Dardanelles",
+"Bosphorus",
+"Strait of Gibraltar",
+"Strait of Otranto"
+],
+"a": 1,
+"en": "The Bosphorus runs through Istanbul. The Dardanelles links the Sea of Marmara to the Aegean.",
+"tr": "İstanbul Boğazı Karadeniz’i Marmara’ya bağlar. Çanakkale Boğazı ise Marmara’yı Ege’ye bağlar."
+},
+{
+"l": 1,
+"q": "What is the smallest prime number?",
+"o": [
+"0",
+"1",
+"2",
+"3"
+],
+"a": 2,
+"en": "A prime has exactly two factors, 1 and itself. 1 has only one factor, so 2 is the smallest — and the only even prime.",
+"tr": "Asal sayının tam iki böleni vardır: 1 ve kendisi. 1’in tek böleni olduğundan en küçük asal 2’dir; aynı zamanda tek çift asal sayıdır."
+},
+{
+"l": 1,
+"q": "What is the main language of Brazil?",
+"o": [
+"Spanish",
+"Portuguese",
+"French",
+"English"
+],
+"a": 1,
+"en": "Brazil was a Portuguese colony, so Portuguese is its official language.",
+"tr": "Brezilya bir Portekiz sömürgesiydi; bu yüzden resmî dili Portekizcedir."
+},
+{
+"l": 1,
+"q": "What is the currency of Japan?",
+"o": [
+"Won",
+"Yuan",
+"Yen",
+"Ringgit"
+],
+"a": 2,
+"en": "Japan uses the yen. The won is South Korea’s currency and the yuan is China’s.",
+"tr": "Japonya yen kullanır. Won Güney Kore’nin, yuan ise Çin’in para birimidir."
+},
+{
+"l": 2,
+"q": "In which year was the Republic of Turkey proclaimed?",
+"o": [
+"1919",
+"1920",
+"1923",
+"1938"
+],
+"a": 2,
+"en": "The Republic was proclaimed on 29 October 1923, with Atatürk as its first president.",
+"tr": "Cumhuriyet 29 Ekim 1923’te ilan edildi; ilk cumhurbaşkanı Atatürk oldu."
+},
+{
+"l": 2,
+"q": "By what name was İzmir known in antiquity?",
+"o": [
+"Byzantium",
+"Smyrna",
+"Ephesus",
+"Pergamon"
+],
+"a": 1,
+"en": "İzmir was ancient Smyrna. Byzantium became Constantinople, later Istanbul.",
+"tr": "İzmir’in antik adı Smyrna’dır. Byzantion ise sonra Konstantinopolis, ardından İstanbul oldu."
+},
+{
+"l": 2,
+"q": "Who was the first person to walk on the Moon?",
+"o": [
+"Buzz Aldrin",
+"Yuri Gagarin",
+"Neil Armstrong",
+"Michael Collins"
+],
+"a": 2,
+"en": "Neil Armstrong stepped onto the Moon on 20 July 1969 (Apollo 11). Gagarin was the first person in space, in 1961.",
+"tr": "Neil Armstrong 20 Temmuz 1969’da (Apollo 11) Ay’a ayak bastı. Gagarin ise 1961’de uzaya çıkan ilk insandı."
+},
+{
+"l": 2,
+"q": "What is the chemical formula of table salt?",
+"o": [
+"KCl",
+"NaCl",
+"NaOH",
+"CaCO₃"
+],
+"a": 1,
+"en": "Table salt is sodium chloride, NaCl.",
+"tr": "Sofra tuzu sodyum klorürdür: NaCl."
+},
+{
+"l": 2,
+"q": "Which country has the longest coastline in the world?",
+"o": [
+"Australia",
+"Russia",
+"Canada",
+"Indonesia"
+],
+"a": 2,
+"en": "Canada’s coastline, including its many Arctic islands, is by far the longest.",
+"tr": "Kanada’nın kıyı şeridi, Arktik’teki sayısız adası da sayılınca, açık ara en uzunudur."
+},
+{
+"l": 2,
+"q": "Which river flows through Baghdad?",
+"o": [
+"Euphrates",
+"Tigris",
+"Jordan",
+"Nile"
+],
+"a": 1,
+"en": "Baghdad stands on the Tigris (Dicle). The Euphrates (Fırat) runs further west.",
+"tr": "Bağdat, Dicle Nehri üzerindedir. Fırat daha batıdan akar."
+},
+{
+"l": 2,
+"q": "Who wrote “Nineteen Eighty-Four”?",
+"o": [
+"Aldous Huxley",
+"George Orwell",
+"H. G. Wells",
+"Ray Bradbury"
+],
+"a": 1,
+"en": "George Orwell published it in 1949. Huxley wrote “Brave New World”.",
+"tr": "George Orwell romanı 1949’da yayımladı. “Cesur Yeni Dünya” ise Huxley’nindir."
+},
+{
+"l": 2,
+"q": "What is the largest organ of the human body?",
+"o": [
+"Liver",
+"Brain",
+"Skin",
+"Lungs"
+],
+"a": 2,
+"en": "The skin is the largest organ by area and weight. The liver is the largest internal organ.",
+"tr": "Alan ve ağırlık bakımından en büyük organ deridir. En büyük iç organ ise karaciğerdir."
+},
+{
+"l": 2,
+"q": "Which vitamin does your body make when skin is exposed to sunlight?",
+"o": [
+"Vitamin A",
+"Vitamin C",
+"Vitamin D",
+"Vitamin K"
+],
+"a": 2,
+"en": "Sunlight (UVB) on the skin triggers vitamin D production.",
+"tr": "Güneş ışığındaki UVB ışınları ciltte D vitamini üretimini başlatır."
+},
+{
+"l": 2,
+"q": "In which year did euro notes and coins come into circulation?",
+"o": [
+"1992",
+"1999",
+"2002",
+"2008"
+],
+"a": 2,
+"en": "The euro launched for accounts in 1999; notes and coins followed on 1 January 2002.",
+"tr": "Euro 1999’da hesaplarda kullanılmaya başladı; banknot ve madenî paralar 1 Ocak 2002’de dolaşıma girdi."
+},
+{
+"l": 2,
+"q": "Timbuktu is a city in which country?",
+"o": [
+"Niger",
+"Mali",
+"Chad",
+"Mauritania"
+],
+"a": 1,
+"en": "Timbuktu, in Mali, was a great centre of Islamic learning in the 15th–16th centuries.",
+"tr": "Mali’deki Timbuktu, 15.–16. yüzyıllarda önemli bir İslami ilim merkeziydi."
+},
+{
+"l": 2,
+"q": "Who composed the opera “The Magic Flute”?",
+"o": [
+"Verdi",
+"Mozart",
+"Wagner",
+"Puccini"
+],
+"a": 1,
+"en": "Mozart wrote The Magic Flute in 1791, the year he died.",
+"tr": "Mozart Sihirli Flüt’ü öldüğü yıl olan 1791’de besteledi."
+},
+{
+"l": 2,
+"q": "What does DNA stand for?",
+"o": [
+"Deoxyribonucleic acid",
+"Dinitrogen acid",
+"Dual nucleic arrangement",
+"Deoxyribose nitrate"
+],
+"a": 0,
+"en": "DNA is deoxyribonucleic acid — the molecule that carries genetic instructions.",
+"tr": "DNA, deoksiribonükleik asittir; genetik talimatları taşıyan moleküldür."
+},
+{
+"l": 2,
+"q": "What is the capital of New Zealand?",
+"o": [
+"Auckland",
+"Christchurch",
+"Wellington",
+"Dunedin"
+],
+"a": 2,
+"en": "Wellington is the capital; Auckland is the largest city.",
+"tr": "Başkent Wellington’dır; en büyük şehir ise Auckland."
+},
+{
+"l": 2,
+"q": "In which country did the Industrial Revolution begin?",
+"o": [
+"France",
+"Germany",
+"Britain",
+"The Netherlands"
+],
+"a": 2,
+"en": "It began in Britain in the late 18th century, driven by textiles, coal and steam power.",
+"tr": "18. yüzyılın sonlarında İngiltere’de başladı; tekstil, kömür ve buhar gücü itici güçtü."
+},
+{
+"l": 2,
+"q": "Suleiman the Magnificent ruled which empire?",
+"o": [
+"Safavid",
+"Mughal",
+"Ottoman",
+"Byzantine"
+],
+"a": 2,
+"en": "Suleiman ruled the Ottoman Empire from 1520 to 1566, its longest-reigning sultan.",
+"tr": "Kanuni Sultan Süleyman Osmanlı İmparatorluğu’nu 1520–1566 arasında yönetti; en uzun süre tahtta kalan padişahtır."
+},
+{
+"l": 2,
+"q": "Who set out the theory of natural selection in “On the Origin of Species” (1859)?",
+"o": [
+"Gregor Mendel",
+"Charles Darwin",
+"Jean-Baptiste Lamarck",
+"Alfred Wegener"
+],
+"a": 1,
+"en": "Charles Darwin. Alfred Russel Wallace reached a similar idea independently.",
+"tr": "Charles Darwin. Alfred Russel Wallace da benzer bir fikre bağımsız olarak ulaşmıştı."
+},
+{
+"l": 2,
+"q": "Which metal is liquid at room temperature?",
+"o": [
+"Lead",
+"Mercury",
+"Aluminium",
+"Tin"
+],
+"a": 1,
+"en": "Mercury melts at about −39 °C, so it is liquid at room temperature.",
+"tr": "Cıva yaklaşık −39 °C’de erir; bu yüzden oda sıcaklığında sıvıdır."
+},
+{
+"l": 2,
+"q": "The Rosetta Stone helped scholars decipher which script?",
+"o": [
+"Cuneiform",
+"Egyptian hieroglyphs",
+"Linear B",
+"Mayan glyphs"
+],
+"a": 1,
+"en": "It carries the same decree in hieroglyphs, Demotic and ancient Greek, which let Champollion crack hieroglyphs in 1822.",
+"tr": "Taşta aynı ferman hiyeroglif, demotik ve eski Yunanca olarak yazılı; bu sayede Champollion 1822’de hiyeroglifleri çözdü."
+},
+{
+"l": 2,
+"q": "Which psychologist proposed the “hierarchy of needs”?",
+"o": [
+"Sigmund Freud",
+"Abraham Maslow",
+"B. F. Skinner",
+"Carl Jung"
+],
+"a": 1,
+"en": "Maslow (1943) ranked needs from physiological and safety up to esteem and self-actualisation.",
+"tr": "Maslow (1943) ihtiyaçları fizyolojik ve güvenlik ihtiyaçlarından saygınlık ve kendini gerçekleştirmeye kadar sıraladı."
+},
+{
+"l": 2,
+"q": "The ancient city of Ephesus lies near which modern Turkish town?",
+"o": [
+"Bodrum",
+"Selçuk",
+"Kuşadası",
+"Didim"
+],
+"a": 1,
+"en": "Ephesus is just outside Selçuk in İzmir province.",
+"tr": "Efes antik kenti İzmir’in Selçuk ilçesinin hemen dışındadır."
+},
+{
+"l": 2,
+"q": "Who painted “Guernica” (1937)?",
+"o": [
+"Salvador Dalí",
+"Pablo Picasso",
+"Joan Miró",
+"Henri Matisse"
+],
+"a": 1,
+"en": "Picasso painted it in response to the bombing of the Basque town of Guernica during the Spanish Civil War.",
+"tr": "Picasso bu eseri İspanya İç Savaşı sırasında Bask kasabası Guernica’nın bombalanmasına tepki olarak yaptı."
+},
+{
+"l": 2,
+"q": "What is the name of the boundary around a black hole beyond which nothing can escape?",
+"o": [
+"Photon sphere",
+"Event horizon",
+"Singularity",
+"Accretion disc"
+],
+"a": 1,
+"en": "Inside the event horizon, not even light can escape.",
+"tr": "Olay ufkunun içinden ışık bile kaçamaz."
+},
+{
+"l": 2,
+"q": "What is the highest mountain in Turkey?",
+"o": [
+"Erciyes",
+"Uludağ",
+"Mount Ararat (Ağrı Dağı)",
+"Süphan"
+],
+"a": 2,
+"en": "Mount Ararat rises to about 5,137 m.",
+"tr": "Ağrı Dağı yaklaşık 5.137 m yüksekliğindedir."
+},
+{
+"l": 2,
+"q": "What does GDP per capita measure?",
+"o": [
+"Total government debt",
+"Economic output per person",
+"Average wage",
+"Inflation per year"
+],
+"a": 1,
+"en": "GDP divided by population — a rough measure of average living standards.",
+"tr": "GSYH’nin nüfusa bölünmüş hâli; ortalama refah düzeyinin kaba bir ölçüsü."
+},
+{
+"l": 2,
+"q": "Who discovered penicillin in 1928?",
+"o": [
+"Louis Pasteur",
+"Alexander Fleming",
+"Joseph Lister",
+"Robert Koch"
+],
+"a": 1,
+"en": "Alexander Fleming noticed mould killing bacteria in a Petri dish in London.",
+"tr": "Alexander Fleming, Londra’da bir petri kabında küfün bakterileri öldürdüğünü fark etti."
+},
+{
+"l": 2,
+"q": "Who wrote “Don Quixote”?",
+"o": [
+"Lope de Vega",
+"Miguel de Cervantes",
+"Gabriel García Márquez",
+"Federico García Lorca"
+],
+"a": 1,
+"en": "Cervantes published it in two parts (1605 and 1615); it’s often called the first modern novel.",
+"tr": "Cervantes eseri iki bölüm hâlinde (1605 ve 1615) yayımladı; çoğu zaman ilk modern roman sayılır."
+},
+{
+"l": 2,
+"q": "What is the chemical symbol for iron?",
+"o": [
+"Ir",
+"Fe",
+"In",
+"I"
+],
+"a": 1,
+"en": "Fe comes from the Latin “ferrum”.",
+"tr": "Fe, Latince “ferrum” kelimesinden gelir."
+},
+{
+"l": 3,
+"q": "Which 1923 treaty set the internationally recognised borders of modern Turkey?",
+"o": [
+"Treaty of Sèvres",
+"Treaty of Lausanne",
+"Treaty of Ankara",
+"Treaty of Mudros"
+],
+"a": 1,
+"en": "Lausanne replaced the never-implemented Treaty of Sèvres (1920). Mudros (1918) was an armistice.",
+"tr": "Lozan, hiç uygulanmayan Sevr Antlaşması’nın (1920) yerini aldı. Mondros (1918) ise bir ateşkesti."
+},
+{
+"l": 3,
+"q": "Who was the first Secretary-General of the United Nations?",
+"o": [
+"Dag Hammarskjöld",
+"Trygve Lie",
+"U Thant",
+"Kofi Annan"
+],
+"a": 1,
+"en": "Norway’s Trygve Lie served from 1946 to 1952.",
+"tr": "Norveçli Trygve Lie 1946–1952 arasında görev yaptı."
+},
+{
+"l": 3,
+"q": "What is the SI unit of electrical resistance?",
+"o": [
+"Volt",
+"Ampere",
+"Ohm",
+"Watt"
+],
+"a": 2,
+"en": "Resistance is measured in ohms (Ω); volts measure potential difference, amperes current.",
+"tr": "Direnç ohm (Ω) ile ölçülür; volt gerilimi, amper akımı ölçer."
+},
+{
+"l": 3,
+"q": "Which philosopher wrote “I think, therefore I am”?",
+"o": [
+"Immanuel Kant",
+"René Descartes",
+"John Locke",
+"Baruch Spinoza"
+],
+"a": 1,
+"en": "Descartes’ “Cogito, ergo sum” appears in his 1637 Discourse on the Method.",
+"tr": "Descartes’ın “Cogito, ergo sum” sözü 1637 tarihli Yöntem Üzerine Konuşma’da geçer."
+},
+{
+"l": 3,
+"q": "Which economist popularised the idea of “creative destruction”?",
+"o": [
+"Joseph Schumpeter",
+"Milton Friedman",
+"Paul Samuelson",
+"Thomas Piketty"
+],
+"a": 0,
+"en": "Schumpeter described how innovation constantly destroys old industries and creates new ones.",
+"tr": "Schumpeter, yeniliğin eski sektörleri sürekli yıkıp yenilerini yarattığını anlattı."
+},
+{
+"l": 3,
+"q": "What is the capital of Kazakhstan?",
+"o": [
+"Almaty",
+"Astana",
+"Tashkent",
+"Bishkek"
+],
+"a": 1,
+"en": "Astana became the capital in 1997 (it was called Nur-Sultan from 2019 to 2022). Almaty is the largest city.",
+"tr": "Astana 1997’de başkent oldu (2019–2022 arasında adı Nur-Sultan’dı). En büyük şehir Almatı’dır."
+},
+{
+"l": 3,
+"q": "In Herzberg’s two-factor theory, pay and working conditions are examples of…",
+"o": [
+"motivators",
+"hygiene factors",
+"self-actualisation needs",
+"intrinsic rewards"
+],
+"a": 1,
+"en": "Herzberg argued hygiene factors prevent dissatisfaction but don’t motivate on their own; motivators include achievement, recognition and the work itself.",
+"tr": "Herzberg’e göre hijyen faktörleri memnuniyetsizliği önler ama tek başına motive etmez; motive ediciler başarı, takdir ve işin kendisidir."
+},
+{
+"l": 3,
+"q": "The Hawthorne studies of the 1920s–30s are best known for showing that…",
+"o": [
+"pay is the only real motivator",
+"people change behaviour when they know they’re being observed",
+"open-plan offices cut productivity",
+"longer hours raise output"
+],
+"a": 1,
+"en": "Productivity seemed to rise whatever was changed, which researchers linked to workers being watched and paid attention to — the “Hawthorne effect”.",
+"tr": "Hangi koşul değiştirilirse değiştirilsin verimlilik artmış görünüyordu; araştırmacılar bunu çalışanların gözlemlenmesine ve ilgi görmesine bağladı: “Hawthorne etkisi”."
+},
+{
+"l": 3,
+"q": "Which was the first country to give women the vote in national elections, in 1893?",
+"o": [
+"United Kingdom",
+"New Zealand",
+"Finland",
+"United States"
+],
+"a": 1,
+"en": "New Zealand, in 1893. Turkey gave women the national vote in 1934 — earlier than France (1944).",
+"tr": "1893’te Yeni Zelanda. Türkiye kadınlara genel seçimlerde oy hakkını 1934’te verdi; bu, Fransa’dan (1944) önceydi."
+},
+{
+"l": 3,
+"q": "The Turing test was designed to assess whether…",
+"o": [
+"a computer can solve maths faster than a person",
+"a machine can show conversation indistinguishable from a human’s",
+"a code can be broken",
+"a program is free of bugs"
+],
+"a": 1,
+"en": "Alan Turing proposed it in 1950: if a judge can’t reliably tell machine from human in text conversation, the machine passes.",
+"tr": "Alan Turing 1950’de önerdi: Yazılı sohbette bir hakem makineyi insandan güvenilir biçimde ayırt edemiyorsa makine testi geçer."
+},
+{
+"l": 3,
+"q": "The Dunning–Kruger effect describes…",
+"o": [
+"experts underestimating their own skill only",
+"people with low ability overestimating their competence",
+"groups making riskier decisions",
+"memory fading over time"
+],
+"a": 1,
+"en": "People with little skill in an area often lack the knowledge to see their own mistakes, so they overrate themselves.",
+"tr": "Bir alanda yetkinliği düşük olanlar çoğu zaman kendi hatalarını görecek bilgiden de yoksundur; bu yüzden kendilerini olduğundan iyi sanırlar."
+},
+{
+"l": 3,
+"q": "Where is the European Central Bank headquartered?",
+"o": [
+"Brussels",
+"Frankfurt",
+"Luxembourg",
+"Paris"
+],
+"a": 1,
+"en": "The ECB is in Frankfurt, Germany.",
+"tr": "Avrupa Merkez Bankası Almanya’nın Frankfurt şehrindedir."
+},
+{
+"l": 3,
+"q": "In which year was the Bank of England founded?",
+"o": [
+"1594",
+"1694",
+"1794",
+"1844"
+],
+"a": 1,
+"en": "It was founded in 1694 to raise money for the government, and became the UK’s central bank.",
+"tr": "1694’te hükümete finansman sağlamak için kuruldu ve zamanla İngiltere’nin merkez bankası oldu."
+},
+{
+"l": 3,
+"q": "Which planet has the most extreme surface heat, despite not being closest to the Sun?",
+"o": [
+"Mercury",
+"Venus",
+"Mars",
+"Jupiter"
+],
+"a": 1,
+"en": "Venus’s thick carbon dioxide atmosphere traps heat, making its surface around 465 °C — hotter than Mercury.",
+"tr": "Venüs’ün kalın karbondioksit atmosferi ısıyı hapseder; yüzeyi yaklaşık 465 °C ile Merkür’den daha sıcaktır."
+}
 ]

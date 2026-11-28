@@ -496,6 +496,29 @@ function estItem(lv){
   return{mod:'es',gen:true,id:'gen',l:lv,q,o:ord.map(i=>fmt(opts[i])),a:ord.indexOf(0),en,tr};
 }
 
+/* ---------- REASONING NUMBERS (generated) ---------- */
+function rsNum(lv){
+  let q,ans,opts,en,tr,ctx='';const N=x=>x.toLocaleString('en-GB',Number.isInteger(x)?{}:{minimumFractionDigits:2,maximumFractionDigits:2}),T=x=>x.toLocaleString('tr-TR',Number.isInteger(x)?{}:{minimumFractionDigits:2,maximumFractionDigits:2});
+  if(lv===1){const a=rnd(4,40)*10,p=[10,20,25,50][rnd(0,3)],up=Math.random()<.6,b=up?a*(1+p/100):a*(1-p/100),trap=Math.round(Math.abs(b-a)/b*1000)/10;
+    q=`A figure ${up?'rises':'falls'} from ${N(a)} to ${N(b)}. What is the percentage ${up?'increase':'decrease'}?`;ans=p+'%';
+    opts=[ans,trap+'%',(p+5)+'%',(p===10?15:p-5)+'%'];
+    en=`Change = ${N(Math.abs(b-a))}. Divide by the starting value: ${N(Math.abs(b-a))} ÷ ${N(a)} = ${p}%. Dividing by the end value (${trap}%) is the classic trap.`;
+    tr=`Değişim = ${T(Math.abs(b-a))}. Başlangıç değerine böl: ${T(Math.abs(b-a))} ÷ ${T(a)} = %${p}. Bitiş değerine bölmek (%${String(trap).replace('.',',')}) klasik tuzaktır.`}
+  else if(lv===2){const o=rnd(4,30)*10,p=[10,20,25,50][rnd(0,3)],x=o*(1+p/100),trap=Math.round(x*(1-p/100)*100)/100;
+    q=`After a ${p}% increase, a price is £${N(x)}. What was the original price?`;ans='£'+N(o);
+    opts=[ans,'£'+N(trap),'£'+N(o+10),'£'+N(o-10)];
+    en=`£${N(x)} is ${100+p}% of the original, so divide by ${1+p/100}: £${N(o)}. Taking ${p}% off £${N(x)} gives £${N(trap)} — wrong, because the ${p}% was of a smaller number.`;
+    tr=`£${T(x)} orijinalin %${100+p}’i; ${String(1+p/100).replace('.',',')} ile böl: £${T(o)}. £${T(x)}’ten %${p} düşmek £${T(trap)} verir; yanlış, çünkü %${p} daha küçük bir sayının yüzdesiydi.`}
+  else{const x=rnd(1,6),m=rnd(2,3),c=rnd(1,5),seq=[x];for(let i=1;i<7;i++)seq.push(i%2?seq[i-1]*m:seq[i-1]+c);
+    ans=seq[6];q=`What comes next? ${seq.slice(0,6).join(', ')}, …`;
+    opts=[ans,seq[5]*m,ans+c,ans-1].map(String);
+    en=`Two operations alternate: × ${m}, then + ${c}. The last step was × ${m}, so next is ${seq[5]} + ${c} = ${ans}.`;
+    tr=`İki işlem sırayla uygulanıyor: × ${m}, sonra + ${c}. Son adım × ${m} olduğu için sıradaki ${seq[5]} + ${c} = ${ans}.`;ans=String(ans)}
+  const u=[...new Set(opts)];while(u.length<4){const v=String(rnd(2,99))+(String(ans).includes('%')?'%':'');if(!u.includes(v))u.push(v)}
+  const ord=shuffle(u.slice(0,4).map((_,i)=>i));
+  return{mod:'rs',gen:true,id:'gen',l:lv,ctx,q,o:ord.map(i=>u[i]),a:ord.indexOf(0),en,tr};
+}
+
 /* ---------- MENTAL ROTATION ---------- */
 const polyo=n=>{const cs=[[0,0]],set=new Set(['0,0']);while(cs.length<n){const [x,y]=cs[rnd(0,cs.length-1)],d=[[1,0],[-1,0],[0,1],[0,-1]][rnd(0,3)],c=[x+d[0],y+d[1]];if(!set.has(c+'')){set.add(c+'');cs.push(c)}}return cs};
 const pnorm=cs=>{const mx=Math.min(...cs.map(c=>c[0])),my=Math.min(...cs.map(c=>c[1]));return cs.map(([x,y])=>[x-mx,y-my]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).join(';')};
@@ -585,7 +608,7 @@ function hub(h){
 }
 
 /* ---------- MODULES ---------- */
-const runMod=m=>m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,N[m]-2),visItem(curLv('rs')),visItem(curLv('rs'))]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
+const runMod=m=>m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,3),rsNum(curLv('rs')),visItem(curLv('rs')),visItem(curLv('rs'))]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
 function runReview(){
   const d=dueIds();
   if(!d.length){
@@ -664,7 +687,7 @@ function home(){
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
 const getJ=f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
 Promise.all([...FILES.map(getJ),getJ('rr')])
-  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));home()})
+  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));if(arr[FILES.indexOf('nw')][0]&&arr[FILES.indexOf('nw')][0].w)MODS.nw.sub=arr[FILES.indexOf('nw')][0].w;RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));home()})
   .catch(()=>paint('<main class="wrap"><h2 class="big">Couldn’t load the questions</h2><p class="note">Check your connection and open the app again.</p></main>'));
 }
 </script>
