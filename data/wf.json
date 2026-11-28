@@ -1,0 +1,470 @@
+[
+{
+"l": 2,
+"q": "Refusing to change your opinion or behaviour, even when you should",
+"o": [
+"obsolete",
+"obstinate",
+"oblivious",
+"obscure"
+],
+"a": 1,
+"en": "Obstinate = stubborn. Other options: obsolete = out of date, no longer used; oblivious = unaware of what is happening; obscure = little known, or hard to understand.",
+"tr": "Obstinate = inatçı. Diğer şıklar: obsolete = modası geçmiş, artık kullanılmayan; oblivious = olan bitenden habersiz; obscure = az bilinen ya da anlaşılması güç."
+},
+{
+"l": 1,
+"q": "To keep delaying something you should do",
+"o": [
+"procrastinate",
+"prevaricate",
+"proliferate",
+"propagate"
+],
+"a": 0,
+"en": "Procrastinate = to keep putting off tasks. Other options: prevaricate = to avoid giving a direct answer; proliferate = to increase rapidly in number; propagate = to spread an idea, or grow new plants.",
+"tr": "Procrastinate = işleri sürekli ertelemek. Diğer şıklar: prevaricate = kaçamak cevap vermek; proliferate = hızla çoğalmak; propagate = (fikir) yaymak ya da (bitki) üretmek."
+},
+{
+"l": 2,
+"q": "Lasting for only a very short time",
+"o": [
+"eternal",
+"ephemeral",
+"ethereal",
+"empirical"
+],
+"a": 1,
+"en": "Ephemeral = lasting a very short time. Other options: eternal = lasting forever; ethereal = delicate and light, almost unreal; empirical = based on observation or experiment.",
+"tr": "Ephemeral = kısa ömürlü, geçici. Diğer şıklar: eternal = sonsuz, ebedî; ethereal = narin, uçucu; empirical = gözlem ya da deneye dayalı."
+},
+{
+"l": 2,
+"q": "To make a bad situation worse",
+"o": [
+"exonerate",
+"exasperate",
+"exacerbate",
+"exaggerate"
+],
+"a": 2,
+"en": "Exacerbate = to make a bad situation worse. Other options: exonerate = to officially clear of blame; exasperate = to annoy intensely; exaggerate = to make something seem bigger than it is.",
+"tr": "Exacerbate = (kötü bir durumu) şiddetlendirmek. Diğer şıklar: exonerate = suçsuz bulmak, aklamak; exasperate = çileden çıkarmak; exaggerate = abartmak."
+},
+{
+"l": 1,
+"q": "Able to recover quickly from difficulties",
+"o": [
+"resilient",
+"reluctant",
+"resolute",
+"relevant"
+],
+"a": 0,
+"en": "Resilient = able to recover quickly. Other options: reluctant = unwilling; resolute = firmly determined; relevant = connected to the matter at hand.",
+"tr": "Resilient = dayanıklı, çabuk toparlanan. Diğer şıklar: reluctant = isteksiz, gönülsüz; resolute = kararlı; relevant = ilgili, konuyla bağlantılı."
+},
+{
+"l": 1,
+"q": "Skilful at handling sensitive situations without upsetting people",
+"o": [
+"tactical",
+"tactile",
+"tactful",
+"tasteful"
+],
+"a": 2,
+"en": "Tactful = diplomatic, careful not to offend. Other options: tactical = relating to strategy; tactile = relating to touch; tasteful = showing good aesthetic taste.",
+"tr": "Tactful = incelikli, düşünceli. Diğer şıklar: tactical = taktiksel; tactile = dokunsal; tasteful = zevkli."
+},
+{
+"l": 1,
+"q": "Able to express ideas clearly and fluently",
+"o": [
+"arbitrary",
+"articulate",
+"artificial",
+"ambiguous"
+],
+"a": 1,
+"en": "Articulate = able to express ideas clearly and fluently. Other options: arbitrary = based on random choice, not reason; artificial = made by people, not natural; ambiguous = open to more than one meaning.",
+"tr": "Articulate = kendini net ve akıcı ifade eden. Diğer şıklar: arbitrary = keyfî, gelişigüzel; artificial = yapay; ambiguous = belirsiz, muğlak."
+},
+{
+"l": 2,
+"q": "To gradually weaken something, often secretly",
+"o": [
+"undertake",
+"underline",
+"undermine",
+"undergo"
+],
+"a": 2,
+"en": "Undermine = to gradually weaken. Other options: undertake = to take on a task; underline = to draw a line under; to emphasise; undergo = to go through a process.",
+"tr": "Undermine = baltalamak, zayıflatmak. Diğer şıklar: undertake = üstlenmek; underline = altını çizmek, vurgulamak; undergo = (bir süreçten) geçmek."
+},
+{
+"l": 1,
+"q": "Open to more than one interpretation; unclear",
+"o": [
+"ambiguous",
+"ambitious",
+"amiable",
+"ample"
+],
+"a": 0,
+"en": "Ambiguous = open to more than one meaning. Other options: ambitious = determined to succeed; amiable = friendly; ample = more than enough.",
+"tr": "Ambiguous = belirsiz, muğlak. Diğer şıklar: ambitious = hırslı; amiable = cana yakın; ample = bol, yeterli."
+},
+{
+"l": 1,
+"q": "To publicly state your support for someone or something",
+"o": [
+"enforce",
+"endorse",
+"endure",
+"enrol"
+],
+"a": 1,
+"en": "Endorse = to publicly support or approve. Other options: enforce = to make people obey a rule; endure = to put up with something difficult; enrol = to officially join a course or group.",
+"tr": "Endorse = desteklemek, onaylamak. Diğer şıklar: enforce = (kuralı) uygulatmak; endure = katlanmak, dayanmak; enrol = kaydolmak."
+},
+{
+"l": 1,
+"q": "A situation where you must choose between two difficult options",
+"o": [
+"dilemma",
+"diploma",
+"dogma",
+"drama"
+],
+"a": 0,
+"en": "Dilemma = a hard choice between two options. Other options: diploma = a certificate for completing studies; dogma = a belief accepted without question; drama = a play, or an exciting or tense situation.",
+"tr": "Dilemma = ikilem. Diğer şıklar: diploma = diploma; dogma = dogma, sorgulanmayan inanç; drama = tiyatro oyunu ya da gergin olay."
+},
+{
+"l": 2,
+"q": "Done secretly, without being seen or known",
+"o": [
+"overt",
+"covert",
+"coveted",
+"converted"
+],
+"a": 1,
+"en": "Covert = secret, hidden. Other options: overt = done openly; coveted = strongly desired; converted = changed into something else.",
+"tr": "Covert = gizli, örtülü. Diğer şıklar: overt = açık, aleni; coveted = çok arzulanan, imrenilen; converted = dönüştürülmüş."
+},
+{
+"l": 1,
+"q": "Unwilling and hesitant to do something",
+"o": [
+"reluctant",
+"redundant",
+"relentless",
+"remote"
+],
+"a": 0,
+"en": "Reluctant = unwilling. Other options: redundant = no longer needed; relentless = never stopping; remote = far away.",
+"tr": "Reluctant = isteksiz, gönülsüz. Diğer şıklar: redundant = gereksiz, fazla; relentless = durmak bilmeyen, amansız; remote = uzak."
+},
+{
+"l": 2,
+"q": "Showing good judgement and avoiding unnecessary risks",
+"o": [
+"prudent",
+"prudish",
+"prominent",
+"prolific"
+],
+"a": 0,
+"en": "Prudent = wise and careful. Other options: prudish = easily shocked; overly proper; prominent = important or well known; prolific = producing a lot.",
+"tr": "Prudent = tedbirli, sağduyulu. Diğer şıklar: prudish = aşırı utangaç, fazla tutucu; prominent = önde gelen, tanınmış; prolific = çok üretken."
+},
+{
+"l": 3,
+"q": "To avoid committing to a clear position by using vague language",
+"o": [
+"equivocate",
+"eradicate",
+"evacuate",
+"elucidate"
+],
+"a": 0,
+"en": "Equivocate = to speak vaguely to avoid committing. Other options: eradicate = to destroy completely; evacuate = to move people away from danger; elucidate = to explain clearly.",
+"tr": "Equivocate = lafı dolandırmak. Diğer şıklar: eradicate = kökünü kazımak; evacuate = tahliye etmek; elucidate = açıkça izah etmek."
+},
+{
+"l": 3,
+"q": "Too eager to please or obey people in authority",
+"o": [
+"obsequious",
+"obnoxious",
+"oblique",
+"obstinate"
+],
+"a": 0,
+"en": "Obsequious = too eager to please. Other options: obnoxious = very unpleasant; oblique = indirect, or slanting; obstinate = stubborn.",
+"tr": "Obsequious = dalkavuk. Diğer şıklar: obnoxious = itici, çekilmez; oblique = dolaylı ya da eğik; obstinate = inatçı."
+},
+{
+"l": 1,
+"q": "Using few words; brief and to the point",
+"o": [
+"concise",
+"concave",
+"concede",
+"consensus"
+],
+"a": 0,
+"en": "Concise = brief and clear. Other options: concave = curving inwards; concede = to admit, often reluctantly; consensus = general agreement.",
+"tr": "Concise = kısa ve öz. Diğer şıklar: concave = içbükey; concede = (istemeyerek) kabul etmek; consensus = fikir birliği."
+},
+{
+"l": 2,
+"q": "To admit that something is true, often reluctantly",
+"o": [
+"concede",
+"conceive",
+"conceal",
+"convene"
+],
+"a": 0,
+"en": "Concede = to admit, often reluctantly. Other options: conceive = to form an idea; to become pregnant; conceal = to hide; convene = to call people together for a meeting.",
+"tr": "Concede = (istemeyerek) kabul etmek. Diğer şıklar: conceive = tasarlamak; gebe kalmak; conceal = gizlemek; convene = toplantıya çağırmak."
+},
+{
+"l": 2,
+"q": "Lacking energy or enthusiasm; sluggish",
+"o": [
+"lethargic",
+"lethal",
+"legible",
+"liberal"
+],
+"a": 0,
+"en": "Lethargic = tired and lacking energy. Other options: lethal = deadly; legible = clear enough to read; liberal = open to new ideas; generous.",
+"tr": "Lethargic = halsiz, uyuşuk. Diğer şıklar: lethal = öldürücü; legible = okunaklı; liberal = açık fikirli; cömert."
+},
+{
+"l": 1,
+"q": "A general agreement reached by a group",
+"o": [
+"consensus",
+"census",
+"consent",
+"conscience"
+],
+"a": 0,
+"en": "Consensus = general agreement. Other options: census = an official population count; consent = permission; conscience = your inner sense of right and wrong.",
+"tr": "Consensus = fikir birliği. Diğer şıklar: census = nüfus sayımı; consent = izin, rıza; conscience = vicdan."
+},
+{
+"l": 1,
+"q": "To make a process easier or help it happen",
+"o": [
+"facilitate",
+"fabricate",
+"falsify",
+"fluctuate"
+],
+"a": 0,
+"en": "Facilitate = to make a process easier. Other options: fabricate = to invent something false; to manufacture; falsify = to change something in order to deceive; fluctuate = to rise and fall irregularly.",
+"tr": "Facilitate = kolaylaştırmak. Diğer şıklar: fabricate = uydurmak; imal etmek; falsify = tahrif etmek; fluctuate = dalgalanmak."
+},
+{
+"l": 2,
+"q": "Very obvious and done without shame, usually something bad",
+"o": [
+"blatant",
+"bland",
+"buoyant",
+"benign"
+],
+"a": 0,
+"en": "Blatant = obvious and shameless. Other options: bland = dull, without flavour; buoyant = able to float; cheerful; benign = gentle, harmless.",
+"tr": "Blatant = bariz, utanmazca. Diğer şıklar: bland = yavan, tatsız; buoyant = yüzebilen; neşeli; benign = zararsız, iyi huylu."
+},
+{
+"l": 3,
+"q": "Full of something bad; widespread (as in “… with rumours”)",
+"o": [
+"rife",
+"rift",
+"ripe",
+"rigid"
+],
+"a": 0,
+"en": "Rife = full of something bad, widespread. Other options: rift = a serious break in a relationship; ripe = ready to eat; fully developed; rigid = stiff, not flexible.",
+"tr": "Rife = (kötü bir şeyle) dolu, yaygın. Diğer şıklar: rift = kopukluk, ayrılık; ripe = olgun; rigid = katı, esnek olmayan."
+},
+{
+"l": 3,
+"q": "Rude and lacking respect, especially to someone senior",
+"o": [
+"impertinent",
+"impartial",
+"imperative",
+"impervious"
+],
+"a": 0,
+"en": "Impertinent = rude, disrespectful. Other options: impartial = fair, not taking sides; imperative = extremely important, essential; impervious = not affected by something.",
+"tr": "Impertinent = küstah, saygısız. Diğer şıklar: impartial = tarafsız; imperative = zorunlu, çok önemli; impervious = etkilenmeyen, geçirmez."
+},
+{
+"l": 2,
+"q": "Treating everyone equally; not taking sides",
+"o": [
+"impartial",
+"impervious",
+"impulsive",
+"imperial"
+],
+"a": 0,
+"en": "Impartial = fair, not taking sides. Other options: impervious = not affected by something; impulsive = acting without thinking; imperial = relating to an empire.",
+"tr": "Impartial = tarafsız. Diğer şıklar: impervious = etkilenmeyen, geçirmez; impulsive = düşünmeden hareket eden; imperial = imparatorluğa ait."
+},
+{
+"l": 3,
+"q": "To gradually disappear or be wasted",
+"o": [
+"dissipate",
+"dissuade",
+"disseminate",
+"discern"
+],
+"a": 0,
+"en": "Dissipate = to gradually disappear. Other options: dissuade = to persuade someone not to do something; disseminate = to spread information widely; discern = to notice or understand.",
+"tr": "Dissipate = dağılıp gitmek. Diğer şıklar: dissuade = vazgeçirmek; disseminate = (bilgi) yaymak; discern = fark etmek, ayırt etmek."
+},
+{
+"l": 2,
+"q": "To spread information widely",
+"o": [
+"disseminate",
+"dissipate",
+"discriminate",
+"dismantle"
+],
+"a": 0,
+"en": "Disseminate = to spread information widely. Other options: dissipate = to gradually disappear; discriminate = to treat unfairly; to tell apart; dismantle = to take apart.",
+"tr": "Disseminate = (bilgi) yaymak. Diğer şıklar: dissipate = dağılıp gitmek; discriminate = ayrımcılık yapmak; ayırt etmek; dismantle = sökmek, parçalarına ayırmak."
+},
+{
+"l": 2,
+"q": "Done without planning or order; random",
+"o": [
+"haphazard",
+"hazardous",
+"harmonious",
+"hackneyed"
+],
+"a": 0,
+"en": "Haphazard = without planning or order. Other options: hazardous = dangerous; harmonious = peaceful and well matched; hackneyed = overused, unoriginal.",
+"tr": "Haphazard = gelişigüzel, plansız. Diğer şıklar: hazardous = tehlikeli; harmonious = uyumlu, ahenkli; hackneyed = basmakalıp, klişe."
+},
+{
+"l": 3,
+"q": "Overused and therefore boring or unoriginal",
+"o": [
+"hackneyed",
+"haphazard",
+"headstrong",
+"heinous"
+],
+"a": 0,
+"en": "Hackneyed = overused, unoriginal. Other options: haphazard = without planning or order; headstrong = stubborn, set on doing things your way; heinous = extremely wicked.",
+"tr": "Hackneyed = basmakalıp, klişe. Diğer şıklar: haphazard = gelişigüzel, plansız; headstrong = dik kafalı; heinous = iğrenç, çok kötü."
+},
+{
+"l": 2,
+"q": "To persuade someone not to do something",
+"o": [
+"dissuade",
+"persuade",
+"pervade",
+"delude"
+],
+"a": 0,
+"en": "Dissuade = to persuade someone not to do something. Other options: persuade = to convince someone to do something; pervade = to spread through every part; delude = to deceive.",
+"tr": "Dissuade = vazgeçirmek. Diğer şıklar: persuade = ikna etmek; pervade = her yere sinmek; delude = kandırmak."
+},
+{
+"l": 1,
+"q": "Good at finding quick, clever ways to solve problems",
+"o": [
+"resourceful",
+"respectful",
+"resentful",
+"restful"
+],
+"a": 0,
+"en": "Resourceful = good at finding clever solutions. Other options: respectful = showing respect; resentful = bitter about unfair treatment; restful = calm and relaxing.",
+"tr": "Resourceful = becerikli. Diğer şıklar: respectful = saygılı; resentful = içerlemiş, kırgın; restful = dinlendirici."
+},
+{
+"l": 3,
+"q": "To give up a right, power or position, often unwillingly",
+"o": [
+"relinquish",
+"replenish",
+"relish",
+"reiterate"
+],
+"a": 0,
+"en": "Relinquish = to give up a right or position. Other options: replenish = to refill; relish = to enjoy greatly; reiterate = to say again for emphasis.",
+"tr": "Relinquish = (hak, yetki) bırakmak. Diğer şıklar: replenish = yeniden doldurmak; relish = çok keyif almak; reiterate = yinelemek."
+},
+{
+"l": 2,
+"q": "To say something again, for emphasis or clarity",
+"o": [
+"reiterate",
+"retaliate",
+"reinstate",
+"rejuvenate"
+],
+"a": 0,
+"en": "Reiterate = to say again for emphasis. Other options: retaliate = to strike back; reinstate = to restore to a former position; rejuvenate = to make look or feel younger.",
+"tr": "Reiterate = yinelemek. Diğer şıklar: retaliate = misilleme yapmak; reinstate = eski görevine iade etmek; rejuvenate = gençleştirmek, canlandırmak."
+},
+{
+"l": 3,
+"q": "Having deep knowledge gained from study",
+"o": [
+"erudite",
+"eruptive",
+"errant",
+"elusive"
+],
+"a": 0,
+"en": "Erudite = highly learned. Other options: eruptive = bursting out, like a volcano; errant = straying from the right path; elusive = hard to find, catch or achieve.",
+"tr": "Erudite = engin bilgili. Diğer şıklar: eruptive = püskürmeli, patlamalı; errant = yolunu şaşırmış; elusive = yakalanması zor."
+},
+{
+"l": 2,
+"q": "Difficult to find, catch or achieve",
+"o": [
+"elusive",
+"illusory",
+"exclusive",
+"evasive"
+],
+"a": 0,
+"en": "Elusive = hard to find, catch or achieve. Other options: illusory = not real; based on illusion; exclusive = limited to a few; not shared; evasive = avoiding direct answers.",
+"tr": "Elusive = yakalanması zor. Diğer şıklar: illusory = hayali, aldatıcı; exclusive = özel, ayrıcalıklı; evasive = kaçamak."
+},
+{
+"l": 2,
+"q": "Embarrassed because you’ve done something silly",
+"o": [
+"sheepish",
+"sheer",
+"shrewd",
+"shrill"
+],
+"a": 0,
+"en": "Sheepish = embarrassed after a silly mistake. Other options: sheer = complete; very steep; very thin; shrewd = clever in practical judgement; shrill = high-pitched and piercing.",
+"tr": "Sheepish = mahcup. Diğer şıklar: sheer = tamamen; sarp; ince (kumaş); shrewd = kurnaz, isabetli; shrill = tiz, kulak tırmalayan."
+}
+]
