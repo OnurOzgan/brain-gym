@@ -176,6 +176,9 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .tcol small{font-size:11px;color:var(--mut)}
 .tricky{margin:0;padding-left:20px}.tricky li{margin:0 0 10px;font-size:15px}
 .tricky .tg{display:block;font-size:12px;font-weight:700}
+.gear{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:var(--mut);background:var(--sf);border:1px solid var(--line);align-self:flex-start}
+.hero .hr{display:flex;gap:10px;align-items:flex-start}
+.hero.slim{align-items:flex-start}
 @keyframes pop{from{transform:translateY(6px);opacity:0}}
 @media(max-width:380px){.cards{gap:8px}.card{padding:12px}h1{font-size:30px}.prow{grid-template-columns:7.5em minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -286,6 +289,7 @@ app.addEventListener('click',e=>{
   if(a==='tr'){const t=b.closest('.exp').querySelector('.tr');t.hidden=!t.hidden;b.setAttribute('aria-expanded',String(!t.hidden));return}
   if(a==='home'){if(ROUND)askLeave();else{stopTimers();goTab(TAB)}return}
   if(a==='pause'){pauseGame();overlay('Paused','Take your time — the clock is stopped.',[['Resume',resumeGame],['Leave round',()=>{resumeGame();goTab(TAB)}]]);return}
+  if(a==='gear'){settingsScreen();return}
   if(a==='tab'){TAB=b.dataset.arg;goTab(TAB);return}
   if(H[a])H[a](b.dataset.arg,b);
 });
@@ -712,7 +716,8 @@ const TABS=[['today','Today','<circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v
  ['learn','Learn','<path d="M2.5 4.5h5a2.5 2.5 0 0 1 2.5 2.5v10a2 2 0 0 0-2-2H2.5zM17.5 4.5h-5A2.5 2.5 0 0 0 10 7v10a2 2 0 0 1 2-2h5.5z"/>'],
  ['progress','Progress','<path d="M4 17V10M10 17V4M16 17v-5"/>']];
 const tabbar=()=>`<nav class="tabs" aria-label="Sections">${TABS.map(([k,l,ic])=>`<button data-act="tab" data-arg="${k}" class="${TAB===k?'on':''}"${TAB===k?' aria-current="page"':''}><svg viewBox="0 0 20 20" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg><span>${l}</span></button>`).join('')}</nav>`;
-const tabHead=(title,sub='')=>`<header class="hero slim"><div>${sub?`<p class="date">${sub}</p>`:''}<h1>${title}</h1></div></header>`;
+const GEAR='<button class="gear" data-act="gear" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>';
+const tabHead=(title,sub='')=>`<header class="hero slim"><div>${sub?`<p class="date">${sub}</p>`:''}<h1>${title}</h1></div>${GEAR}</header>`;
 function goTab(t){stopTimers();ROUND=false;TIMED=false;TAB=t;({today:todayTab,play:playTab,learn:learnTab,progress:progressTab})[t]();onHome=true}
 const home=()=>goTab(TAB);
 const recallSet=()=>{const t=today(),days=[...new Set(BANK.nw.map(q=>q.day).filter(d=>d&&d<t))].sort().reverse();if(!days.length)return null;return{day:days[0],items:BANK.nw.filter(q=>q.day===days[0])}};
@@ -727,7 +732,7 @@ function todayTab(){
   const done=S.daily[t],due=dueIds().length,rec=recallSet();
   const mon=dayOff(t,-6),wkq=new Date().getDay()===0?BANK.nw.filter(q=>q.day&&q.day>=mon):[];
   const brief=BRIEF&&BRIEF.items&&BRIEF.items.length?`<section class="fact brief"><p class="tag">${BRIEF.date===t?'Today’s briefing':'Latest briefing · '+esc(fmtDay(BRIEF.date))}</p>${BRIEF.items.map(it=>`<details class="bi"><summary>${esc(it.h)}</summary>${exp(esc(it.en),esc(it.tr))}${it.src?`<p class="note">Source: ${esc(it.src)}</p>`:''}</details>`).join('')}<p class="note">Questions on these stories arrive tomorrow — read them now, recall them later.</p></section>`:'';
-  paint(`<header class="hero"><div><p class="date">${new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}</p><h1>Brain Gym</h1></div><div class="streak"><b>${streak()}</b><span>day streak</span></div></header>
+  paint(`<header class="hero"><div><p class="date">${new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}</p><h1>Brain Gym</h1></div><div class="hr"><div class="streak"><b>${streak()}</b><span>day streak</span></div>${GEAR}</div></header>
   <main class="wrap tabbed">
   <button class="daily${done?' done':''}" data-act="daily"><span><b>Daily Session</b><small>${done?'Done today — go again?':'About 12 minutes · a bit of everything'}</small></span><span class="go">Start</span></button>
   ${brief}
@@ -761,9 +766,7 @@ function progressTab(){
   const wks=Array.from({length:8},(_,i)=>week((7-i)*7));
   const trend=`<div class="trend">${wks.map((w,i)=>`<div class="tcol"><span class="tv">${w.n?w.acc+'%':''}</span><i class="${w.n?'':'z'}" style="height:${w.n?Math.max(6,w.acc):3}%"></i><small>${i===7?'This':i===6?'Last':`−${7-i}`}</small></div>`).join('')}</div><p class="note">Accuracy per week, oldest on the left. Weeks with no practice are blank.</p>`;
   const tricky=Object.keys(S.review).filter(id=>ALL[id]&&!S.flags[id]).sort((a,b)=>rv(a).b-rv(b).b||rv(a).due.localeCompare(rv(b).due)).slice(0,5);
-  const flagged=Object.entries(S.flags);
-  const seg=(act,cur,opts)=>`<div class="seg" style="grid-template-columns:repeat(${opts.length},minmax(0,1fr))">${opts.map(([v,l])=>`<button class="${String(cur)===v?'sel':''}" data-act="${act}" data-arg="${v}" aria-pressed="${String(cur)===v}">${l}</button>`).join('')}</div>`;
-  const dopts=[['auto','Auto'],['1','Easy'],['2','Medium'],['3','Hard']];
+  H={};
   paint(tabHead('Progress')+`<main class="wrap tabbed">
   <div class="stats"><div class="st"><b>${streak()}</b><span>day streak</span></div><div class="st"><b>${total}</b><span>answers</span></div><div class="st"><b>${Object.keys(S.review).length}</b><span>in review</span></div></div>
   <section class="sec"><h3>This week vs last week</h3>${weeklyHTML()}</section>
@@ -772,7 +775,15 @@ function progressTab(){
   <section class="sec"><h3>Your trickiest questions</h3>${tricky.length?`<ol class="tricky">${tricky.map(id=>`<li><span class="tg" style="color:${MODS[ALL[id].mod].col}">${MODS[ALL[id].mod].name}</span>${ALL[id].ctx?'':''}${ALL[id].q}</li>`).join('')}</ol><p class="note">These are in Review and will keep coming back until they stick.</p>`:'<p class="note">Nothing yet — questions you miss will show up here.</p>'}</section>
   <section class="sec"><h3>Last 14 days</h3><div class="days">${vals.map(v=>`<i class="${v?'':'z'}" style="height:${v?Math.max(8,v/mx*100):4}%" title="${v}"></i>`).join('')}</div><div class="dl"><span>2 weeks ago</span><span>Today</span></div></section>
   <section class="sec"><h3>Games</h3><div class="stats"><div class="st"><b>${S.brain.stroop||0}</b><span>Colour Clash best</span></div><div class="st"><b>${S.brain.spanBest||'—'}</b><span>longest number</span></div><div class="st"><b>${S.brain.math||1}/5</b><span>maths level</span></div><div class="st"><b>${S.brain.gridBest||'—'}</b><span>most squares</span></div><div class="st"><b>${S.brain.seqBest||'—'}</b><span>longest sequence</span></div><div class="st"><b>${S.brain.spotBest||'—'}</b><span>most shapes</span></div></div></section>
-  <h2 class="big" style="margin-top:34px">Settings</h2>
+</main>`+tabbar());
+
+}
+function settingsScreen(){
+  stopTimers();ROUND=false;TIMED=false;
+  const flagged=Object.entries(S.flags);
+  const seg=(act,cur,opts)=>`<div class="seg" style="grid-template-columns:repeat(${opts.length},minmax(0,1fr))">${opts.map(([v,l])=>`<button class="${String(cur)===v?'sel':''}" data-act="${act}" data-arg="${v}" aria-pressed="${String(cur)===v}">${l}</button>`).join('')}</div>`;
+  const dopts=[['auto','Auto'],['1','Easy'],['2','Medium'],['3','Hard']];
+  paint(head('Settings')+`<main class="wrap">
   <section class="sec"><h3>Text size</h3>${seg('fs',S.opt.fs,[['s','Small'],['m','Medium'],['l','Large']])}</section>
   <section class="sec"><h3>Colour-blind friendly colours</h3>${seg('cb',S.opt.cb?'1':'0',[['0','Off'],['1','On']])}<p class="note">Uses a palette that stays distinguishable for most types of colour blindness.</p></section>
   <section class="sec"><h3>Word Finder answers</h3>${seg('ty',S.opt.type?'1':'0',[['0','Choose'],['1','Type']])}<p class="note">Typing the word from memory is harder — and makes it stick far better. You get 30 seconds.</p></section>
@@ -781,14 +792,14 @@ function progressTab(){
   <section class="sec"><h3>Backup</h3><p class="note" style="margin-top:0">Your progress lives only on this phone. Copy a backup now and then and keep it somewhere safe, e.g. in Notes.</p>
   <div class="row"><button class="btn ghost" data-act="copy">Copy backup</button><button class="btn ghost" data-act="restore">Restore</button></div>
   <textarea id="bk" placeholder="Paste a backup here, then tap Restore" aria-label="Backup text"></textarea><p class="note" id="bmsg" role="status"></p>
-  <button class="btn ghost" data-act="reset" style="color:var(--r)">Reset all progress</button></section></main>`+tabbar());
+  <button class="btn ghost" data-act="reset" style="color:var(--r)">Reset all progress</button></section></main>`);
   const msg=s=>{$('#bmsg').textContent=s};
   const copyTxt=(txt,ok)=>{$('#bk').value=txt;try{navigator.clipboard.writeText(txt).then(()=>msg(ok),()=>{$('#bk').select();msg('Select the text above and copy it.')})}catch(e){$('#bk').select();msg('Select the text above and copy it.')}};
-  const keep=()=>{const y=window.scrollY;progressTab();window.scrollTo(0,y)};
+  const keep=()=>{const y=window.scrollY;settingsScreen();window.scrollTo(0,y)};
   H={
     copy:()=>copyTxt(JSON.stringify(S),'Backup copied.'),
-    restore:()=>{try{const o=JSON.parse($('#bk').value);if(!o||typeof o!=='object'||!o.stats)throw 0;S=load(o);save();applyOpts();progressTab();msg('Backup restored.')}catch(e){msg('That doesn’t look like a valid backup.')}},
-    reset:(_,b)=>{if(b.dataset.armed){S=blank();save();applyOpts();progressTab()}else{b.dataset.armed='1';b.textContent='Tap again to erase everything'}},
+    restore:()=>{try{const o=JSON.parse($('#bk').value);if(!o||typeof o!=='object'||!o.stats)throw 0;S=load(o);save();applyOpts();settingsScreen();msg('Backup restored.')}catch(e){msg('That doesn’t look like a valid backup.')}},
+    reset:(_,b)=>{if(b.dataset.armed){S=blank();save();applyOpts();settingsScreen()}else{b.dataset.armed='1';b.textContent='Tap again to erase everything'}},
     fs:v=>{S.opt.fs=v;save();applyOpts();keep()},
     cb:v=>{S.opt.cb=v==='1';save();applyOpts();keep()},
     ty:v=>{S.opt.type=v==='1';save();keep()},
