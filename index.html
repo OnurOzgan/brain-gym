@@ -233,7 +233,9 @@ const stopTimers=()=>{timers.forEach(t=>{clearTimeout(t);clearInterval(t)});time
 const later=(f,ms)=>timers.push(setTimeout(f,ms));
 const head=(t,meta='')=>`<header class="top"><button class="back" data-act="home">‹ Home</button><span class="ttl">${t}</span><span class="meta">${meta}</span></header>`;
 const exp=(en,tr)=>`<div class="exp"><div class="exph"><p>${en}</p><button class="qm" data-act="tr" aria-label="Show Turkish" aria-expanded="false"></button></div><p class="tr" hidden>${tr}</p></div>`;
-const paint=html=>{app.innerHTML=html;window.scrollTo(0,0)};
+let onHome=false,loadedAt=Date.now();
+const paint=html=>{onHome=false;app.innerHTML=html;window.scrollTo(0,0)};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&onHome&&Date.now()-loadedAt>30*60e3)location.reload()});
 
 app.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b)return;
@@ -695,6 +697,7 @@ function home(){
   <section class="fact"><p class="tag">Fact of the day</p>${exp(f[0],f[1])}</section>
   <div class="cards">${Object.entries(MODS).map(([k,m])=>`<button class="card" style="--c:${m.col}" data-act="open" data-arg="${k}"><i class="dot"></i><b>${m.name}</b><small>${m.sub}</small><em>${info(k)}</em></button>`).join('')}</div>
   </main>`);
+  onHome=true;
   H={daily,open:k=>k==='br'||k==='vm'?hub(k):k==='rv'?runReview():k==='pg'?progress():k==='st'?settings():runMod(k)};
 }
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
