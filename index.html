@@ -146,7 +146,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .rxrow small{display:block;color:var(--mut);font-size:13px;margin-top:6px;line-height:1.3}
 .rxarr{color:var(--mut);font-size:20px;flex:none}
 .tabbed{padding-bottom:28px}
-.tabs{flex:none;position:relative;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px}
+.tabs{flex:none;position:relative;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px max(22px,env(safe-area-inset-bottom))}
 .tabs[hidden]{display:none}
 .tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;justify-content:center;color:var(--mut);font-size:12px;font-weight:700;border-radius:12px}
 .tabs button.on{color:var(--acc)}
