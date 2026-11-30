@@ -768,5 +768,60 @@
 "tr": "Zaman içinde düzenli olmak, kusursuz olmaktan çok daha önemli."
 }
 ]
+},
+{
+"l": 2,
+"title": "The library volunteer rota",
+"text": "Priya had run the Elmfield community library’s volunteer rota on paper for three years, but missed shifts were becoming common. In March she moved the rota to a shared online calendar. Each of the twenty-two volunteers could now swap shifts directly, as long as they found a replacement first. Priya also added an automatic reminder sent two days before each shift. During the first month, only one shift went uncovered, compared with seven the previous March. Not everyone was happy: Gerald, the oldest volunteer, did not use email, so Priya agreed to phone him every Sunday evening with his times for the week. By summer, two new volunteers had joined, saying the online calendar made it easy to see where help was needed.",
+"qs": [
+{
+"q": "How long had Priya managed the rota on paper?",
+"o": [
+"One year",
+"Two years",
+"Three years",
+"Five years"
+],
+"a": 2,
+"en": "The passage says she ran the rota on paper for three years.",
+"tr": "Metin, nöbet çizelgesini üç yıl boyunca kâğıt üzerinde yürüttüğünü söylüyor."
+},
+{
+"q": "When are the automatic reminders sent?",
+"o": [
+"The evening before each shift",
+"Two days before each shift",
+"Every Sunday evening",
+"One week before each shift"
+],
+"a": 1,
+"en": "Priya added a reminder sent two days before each shift.",
+"tr": "Priya, her nöbetten iki gün önce gönderilen bir hatırlatma ekledi."
+},
+{
+"q": "How many shifts went uncovered in the previous March?",
+"o": [
+"One",
+"Two",
+"Twenty-two",
+"Seven"
+],
+"a": 3,
+"en": "Only one shift was missed in the first month, compared with seven the previous March.",
+"tr": "İlk ayda yalnızca bir nöbet boş kaldı; önceki mart ayında bu sayı yediydi."
+},
+{
+"q": "How did Priya help Gerald?",
+"o": [
+"She phoned him every Sunday evening with his times",
+"She printed the calendar for him each month",
+"She taught him to use email",
+"She let him skip the rota"
+],
+"a": 0,
+"en": "Because Gerald did not use email, Priya agreed to phone him each Sunday evening with his shift times.",
+"tr": "Gerald e-posta kullanmadığı için Priya her pazar akşamı onu arayıp nöbet saatlerini bildirmeyi kabul etti."
+}
+]
 }
 ]

@@ -1,6 +1,96 @@
 [
 {
 "l": 2,
+"w": "Week of 23 November 2026",
+"d": "2026-11-23",
+"q": "Jess Wilson, set to become the first woman elected premier of the Australian state of Victoria, leads which party?",
+"o": [
+"The Liberal Party",
+"The Labor Party",
+"The Greens",
+"One Nation"
+],
+"a": 0,
+"en": "In Victoria’s state election on 28 November, the Liberal–National Coalition led by 36-year-old Jess Wilson won a landslide, ending 12 years of Labor government. Outgoing premier Ben Carroll conceded and lost his own seat.",
+"tr": "28 Kasım’daki Victoria eyalet seçiminde, 36 yaşındaki Jess Wilson liderliğindeki Liberal–Ulusal Koalisyon ezici bir zafer kazandı ve İşçi Partisi’nin 12 yıllık iktidarını sona erdirdi. Görevden ayrılan başbakan Ben Carroll yenilgiyi kabul etti ve kendi sandalyesini de kaybetti."
+},
+{
+"l": 2,
+"w": "Week of 23 November 2026",
+"d": "2026-11-23",
+"q": "Which UK government department confirmed a “serious cyber incident” that took its online benefits and pensions services offline?",
+"o": [
+"HM Revenue and Customs",
+"The Home Office",
+"The Department for Work and Pensions",
+"The Department of Health and Social Care"
+],
+"a": 2,
+"en": "The Department for Work and Pensions confirmed that a cyberattack forced it to take online benefits and pensions services offline at the end of the week. It said regular benefit and pension payments would continue as normal.",
+"tr": "Çalışma ve Emeklilik Bakanlığı (DWP), hafta sonunda bir siber saldırı nedeniyle çevrim içi yardım ve emeklilik hizmetlerini kapatmak zorunda kaldığını doğruladı. Bakanlık, düzenli yardım ve emekli maaşı ödemelerinin normal şekilde süreceğini açıkladı."
+},
+{
+"l": 2,
+"w": "Week of 23 November 2026",
+"d": "2026-11-23",
+"q": "The International Tribunal for the Law of the Sea rejected Argentina’s request to halt an oil project near which islands?",
+"o": [
+"The Canary Islands",
+"The Falkland Islands",
+"The Faroe Islands",
+"The Shetland Islands"
+],
+"a": 1,
+"en": "On 28 November the tribunal voted 18 to 3 to reject Argentina’s bid to stop the Sea Lion oil project north of the Falklands (Malvinas). It said it lacked jurisdiction because the dispute depends on the question of territorial sovereignty.",
+"tr": "Uluslararası Deniz Hukuku Mahkemesi 28 Kasım’da 3’e karşı 18 oyla, Arjantin’in Falkland (Malvinas) Adaları’nın kuzeyindeki Sea Lion petrol projesini durdurma talebini reddetti. Mahkeme, anlaşmazlık toprak egemenliği sorusuna bağlı olduğu için yargı yetkisi bulunmadığını belirtti."
+},
+{
+"l": 2,
+"w": "Week of 23 November 2026",
+"d": "2026-11-23",
+"q": "In its second estimate, what annual growth rate did the US give for the economy in the third quarter of 2026?",
+"o": [
+"2.2%",
+"3.4%",
+"5.8%",
+"4.3%"
+],
+"a": 3,
+"en": "The US Bureau of Economic Analysis revised third-quarter GDP growth up to an annual rate of 4.3%, from a first estimate of 3.4%. That made it the fastest growth in three years, helped by stronger business spending on software.",
+"tr": "ABD Ekonomik Analiz Bürosu, üçüncü çeyrek büyüme tahminini ilk açıklanan yüzde 3,4’ten yıllık yüzde 4,3’e yükseltti. Bu, yazılıma yönelik güçlü şirket harcamalarının da etkisiyle son üç yılın en hızlı büyümesi oldu."
+},
+{
+"l": 2,
+"w": "Week of 23 November 2026",
+"d": "2026-11-23",
+"q": "Images from the European Space Agency’s Hera spacecraft revealed a stadium-sized crater on which asteroid?",
+"o": [
+"Dimorphos",
+"Bennu",
+"Ryugu",
+"Apophis"
+],
+"a": 0,
+"en": "Hera reached the Didymos–Dimorphos pair this month and found that NASA’s DART probe, which deliberately crashed into Dimorphos in 2022, left a crater almost as wide as the asteroid itself. The impact also freed hundreds of boulders.",
+"tr": "Hera bu ay Didymos–Dimorphos ikilisine ulaştı ve NASA’nın 2022’de bilerek Dimorphos’a çarptırdığı DART sondasının, neredeyse asteroidin kendisi kadar geniş bir krater bıraktığını tespit etti. Çarpışma ayrıca yüzlerce kayayı da yerinden kopardı."
+},
+{
+"l": 2,
+"w": "Week of 23 November 2026",
+"d": "2026-11-23",
+"q": "Why was the 100th Macy’s Thanksgiving Day Parade in New York moved from Thursday to Saturday?",
+"o": [
+"A shortage of helium for the balloons",
+"A public transport strike",
+"A forecast of strong winds and heavy rain",
+"A clash with a major football game"
+],
+"a": 2,
+"en": "Organisers postponed the 100th parade to Saturday 28 November because forecasts warned of gusts of up to 40 mph and heavy rain on Thanksgiving morning. It was described as the first weather postponement in the parade’s history.",
+"tr": "Organizatörler, Şükran Günü sabahı için saatte 40 mile varan rüzgâr ve şiddetli yağmur tahmin edildiğinden 100. geçit törenini 28 Kasım Cumartesi’ye erteledi. Bu, geçit töreni tarihinde hava koşulları nedeniyle yapılan ilk erteleme olarak nitelendirildi."
+},
+{
+"l": 2,
 "q": "According to shipping data, crude oil shipments through the Strait of Hormuz in November were roughly…",
 "o": [
 "unchanged from before the war",
