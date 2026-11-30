@@ -20,8 +20,10 @@
    LAYOUT: single thumb-friendly column, sticky top bar, 44px+ targets */
 :root{color-scheme:dark;--bg:#0f1114;--sf:#191c21;--sf2:#23272e;--line:#2d323b;--ink:#eef0f3;--mut:#9ca5b0;--acc:#ff7a59;--g:#3ddc84;--r:#ff6161}
 *{box-sizing:border-box;min-width:0}
-html,body{background:var(--bg)}
-body{margin:0;color:var(--ink);font:16px/1.5 Manrope,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+html,body{background:var(--bg);height:100%}
+body{margin:0;color:var(--ink);font:16px/1.5 Manrope,system-ui,-apple-system,sans-serif;-webkit-tap-highlight-color:transparent;display:flex;flex-direction:column;height:100%;height:100dvh;overflow:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+#app{flex:1 1 auto;min-height:0;overflow-x:clip;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;padding-bottom:env(safe-area-inset-bottom)}
+body:has(#nav:not([hidden])) #app{padding-bottom:0}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 button:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .wrap{max-width:640px;margin:0 auto;padding:16px 18px 48px}
@@ -144,8 +146,9 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .rxbox{background:var(--sf);border:1px solid var(--line);border-radius:14px;aspect-ratio:1;display:grid;place-items:center;padding:14%}
 .rxrow small{display:block;color:var(--mut);font-size:13px;margin-top:6px;line-height:1.3}
 .rxarr{color:var(--mut);font-size:20px;flex:none}
-.tabbed{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
-.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.tabbed{padding-bottom:28px}
+.tabs{flex:none;position:relative;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.tabs[hidden]{display:none}
 .tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;justify-content:center;color:var(--mut);font-size:12px;font-weight:700;border-radius:12px}
 .tabs button.on{color:var(--acc)}
 .hero.slim{padding-bottom:0}.hero.slim h1{font-size:30px}
@@ -179,6 +182,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .gear{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:var(--mut);background:var(--sf);border:1px solid var(--line);align-self:flex-start}
 .hero .hr{display:flex;gap:10px;align-items:flex-start}
 .hero.slim{align-items:flex-start}
+@media(max-width:360px){.hero{padding-top:16px}.hero h1{font-size:28px}.hero.slim h1{font-size:26px}.hero .date{font-size:13px}.streak{padding:6px 10px}.streak b{font-size:22px}.streak span{font-size:12px}.gear{width:40px;height:40px}}
 @keyframes pop{from{transform:translateY(6px);opacity:0}}
 @media(max-width:380px){.cards{gap:8px}.card{padding:12px}h1{font-size:30px}.prow{grid-template-columns:7.5em minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -186,6 +190,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 </head>
 <body>
 <div id="app"></div>
+<nav id="nav" class="tabs" aria-label="Sections" hidden></nav>
 <script>
 {
 /* ---------- CONTENT ---------- */
@@ -208,7 +213,45 @@ const FACTS=[
 ["The shortest war on record, between Britain and Zanzibar in 1896, lasted under an hour.","Kayıtlara geçen en kısa savaş, 1896’da İngiltere ile Zanzibar arasında, bir saatten kısa sürdü."],
 ["Sharks are older than trees: they appeared around 450 million years ago, trees about 385 million.","Köpekbalıkları ağaçlardan eskidir: yaklaşık 450 milyon yıl önce ortaya çıktılar; ağaçlar ise yaklaşık 385 milyon yıl önce."],
 ["The Eiffel Tower can grow about 15 cm taller in summer as its iron expands in the heat.","Eyfel Kulesi yazın, demiri sıcakta genleştiği için yaklaşık 15 cm uzayabilir."],
-["Honey never really spoils: edible honey has been found in ancient Egyptian tombs.","Bal neredeyse hiç bozulmaz: Antik Mısır mezarlarında hâlâ yenebilir bal bulunmuştur."]
+["Honey never really spoils: edible honey has been found in ancient Egyptian tombs.","Bal neredeyse hiç bozulmaz: Antik Mısır mezarlarında hâlâ yenebilir bal bulunmuştur."],
+["A group of flamingos is called a “flamboyance”.", "Flamingo sürüsüne İngilizcede “flamboyance” denir."],
+["Honeybees tell each other where food is with a “waggle dance” that encodes direction and distance.", "Bal arıları yiyeceğin yerini, yön ve mesafeyi anlatan bir “sallanma dansı” ile birbirine bildirir."],
+["The Great Wall of China can’t be seen with the naked eye from the Moon — that’s a myth.", "Çin Seddi Ay’dan çıplak gözle görülemez; bu bir efsane."],
+["Venus spins the opposite way to most planets, so there the Sun rises in the west.", "Venüs çoğu gezegenin tersi yönde döner; orada Güneş batıdan doğar."],
+["Sound travels roughly four times faster in water than in air.", "Ses suda havaya göre yaklaşık dört kat daha hızlı yayılır."],
+["Istanbul’s Grand Bazaar is one of the oldest and largest covered markets in the world, with around 4,000 shops.", "İstanbul’daki Kapalıçarşı, yaklaşık 4.000 dükkânıyla dünyanın en eski ve en büyük kapalı çarşılarından biridir."],
+["Bananas are very slightly radioactive because they contain potassium-40.", "Muzlar potasyum-40 içerdiği için çok hafif radyoaktiftir."],
+["Earth’s days are slowly getting longer — by around 2 milliseconds per century — as tides slow its spin.", "Gelgitler Dünya’nın dönüşünü yavaşlattığı için günler her yüzyılda yaklaşık 2 milisaniye uzuyor."],
+["An adult human body is made of roughly 37 trillion cells.", "Yetişkin bir insan vücudu yaklaşık 37 trilyon hücreden oluşur."],
+["Lake Van in eastern Turkey is the largest soda lake on Earth.", "Doğu Anadolu’daki Van Gölü, dünyanın en büyük sodalı gölüdür."],
+["Derinkuyu, an underground city in Cappadocia, goes down about 85 metres and could shelter thousands of people.", "Kapadokya’daki Derinkuyu yeraltı şehri yaklaşık 85 metre derine iner ve binlerce kişiyi barındırabilirdi."],
+["The world’s shortest scheduled flight, between Westray and Papa Westray in Orkney, can take under two minutes.", "Dünyanın en kısa tarifeli uçuşu, Orkney’deki Westray ile Papa Westray arasında, iki dakikadan kısa sürebiliyor."],
+["Big Ben is the name of the great bell, not the tower — the tower is the Elizabeth Tower.", "Big Ben kulenin değil büyük çanın adıdır; kulenin adı Elizabeth Kulesi’dir."],
+["Mount Everest still grows by a few millimetres a year as the Indian plate pushes north.", "Hint levhası kuzeye ittikçe Everest Dağı her yıl birkaç milimetre yükselmeye devam ediyor."],
+["The Atlantic Ocean widens by about 2–3 cm a year — roughly the speed your fingernails grow.", "Atlas Okyanusu her yıl yaklaşık 2–3 cm genişliyor; bu kabaca tırnaklarının uzama hızı."],
+["Sharks have no bones: their skeletons are made of cartilage.", "Köpekbalıklarının kemiği yoktur; iskeletleri kıkırdaktan oluşur."],
+["In 1947 engineers found a real moth stuck in a Harvard computer’s relay — an early, literal computer “bug”.", "1947’de mühendisler Harvard’daki bir bilgisayarın rölesinde gerçek bir güve buldu; erken dönem, kelimenin tam anlamıyla bir bilgisayar “bug”ı."],
+["The QWERTY keyboard layout dates back to typewriters of the 1870s.", "QWERTY klavye düzeni 1870’lerin daktilolarına dayanır."],
+["Antarctica’s ice holds around 70% of the world’s fresh water.", "Antarktika’daki buzlar dünyadaki tatlı suyun yaklaşık %70’ini barındırır."],
+["A lightning bolt can be about five times hotter than the surface of the Sun.", "Bir yıldırım, Güneş’in yüzeyinden yaklaşık beş kat daha sıcak olabilir."],
+["Russia spans 11 time zones.", "Rusya 11 saat dilimine yayılır."],
+["Water expands by about 9% when it freezes — that’s why ice floats.", "Su donunca yaklaşık %9 genleşir; buzun yüzmesinin nedeni budur."],
+["The English word “kiosk” comes from Turkish “köşk”, via French.", "İngilizcedeki “kiosk” kelimesi Fransızca üzerinden Türkçe “köşk”ten gelir."],
+["“Tulip” is thought to come from the Turkish word for turban, “tülbent”, via Persian.", "“Tulip” (lale) kelimesinin Farsça üzerinden Türkçe “tülbent”ten geldiği düşünülür."],
+["The Ottoman Empire lasted more than 600 years, from around 1299 to 1922.", "Osmanlı İmparatorluğu yaklaşık 1299’dan 1922’ye kadar, 600 yılı aşkın sürdü."],
+["Turkey drinks more tea per person than any other country.", "Kişi başına en çok çay tüketen ülke Türkiye’dir."],
+["A blue whale’s heart can weigh around 180 kg.", "Bir mavi balinanın kalbi yaklaşık 180 kg gelebilir."],
+["Earth isn’t a perfect sphere — it bulges at the equator because of its spin.", "Dünya tam bir küre değildir; dönüşü nedeniyle ekvatorda şişkindir."],
+["The Sun contains about 99.8% of all the mass in the Solar System.", "Güneş, Güneş Sistemi’ndeki toplam kütlenin yaklaşık %99,8’ini oluşturur."],
+["The Hundred Years’ War actually lasted 116 years, from 1337 to 1453.", "Yüz Yıl Savaşları aslında 1337’den 1453’e kadar 116 yıl sürdü."],
+["Napoleon wasn’t unusually short — at about 1.69 m he was average for his time.", "Napolyon aslında kısa değildi; yaklaşık 1,69 m boyuyla döneminin ortalamasındaydı."],
+["Humans and chimpanzees share roughly 98–99% of their DNA.", "İnsanlar ve şempanzeler DNA’larının yaklaşık %98–99’unu paylaşır."],
+["The Moon is drifting away from Earth by about 3.8 cm a year.", "Ay, Dünya’dan her yıl yaklaşık 3,8 cm uzaklaşıyor."],
+["English borrowed “yoghurt” from Turkish.", "İngilizce “yoghurt” kelimesini Türkçeden almıştır."],
+["The oldest known musical instruments are bone flutes around 40,000 years old.", "Bilinen en eski müzik aletleri, yaklaşık 40.000 yıllık kemik flütlerdir."],
+["Mozart wrote his first symphony when he was eight.", "Mozart ilk senfonisini sekiz yaşındayken yazdı."],
+["The Netherlands has more bicycles than people.", "Hollanda’da insan sayısından fazla bisiklet var."],
+["Istanbul is a major city that spans two continents, Europe and Asia.", "İstanbul, Avrupa ve Asya olmak üzere iki kıtaya yayılan büyük bir şehirdir."]
 ];
 
 const MODS={
@@ -280,7 +323,7 @@ const resumeGame=()=>{if(pausedAt){pausedTotal+=Date.now()-pausedAt;pausedAt=0}}
 const askLeave=()=>{pauseGame();overlay('Leave this round?','Answers you’ve already given are saved, but the round will end.',[['Keep going',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])};
 const exp=(en,tr)=>`<div class="exp"><div class="exph"><p>${en}</p><button class="qm" data-act="tr" aria-label="Show Turkish" aria-expanded="false"></button></div><p class="tr" hidden>${tr}</p></div>`;
 let onHome=false,loadedAt=Date.now();
-const paint=html=>{onHome=false;app.innerHTML=html;window.scrollTo(0,0)};
+const paint=html=>{onHome=false;showNav(false);app.innerHTML=html;app.scrollTop=0};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&TIMED&&!pausedAt){pauseGame();overlay('Paused','Your round is on hold.',[['Resume',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])}if(document.visibilityState==='visible'&&onHome&&Date.now()-loadedAt>30*60e3)location.reload()});
 
 app.addEventListener('click',e=>{
@@ -300,10 +343,10 @@ const spoken=q=>{if(q.mod==='wf')return q.o[q.a];if(q.mod==='en'){const m=q.q.ma
 const lev=(a,b)=>{const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]};
 const SPK='<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 8h3l4-3v10l-4-3H3z" fill="currentColor"/><path d="M13 7a4 4 0 0 1 0 6M15.5 4.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>';
 function quiz(items,title,done,again){
-  let i=0,right=0;ROUND=true;
+  let i=0,right=0,rvn=0;ROUND=true;showNav(false);
   const step=()=>{
     stopTimers();
-    if(i>=items.length){ROUND=false;TIMED=false;done?done(right,items.length):quizEnd(right,items.length,title,again);return}
+    if(i>=items.length){ROUND=false;TIMED=false;done?done(right,items.length,rvn):quizEnd(right,items.length,title,again,rvn);return}
     const q=items[i],m=q.tag?{name:q.tag,col:MODS.vm.col}:MODS[q.mod],order=shuffle(q.o.map((_,k)=>k));
     let picked=null,lvMsg='',typed='',note='';let typing=q.mod==='wf'&&S.opt.type;TIMED=q.mod==='wf';pausedAt=0;pausedTotal=0;
     const draw=()=>{
@@ -311,14 +354,14 @@ function quiz(items,title,done,again){
       const w=picked!==null?spoken(q):'';
       const fb=picked===null?'':`<p class="verdict ${picked===q.a?'g':'r'}">${picked===q.a?'Correct':picked===-1?'Time’s up — counted as wrong':picked===-2?`Not quite — you typed “${typed.replace(/[<>&"]/g,'')}”`:'Not quite'}</p>${note}${exp(q.en,q.tr)}${lvMsg}<div class="tools">${w?`<button class="tool" data-act="say" data-arg="${w.replace(/"/g,'')}">${SPK} Hear “${w}”</button>`:''}${q.gen?'':S.flags[q.id]?'<span class="tool done">Reported</span>':'<button class="tool" data-act="flag">Report a problem</button>'}</div><button class="btn" data-act="next">${i+1<items.length?'Next':'Finish'}</button>`;
       const body=typing&&picked===null?`<div class="typebox"><input id="ti" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the word" aria-label="Your answer"><button class="btn" data-act="chk">Check</button><button class="tool" data-act="giveup">Show options instead</button></div>`:`<div class="opts${q.vis?' vis':''}">${opts}</div>`;
-      const top=window.scrollY;
+      const top=app.scrollTop;
       app.innerHTML=head(title,`${i+1} / ${items.length}`)+`<main class="wrap"><div class="bar"><i style="width:${(i+(picked!==null?1:0))/items.length*100}%"></i></div><p class="tag" style="color:${m.col}">${m.name}${q.mod==='wf'?' · find the word':''}${LEVELED.includes(q.mod)?` · ${LVN[q.l]}`:''}</p>${q.ctx?`<div class="ctx">${q.ctx}</div>`:''}<h2 class="q">${q.q}</h2>${q.mod==='wf'&&picked===null?'<div class="timer"><i id="tbar"></i></div>':''}${body}${fb}</main>`;
-      window.scrollTo(0,top);
+      app.scrollTop=top;
       const ti=document.getElementById('ti');if(ti){ti.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();H.chk()}});setTimeout(()=>ti.focus(),50)}
     };
     const answer=()=>{
       const ok=picked===q.a;if(ok)right++;
-      TIMED=false;if(!q.gen){S.seen[q.id]=(S.seen[q.id]||0)+1;markReview(q.id,ok)}
+      TIMED=false;if(!q.gen){S.seen[q.id]=(S.seen[q.id]||0)+1;markReview(q.id,ok);if(!ok)rvn++}
       const mv=adapt(q.mod,ok);addStats(q.mod,ok?1:0,ok?0:1);
       lvMsg=mv?`<p class="note">${mv==='up'?'Level up':'Level adjusted'}: ${m.name} is now ${lvName(q.mod,S.lvl[q.mod])}.</p>`:'';
       draw();
@@ -329,7 +372,7 @@ function quiz(items,title,done,again){
       chk:()=>{if(picked!==null)return;const v=($('#ti')||{}).value||'';typed=v.trim();if(!typed)return;stopTimers();const ans=q.o[q.a].toLowerCase(),t=typed.toLowerCase();
         if(t===ans)picked=q.a;else if(ans.length>5&&lev(t,ans)===1){picked=q.a;note=`<p class="note">Small typo — it’s spelled “${q.o[q.a]}”.</p>`}else picked=-2;answer()},
       giveup:()=>{if(picked!==null)return;typing=false;draw()}};
-    window.scrollTo(0,0);draw();
+    app.scrollTop=0;draw();
     if(q.mod==='wf'){
       const T=typing?30000:20000,t0=now();
       timers.push(setInterval(()=>{const f=1-(now()-t0)/T,b=document.getElementById('tbar');if(b)b.style.width=Math.max(0,f*100)+'%';if(f<=0&&picked===null){stopTimers();picked=-1;answer()}},100));
@@ -337,9 +380,11 @@ function quiz(items,title,done,again){
   };
   step();
 }
-function quizEnd(r,n,title,again){
-  const p=Math.round(r/n*100);
-  paint(head(title)+`<main class="wrap"><h2 class="big">${p>=80?'Excellent work':p>=50?'Good effort':'Keep at it'}</h2><div class="stats"><div class="st"><b>${r}/${n}</b><span>correct</span></div><div class="st"><b>${p}%</b><span>accuracy</span></div><div class="st"><b>${n-r}</b><span>to review</span></div></div>${exp(n-r?'Questions you missed will come back in Review tomorrow, so the right answer sticks.':'A clean sheet — nothing added to Review.',n-r?'Kaçırdığın sorular yarın Review bölümünde tekrar karşına çıkacak; böylece doğru cevap kalıcı olur.':'Hepsi doğru — Review’a hiçbir şey eklenmedi.')}<div class="row">${again?'<button class="btn" data-act="again">Another round</button>':''}<button class="btn ghost" data-act="home">Done</button></div></main>`);
+function quizEnd(r,n,title,again,rvn=0){
+  const p=Math.round(r/n*100),miss=n-r;
+  const en=!miss?'A clean sheet — nothing to review.':rvn?`${rvn} question${rvn>1?'s':''} you missed will come back in Review tomorrow, then again after a few days, so the right answer sticks.`:'This round’s questions are made fresh each time, so they don’t go into Review — read the explanations to learn from the misses.';
+  const tr=!miss?'Hepsi doğru, tekrar edilecek soru yok.':rvn?`Kaçırdığın ${rvn} soru yarın Review’da tekrar karşına çıkacak, ardından birkaç gün arayla yeniden gelecek; böylece doğru cevap kalıcı olur.`:'Bu turdaki sorular her seferinde yeniden üretildiği için Review’a eklenmez; kaçırdıklarının açıklamalarını okuyarak öğrenebilirsin.';
+  paint(head(title)+`<main class="wrap"><h2 class="big">${p>=80?'Excellent work':p>=50?'Good effort':'Keep at it'}</h2><div class="stats"><div class="st"><b>${r}/${n}</b><span>correct</span></div><div class="st"><b>${p}%</b><span>accuracy</span></div>${rvn?`<div class="st"><b>${rvn}</b><span>to review</span></div>`:''}</div>${exp(en,tr)}<div class="row">${again?'<button class="btn" data-act="again">Another round</button>':''}<button class="btn ghost" data-act="home">Done</button></div></main>`);
   H={again};
 }
 
@@ -375,7 +420,7 @@ function digits(fin){
   };
   const ask=()=>{
     paint(head('Number Memory',`${trial+1} / ${TRIALS}`)+`<main class="wrap"><p class="hint">Type the number you saw.</p><div class="stage"><span class="num" id="inp">&nbsp;</span></div><div class="pad">${['1','2','3','4','5','6','7','8','9','del','0','ok'].map(k=>`<button class="key${k==='ok'?' okk':''}" data-act="k" data-arg="${k}" aria-label="${k==='del'?'Delete':k==='ok'?'Submit':k}">${k==='del'?'⌫':k==='ok'?'OK':k}</button>`).join('')}</div></main>`);
-    H={k:k=>{if(k==='ok')return check();if(k==='del')input=input.slice(0,-1);else if(input.length<L+3)input+=k;$('#inp').textContent=input||' '}};
+    H={k:k=>{if(k==='ok'){if(!input)return;return check()}if(k==='del')input=input.slice(0,-1);else if(input.length<L+3)input+=k;$('#inp').textContent=input||' '}};
   };
   const check=()=>{
     const good=input===target;trial++;if(good){ok++;best=Math.max(best,L)}else bad++;
@@ -529,12 +574,12 @@ const GENS=[
  {l:3,f:()=>{const s=rnd(0,7),c=rnd(0,3),st=(k,j=k)=>dot(s-2*k,c+2*j);return{fr:[0,1,2].map(k=>st(k)),ans:st(3),wr:[st(3,2),st(2,3),dot(s-5,c+2),dot(s-7,c)],en:'The dot jumps two squares anticlockwise each time, and its colour alternates between two colours.',tr:'Nokta her adımda saat yönünün tersine iki kare atlıyor ve rengi iki renk arasında gidip geliyor.'}}}
 ];
 const skey=s=>JSON.stringify(s);
-function visItem(lv){
+function visItem(lv,mod='vm'){
   const pool=GENS.filter(g=>g.l===lv),g=pool[rnd(0,pool.length-1)].f();
   const seen=new Set([skey(g.ans)]),opts=[g.ans];
   for(const w of g.wr){if(opts.length>=4)break;if(w.type==='count'&&(w.n<1||w.n>9))continue;const k=skey(w);if(!seen.has(k)){seen.add(k);opts.push(w)}}
   const ord=shuffle(opts.map((_,i)=>i));
-  return{mod:'vm',tag:'Visual Patterns',gen:true,vis:true,id:'gen',l:lv,q:'Which panel comes next?',ctx:`<div class="seqrow">${g.fr.map(panel).join('')}<span class="qmark">?</span></div>`,o:ord.map(i=>panel(opts[i])),a:ord.indexOf(0),en:g.en,tr:g.tr};
+  return{mod,tag:mod==='vm'?'Visual Patterns':null,gen:true,vis:true,id:'gen',l:lv,q:'Which panel comes next?',ctx:`<div class="seqrow">${g.fr.map(panel).join('')}<span class="qmark">?</span></div>`,o:ord.map(i=>panel(opts[i])),a:ord.indexOf(0),en:g.en,tr:g.tr};
 }
 function patternGame(fin){
   const lv=S.brain.vp||1;
@@ -626,7 +671,7 @@ function rotGame(fin){
 function readRecall(){
   stopTimers();
   const L=curLv('rr'),p=shuffle(RR).sort((a,b)=>(S.seen[a.id]||0)*1.5+Math.abs(a.l-L)-((S.seen[b.id]||0)*1.5+Math.abs(b.l-L)))[0];
-  ROUND=true;const words=p.text.split(/\s+/).length,t0=Date.now();
+  ROUND=false;const words=p.text.split(/\s+/).length,t0=Date.now();
   paint(head('Read & Recall')+`<main class="wrap"><p class="tag" style="color:${MODS.rr.col}">${LVN[p.l]} · ${words} words</p><h2 class="q">${p.title}</h2><div class="passage">${p.text}</div><p class="note">Read it carefully. When you continue, the text disappears and you’ll answer ${p.qs.length} questions from memory.</p><button class="btn" data-act="go">I’ve read it</button></main>`);
   H={go:()=>{
     const wpm=Math.round(words/Math.max(.1,(Date.now()-t0)/60000));S.seen[p.id]=(S.seen[p.id]||0)+1;save();
@@ -687,7 +732,7 @@ function newsHub(){
   H={wk:a=>{const [src,i]=a.split(':'),list=src==='c'?wk:weeksOf(ARCH||[]),w=list[+i];if(w)quiz(shuffle(w.items),w.w,null,newsHub)}};
   if(ARCH)showArch();else fetch('data/nw-archive.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(a=>{ARCH=(Array.isArray(a)?a:[]).map(x=>({mod:'nw',q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:2,w:x.w||'',d:x.d||'',id:'nw'+hid(x.q+(x.c||''))}));showArch()});
 }
-const runMod=m=>m==='nw'?newsHub():m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,3),rsNum(curLv('rs')),visItem(curLv('rs')),visItem(curLv('rs'))]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
+const runMod=m=>m==='nw'?newsHub():m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,3),rsNum(curLv('rs')),visItem(curLv('rs'),'rs'),visItem(curLv('rs'),'rs')]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
 function runReview(){
   const d=dueIds();
   if(!d.length){
@@ -701,7 +746,7 @@ function daily(){
   stopTimers();
   const g=shuffle([...Object.values(GAMES),...Object.values(VGAMES)])[0];
   const seen=new Set(),mix=[];let gi=0;
-  [...dueIds().slice(0,3).map(id=>ALL[id]),...pickItems('gk',3),...pickItems('en',3),...pickItems('wf',2),...pickItems('rs',1),visItem(curLv('rs')),estItem(curLv('es')),...shuffle((recallSet()||{items:latestNews()}).items).slice(0,2)].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
+  [...dueIds().slice(0,3).map(id=>ALL[id]),...pickItems('gk',3),...pickItems('en',3),...pickItems('wf',2),...pickItems('rs',1),visItem(curLv('rs'),'rs'),estItem(curLv('es')),...shuffle((recallSet()||{items:latestNews()}).items).slice(0,2)].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
   g.run(r=>brainEnd(r,null,()=>quiz(mix,'Daily Session',(right,n)=>{S.daily[today()]=1;save();
     const p=Math.round(right/n*100);
     paint(head('Daily Session')+`<main class="wrap"><h2 class="big">Session complete</h2><div class="stats"><div class="st"><b>${right}/${n}</b><span>questions</span></div><div class="st"><b>${p}%</b><span>accuracy</span></div><div class="st"><b>${streak()}</b><span>day streak</span></div></div>${exp('Done for today. Little and often beats long and rare — see you tomorrow.','Bugünlük bu kadar. Az ama sık çalışmak, uzun ama seyrek çalışmaktan daha etkilidir — yarın görüşürüz.')}<button class="btn" data-act="home">Done</button></main>`);H={};
@@ -715,10 +760,13 @@ const TABS=[['today','Today','<circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v
  ['play','Play','<rect x="2.5" y="2.5" width="6.5" height="6.5" rx="1.8"/><rect x="11" y="2.5" width="6.5" height="6.5" rx="1.8"/><rect x="2.5" y="11" width="6.5" height="6.5" rx="1.8"/><rect x="11" y="11" width="6.5" height="6.5" rx="1.8"/>'],
  ['learn','Learn','<path d="M2.5 4.5h5a2.5 2.5 0 0 1 2.5 2.5v10a2 2 0 0 0-2-2H2.5zM17.5 4.5h-5A2.5 2.5 0 0 0 10 7v10a2 2 0 0 1 2-2h5.5z"/>'],
  ['progress','Progress','<path d="M4 17V10M10 17V4M16 17v-5"/>']];
-const tabbar=()=>`<nav class="tabs" aria-label="Sections">${TABS.map(([k,l,ic])=>`<button data-act="tab" data-arg="${k}" class="${TAB===k?'on':''}"${TAB===k?' aria-current="page"':''}><svg viewBox="0 0 20 20" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg><span>${l}</span></button>`).join('')}</nav>`;
+const navHTML=()=>`${TABS.map(([k,l,ic])=>`<button data-act="tab" data-arg="${k}" class="${TAB===k?'on':''}"${TAB===k?' aria-current="page"':''}><svg viewBox="0 0 20 20" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg><span>${l}</span></button>`).join('')}`;
+const tabbar=()=>'';
+const showNav=on=>{const n=document.getElementById('nav');if(!n)return;if(on){n.innerHTML=navHTML();n.hidden=false}else n.hidden=true};
+document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('[data-act=tab]');if(!b)return;TAB=b.dataset.arg;goTab(TAB)});
 const GEAR='<button class="gear" data-act="gear" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>';
 const tabHead=(title,sub='')=>`<header class="hero slim"><div>${sub?`<p class="date">${sub}</p>`:''}<h1>${title}</h1></div>${GEAR}</header>`;
-function goTab(t){stopTimers();ROUND=false;TIMED=false;TAB=t;({today:todayTab,play:playTab,learn:learnTab,progress:progressTab})[t]();onHome=true}
+function goTab(t){stopTimers();ROUND=false;TIMED=false;TAB=t;({today:todayTab,play:playTab,learn:learnTab,progress:progressTab})[t]();showNav(true);onHome=true}
 const home=()=>goTab(TAB);
 const recallSet=()=>{const t=today(),days=[...new Set(BANK.nw.map(q=>q.day).filter(d=>d&&d<t))].sort().reverse();if(!days.length)return null;return{day:days[0],items:BANK.nw.filter(q=>q.day===days[0])}};
 const cardInfo=k=>{
@@ -732,20 +780,20 @@ function todayTab(){
   const done=S.daily[t],due=dueIds().length,rec=recallSet();
   const mon=dayOff(t,-6),wkq=new Date().getDay()===0?BANK.nw.filter(q=>q.day&&q.day>=mon):[];
   const brief=BRIEF&&BRIEF.items&&BRIEF.items.length?`<section class="fact brief"><p class="tag">${BRIEF.date===t?'Today’s briefing':'Latest briefing · '+esc(fmtDay(BRIEF.date))}</p>${BRIEF.items.map(it=>`<details class="bi"><summary>${esc(it.h)}</summary>${exp(esc(it.en),esc(it.tr))}${it.src?`<p class="note">Source: ${esc(it.src)}</p>`:''}</details>`).join('')}<p class="note">Questions on these stories arrive tomorrow — read them now, recall them later.</p></section>`:'';
-  paint(`<header class="hero"><div><p class="date">${new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}</p><h1>Brain Gym</h1></div><div class="hr"><div class="streak"><b>${streak()}</b><span>day streak</span></div>${GEAR}</div></header>
+  paint(`<header class="hero"><div><p class="date">${new Date().toLocaleDateString('en-GB',{weekday:innerWidth<380?'short':'long',day:'numeric',month:innerWidth<380?'short':'long'})}</p><h1>Brain Gym</h1></div><div class="hr"><div class="streak"><b>${streak()}</b><span>day streak</span></div>${GEAR}</div></header>
   <main class="wrap tabbed">
   <button class="daily${done?' done':''}" data-act="daily"><span><b>Daily Session</b><small>${done?'Done today — go again?':'About 12 minutes · a bit of everything'}</small></span><span class="go">Start</span></button>
   ${brief}
   <div class="list" style="margin-top:14px">
   ${rec&&!S.recall[rec.day]?`<button class="card" style="--c:${MODS.nw.col}" data-act="recall"><i class="dot"></i><span><b>News recall</b><small>${rec.items.length} questions on ${esc(fmtDay(rec.day))}’s briefing</small></span><em>Start</em></button>`:''}
   ${wkq.length>=3?`<button class="card" style="--c:${MODS.nw.col}" data-act="wkq"><i class="dot"></i><span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><em>${wkq.length} questions</em></button>`:''}
-  <button class="card" style="--c:${MODS.rv.col}" data-act="review"><i class="dot"></i><span><b>Review</b><small>Your mistakes, spaced out over time</small></span><em>${due?due+' due':'All clear'}</em></button>
+  <button class="card" style="--c:${MODS.rv.col}" data-act="review"><i class="dot"></i><span><b>Review</b><small>Your mistakes, spaced out over time</small></span><em>${due?due+' due':(()=>{const w=Object.keys(S.review).filter(id=>ALL[id]&&!S.flags[id]).length;return w?w+' waiting':'All clear'})()}</em></button>
   </div>
   ${new Date().getDay()===0&&week(0).n?`<section class="fact"><p class="tag">Your week</p>${weeklyHTML()}</section>`:''}
   <section class="fact"><p class="tag">Fact of the day</p>${exp(f[0],f[1])}</section>
   </main>`+tabbar());
   H={daily,review:runReview,
-    recall:()=>quiz(shuffle(rec.items),'News recall',(r,n)=>{S.recall[rec.day]=1;save();quizEnd(r,n,'News recall')}),
+    recall:()=>quiz(shuffle(rec.items),'News recall',(r,n,rv)=>{S.recall[rec.day]=1;save();quizEnd(r,n,'News recall',null,rv)}),
     wkq:()=>quiz(shuffle(wkq).slice(0,12),'This week’s news',null,null)};
 }
 function playTab(){
@@ -795,7 +843,7 @@ function settingsScreen(){
   <button class="btn ghost" data-act="reset" style="color:var(--r)">Reset all progress</button></section></main>`);
   const msg=s=>{$('#bmsg').textContent=s};
   const copyTxt=(txt,ok)=>{$('#bk').value=txt;try{navigator.clipboard.writeText(txt).then(()=>msg(ok),()=>{$('#bk').select();msg('Select the text above and copy it.')})}catch(e){$('#bk').select();msg('Select the text above and copy it.')}};
-  const keep=()=>{const y=window.scrollY;settingsScreen();window.scrollTo(0,y)};
+  const keep=()=>{const y=app.scrollTop;settingsScreen();app.scrollTop=y};
   H={
     copy:()=>copyTxt(JSON.stringify(S),'Backup copied.'),
     restore:()=>{try{const o=JSON.parse($('#bk').value);if(!o||typeof o!=='object'||!o.stats)throw 0;S=load(o);save();applyOpts();settingsScreen();msg('Backup restored.')}catch(e){msg('That doesn’t look like a valid backup.')}},
@@ -808,7 +856,7 @@ function settingsScreen(){
     repclear:()=>{S.flags={};save();keep()}
   };
 }
-const applyOpts=()=>{try{document.body.style.zoom={s:.92,m:1,l:1.12}[S.opt.fs]||1}catch(e){}
+const applyOpts=()=>{try{const z={s:.92,m:1,l:1.12}[S.opt.fs]||1;app.style.zoom=z===1?'':String(z)}catch(e){}
   const cb=!!S.opt.cb,p=cb?['#E69F00','#56B4E9','#F0E442','#CC79A7']:['#ff6161','#4ea8ff','#ffd23f','#3ddc84'];VC.splice(0,4,...p);SC.splice(0,4,...p)};
 
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
