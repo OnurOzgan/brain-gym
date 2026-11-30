@@ -182,6 +182,24 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .hero .hr{display:flex;gap:10px;align-items:flex-start}
 .hero.slim{align-items:flex-start}
 @media(max-width:360px){.hero{padding-top:16px}.hero h1{font-size:28px}.hero.slim h1{font-size:26px}.hero .date{font-size:13px}.streak{padding:6px 10px}.streak b{font-size:22px}.streak span{font-size:12px}.gear{width:40px;height:40px}}
+.plan{margin:14px 0;background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:14px 14px 6px}
+.planh{display:flex;align-items:center;gap:14px;margin-bottom:6px}.planh .pt{font-size:18px}
+.ring circle{transition:stroke-dashoffset .6s ease}
+.prows{display:grid}
+.prow2{display:flex;gap:12px;align-items:center;text-align:left;padding:10px 4px;border-top:1px solid var(--line);min-height:56px}
+.prow2:first-child{border-top:0}
+.prow2 span{display:flex;flex-direction:column}.prow2 b{font-size:16px}.prow2 small{color:var(--mut);font-size:13px}
+.prow2.dn b{color:var(--mut);text-decoration:line-through;text-decoration-color:var(--line)}
+.dk{margin-top:12px}
+.tr2{display:block;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);color:#c3c9d1}
+.newb{position:absolute;top:12px;right:12px;font-size:12px;font-weight:800;color:#0f1114;background:var(--c);border-radius:999px;padding:2px 8px}
+.card{position:relative}
+.ghr{display:grid;grid-template-columns:minmax(0,1fr) 110px 18px;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.ghr:first-of-type{border-top:0}.ghr span{display:flex;flex-direction:column}.ghr small{color:var(--mut);font-size:12px}
+.spark{display:flex;align-items:flex-end;gap:3px;height:34px}.spark i{flex:1;background:var(--acc);border-radius:2px;min-height:3px;opacity:.85}
+.ghr em{font-style:normal;font-size:12px}.ghr em.up{color:var(--g)}.ghr em.dn{color:var(--r)}
+.offline{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.mbox .row{grid-template-columns:1fr}
 @keyframes pop{from{transform:translateY(6px);opacity:0}}
 @media(max-width:380px){.cards{gap:8px}.card{padding:12px}h1{font-size:30px}.prow{grid-template-columns:7.5em minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -276,7 +294,7 @@ const lvName=(m,l)=>m==='en'||m==='wf'?`${LVN[l]} (${['','B2','C1','C2'][l]})`:L
 const $=s=>document.querySelector(s);
 const app=$('#app');
 const KEY='braingym_v1';
-const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false}});
+const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false});
 const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return r};
 let S;
 try{S=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=blank()}
@@ -320,16 +338,20 @@ const overlay=(title,text,btns)=>{const o=document.createElement('div');o.classN
 const pauseGame=()=>{if(!pausedAt)pausedAt=Date.now()};
 const resumeGame=()=>{if(pausedAt){pausedTotal+=Date.now()-pausedAt;pausedAt=0}};
 const askLeave=()=>{pauseGame();overlay('Leave this round?','Answers you’ve already given are saved, but the round will end.',[['Keep going',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])};
-const exp=(en,tr)=>`<div class="exp"><div class="exph"><p>${en}</p><button class="qm" data-act="tr" aria-label="Show Turkish" aria-expanded="false"></button></div><p class="tr" hidden>${tr}</p></div>`;
+const exp=(en,tr)=>{const on=typeof S!=='undefined'&&S.opt&&S.opt.tr;return `<div class="exp"><div class="exph"><p>${en}</p><button class="qm" data-act="tr" aria-label="Show Turkish" aria-expanded="${on?'true':'false'}"></button></div><p class="tr"${on?'':' hidden'}>${tr}</p></div>`};
 let onHome=false,loadedAt=Date.now();
 const paint=html=>{onHome=false;showNav(false);app.innerHTML=html;app.scrollTop=0};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&TIMED&&!pausedAt){pauseGame();overlay('Paused','Your round is on hold.',[['Resume',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])}if(document.visibilityState==='visible'&&onHome&&Date.now()-loadedAt>30*60e3)location.reload()});
 
+const goBack=()=>{if(document.querySelector('.modal'))return;if(ROUND)askLeave();else{stopTimers();goTab(TAB)}};
+let sw=null;
+app.addEventListener('touchstart',e=>{const t=e.touches[0];sw=t.clientX<28?{x:t.clientX,y:t.clientY}:null},{passive:true});
+app.addEventListener('touchend',e=>{if(!sw||onHome)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=Math.abs(t.clientY-sw.y);sw=null;if(dx>70&&dy<60)goBack()},{passive:true});
 app.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act;
   if(a==='tr'){const t=b.closest('.exp').querySelector('.tr');t.hidden=!t.hidden;b.setAttribute('aria-expanded',String(!t.hidden));return}
-  if(a==='home'){if(ROUND)askLeave();else{stopTimers();goTab(TAB)}return}
+  if(a==='home'){goBack();return}
   if(a==='pause'){pauseGame();overlay('Paused','Take your time — the clock is stopped.',[['Resume',resumeGame],['Leave round',()=>{resumeGame();goTab(TAB)}]]);return}
   if(a==='gear'){settingsScreen();return}
   if(a==='tab'){TAB=b.dataset.arg;goTab(TAB);return}
@@ -342,7 +364,7 @@ const spoken=q=>{if(q.mod==='wf')return q.o[q.a];if(q.mod==='en'){const m=q.q.ma
 const lev=(a,b)=>{const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]};
 const SPK='<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 8h3l4-3v10l-4-3H3z" fill="currentColor"/><path d="M13 7a4 4 0 0 1 0 6M15.5 4.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>';
 function quiz(items,title,done,again){
-  let i=0,right=0,rvn=0;ROUND=true;showNav(false);
+  let i=0,right=0,rvn=0;ROUND=true;onHome=false;showNav(false);
   const step=()=>{
     stopTimers();
     if(i>=items.length){ROUND=false;TIMED=false;done?done(right,items.length,rvn):quizEnd(right,items.length,title,again,rvn);return}
@@ -351,8 +373,8 @@ function quiz(items,title,done,again){
     const draw=()=>{
       const opts=order.map(k=>{let c='opt';if(picked!==null)c+=k===q.a?' ok':k===picked?' bad':' dim';return `<button class="${c}" data-act="pick" data-arg="${k}"${picked!==null?' disabled':''}>${q.o[k]}</button>`}).join('');
       const w=picked!==null?spoken(q):'';
-      const fb=picked===null?'':`<p class="verdict ${picked===q.a?'g':'r'}">${picked===q.a?'Correct':picked===-1?'Time’s up — counted as wrong':picked===-2?`Not quite — you typed “${typed.replace(/[<>&"]/g,'')}”`:'Not quite'}</p>${note}${exp(q.en,q.tr)}${lvMsg}<div class="tools">${w?`<button class="tool" data-act="say" data-arg="${w.replace(/"/g,'')}">${SPK} Hear “${w}”</button>`:''}${q.gen?'':S.flags[q.id]?'<span class="tool done">Reported</span>':'<button class="tool" data-act="flag">Report a problem</button>'}</div><button class="btn" data-act="next">${i+1<items.length?'Next':'Finish'}</button>`;
-      const body=typing&&picked===null?`<div class="typebox"><input id="ti" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the word" aria-label="Your answer"><button class="btn" data-act="chk">Check</button><button class="tool" data-act="giveup">Show options instead</button></div>`:`<div class="opts${q.vis?' vis':''}">${opts}</div>`;
+      const fb=picked===null?'':`<p class="verdict ${picked===q.a?'g':'r'}">${picked===q.a?'Correct':picked===-1?'Time’s up — counted as wrong':picked===-2?`Not quite — you typed “${typed.replace(/[<>&"]/g,'')}”`:picked===-3?'Here’s the answer':'Not quite'}</p>${note}${exp(q.en,q.tr)}${lvMsg}<div class="tools">${w?`<button class="tool" data-act="say" data-arg="${w.replace(/"/g,'')}">${SPK} Hear “${w}”</button>`:''}${q.gen?'':S.flags[q.id]?'<span class="tool done">Reported</span>':'<button class="tool" data-act="flag">Report a problem</button>'}</div><button class="btn" data-act="next">${i+1<items.length?'Next':'Finish'}</button>`;
+      const body=typing&&picked===null?`<div class="typebox"><input id="ti" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the word" aria-label="Your answer"><button class="btn" data-act="chk">Check</button><button class="tool" data-act="giveup">Show options instead</button></div>`:`<div class="opts${q.vis?' vis':''}">${opts}</div>${picked===null?'<button class="tool dk" data-act="dk">Don’t know — show me</button>':''}`;
       const top=app.scrollTop;
       app.innerHTML=head(title,`${i+1} / ${items.length}`)+`<main class="wrap"><div class="bar"><i style="width:${(i+(picked!==null?1:0))/items.length*100}%"></i></div><p class="tag" style="color:${m.col}">${m.name}${q.mod==='wf'?' · find the word':''}${LEVELED.includes(q.mod)?` · ${LVN[q.l]}`:''}</p>${q.ctx?`<div class="ctx">${q.ctx}</div>`:''}<h2 class="q">${q.q}</h2>${q.mod==='wf'&&picked===null?'<div class="timer"><i id="tbar"></i></div>':''}${body}${fb}</main>`;
       app.scrollTop=top;
@@ -370,7 +392,8 @@ function quiz(items,title,done,again){
       flag:(_,b)=>{S.flags[q.id]={q:q.q,m:q.mod,d:today()};delete S.review[q.id];save();b.outerHTML='<span class="tool done">Reported — it won’t be shown again</span>'},
       chk:()=>{if(picked!==null)return;const v=($('#ti')||{}).value||'';typed=v.trim();if(!typed)return;stopTimers();const ans=q.o[q.a].toLowerCase(),t=typed.toLowerCase();
         if(t===ans)picked=q.a;else if(ans.length>5&&lev(t,ans)===1){picked=q.a;note=`<p class="note">Small typo — it’s spelled “${q.o[q.a]}”.</p>`}else picked=-2;answer()},
-      giveup:()=>{if(picked!==null)return;typing=false;draw()}};
+      giveup:()=>{if(picked!==null)return;typing=false;draw()},
+      dk:()=>{if(picked!==null)return;stopTimers();picked=-3;answer()}};
     app.scrollTop=0;draw();
     if(q.mod==='wf'){
       const T=typing?30000:20000,t0=now();
@@ -403,7 +426,7 @@ function stroop(fin){
     if(acc<.85){en="Accuracy slipped. Try a tiny pause: notice the ink first, then tap. Speed comes once the habit is automatic.";tr="Doğruluk düştü. Kısa bir duraklama dene: önce mürekkebin rengine bak, sonra dokun. Alışkanlık oturunca hız kendiliğinden gelir."}
     else if(avg>950){en="Accurate but careful. Next round, push the pace a little — the goal is to stay right while getting faster.";tr="Doğru ama temkinli. Bir sonraki turda biraz hızlan; amaç hızlanırken doğruluğu korumak."}
     else{en="Fast and accurate. This trains you to block out distractions — the same skill you use to focus in a noisy room.";tr="Hızlı ve doğru. Bu oyun dikkat dağıtıcıları bastırmayı çalıştırır; gürültülü bir ortamda odaklanırken kullandığın beceri."}
-    fin({title:'Colour Clash',lines:[[best?'correct · new best':'correct',ok],['wrong',bad],['avg reaction',avg?avg+' ms':'—']],en,tr});
+    fin({title:'Colour Clash',score:ok,lines:[[best?'correct · new best':'correct',ok],['wrong',bad],['avg reaction',avg?avg+' ms':'—']],en,tr});
   };
   timers.push(setInterval(()=>{const left=Math.ceil((T-(now()-t0))/1000),e=$('#tl');if(e)e.textContent=Math.max(0,left);if(left<=0){stopTimers();end()}},200));
 }
@@ -428,7 +451,7 @@ function digits(fin){
   };
   const end=()=>{
     S.brain.span=L;S.brain.spanBest=Math.max(S.brain.spanBest||0,best);addStats('br',ok,bad);
-    fin({title:'Number Memory',lines:[['correct',`${ok}/${TRIALS}`],['longest recalled',best||'—'],['next start',L+' digits']],
+    fin({title:'Number Memory',score:best,lines:[['correct',`${ok}/${TRIALS}`],['longest recalled',best||'—'],['next start',L+' digits']],
       en:`Tip: chunk digits into groups of three, like a phone number (482-917). Three chunks are much easier to hold than nine single digits.${L>startL?' You moved up — nice.':''}`,
       tr:`İpucu: rakamları telefon numarası gibi üçlü gruplara böl (482-917). Dokuz ayrı rakam yerine üç grubu akılda tutmak çok daha kolay.${L>startL?' Seviye atladın — güzel.':''}`});
   };
@@ -458,7 +481,7 @@ function mathGame(fin){
     S.brain.math=lv;addStats('br',ok,bad);
     const en=move>0?`Level up! Over 90% accuracy on 12+ answers moves you to level ${lv}.`:move<0?`Level adjusted to ${lv} to build accuracy first — speed follows accuracy.`:"Tip: split hard sums into easy parts — 47 × 6 = (40 × 6) + (7 × 6) = 240 + 42 = 282.";
     const tr=move>0?`Seviye atladın! 12+ cevapta %90’ın üzerinde doğruluk seni ${lv}. seviyeye taşıdı.`:move<0?`Önce doğruluğu oturtmak için seviye ${lv}’e ayarlandı; hız doğruluğun arkasından gelir.`:"İpucu: zor işlemleri kolay parçalara böl — 47 × 6 = (40 × 6) + (7 × 6) = 240 + 42 = 282.";
-    fin({title:'Speed Maths',lines:[['correct',ok],['accuracy',n?Math.round(acc*100)+'%':'—'],['level',`${lv} / 5`]],en,tr});
+    fin({title:'Speed Maths',score:ok,lines:[['correct',ok],['accuracy',n?Math.round(acc*100)+'%':'—'],['level',`${lv} / 5`]],en,tr});
   };
   timers.push(setInterval(()=>{const left=Math.ceil((T-(now()-t0))/1000),e=$('#tl');if(e)e.textContent=Math.max(0,left);if(left<=0){stopTimers();end()}},200));
 }
@@ -491,7 +514,7 @@ function gridGame(fin){
     later(()=>{cells.forEach(i=>$('#c'+i).classList.remove('on'));$('#h').textContent='Now tap the squares you saw.';$('#st').textContent=`0 / ${K}`;live=true},1000+K*250);
   };
   const end=()=>{H={};S.brain.grid=K;S.brain.gridBest=Math.max(S.brain.gridBest||0,best);addStats('vm',ok,bad);
-    fin({title:'Pattern Recall',lines:[['correct',`${ok}/${TRIALS}`],['most squares',best||'—'],['next start',K+' squares']],
+    fin({title:'Pattern Recall',score:best,lines:[['correct',`${ok}/${TRIALS}`],['most squares',best||'—'],['next start',K+' squares']],
       en:'Tip: don’t memorise the squares one by one — see the shape they make together (an L, a zig-zag, a cluster in a corner). A shape is easier to hold than separate positions.',
       tr:'İpucu: kareleri tek tek ezberleme; birlikte oluşturdukları şekli gör (L harfi, zikzak, bir köşedeki küme). Bir şekli akılda tutmak, ayrı ayrı konumlardan daha kolaydır.'})};
   round();
@@ -511,7 +534,7 @@ function seqGame(fin){
     later(()=>{$('#h').textContent='Now tap them in the same order.';$('#st').textContent=`0 / ${L}`;live=true},700+L*STEP);
   };
   const end=()=>{H={};S.brain.seq=L;S.brain.seqBest=Math.max(S.brain.seqBest||0,best);addStats('vm',ok,bad);
-    fin({title:'Sequence',lines:[['correct',`${ok}/${TRIALS}`],['longest sequence',best||'—'],['next start',L+' steps']],
+    fin({title:'Sequence',score:best,lines:[['correct',`${ok}/${TRIALS}`],['longest sequence',best||'—'],['next start',L+' steps']],
       en:'Tip: trace the path with your eyes as it plays, and give it a rhythm or a story (“top corner, down, across”). Turning positions into a route makes them stick.',
       tr:'İpucu: yol oynarken gözünle takip et ve ona bir ritim ya da hikâye ver (“üst köşe, aşağı, karşıya”). Konumları bir rotaya dönüştürmek akılda kalmalarını sağlar.'})};
   round();
@@ -540,7 +563,7 @@ function spotGame(fin){
     },showT+900);
   };
   const end=()=>{H={};S.brain.spot=K;S.brain.spotBest=Math.max(S.brain.spotBest||0,best);addStats('vm',ok,bad);
-    fin({title:'Spot the Change',lines:[['correct',`${ok}/${TRIALS}`],['most shapes',best||'—'],['next start',K+' shapes']],
+    fin({title:'Spot the Change',score:best,lines:[['correct',`${ok}/${TRIALS}`],['most shapes',best||'—'],['next start',K+' shapes']],
       en:'Tip: scan in the same order every time — row by row, like reading — and name each item silently (“red circle, blue square…”). Words give your visual memory a second hook.',
       tr:'İpucu: her seferinde aynı sırayla tara (okur gibi satır satır) ve her şekli içinden adlandır (“kırmızı daire, mavi kare…”). Kelimeler görsel hafızana ikinci bir tutunma noktası verir.'})};
   round();
@@ -584,7 +607,7 @@ function patternGame(fin){
   const lv=S.brain.vp||1;
   quiz(Array.from({length:6},()=>visItem(lv)),'What Comes Next?',(r,n)=>{
     let nl=lv;if(r>=5&&lv<3)nl++;else if(r<=3&&lv>1)nl--;S.brain.vp=nl;save();
-    fin({title:'What Comes Next?',lines:[['correct',`${r}/${n}`],['this round',LVN[lv]],['next round',LVN[nl]]],
+    fin({title:'What Comes Next?',score:r,lines:[['correct',`${r}/${n}`],['this round',LVN[lv]],['next round',LVN[nl]]],
       en:nl>lv?'Level up! The next round uses trickier rules — often two at once.':nl<lv?'Level adjusted to lock in the basics first.':'Tip: check one thing at a time — position, then colour, then direction. Most patterns combine one or two simple rules.',
       tr:nl>lv?'Seviye atladın! Sonraki turda kurallar daha çetrefilli, çoğu zaman iki kural bir arada.':nl<lv?'Önce temelleri oturtmak için seviye düşürüldü.':'İpucu: her seferinde tek bir şeye bak: önce konum, sonra renk, sonra yön. Çoğu örüntü bir ya da iki basit kuralın birleşimidir.'});
   });
@@ -659,7 +682,7 @@ function rotGame(fin){
   };
   const end=()=>{H={};let nl=lv;if(ok>=9&&lv<3)nl++;else if(ok<=6&&lv>1)nl--;S.brain.rot=nl;S.brain.rotBest=Math.max(S.brain.rotBest||0,ok);addStats('vm',ok,bad);
     const avg=rts.length?(rts.reduce((x,y)=>x+y)/rts.length/1000).toFixed(1)+' s':'—';
-    fin({title:'Mental Rotation',lines:[['correct',`${ok}/${T}`],['avg time',avg],['next round',LVN[nl]]],
+    fin({title:'Mental Rotation',score:ok,lines:[['correct',`${ok}/${T}`],['avg time',avg],['next round',LVN[nl]]],
       en:(nl>lv?'Level up — next round uses bigger shapes. ':'')+'Tip: pick one distinctive part, like a corner or a “tail”, find it in the second shape, then check which side the rest of the shape is on.',
       tr:(nl>lv?'Seviye atladın; sonraki turda şekiller daha büyük. ':'')+'İpucu: köşe ya da “kuyruk” gibi belirgin bir parça seç, onu ikinci şekilde bul, sonra şeklin geri kalanının hangi tarafta olduğuna bak.'});
   };
@@ -674,7 +697,7 @@ function readRecall(){
   paint(head('Read & Recall')+`<main class="wrap"><p class="tag" style="color:${MODS.rr.col}">${LVN[p.l]} · ${words} words</p><h2 class="q">${p.title}</h2><div class="passage">${p.text}</div><p class="note">Read it carefully. When you continue, the text disappears and you’ll answer ${p.qs.length} questions from memory.</p><button class="btn" data-act="go">I’ve read it</button></main>`);
   H={go:()=>{
     const wpm=Math.round(words/Math.max(.1,(Date.now()-t0)/60000));S.seen[p.id]=(S.seen[p.id]||0)+1;save();
-    quiz(p.qs.map(x=>({mod:'rr',gen:true,id:'gen',l:p.l,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr})),'Read & Recall',(r,n)=>{
+    quiz(p.qs.map(x=>({mod:'rr',gen:true,id:'gen',l:p.l,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr})),'Read & Recall',(r,n)=>{S.rrd[today()]=1;save();
       paint(head('Read & Recall')+`<main class="wrap"><h2 class="big">${r===n?'Perfect recall':r>=n-1?'Strong recall':'Keep practising'}</h2><div class="stats"><div class="st"><b>${r}/${n}</b><span>correct</span></div><div class="st"><b>${wpm}</b><span>words / min</span></div><div class="st"><b>${LVN[curLv('rr')]}</b><span>level now</span></div></div>
       ${exp(wpm<120?'You read carefully — good. Comfortable reading for most adults is roughly 200–250 words a minute; speed comes with practice.':wpm>350&&r<n?'You read fast, but missed some details. Slow down slightly and picture each fact as you read.':'Tip: as you read, ask yourself “what are the numbers, names and places?” — those are what questions usually test.',wpm<120?'Dikkatli okudun, bu iyi. Çoğu yetişkin için rahat okuma hızı dakikada kabaca 200–250 kelime; hız pratikle gelir.':wpm>350&&r<n?'Hızlı okudun ama bazı ayrıntıları kaçırdın. Biraz yavaşla ve okurken her bilgiyi gözünde canlandır.':'İpucu: okurken kendine “sayılar, isimler ve yerler neler?” diye sor; sorular genelde bunları ölçer.')}
       <details class="pass"><summary>Show the passage again</summary><div class="passage">${p.text}</div></details>
@@ -710,7 +733,19 @@ const HUBS={
   br:{games:GAMES,note:'Short, timed rounds. Difficulty adapts to how you do.'},
   vm:{games:VGAMES,note:'Train how much you can see, hold and recall. Each game gets harder as you improve.'}
 };
-const playGame=(h,k)=>{stopTimers();ROUND=true;HUBS[h].games[k].run(r=>brainEnd(r,()=>playGame(h,k),null,h))};
+const HOW={
+ stroop:['A colour word appears in a different ink colour. Tap the colour of the <b>ink</b>, not the word. You have 30 seconds — quick but accurate.','Ekrandaki renk adı farklı bir mürekkep rengiyle yazılır. Kelimeye değil, <b>mürekkebin rengine</b> dokun. 30 saniyen var; hızlı ama doğru ol.'],
+ digits:['A number flashes on screen. Type it from memory. Get it right and the next one is a digit longer; miss and it gets shorter.','Ekranda bir sayı kısa süre görünür. Onu hafızandan yaz. Doğru bilirsen sonraki sayı bir basamak uzar, yanılırsan kısalır.'],
+ math:['Solve as many sums as you can in 45 seconds by tapping the right answer. Over 90% accuracy moves you up a level.','45 saniyede doğru cevaba dokunarak olabildiğince çok işlem çöz. %90’ın üzerinde doğruluk seni bir üst seviyeye taşır.'],
+ grid:['Some squares light up for a moment. When they go dark, tap the same squares. Each correct round adds a square.','Bazı kareler kısa süre yanar. Söndüklerinde aynı karelere dokun. Her doğru turda bir kare eklenir.'],
+ seq:['Squares flash one after another. Tap them in exactly the same order. The sequence grows when you get it right.','Kareler sırayla yanıp söner. Aynı sırayla dokun. Doğru yaptıkça dizi uzar.'],
+ spot:['Memorise a set of coloured shapes. After a short pause, one shape changes its colour or form — find it and tap it.','Renkli şekilleri ezberle. Kısa bir aradan sonra biri rengini ya da biçimini değiştirir; onu bul ve dokun.'],
+ next:['Three panels follow a hidden rule. Work out the rule and pick the panel that comes next.','Üç panel gizli bir kurala göre ilerler. Kuralı bul ve sıradaki paneli seç.'],
+ rot:['You’ll see two shapes. Decide whether the right one is the same shape turned around, or its mirror image.','İki şekil göreceksin. Sağdakinin soldakinin döndürülmüş hâli mi, yoksa ayna görüntüsü mü olduğuna karar ver.']};
+const gameKey=g=>Object.entries({...GAMES,...VGAMES}).find(([k,v])=>v===g)[0];
+const recScore=(k,v)=>{if(v==null||v==='—')return;const a=(S.hist[k]=S.hist[k]||[]);a.push({d:today(),v:+v||0});if(a.length>12)a.shift();save()};
+const withHow=(k,go)=>{if(S.howto[k]){go();return}const h=HOW[k];if(!h){go();return}const name=({...GAMES,...VGAMES})[k].name;overlay(name,`${h[0]}<span class="tr2">${h[1]}</span>`,[['Start',()=>{S.howto[k]=1;save();go()}],['Not now',()=>{}]])};
+const playGame=(h,k)=>withHow(k,()=>{stopTimers();ROUND=true;HUBS[h].games[k].run(r=>{recScore(k,r.score);brainEnd(r,()=>playGame(h,k),null,h)})});
 function hub(h){
   stopTimers();
   paint(head(MODS[h].name)+`<main class="wrap"><p class="note" style="margin:0 0 14px">${HUBS[h].note}</p><div class="list">${Object.entries(HUBS[h].games).map(([k,g])=>`<button class="card" style="--c:${MODS[h].col}" data-act="play" data-arg="${k}"><i class="dot"></i><span><b>${g.name}</b><small>${g.sub}</small></span><em>${g.info()}</em></button>`).join('')}</div></main>`);
@@ -741,15 +776,20 @@ function runReview(){
   }
   quiz(shuffle(d).slice(0,10).map(id=>ALL[id]),'Review',null,runReview);
 }
-function daily(){
+function chooseDaily(){overlay('Daily Session','How much time do you have today?',[['Standard · 12 min',()=>daily('m')],['Quick · 5 min',()=>daily('s')],['Deep · 20 min',()=>daily('l')],['Cancel',()=>{}]])}
+function daily(mode='m'){
   stopTimers();
-  const g=shuffle([...Object.values(GAMES),...Object.values(VGAMES)])[0];
-  const seen=new Set(),mix=[];let gi=0;
-  [...dueIds().slice(0,3).map(id=>ALL[id]),...pickItems('gk',3),...pickItems('en',3),...pickItems('wf',2),...pickItems('rs',1),visItem(curLv('rs'),'rs'),estItem(curLv('es')),...shuffle((recallSet()||{items:latestNews()}).items).slice(0,2)].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
-  g.run(r=>brainEnd(r,null,()=>quiz(mix,'Daily Session',(right,n)=>{S.daily[today()]=1;save();
+  const C={s:{rv:2,gk:2,en:2,wf:1,rs:1,vis:0,num:0,es:1,nw:1,game:false},m:{rv:3,gk:3,en:3,wf:2,rs:1,vis:1,num:0,es:1,nw:2,game:true},l:{rv:5,gk:5,en:5,wf:3,rs:2,vis:1,num:1,es:2,nw:3,game:true}}[mode];
+  const g=shuffle([...Object.values(GAMES),...Object.values(VGAMES)])[0],gk=gameKey(g);
+  const seen=new Set(),mix=[];
+  const news=shuffle((recallSet()||{items:latestNews()}).items).slice(0,C.nw);
+  [...dueIds().slice(0,C.rv).map(id=>ALL[id]),...pickItems('gk',C.gk),...pickItems('en',C.en),...pickItems('wf',C.wf),...pickItems('rs',C.rs),...Array.from({length:C.vis},()=>visItem(curLv('rs'),'rs')),...Array.from({length:C.num},()=>rsNum(curLv('rs'))),estItem(curLv('es')),...(C.es>1?[estItem(curLv('es'))]:[]),...news].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
+  const finish=(right,n)=>{S.daily[today()]=1;save();
     const p=Math.round(right/n*100);
-    paint(head('Daily Session')+`<main class="wrap"><h2 class="big">Session complete</h2><div class="stats"><div class="st"><b>${right}/${n}</b><span>questions</span></div><div class="st"><b>${p}%</b><span>accuracy</span></div><div class="st"><b>${streak()}</b><span>day streak</span></div></div>${exp('Done for today. Little and often beats long and rare — see you tomorrow.','Bugünlük bu kadar. Az ama sık çalışmak, uzun ama seyrek çalışmaktan daha etkilidir — yarın görüşürüz.')}<button class="btn" data-act="home">Done</button></main>`);H={};
-  })));
+    paint(head('Daily Session')+`<main class="wrap"><h2 class="big">Session complete</h2><div class="stats"><div class="st"><b>${right}/${n}</b><span>questions</span></div><div class="st"><b>${p}%</b><span>accuracy</span></div><div class="st"><b>${streak()}</b><span>day streak</span></div></div>${exp('Done for today. Little and often beats long and rare — see you tomorrow.','Bugünlük bu kadar. Az ama sık çalışmak, uzun ama seyrek çalışmaktan daha etkilidir; yarın görüşürüz.')}<button class="btn" data-act="home">Done</button></main>`);H={};};
+  const questions=()=>quiz(mix,'Daily Session',finish);
+  if(!C.game){questions();return}
+  withHow(gk,()=>{ROUND=true;g.run(r=>{recScore(gk,r.score);brainEnd(r,null,questions)})});
 }
 /* ---------- TABS ---------- */
 const esc=x=>String(x==null?'':x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -768,6 +808,8 @@ const tabHead=(title,sub='')=>`<header class="hero slim"><div>${sub?`<p class="d
 function goTab(t){stopTimers();ROUND=false;TIMED=false;TAB=t;({today:todayTab,play:playTab,learn:learnTab,progress:progressTab})[t]();showNav(true);onHome=true}
 const home=()=>goTab(TAB);
 const recallSet=()=>{const t=today(),days=[...new Set(BANK.nw.map(q=>q.day).filter(d=>d&&d<t))].sort().reverse();if(!days.length)return null;return{day:days[0],items:BANK.nw.filter(q=>q.day===days[0])}};
+const bankLen=k=>k==='rr'?RR.length:(BANK[k]||[]).length;
+const newCount=k=>S.bank[k]==null?0:Math.max(0,bankLen(k)-S.bank[k]);
 const cardInfo=k=>{
   if(k==='rr')return `${RR.length} passages · ${LVN[curLv('rr')]}`;
   if(k==='nw'){const w=weeksOf(BANK.nw)[0];return w?`${BANK.nw.length} questions`:'—'}
@@ -776,24 +818,38 @@ const cardInfo=k=>{
 };
 function todayTab(){
   const t=today(),di=Math.floor(new Date(t+'T12:00:00').getTime()/864e5),f=FACTS[di%FACTS.length];
-  const done=S.daily[t],due=dueIds().length,rec=recallSet();
+  const due=dueIds().length,rec=recallSet();
+  if(!S.plan[t]){S.plan={[t]:{rv:due}};save()}
   const mon=dayOff(t,-6),wkq=new Date().getDay()===0?BANK.nw.filter(q=>q.day&&q.day>=mon):[];
-  const brief=BRIEF&&BRIEF.items&&BRIEF.items.length?`<section class="fact brief"><p class="tag">${BRIEF.date===t?'Today’s briefing':'Latest briefing · '+esc(fmtDay(BRIEF.date))}</p>${BRIEF.items.map(it=>`<details class="bi"><summary>${esc(it.h)}</summary>${exp(esc(it.en),esc(it.tr))}${it.src?`<p class="note">Source: ${esc(it.src)}</p>`:''}</details>`).join('')}<p class="note">Questions on these stories arrive tomorrow — read them now, recall them later.</p></section>`:'';
+  const hasBrief=BRIEF&&BRIEF.items&&BRIEF.items.length;
+  const tasks=[
+    {k:'daily',l:'Daily Session',s:'Games and questions',done:!!S.daily[t]},
+    ...(hasBrief&&BRIEF.date===t?[{k:'brief',l:'Read today’s briefing',s:`${BRIEF.items.length} stories, 2 minutes`,done:!!S.brd[t]}]:[]),
+    ...(rec?[{k:'recall',l:'News recall',s:`${rec.items.length} questions on ${esc(fmtDay(rec.day))}’s news`,done:!!S.recall[rec.day]}]:[]),
+    ...(S.plan[t].rv>0?[{k:'review',l:'Review',s:due?`${due} question${due>1?'s':''} due`:'All caught up',done:due===0}]:[]),
+    {k:'rr',l:'Read & Recall',s:'One short passage',done:!!S.rrd[t]}];
+  const nd=tasks.filter(x=>x.done).length,pct=nd/tasks.length,R=26,Cc=2*Math.PI*R;
+  const ring=`<svg class="ring" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="${R}" fill="none" stroke="var(--sf2)" stroke-width="7"/><circle cx="32" cy="32" r="${R}" fill="none" stroke="var(--acc)" stroke-width="7" stroke-linecap="round" stroke-dasharray="${Cc}" stroke-dashoffset="${Cc*(1-pct)}" transform="rotate(-90 32 32)"/><text x="32" y="37" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ink)">${nd}/${tasks.length}</text></svg>`;
+  const CK='<svg viewBox="0 0 20 20" width="22" height="22" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="var(--g)"/><path d="m6 10.5 2.6 2.5L14 7.5" stroke="#0f1114" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const OC='<svg viewBox="0 0 20 20" width="22" height="22" aria-hidden="true"><circle cx="10" cy="10" r="8.5" fill="none" stroke="var(--line)" stroke-width="2"/></svg>';
+  const plan=`<section class="plan"><div class="planh">${ring}<div><p class="tag" style="margin:0">Today’s plan</p><b class="pt">${nd===tasks.length?'All done — nice work!':nd?'Keep going':'Let’s get started'}</b></div></div><div class="prows">${tasks.map(x=>`<button class="prow2${x.done?' dn':''}" data-act="${x.k}">${x.done?CK:OC}<span><b>${x.l}</b><small>${x.s}</small></span></button>`).join('')}</div></section>`;
+  const brief=hasBrief?`<section class="fact brief" id="brief"><p class="tag">${BRIEF.date===t?'Today’s briefing':'Latest briefing · '+esc(fmtDay(BRIEF.date))}</p>${BRIEF.items.map(it=>`<details class="bi"><summary>${esc(it.h)}</summary>${exp(esc(it.en),esc(it.tr))}${it.src?`<p class="note">Source: ${esc(it.src)}</p>`:''}</details>`).join('')}<p class="note">Questions on these stories arrive tomorrow — read them now, recall them later.</p></section>`:'';
   paint(`<header class="hero"><div><p class="date">${new Date().toLocaleDateString('en-GB',{weekday:innerWidth<380?'short':'long',day:'numeric',month:innerWidth<380?'short':'long'})}</p><h1>Brain Gym</h1></div><div class="hr"><div class="streak"><b>${streak()}</b><span>day streak</span></div>${GEAR}</div></header>
   <main class="wrap tabbed">
-  <button class="daily${done?' done':''}" data-act="daily"><span><b>Daily Session</b><small>${done?'Done today — go again?':'About 12 minutes · a bit of everything'}</small></span><span class="go">Start</span></button>
+  ${navigator.onLine===false?'<p class="note offline">You’re offline — showing the questions saved on this phone.</p>':''}
+  <button class="daily${S.daily[t]?' done':''}" data-act="daily"><span><b>Daily Session</b><small>${S.daily[t]?'Done today — go again?':'Quick, standard or deep — you choose'}</small></span><span class="go">Start</span></button>
+  ${plan}
   ${brief}
-  <div class="list" style="margin-top:14px">
-  ${rec&&!S.recall[rec.day]?`<button class="card" style="--c:${MODS.nw.col}" data-act="recall"><i class="dot"></i><span><b>News recall</b><small>${rec.items.length} questions on ${esc(fmtDay(rec.day))}’s briefing</small></span><em>Start</em></button>`:''}
-  ${wkq.length>=3?`<button class="card" style="--c:${MODS.nw.col}" data-act="wkq"><i class="dot"></i><span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><em>${wkq.length} questions</em></button>`:''}
-  <button class="card" style="--c:${MODS.rv.col}" data-act="review"><i class="dot"></i><span><b>Review</b><small>Your mistakes, spaced out over time</small></span><em>${due?due+' due':(()=>{const w=Object.keys(S.review).filter(id=>ALL[id]&&!S.flags[id]).length;return w?w+' waiting':'All clear'})()}</em></button>
-  </div>
+  ${wkq.length>=3?`<div class="list" style="margin-top:14px"><button class="card" style="--c:${MODS.nw.col}" data-act="wkq"><i class="dot"></i><span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><em>${wkq.length} questions</em></button></div>`:''}
   ${new Date().getDay()===0&&week(0).n?`<section class="fact"><p class="tag">Your week</p>${weeklyHTML()}</section>`:''}
   <section class="fact"><p class="tag">Fact of the day</p>${exp(f[0],f[1])}</section>
   </main>`+tabbar());
-  H={daily,review:runReview,
+  document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
+  H={daily:chooseDaily,review:runReview,rr:readRecall,
+    brief:()=>{const b=$('#brief');if(b){b.scrollIntoView({behavior:'smooth',block:'start'});const d=b.querySelector('details');if(d)d.open=true}},
     recall:()=>quiz(shuffle(rec.items),'News recall',(r,n,rv)=>{S.recall[rec.day]=1;save();quizEnd(r,n,'News recall',null,rv)}),
     wkq:()=>quiz(shuffle(wkq).slice(0,12),'This week’s news',null,null)};
+  if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Start each day with the Daily Session, then work through Today’s plan. Tap <b>?</b> under any explanation to see it in Turkish. Your progress stays on this phone.<span class="tr2">Her güne Daily Session ile başla, sonra Today’s plan’daki adımları tamamla. Türkçe açıklama için <b>?</b> butonuna dokun. İlerlemen bu telefonda saklanır.</span>',[['Let’s go',()=>{}]])}
 }
 function playTab(){
   const sec=(h,title)=>`<section class="sec"><h3>${title}</h3><p class="note" style="margin:-4px 0 10px">${HUBS[h].note}</p><div class="list">${Object.entries(HUBS[h].games).map(([k,g])=>`<button class="card" style="--c:${MODS[h].col}" data-act="play" data-arg="${h}:${k}"><i class="dot"></i><span><b>${g.name}</b><small>${g.sub}</small></span><em>${g.info()}</em></button>`).join('')}</div></section>`;
@@ -802,9 +858,11 @@ function playTab(){
 }
 function learnTab(){
   const ks=['gk','en','wf','rr','nw','rs','es'];
-  paint(tabHead('Learn','Questions with explanations')+`<main class="wrap tabbed"><div class="cards">${ks.map(k=>`<button class="card" style="--c:${MODS[k].col}" data-act="open" data-arg="${k}"><i class="dot"></i><b>${MODS[k].name}</b><small>${MODS[k].sub}</small><em>${cardInfo(k)}</em></button>`).join('')}</div></main>`+tabbar());
-  H={open:runMod};
+  paint(tabHead('Learn','Questions with explanations')+`<main class="wrap tabbed"><div class="cards">${ks.map(k=>`<button class="card" style="--c:${MODS[k].col}" data-act="open" data-arg="${k}"><i class="dot"></i>${newCount(k)?`<span class="newb">${newCount(k)} new</span>`:''}<b>${MODS[k].name}</b><small>${MODS[k].sub}</small><em>${cardInfo(k)}</em></button>`).join('')}</div></main>`+tabbar());
+  H={open:k=>{S.bank[k]=bankLen(k);save();runMod(k)}};
 }
+const gameHist=()=>{const all={...GAMES,...VGAMES},rows=Object.keys(all).filter(k=>(S.hist[k]||[]).length).map(k=>{const a=S.hist[k].slice(-10),mx=Math.max(1,...a.map(x=>x.v)),last=a[a.length-1].v,first=a[0].v,tr=a.length>1?(last>first?'up':last<first?'dn':''):'';return `<div class="ghr"><span><b>${all[k].name}</b><small>${a.length} round${a.length>1?'s':''} · latest ${last}</small></span><div class="spark">${a.map(x=>`<i style="height:${Math.max(8,x.v/mx*100)}%"></i>`).join('')}</div><em class="${tr}">${tr==='up'?'▲':tr==='dn'?'▼':''}</em></div>`}).join('');
+  return `<section class="sec"><h3>Game progress</h3>${rows||'<p class="note">Play a few rounds and your recent scores will appear here.</p>'}${rows?'<p class="note">Your last 10 rounds per game, oldest on the left.</p>':''}</section>`};
 function progressTab(){
   const t=today(),mods=['gk','en','wf','rs','rr','es','nw','br','vm'];
   const rows=mods.map(m=>{const s=S.stats[m]||{r:0,w:0},n=s.r+s.w,p=n?Math.round(s.r/n*100):0;return `<div class="prow"><span>${MODS[m].name}</span><div class="meter"><i style="width:${p}%;background:${MODS[m].col}"></i></div><b>${n?p+'%':'—'}</b></div>`}).join('');
@@ -821,7 +879,8 @@ function progressTab(){
   <section class="sec"><h3>Accuracy by section</h3>${rows}</section>
   <section class="sec"><h3>Your trickiest questions</h3>${tricky.length?`<ol class="tricky">${tricky.map(id=>`<li><span class="tg" style="color:${MODS[ALL[id].mod].col}">${MODS[ALL[id].mod].name}</span>${ALL[id].ctx?'':''}${ALL[id].q}</li>`).join('')}</ol><p class="note">These are in Review and will keep coming back until they stick.</p>`:'<p class="note">Nothing yet — questions you miss will show up here.</p>'}</section>
   <section class="sec"><h3>Last 14 days</h3><div class="days">${vals.map(v=>`<i class="${v?'':'z'}" style="height:${v?Math.max(8,v/mx*100):4}%" title="${v}"></i>`).join('')}</div><div class="dl"><span>2 weeks ago</span><span>Today</span></div></section>
-  <section class="sec"><h3>Games</h3><div class="stats"><div class="st"><b>${S.brain.stroop||0}</b><span>Colour Clash best</span></div><div class="st"><b>${S.brain.spanBest||'—'}</b><span>longest number</span></div><div class="st"><b>${S.brain.math||1}/5</b><span>maths level</span></div><div class="st"><b>${S.brain.gridBest||'—'}</b><span>most squares</span></div><div class="st"><b>${S.brain.seqBest||'—'}</b><span>longest sequence</span></div><div class="st"><b>${S.brain.spotBest||'—'}</b><span>most shapes</span></div></div></section>
+  ${gameHist()}
+  <section class="sec"><h3>Game records</h3><div class="stats"><div class="st"><b>${S.brain.stroop||0}</b><span>Colour Clash best</span></div><div class="st"><b>${S.brain.spanBest||'—'}</b><span>longest number</span></div><div class="st"><b>${S.brain.math||1}/5</b><span>maths level</span></div><div class="st"><b>${S.brain.gridBest||'—'}</b><span>most squares</span></div><div class="st"><b>${S.brain.seqBest||'—'}</b><span>longest sequence</span></div><div class="st"><b>${S.brain.spotBest||'—'}</b><span>most shapes</span></div></div></section>
 </main>`+tabbar());
 
 }
@@ -833,6 +892,7 @@ function settingsScreen(){
   paint(head('Settings')+`<main class="wrap">
   <section class="sec"><h3>Text size</h3>${seg('fs',S.opt.fs,[['s','Small'],['m','Medium'],['l','Large']])}</section>
   <section class="sec"><h3>Colour-blind friendly colours</h3>${seg('cb',S.opt.cb?'1':'0',[['0','Off'],['1','On']])}<p class="note">Uses a palette that stays distinguishable for most types of colour blindness.</p></section>
+  <section class="sec"><h3>Turkish explanations</h3>${seg('trk',S.opt.tr?'1':'0',[['0','On tap (?)'],['1','Always show']])}</section>
   <section class="sec"><h3>Word Finder answers</h3>${seg('ty',S.opt.type?'1':'0',[['0','Choose'],['1','Type']])}<p class="note">Typing the word from memory is harder — and makes it stick far better. You get 30 seconds.</p></section>
   <section class="sec"><h3>Difficulty</h3><p class="note" style="margin-top:0">Auto moves a section up when about 8 of your last 10 answers are right, and down when half or more are wrong.</p>${LEVELED.map(m=>`<p class="lbl">${MODS[m].name} <span class="note">· now ${lvName(m,curLv(m))}</span></p>${seg('d',S.diff[m],dopts).replace(/data-arg="/g,`data-arg="${m}:`)}`).join('')}</section>
   <section class="sec"><h3>Reported questions</h3>${flagged.length?`<p class="note">${flagged.length} question${flagged.length>1?'s':''} hidden. Copy the list and send it to Claude to fix or remove them.</p><div class="row"><button class="btn ghost" data-act="repcopy">Copy list</button><button class="btn ghost" data-act="repclear">Show them again</button></div>`:'<p class="note">None. Use “Report a problem” under any answer if something looks wrong.</p>'}</section>
@@ -850,6 +910,7 @@ function settingsScreen(){
     fs:v=>{S.opt.fs=v;save();applyOpts();keep()},
     cb:v=>{S.opt.cb=v==='1';save();applyOpts();keep()},
     ty:v=>{S.opt.type=v==='1';save();keep()},
+    trk:v=>{S.opt.tr=v==='1';save();keep()},
     d:a=>{const [m,v]=a.split(':');S.diff[m]=v;if(v!=='auto')S.lvl[m]=+v;S.recent[m]=[];save();keep()},
     repcopy:()=>copyTxt('Brain Gym — reported questions:\n'+flagged.map(([id,f])=>`- [${f.m}] ${f.q}`).join('\n'),'List copied — paste it into a chat with Claude.'),
     repclear:()=>{S.flags={};save();keep()}
@@ -861,7 +922,7 @@ const applyOpts=()=>{try{const z={s:.92,m:1,l:1.12}[S.opt.fs]||1;app.style.zoom=
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
 const getJ=f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
 Promise.all([...FILES.map(getJ),getJ('rr'),fetch('data/brief.json').then(r=>r.ok?r.json():null).catch(()=>null)])
-  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];applyOpts();goTab('today')})
+  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];['gk','en','wf','rr','nw','rs','es'].forEach(k=>{if(S.bank[k]==null)S.bank[k]=bankLen(k)});save();applyOpts();goTab('today')})
   .catch(()=>paint('<main class="wrap"><h2 class="big">Couldn’t load the questions</h2><p class="note">Check your connection and open the app again.</p></main>'));
 }
 </script>
