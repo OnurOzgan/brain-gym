@@ -1,6 +1,86 @@
 [
 {
 "l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-11-30",
+"q": "Which parties together won an absolute majority in Spain’s snap election on 29 November?",
+"o": [
+"The Socialists (PSOE) and Sumar",
+"The People’s Party (PP) and Vox",
+"The PP and the Socialists",
+"Vox and Junts"
+],
+"a": 1,
+"en": "The conservative PP and far-right Vox won 186 seats between them, a majority, ending Pedro Sánchez’s Socialist-led government.",
+"tr": "Muhafazakâr PP ile aşırı sağcı Vox birlikte 186 sandalye kazanarak çoğunluğu elde etti ve Pedro Sánchez liderliğindeki Sosyalist hükümeti sona erdirdi."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-11-30",
+"q": "Kim Jong Un has been invited on a state visit to which country?",
+"o": [
+"Russia",
+"South Korea",
+"China",
+"Vietnam"
+],
+"a": 2,
+"en": "Kim will visit China at the invitation of President Xi Jinping; both KCNA and Xinhua announced it.",
+"tr": "Kim, Devlet Başkanı Şi Cinping’in davetiyle Çin’i ziyaret edecek; ziyareti hem KCNA hem Xinhua duyurdu."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-11-30",
+"q": "UK Prime Minister Andy Burnham wants an international agreement on AI when the UK hosts which summit next year?",
+"o": [
+"The G7",
+"NATO",
+"COP",
+"The G20"
+],
+"a": 3,
+"en": "Burnham said he wants a G20 accord ensuring AI works for humanity’s benefit when the UK hosts the summit next year.",
+"tr": "Burnham, İngiltere’nin gelecek yıl ev sahipliği yapacağı G20 zirvesinde yapay zekânın insanlığın yararına çalışmasını sağlayacak bir anlaşma istediğini söyledi."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-11-30",
+"q": "What did OPEC+ decide about its oil production quotas for early 2027?",
+"o": [
+"Keep them unchanged",
+"Raise them sharply",
+"Cut them by a third",
+"Scrap them entirely"
+],
+"a": 0,
+"en": "OPEC+ left its quotas unchanged for the first quarter of 2027 and extended its review of output capacity into 2027.",
+"tr": "OPEC+ 2027’nin ilk çeyreği için kotalarını değiştirmedi ve üretim kapasitesi incelemesini 2027’ye uzattı."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-11-30",
+"q": "Governor Kazuo Ueda’s comments raised expectations that the Bank of Japan will do what in December?",
+"o": [
+"Cut interest rates",
+"Raise interest rates",
+"Start buying more bonds",
+"Intervene to weaken the yen"
+],
+"a": 1,
+"en": "Ueda said the bank would make “appropriate” decisions in December, which markets read as signalling a rate rise.",
+"tr": "Ueda’nın Aralık’ta “uygun” kararlar alınacağını söylemesi, piyasalarca faiz artırımı sinyali olarak yorumlandı."
+},
+{
+"l": 2,
 "w": "Week of 23 November 2026",
 "d": "2026-11-23",
 "q": "Jess Wilson, set to become the first woman elected premier of the Australian state of Victoria, leads which party?",
