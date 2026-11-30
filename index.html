@@ -60,6 +60,7 @@ h1{margin:2px 0 0;font-size:34px;line-height:1.05;font-weight:800;letter-spacing
 .opt.ok{border-color:var(--g);background:color-mix(in srgb,var(--g) 15%,var(--sf))}
 .opt.bad{border-color:var(--r);background:color-mix(in srgb,var(--r) 15%,var(--sf))}
 .opt.dim{opacity:.45}
+.timer.out{outline:2px solid var(--r)}
 .verdict{font-weight:800;margin:18px 0 8px;font-size:18px}
 .verdict.g{color:var(--g)}.verdict.r{color:var(--r)}
 .exp{animation:pop .25s ease}
@@ -255,7 +256,7 @@ function quiz(items,title,done,again){
     let picked=null,lvMsg='';
     const draw=()=>{
       const opts=order.map(k=>{let c='opt';if(picked!==null)c+=k===q.a?' ok':k===picked?' bad':' dim';return `<button class="${c}" data-act="pick" data-arg="${k}"${picked!==null?' disabled':''}>${q.o[k]}</button>`}).join('');
-      const fb=picked===null?'':`<p class="verdict ${picked===q.a?'g':'r'}">${picked===q.a?'Correct':picked===-1?'Time is up':'Not quite'}</p>${exp(q.en,q.tr)}${lvMsg}<button class="btn" data-act="next">${i+1<items.length?'Next':'Finish'}</button>`;
+      const fb=picked===null?'':`<p class="verdict ${picked===q.a?'g':'r'}">${picked===q.a?'Correct':picked===-1?'Time’s up — counted as wrong':'Not quite'}</p>${exp(q.en,q.tr)}${lvMsg}<button class="btn" data-act="next">${i+1<items.length?'Next':'Finish'}</button>`;
       const top=window.scrollY;
       app.innerHTML=head(title,`${i+1} / ${items.length}`)+`<main class="wrap"><div class="bar"><i style="width:${(i+(picked!==null?1:0))/items.length*100}%"></i></div><p class="tag" style="color:${m.col}">${m.name}${q.mod==='wf'?' · find the word':''}${LEVELED.includes(q.mod)?` · ${LVN[q.l]}`:''}</p>${q.ctx?`<div class="ctx">${q.ctx}</div>`:''}<h2 class="q">${q.q}</h2>${q.mod==='wf'&&picked===null?'<div class="timer"><i id="tbar"></i></div>':''}<div class="opts${q.vis?' vis':''}">${opts}</div>${fb}</main>`;
       window.scrollTo(0,top);
