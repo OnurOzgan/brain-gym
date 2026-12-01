@@ -1,0 +1,954 @@
+[
+{
+"l": 1,
+"cat": "Awards",
+"q": "Which film won Best Picture at the 2026 Oscars?",
+"o": [
+"Sinners",
+"Hamnet",
+"One Battle After Another",
+"Marty Supreme"
+],
+"a": 2,
+"en": "Paul Thomas Anderson’s One Battle After Another won Best Picture at the 98th Academy Awards in March 2026, along with Best Director.",
+"tr": "Paul Thomas Anderson’ın One Battle After Another filmi Mart 2026’daki 98. Oscar Ödülleri’nde En İyi Film ve En İyi Yönetmen ödüllerini kazandı."
+},
+{
+"l": 2,
+"cat": "Awards",
+"q": "Who won Best Actor at the 2026 Oscars, for playing twin brothers in “Sinners”?",
+"o": [
+"Timothée Chalamet",
+"Leonardo DiCaprio",
+"Michael B. Jordan",
+"Wagner Moura"
+],
+"a": 2,
+"en": "Michael B. Jordan won his first Oscar for playing the twins Smoke and Stack in Ryan Coogler’s Sinners.",
+"tr": "Michael B. Jordan, Ryan Coogler’ın Sinners filminde ikiz kardeşler Smoke ve Stack’i canlandırarak ilk Oscar’ını kazandı."
+},
+{
+"l": 2,
+"cat": "Awards",
+"q": "Jessie Buckley won the 2026 Best Actress Oscar for which film?",
+"o": [
+"Hamnet",
+"Bugonia",
+"Sentimental Value",
+"Frankenstein"
+],
+"a": 0,
+"en": "Buckley won for Hamnet, Chloé Zhao’s film about Shakespeare’s family.",
+"tr": "Buckley, Chloé Zhao’nun Shakespeare’in ailesini anlatan filmi Hamnet ile ödülü kazandı."
+},
+{
+"l": 3,
+"cat": "Awards",
+"q": "Which brand-new Oscar category was awarded for the first time in 2026?",
+"o": [
+"Best Stunt Design",
+"Best Casting",
+"Best Video Game Score",
+"Best Ensemble"
+],
+"a": 1,
+"en": "Best Casting was added in 2026 — the first new competitive category since Best Animated Feature. Its first winner was for One Battle After Another.",
+"tr": "En İyi Oyuncu Seçimi kategorisi 2026’da eklendi; En İyi Animasyon’dan bu yana ilk yeni yarışma kategorisi. İlk ödülü One Battle After Another aldı."
+},
+{
+"l": 2,
+"cat": "Awards",
+"q": "Which song from an animated film won the 2026 Oscar for Best Original Song?",
+"o": [
+"“Golden” from KPop Demon Hunters",
+"“I Lied to You” from Sinners",
+"“Train Dreams” from Train Dreams",
+"“Let It Go” from Frozen"
+],
+"a": 0,
+"en": "“Golden” from Netflix’s KPop Demon Hunters won Best Original Song.",
+"tr": "Netflix’in KPop Demon Hunters filmindeki “Golden” En İyi Özgün Şarkı ödülünü kazandı."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Who won the 2026 Nobel Prize in Literature?",
+"o": [
+"Margaret Atwood",
+"Anne Carson",
+"Haruki Murakami",
+"Salman Rushdie"
+],
+"a": 1,
+"en": "Canadian poet, essayist and classicist Anne Carson won, praised for creating new literary forms in dialogue with the classical tradition.",
+"tr": "Kanadalı şair, deneme yazarı ve klasik filolog Anne Carson, klasik gelenekle diyalog içinde yeni edebî biçimler yarattığı için ödülü kazandı."
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "The 2025 Nobel Prize in Literature went to which Hungarian novelist?",
+"o": [
+"Imre Kertész",
+"Péter Nádas",
+"László Krasznahorkai",
+"Magda Szabó"
+],
+"a": 2,
+"en": "László Krasznahorkai, known for long, intense novels such as Satantango, won in 2025. Imre Kertész, also Hungarian, won in 2002.",
+"tr": "Şeytan Tangosu gibi uzun ve yoğun romanlarıyla tanınan László Krasznahorkai 2025’te kazandı. Yine Macar olan Imre Kertész ise 2002’de kazanmıştı."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "M. John Harrison won the 2026 Booker Prize with “The End of Everything”. What made his win historic?",
+"o": [
+"He was the first science-fiction writer to win",
+"It was his third Booker",
+"He was the youngest winner",
+"It was a debut novel"
+],
+"a": 0,
+"en": "Harrison is the first winner to come from the science-fiction world — and, at 81, the oldest winner in the prize’s history.",
+"tr": "Harrison, bilimkurgu dünyasından gelen ilk kazanan; 81 yaşıyla da ödülün tarihindeki en yaşlı kazanan."
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "“Taiwan Travelogue”, winner of the 2026 International Booker Prize, was the first winner translated from which language?",
+"o": [
+"Japanese",
+"Korean",
+"Mandarin Chinese",
+"Thai"
+],
+"a": 2,
+"en": "Yáng Shuāng-zǐ’s novel, translated by Lin King, was the first International Booker winner translated from Mandarin Chinese.",
+"tr": "Yáng Shuāng-zǐ’nin Lin King tarafından çevrilen romanı, Mandarin Çincesinden çevrilmiş ilk International Booker kazananı oldu."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which film won the Palme d’Or at Cannes in 2026?",
+"o": [
+"Minotaur",
+"Fjord",
+"All of a Sudden",
+"Sentimental Value"
+],
+"a": 1,
+"en": "Romanian director Cristian Mungiu won his second Palme d’Or with Fjord, starring Sebastian Stan and Renate Reinsve. His first was for 4 Months, 3 Weeks and 2 Days (2007).",
+"tr": "Romen yönetmen Cristian Mungiu, Sebastian Stan ve Renate Reinsve’nin oynadığı Fjord ile ikinci Altın Palmiye’sini kazandı. İlki 4 Ay, 3 Hafta, 2 Gün (2007) ile gelmişti."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Bad Bunny’s “DeBÍ TiRAR MáS FOToS” won Album of the Year at the 2026 Grammys. Why was it historic?",
+"o": [
+"First debut album to win",
+"First primarily Spanish-language album to win",
+"First live album to win",
+"First album released only on vinyl"
+],
+"a": 1,
+"en": "It was the first Spanish-language album ever to win the Grammys’ top prize.",
+"tr": "Grammy’nin en büyük ödülünü kazanan ilk İspanyolca albüm oldu."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Which country won the Eurovision Song Contest for the first time in 2026, with Dara’s “Bangaranga”?",
+"o": [
+"Romania",
+"Bulgaria",
+"Israel",
+"Croatia"
+],
+"a": 1,
+"en": "Bulgaria won for the first time at the 70th contest in Vienna; Israel was second and Romania third.",
+"tr": "Bulgaristan, Viyana’daki 70. yarışmada ilk kez birinci oldu; İsrail ikinci, Romanya üçüncü oldu."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Which artists won Record of the Year at the 2026 Grammys for “luther”?",
+"o": [
+"Kendrick Lamar and SZA",
+"Billie Eilish and Finneas",
+"Lady Gaga and Bruno Mars",
+"Sabrina Carpenter and Doechii"
+],
+"a": 0,
+"en": "Kendrick Lamar and SZA won Record of the Year for “luther” — Lamar’s second year in a row winning that category.",
+"tr": "Kendrick Lamar ve SZA “luther” ile Yılın Kaydı ödülünü aldı; Lamar bu kategoriyi üst üste ikinci kez kazandı."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Who painted “The Starry Night” (1889)?",
+"o": [
+"Claude Monet",
+"Vincent van Gogh",
+"Paul Cézanne",
+"Edvard Munch"
+],
+"a": 1,
+"en": "Van Gogh painted it from his room at the asylum in Saint-Rémy-de-Provence. It hangs in MoMA, New York.",
+"tr": "Van Gogh bu tabloyu Saint-Rémy-de-Provence’taki akıl hastanesindeki odasından yaptı. New York’taki MoMA’da sergileniyor."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Which painter created “The Persistence of Memory”, with its melting clocks?",
+"o": [
+"René Magritte",
+"Salvador Dalí",
+"Joan Miró",
+"Max Ernst"
+],
+"a": 1,
+"en": "Salvador Dalí painted it in 1931 — a landmark of Surrealism.",
+"tr": "Salvador Dalí bu eseri 1931’de yaptı; Sürrealizmin simge eserlerinden biri."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "“Girl with a Pearl Earring” was painted by…",
+"o": [
+"Rembrandt",
+"Johannes Vermeer",
+"Frans Hals",
+"Jan Steen"
+],
+"a": 1,
+"en": "Vermeer painted it around 1665. It is in the Mauritshuis in The Hague.",
+"tr": "Vermeer tabloyu yaklaşık 1665’te yaptı. Lahey’deki Mauritshuis Müzesi’nde."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "“The Scream” is the best-known work of which Norwegian artist?",
+"o": [
+"Edvard Munch",
+"Gustav Klimt",
+"Egon Schiele",
+"Wassily Kandinsky"
+],
+"a": 0,
+"en": "Edvard Munch made several versions of The Scream from 1893 onwards.",
+"tr": "Edvard Munch, Çığlık’ın 1893’ten itibaren birkaç farklı versiyonunu yaptı."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which Spanish master painted “Las Meninas” (1656)?",
+"o": [
+"Francisco Goya",
+"El Greco",
+"Diego Velázquez",
+"Bartolomé Murillo"
+],
+"a": 2,
+"en": "Velázquez painted Las Meninas, now in the Prado. He includes himself at his easel in the scene.",
+"tr": "Las Meninas’ı Velázquez yaptı; eser Prado’da. Ressam kendisini de tuvalinin başında sahneye yerleştirmiştir."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Where can you see Botticelli’s “The Birth of Venus”?",
+"o": [
+"The Louvre, Paris",
+"The Uffizi, Florence",
+"The Prado, Madrid",
+"The National Gallery, London"
+],
+"a": 1,
+"en": "It hangs in the Uffizi Gallery in Florence.",
+"tr": "Floransa’daki Uffizi Galerisi’nde sergileniyor."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Who painted the ceiling of the Sistine Chapel?",
+"o": [
+"Raphael",
+"Leonardo da Vinci",
+"Michelangelo",
+"Caravaggio"
+],
+"a": 2,
+"en": "Michelangelo painted it between 1508 and 1512.",
+"tr": "Michelangelo tavanı 1508–1512 arasında boyadı."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which movement took its name from Monet’s painting “Impression, Sunrise”?",
+"o": [
+"Expressionism",
+"Impressionism",
+"Post-Impressionism",
+"Fauvism"
+],
+"a": 1,
+"en": "A critic used the painting’s title mockingly in 1874 — and the name Impressionism stuck.",
+"tr": "Bir eleştirmen 1874’te tablonun adını alay amacıyla kullandı ve “Empresyonizm” adı kalıcı oldu."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Gustav Klimt’s gold-leaf masterpiece “The Kiss” is in which city?",
+"o": [
+"Vienna",
+"Prague",
+"Budapest",
+"Munich"
+],
+"a": 0,
+"en": "The Kiss hangs in the Belvedere in Vienna.",
+"tr": "Öpücük, Viyana’daki Belvedere Müzesi’nde sergileniyor."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which Ottoman artist painted “The Tortoise Trainer” (Kaplumbağa Terbiyecisi)?",
+"o": [
+"Şeker Ahmed Paşa",
+"Osman Hamdi Bey",
+"Fikret Mualla",
+"İbrahim Çallı"
+],
+"a": 1,
+"en": "Osman Hamdi Bey painted it in 1906. It is in the Pera Museum in Istanbul.",
+"tr": "Osman Hamdi Bey eseri 1906’da yaptı. İstanbul’daki Pera Müzesi’nde sergileniyor."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Frida Kahlo is one of the most celebrated artists from which country?",
+"o": [
+"Spain",
+"Mexico",
+"Argentina",
+"Cuba"
+],
+"a": 1,
+"en": "Frida Kahlo (1907–1954) was Mexican, known for her vivid self-portraits.",
+"tr": "Frida Kahlo (1907–1954) Meksikalıydı ve canlı otoportreleriyle tanınır."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which two artists are credited with founding Cubism?",
+"o": [
+"Monet and Renoir",
+"Picasso and Braque",
+"Matisse and Derain",
+"Kandinsky and Klee"
+],
+"a": 1,
+"en": "Pablo Picasso and Georges Braque developed Cubism in Paris from around 1907.",
+"tr": "Pablo Picasso ve Georges Braque Kübizmi 1907 civarından itibaren Paris’te geliştirdi."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "The anonymous street artist Banksy is widely believed to come from which British city?",
+"o": [
+"Manchester",
+"Bristol",
+"Glasgow",
+"Liverpool"
+],
+"a": 1,
+"en": "Banksy’s early work appeared in Bristol in the 1990s; his identity has never been officially confirmed.",
+"tr": "Banksy’nin ilk eserleri 1990’larda Bristol’da ortaya çıktı; kimliği resmî olarak hiç doğrulanmadı."
+},
+{
+"l": 3,
+"cat": "Painting",
+"q": "Claude Monet painted his famous “Water Lilies” series mainly at his garden in…",
+"o": [
+"Arles",
+"Giverny",
+"Aix-en-Provence",
+"Barbizon"
+],
+"a": 1,
+"en": "Monet built a water garden at his home in Giverny, Normandy, and painted it for nearly 30 years.",
+"tr": "Monet, Normandiya’daki Giverny evinde bir su bahçesi yaptırdı ve onu yaklaşık 30 yıl boyunca resmetti."
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Who directed and starred in “Citizen Kane” (1941)?",
+"o": [
+"Orson Welles",
+"Charlie Chaplin",
+"John Ford",
+"Howard Hawks"
+],
+"a": 0,
+"en": "Orson Welles was just 25 when he co-wrote, directed and starred in Citizen Kane.",
+"tr": "Orson Welles, Yurttaş Kane’i birlikte yazıp yönettiğinde ve başrolde oynadığında henüz 25 yaşındaydı."
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Who directed “The Godfather” (1972)?",
+"o": [
+"Martin Scorsese",
+"Francis Ford Coppola",
+"Brian De Palma",
+"Sergio Leone"
+],
+"a": 1,
+"en": "Francis Ford Coppola directed it; it won Best Picture.",
+"tr": "Filmi Francis Ford Coppola yönetti; En İyi Film Oscar’ını kazandı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which famous director never won a competitive Oscar for Best Director?",
+"o": [
+"Steven Spielberg",
+"Alfred Hitchcock",
+"Martin Scorsese",
+"Clint Eastwood"
+],
+"a": 1,
+"en": "Hitchcock was nominated five times but never won; he received an honorary award in 1968.",
+"tr": "Hitchcock beş kez aday gösterildi ama hiç kazanamadı; 1968’de onur ödülü aldı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which film was the first non-English-language winner of the Best Picture Oscar?",
+"o": [
+"Roma",
+"Parasite",
+"Crouching Tiger, Hidden Dragon",
+"Life Is Beautiful"
+],
+"a": 1,
+"en": "Bong Joon-ho’s Parasite (South Korea) won in 2020.",
+"tr": "Bong Joon-ho’nun Parazit filmi (Güney Kore) 2020’de kazandı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which three films hold the record of 11 Oscars each?",
+"o": [
+"Ben-Hur, Titanic, The Return of the King",
+"Titanic, Avatar, Gladiator",
+"Ben-Hur, Gone with the Wind, Casablanca",
+"The Godfather, Schindler’s List, Titanic"
+],
+"a": 0,
+"en": "Ben-Hur (1959), Titanic (1997) and The Lord of the Rings: The Return of the King (2003) each won 11.",
+"tr": "Ben-Hur (1959), Titanik (1997) ve Yüzüklerin Efendisi: Kralın Dönüşü (2003) 11’er Oscar kazandı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Nuri Bilge Ceylan won the Palme d’Or in 2014 with which film?",
+"o": [
+"Once Upon a Time in Anatolia",
+"Winter Sleep",
+"Distant",
+"The Wild Pear Tree"
+],
+"a": 1,
+"en": "Winter Sleep (Kış Uykusu) won Cannes’ top prize in 2014.",
+"tr": "Kış Uykusu 2014’te Cannes’ın büyük ödülünü kazandı."
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Which Japanese director made “Seven Samurai” (1954)?",
+"o": [
+"Yasujirō Ozu",
+"Akira Kurosawa",
+"Hayao Miyazaki",
+"Kenji Mizoguchi"
+],
+"a": 1,
+"en": "Akira Kurosawa’s Seven Samurai inspired countless films, including The Magnificent Seven.",
+"tr": "Akira Kurosawa’nın Yedi Samuray’ı, Muhteşem Yedili de dahil sayısız filme ilham verdi."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which Studio Ghibli film won the Oscar for Best Animated Feature in 2003?",
+"o": [
+"My Neighbour Totoro",
+"Princess Mononoke",
+"Spirited Away",
+"Howl’s Moving Castle"
+],
+"a": 2,
+"en": "Hayao Miyazaki’s Spirited Away won, the first non-English-language winner of that category.",
+"tr": "Hayao Miyazaki’nin Ruhların Kaçışı bu ödülü kazandı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which Swedish director made “The Seventh Seal”, with its famous chess game against Death?",
+"o": [
+"Ingmar Bergman",
+"Lars von Trier",
+"Roy Andersson",
+"Michael Haneke"
+],
+"a": 0,
+"en": "Ingmar Bergman directed The Seventh Seal in 1957.",
+"tr": "Yedinci Mühür’ü 1957’de Ingmar Bergman yönetti."
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Which film earned Steven Spielberg his first Best Director Oscar?",
+"o": [
+"Jaws",
+"E.T.",
+"Schindler’s List",
+"Saving Private Ryan"
+],
+"a": 2,
+"en": "Schindler’s List (1993) won Best Picture and Best Director. He won again for Saving Private Ryan.",
+"tr": "Schindler’in Listesi (1993) En İyi Film ve En İyi Yönetmen ödüllerini kazandı. Spielberg ikinci kez Er Ryan’ı Kurtarmak ile kazandı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which Italian director made “La Dolce Vita” (1960)?",
+"o": [
+"Federico Fellini",
+"Roberto Rossellini",
+"Michelangelo Antonioni",
+"Vittorio De Sica"
+],
+"a": 0,
+"en": "Federico Fellini; the film’s Trevi Fountain scene is one of cinema’s most famous.",
+"tr": "Federico Fellini; filmdeki Trevi Çeşmesi sahnesi sinemanın en ünlü sahnelerinden biri."
+},
+{
+"l": 3,
+"cat": "Film",
+"q": "Which was the first animated film nominated for the Best Picture Oscar?",
+"o": [
+"Snow White and the Seven Dwarfs",
+"Beauty and the Beast",
+"Toy Story",
+"The Lion King"
+],
+"a": 1,
+"en": "Disney’s Beauty and the Beast (1991) was the first, nominated at the 1992 ceremony.",
+"tr": "Disney’in Güzel ve Çirkin’i (1991) bu adaylığı alan ilk animasyon oldu."
+},
+{
+"l": 1,
+"cat": "Awards",
+"q": "The Golden Lion is the top prize at which film festival?",
+"o": [
+"Cannes",
+"Berlin",
+"Venice",
+"Sundance"
+],
+"a": 2,
+"en": "Venice awards the Golden Lion; Cannes the Palme d’Or; Berlin the Golden Bear.",
+"tr": "Venedik Altın Aslan’ı verir; Cannes Altın Palmiye’yi, Berlin ise Altın Ayı’yı."
+},
+{
+"l": 1,
+"cat": "Awards",
+"q": "Turkey’s oldest film festival, held in Antalya, gives which award?",
+"o": [
+"Golden Tulip",
+"Golden Orange",
+"Golden Boll",
+"Golden Pomegranate"
+],
+"a": 1,
+"en": "The Antalya Golden Orange (Altın Portakal) Film Festival dates back to 1963. The Golden Boll (Altın Koza) is Adana’s.",
+"tr": "Antalya Altın Portakal Film Festivali 1963’e dayanır. Altın Koza ise Adana’nın festivalidir."
+},
+{
+"l": 2,
+"cat": "Awards",
+"q": "EGOT means winning an Emmy, a Grammy, an Oscar and a…",
+"o": [
+"Golden Globe",
+"Tony",
+"BAFTA",
+"Pulitzer"
+],
+"a": 1,
+"en": "EGOT = Emmy (TV), Grammy (music), Oscar (film) and Tony (theatre).",
+"tr": "EGOT = Emmy (TV), Grammy (müzik), Oscar (sinema) ve Tony (tiyatro)."
+},
+{
+"l": 2,
+"cat": "Awards",
+"q": "The Turner Prize is a major award for…",
+"o": [
+"British contemporary art",
+"European architecture",
+"Classical music",
+"Children’s books"
+],
+"a": 0,
+"en": "Named after J. M. W. Turner, it’s awarded each year to a British artist.",
+"tr": "J. M. W. Turner’ın adını taşıyan ödül her yıl İngiliz bir sanatçıya verilir."
+},
+{
+"l": 3,
+"cat": "Awards",
+"q": "Which university administers the Pulitzer Prizes?",
+"o": [
+"Harvard",
+"Columbia",
+"Yale",
+"Princeton"
+],
+"a": 1,
+"en": "The Pulitzers are administered by Columbia University in New York, following Joseph Pulitzer’s will.",
+"tr": "Pulitzer Ödülleri, Joseph Pulitzer’in vasiyeti doğrultusunda New York’taki Columbia Üniversitesi tarafından yönetilir."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Which Turkish writer won the Nobel Prize in Literature in 2006?",
+"o": [
+"Yaşar Kemal",
+"Orhan Pamuk",
+"Elif Şafak",
+"Nazım Hikmet"
+],
+"a": 1,
+"en": "Orhan Pamuk, author of My Name Is Red and Snow, won in 2006.",
+"tr": "Benim Adım Kırmızı ve Kar’ın yazarı Orhan Pamuk 2006’da kazandı."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “War and Peace”?",
+"o": [
+"Fyodor Dostoevsky",
+"Leo Tolstoy",
+"Anton Chekhov",
+"Ivan Turgenev"
+],
+"a": 1,
+"en": "Leo Tolstoy published it in the 1860s.",
+"tr": "Lev Tolstoy romanı 1860’larda yayımladı."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "In Kafka’s “The Metamorphosis”, Gregor Samsa wakes up transformed into…",
+"o": [
+"a bird",
+"a giant insect",
+"a stone statue",
+"a dog"
+],
+"a": 1,
+"en": "Gregor wakes up as a huge insect-like creature — a famous image of alienation.",
+"tr": "Gregor dev bir böceğe dönüşmüş olarak uyanır; yabancılaşmanın simge imgelerinden biri."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "James Joyce’s “Ulysses” takes place over a single day in which city?",
+"o": [
+"London",
+"Dublin",
+"Paris",
+"Trieste"
+],
+"a": 1,
+"en": "It follows Leopold Bloom through Dublin on 16 June 1904 — now celebrated as Bloomsday.",
+"tr": "Roman, Leopold Bloom’u 16 Haziran 1904’te Dublin’de izler; bu gün artık Bloomsday olarak kutlanır."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “Madame Bovary”?",
+"o": [
+"Victor Hugo",
+"Gustave Flaubert",
+"Honoré de Balzac",
+"Émile Zola"
+],
+"a": 1,
+"en": "Gustave Flaubert published it in 1856.",
+"tr": "Gustave Flaubert romanı 1856’da yayımladı."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Raskolnikov is the main character of which novel?",
+"o": [
+"Crime and Punishment",
+"Anna Karenina",
+"Dead Souls",
+"Fathers and Sons"
+],
+"a": 0,
+"en": "Dostoevsky’s Crime and Punishment (1866).",
+"tr": "Dostoyevski’nin Suç ve Ceza’sı (1866)."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “İnce Memed” (Memed, My Hawk)?",
+"o": [
+"Sabahattin Ali",
+"Yaşar Kemal",
+"Orhan Kemal",
+"Reşat Nuri Güntekin"
+],
+"a": 1,
+"en": "Yaşar Kemal published İnce Memed in 1955.",
+"tr": "Yaşar Kemal, İnce Memed’i 1955’te yayımladı."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "“Human Landscapes from My Country” is an epic work by which poet?",
+"o": [
+"Nazım Hikmet",
+"Orhan Veli",
+"Cemal Süreya",
+"Attilâ İlhan"
+],
+"a": 0,
+"en": "Nazım Hikmet wrote Memleketimden İnsan Manzaraları largely while in prison.",
+"tr": "Nazım Hikmet, Memleketimden İnsan Manzaraları’nı büyük ölçüde cezaevindeyken yazdı."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “Pride and Prejudice” (1813)?",
+"o": [
+"Charlotte Brontë",
+"Jane Austen",
+"George Eliot",
+"Mary Shelley"
+],
+"a": 1,
+"en": "Jane Austen — Elizabeth Bennet and Mr Darcy are among fiction’s best-known couples.",
+"tr": "Jane Austen; Elizabeth Bennet ve Bay Darcy edebiyatın en tanınan çiftlerinden."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “The Great Gatsby” (1925)?",
+"o": [
+"Ernest Hemingway",
+"F. Scott Fitzgerald",
+"John Steinbeck",
+"William Faulkner"
+],
+"a": 1,
+"en": "F. Scott Fitzgerald’s novel captures the excess of the Jazz Age.",
+"tr": "F. Scott Fitzgerald’ın romanı Caz Çağı’nın savurganlığını anlatır."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Which musician was awarded the Nobel Prize in Literature in 2016?",
+"o": [
+"Leonard Cohen",
+"Bob Dylan",
+"Paul McCartney",
+"Patti Smith"
+],
+"a": 1,
+"en": "Bob Dylan won “for having created new poetic expressions within the great American song tradition”.",
+"tr": "Bob Dylan, Amerikan şarkı geleneği içinde yeni şiirsel ifadeler yarattığı için ödülü aldı."
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "Who was the first African-American woman to win the Nobel Prize in Literature, in 1993?",
+"o": [
+"Maya Angelou",
+"Toni Morrison",
+"Alice Walker",
+"Zora Neale Hurston"
+],
+"a": 1,
+"en": "Toni Morrison, author of Beloved, won in 1993.",
+"tr": "Sevilen’in yazarı Toni Morrison 1993’te kazandı."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Shakespeare’s plays were staged at which London theatre, built in 1599?",
+"o": [
+"The Old Vic",
+"The Globe",
+"The Lyceum",
+"Drury Lane"
+],
+"a": 1,
+"en": "The Globe was built by Shakespeare’s company on the South Bank; a reconstruction opened nearby in 1997.",
+"tr": "Globe, Shakespeare’in tiyatro topluluğu tarafından Thames’in güney kıyısında inşa edildi; yakınında bir replikası 1997’de açıldı."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Beethoven’s “Ode to Joy” is the anthem of which organisation?",
+"o": [
+"The United Nations",
+"The European Union",
+"NATO",
+"The Olympic Movement"
+],
+"a": 1,
+"en": "The melody from his Ninth Symphony is the official anthem of the EU (and the Council of Europe).",
+"tr": "Dokuzuncu Senfoni’deki bu ezgi AB’nin (ve Avrupa Konseyi’nin) resmî marşıdır."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Which famous work did Mozart leave unfinished when he died in 1791?",
+"o": [
+"The Magic Flute",
+"His Requiem",
+"Don Giovanni",
+"Eine kleine Nachtmusik"
+],
+"a": 1,
+"en": "His Requiem was completed after his death, mainly by his pupil Franz Xaver Süssmayr.",
+"tr": "Requiem’i ölümünden sonra, büyük ölçüde öğrencisi Franz Xaver Süssmayr tamamladı."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "The Beatles came from which English city?",
+"o": [
+"Manchester",
+"London",
+"Liverpool",
+"Birmingham"
+],
+"a": 2,
+"en": "The band formed in Liverpool in 1960.",
+"tr": "Grup 1960’ta Liverpool’da kuruldu."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "“Bohemian Rhapsody” (1975) was written by which Queen member?",
+"o": [
+"Brian May",
+"Freddie Mercury",
+"Roger Taylor",
+"John Deacon"
+],
+"a": 1,
+"en": "Freddie Mercury wrote it; it famously runs nearly six minutes with no chorus.",
+"tr": "Şarkıyı Freddie Mercury yazdı; nakaratı olmayan ve yaklaşık altı dakika süren bir parça olarak ünlüdür."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Who composed the ballet “Swan Lake”?",
+"o": [
+"Stravinsky",
+"Tchaikovsky",
+"Prokofiev",
+"Rachmaninoff"
+],
+"a": 1,
+"en": "Pyotr Ilyich Tchaikovsky; it premiered in Moscow in 1877.",
+"tr": "Pyotr İlyiç Çaykovski; bale ilk kez 1877’de Moskova’da sahnelendi."
+},
+{
+"l": 3,
+"cat": "Music",
+"q": "Verdi’s opera “Aida” premiered in 1871 in which city?",
+"o": [
+"Milan",
+"Cairo",
+"Paris",
+"Vienna"
+],
+"a": 1,
+"en": "Aida, set in ancient Egypt, premiered at the Khedivial Opera House in Cairo.",
+"tr": "Antik Mısır’da geçen Aida, Kahire’deki Hidiv Operası’nda prömiyer yaptı."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Fazıl Say is internationally known as a…",
+"o": [
+"film director",
+"pianist and composer",
+"opera singer",
+"conductor only"
+],
+"a": 1,
+"en": "Fazıl Say is a Turkish concert pianist and composer.",
+"tr": "Fazıl Say, Türk konser piyanisti ve bestecidir."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Miles Davis’s “Kind of Blue” (1959) is often called the best-selling album in which genre?",
+"o": [
+"Blues",
+"Jazz",
+"Soul",
+"Rock"
+],
+"a": 1,
+"en": "Kind of Blue is widely cited as the best-selling jazz album of all time.",
+"tr": "Kind of Blue, gelmiş geçmiş en çok satan caz albümü olarak sıkça anılır."
+},
+{
+"l": 1,
+"cat": "Architecture",
+"q": "Which architect designed Istanbul’s Süleymaniye Mosque?",
+"o": [
+"Mimar Sinan",
+"Mimar Kemaleddin",
+"Sedefkâr Mehmed Ağa",
+"Vedat Tek"
+],
+"a": 0,
+"en": "Mimar Sinan built it in the 1550s for Suleiman the Magnificent. He called the Selimiye in Edirne his masterpiece.",
+"tr": "Mimar Sinan camiyi 1550’lerde Kanuni Sultan Süleyman için inşa etti. Edirne’deki Selimiye’yi ise ustalık eseri olarak görürdü."
+},
+{
+"l": 1,
+"cat": "Architecture",
+"q": "Barcelona’s Sagrada Família was designed by…",
+"o": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Santiago Calatrava",
+"Frank Gehry"
+],
+"a": 0,
+"en": "Antoni Gaudí worked on it from 1883 until his death in 1926.",
+"tr": "Antoni Gaudí 1883’ten 1926’daki ölümüne kadar bu yapı üzerinde çalıştı."
+},
+{
+"l": 2,
+"cat": "Architecture",
+"q": "The Guggenheim Museum in Bilbao, clad in titanium, was designed by…",
+"o": [
+"Zaha Hadid",
+"Frank Gehry",
+"Renzo Piano",
+"Norman Foster"
+],
+"a": 1,
+"en": "Frank Gehry’s building opened in 1997 and transformed Bilbao’s image.",
+"tr": "Frank Gehry’nin tasarladığı bina 1997’de açıldı ve Bilbao’nun imajını değiştirdi."
+}
+]

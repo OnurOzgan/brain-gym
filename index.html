@@ -228,7 +228,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 /* ---------- CONTENT ---------- */
 /* item: [question, options, correctIndex, explanationEN, explanationTR, context?] */
 const BANK={};
-const FILES=["gk","en","wf","rs","nw","es"];
+const FILES=["gk","en","wf","rs","nw","es","ar"];
 let RR=[];
 
 const FACTS=[
@@ -295,13 +295,14 @@ wf:{name:"Word Finder",sub:"Find the word, fast",col:"#ffd23f"},
 rs:{name:"Reasoning",sub:"Numbers, logic, patterns",col:"#b18cff"},
 rr:{name:"Read & Recall",sub:"Read, then answer from memory",col:"#a3e635"},
 es:{name:"Estimation",sub:"Smart guesses, fast",col:"#e879f9"},
+ar:{name:"Arts & Culture",sub:"Art, film, books, music",col:"#fb923c"},
 nw:{name:"News",sub:"Sample: mid-Nov 2026",col:"#3ddc84"},
 rv:{name:"Review",sub:"Your mistakes, again",col:"#ff9f43"},
 pg:{name:"Progress",sub:"Scores & backup",col:"#9ca5b0"},
 st:{name:"Settings",sub:"Difficulty per section",col:"#c9ced6"}
 };
-const N={gk:8,en:8,wf:8,rs:6,nw:5,es:8};
-const LEVELED=['gk','en','wf','rs','rr','es'];
+const N={gk:8,en:8,wf:8,rs:6,nw:5,es:8,ar:8};
+const LEVELED=['gk','en','wf','rs','rr','es','ar'];
 const LVN={1:'Easy',2:'Medium',3:'Hard'};
 const lvName=(m,l)=>m==='en'||m==='wf'?`${LVN[l]} (${['','B2','C1','C2'][l]})`:LVN[l];
 
@@ -309,7 +310,7 @@ const lvName=(m,l)=>m==='en'||m==='wf'?`${LVN[l]} (${['','B2','C1','C2'][l]})`:L
 const $=s=>document.querySelector(s);
 const app=$('#app');
 const KEY='braingym_v1';
-const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null}});
+const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null}});
 const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return r};
 let S;
 try{S=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=blank()}
@@ -321,7 +322,7 @@ const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const hid=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
 
 const ALL={};
-const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,w:x.w||'',d:x.d||'',day:x.day||'',id:m+hid(x.q+(x.c||''))};ALL[q.id]=q;return q})};
+const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,w:x.w||'',d:x.d||'',day:x.day||'',cat:x.cat||'',id:m+hid(x.q+(x.c||''))};ALL[q.id]=q;return q})};
 const curLv=m=>S.diff[m]&&S.diff[m]!=='auto'?+S.diff[m]:(S.lvl[m]||2);
 const adapt=(m,ok)=>{
   if(!LEVELED.includes(m)||S.diff[m]!=='auto')return '';
@@ -392,7 +393,7 @@ function quiz(items,title,done,again){
       const fb=picked===null?'':`<p class="verdict ${picked===q.a?'g':'r'}">${picked===q.a?'Correct':picked===-1?'Time’s up — counted as wrong':picked===-2?`Not quite — you typed “${typed.replace(/[<>&"]/g,'')}”`:picked===-3?'Here’s the answer':'Not quite'}</p>${note}${exp(q.en,q.tr)}${lvMsg}<div class="tools">${w?`<button class="tool" data-act="say" data-arg="${w.replace(/"/g,'')}">${SPK} Hear “${w}”</button>`:''}${q.gen?'':S.flags[q.id]?'<span class="tool done">Reported</span>':'<button class="tool" data-act="flag">Report a problem</button>'}</div><button class="btn" data-act="next">${i+1<items.length?'Next':'Finish'}</button>`;
       const body=typing&&picked===null?`<div class="typebox"><input id="ti" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the word" aria-label="Your answer"><button class="btn" data-act="chk">Check</button><button class="tool" data-act="giveup">Show options instead</button></div>`:`<div class="opts${q.vis?' vis':''}">${opts}</div>${picked===null?'<button class="tool dk" data-act="dk">Don’t know — show me</button>':''}`;
       const top=app.scrollTop;
-      app.innerHTML=head(title,`${i+1} / ${items.length}`)+`<main class="wrap"><div class="bar"><i style="width:${(i+(picked!==null?1:0))/items.length*100}%"></i></div><p class="tag" style="color:${m.col}">${m.name}${q.mod==='wf'?' · find the word':''}${LEVELED.includes(q.mod)?` · ${LVN[q.l]}`:''}</p>${q.ctx?`<div class="ctx">${q.ctx}</div>`:''}<h2 class="q">${q.q}</h2>${q.mod==='wf'&&picked===null?'<div class="timer"><i id="tbar"></i></div>':''}${body}${fb}</main>`;
+      app.innerHTML=head(title,`${i+1} / ${items.length}`)+`<main class="wrap"><div class="bar"><i style="width:${(i+(picked!==null?1:0))/items.length*100}%"></i></div><p class="tag" style="color:${m.col}">${m.name}${q.mod==='wf'?' · find the word':''}${q.cat?` · ${q.cat}`:''}${LEVELED.includes(q.mod)?` · ${LVN[q.l]}`:''}</p>${q.ctx?`<div class="ctx">${q.ctx}</div>`:''}<h2 class="q">${q.q}</h2>${q.mod==='wf'&&picked===null?'<div class="timer"><i id="tbar"></i></div>':''}${body}${fb}</main>`;
       app.scrollTop=top;
       const ti=document.getElementById('ti');if(ti){ti.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();H.chk()}});setTimeout(()=>ti.focus(),50)}
     };
@@ -796,11 +797,11 @@ function runReview(){
 function chooseDaily(){overlay('Daily Session','How much time do you have today?',[['Standard · 12 min',()=>daily('m')],['Quick · 5 min',()=>daily('s')],['Deep · 20 min',()=>daily('l')],['Cancel',()=>{}]])}
 function daily(mode='m'){
   stopTimers();
-  const C={s:{rv:2,gk:2,en:2,wf:1,rs:1,vis:0,num:0,es:1,nw:1,game:false},m:{rv:3,gk:3,en:3,wf:2,rs:1,vis:1,num:0,es:1,nw:2,game:true},l:{rv:5,gk:5,en:5,wf:3,rs:2,vis:1,num:1,es:2,nw:3,game:true}}[mode];
+  const C={s:{rv:2,gk:2,en:2,wf:1,rs:1,vis:0,num:0,es:1,nw:1,ar:1,game:false},m:{rv:3,gk:3,en:3,wf:2,rs:1,vis:1,num:0,es:1,nw:2,ar:1,game:true},l:{rv:5,gk:5,en:5,wf:3,rs:2,vis:1,num:1,es:2,nw:3,ar:2,game:true}}[mode];
   const g=shuffle([...Object.values(GAMES),...Object.values(VGAMES)])[0],gk=gameKey(g);
   const seen=new Set(),mix=[];
   const news=shuffle((recallSet()||{items:latestNews()}).items).slice(0,C.nw);
-  [...dueIds().slice(0,C.rv).map(id=>ALL[id]),...pickItems('gk',C.gk),...pickItems('en',C.en),...pickItems('wf',C.wf),...pickItems('rs',C.rs),...Array.from({length:C.vis},()=>visItem(curLv('rs'),'rs')),...Array.from({length:C.num},()=>rsNum(curLv('rs'))),estItem(curLv('es')),...(C.es>1?[estItem(curLv('es'))]:[]),...news].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
+  [...dueIds().slice(0,C.rv).map(id=>ALL[id]),...pickItems('gk',C.gk),...pickItems('en',C.en),...pickItems('wf',C.wf),...pickItems('ar',C.ar),...pickItems('rs',C.rs),...Array.from({length:C.vis},()=>visItem(curLv('rs'),'rs')),...Array.from({length:C.num},()=>rsNum(curLv('rs'))),estItem(curLv('es')),...(C.es>1?[estItem(curLv('es'))]:[]),...news].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
   const finish=(right,n)=>{S.daily[today()]=1;save();
     const p=Math.round(right/n*100);
     paint(head('Daily Session')+`<main class="wrap"><h2 class="big">Session complete</h2><div class="stats"><div class="st"><b>${right}/${n}</b><span>questions</span></div><div class="st"><b>${p}%</b><span>accuracy</span></div><div class="st"><b>${streak()}</b><span>day streak</span></div></div>${exp('Done for today. Little and often beats long and rare — see you tomorrow.','Bugünlük bu kadar. Az ama sık çalışmak, uzun ama seyrek çalışmaktan daha etkilidir; yarın görüşürüz.')}<button class="btn" data-act="home">Done</button></main>`);H={};};
@@ -947,14 +948,14 @@ function playTab(){
   H={play:a=>{const [h,k]=a.split(':');playGame(h,k)},sud:sudokuHub};
 }
 function learnTab(){
-  const ks=['gk','en','wf','rr','nw','rs','es'];
+  const ks=['gk','en','ar','wf','rr','nw','rs','es'];
   paint(tabHead('Learn','Questions with explanations')+`<main class="wrap tabbed"><div class="cards">${ks.map(k=>`<button class="card" style="--c:${MODS[k].col}" data-act="open" data-arg="${k}"><i class="dot"></i>${newCount(k)?`<span class="newb">${newCount(k)} new</span>`:''}<b>${MODS[k].name}</b><small>${MODS[k].sub}</small><em>${cardInfo(k)}</em></button>`).join('')}</div></main>`+tabbar());
   H={open:k=>{S.bank[k]=bankLen(k);save();runMod(k)}};
 }
 const gameHist=()=>{const all={...GAMES,...VGAMES},rows=Object.keys(all).filter(k=>(S.hist[k]||[]).length).map(k=>{const a=S.hist[k].slice(-10),mx=Math.max(1,...a.map(x=>x.v)),last=a[a.length-1].v,first=a[0].v,tr=a.length>1?(last>first?'up':last<first?'dn':''):'';return `<div class="ghr"><span><b>${all[k].name}</b><small>${a.length} round${a.length>1?'s':''} · latest ${last}</small></span><div class="spark">${a.map(x=>`<i style="height:${Math.max(8,x.v/mx*100)}%"></i>`).join('')}</div><em class="${tr}">${tr==='up'?'▲':tr==='dn'?'▼':''}</em></div>`}).join('');
   return `<section class="sec"><h3>Game progress</h3>${rows||'<p class="note">Play a few rounds and your recent scores will appear here.</p>'}${rows?'<p class="note">Your last 10 rounds per game, oldest on the left.</p>':''}</section>`};
 function progressTab(){
-  const t=today(),mods=['gk','en','wf','rs','rr','es','nw','br','vm'];
+  const t=today(),mods=['gk','en','ar','wf','rs','rr','es','nw','br','vm'];
   const rows=mods.map(m=>{const s=S.stats[m]||{r:0,w:0},n=s.r+s.w,p=n?Math.round(s.r/n*100):0;return `<div class="prow"><span>${MODS[m].name}</span><div class="meter"><i style="width:${p}%;background:${MODS[m].col}"></i></div><b>${n?p+'%':'—'}</b></div>`}).join('');
   const ds=Array.from({length:14},(_,i)=>dayOff(t,i-13)),vals=ds.map(d=>S.days[d]||0),mx=Math.max(1,...vals);
   const total=Object.values(S.stats).reduce((a,s)=>a+s.r+s.w,0);
@@ -1013,7 +1014,7 @@ const applyOpts=()=>{try{const z={s:.92,m:1,l:1.12}[S.opt.fs]||1;app.style.zoom=
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
 const getJ=f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
 Promise.all([...FILES.map(getJ),getJ('rr'),fetch('data/brief.json').then(r=>r.ok?r.json():null).catch(()=>null)])
-  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];['gk','en','wf','rr','nw','rs','es'].forEach(k=>{if(S.bank[k]==null)S.bank[k]=bankLen(k)});save();applyOpts();goTab('today')})
+  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];['gk','en','wf','rr','nw','rs','es','ar'].forEach(k=>{if(S.bank[k]==null)S.bank[k]=bankLen(k)});save();applyOpts();goTab('today')})
   .catch(()=>paint('<main class="wrap"><h2 class="big">Couldn’t load the questions</h2><p class="note">Check your connection and open the app again.</p></main>'));
 }
 </script>
