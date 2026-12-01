@@ -1,0 +1,412 @@
+[
+{
+"y": -2560,
+"e": "The Great Pyramid of Giza is completed (around this time)",
+"tr": "Gize’deki Büyük Piramit tamamlanır (bu dönem civarında)"
+},
+{
+"y": -776,
+"e": "The first recorded ancient Olympic Games",
+"tr": "Kaydedilen ilk antik Olimpiyat Oyunları"
+},
+{
+"y": -753,
+"e": "Traditional founding date of Rome",
+"tr": "Roma’nın geleneksel kuruluş tarihi"
+},
+{
+"y": -490,
+"e": "The Battle of Marathon",
+"tr": "Maraton Savaşı"
+},
+{
+"y": -334,
+"e": "Alexander the Great crosses into Asia Minor",
+"tr": "Büyük İskender Anadolu’ya geçer"
+},
+{
+"y": -221,
+"e": "Qin Shi Huang unifies China",
+"tr": "Qin Shi Huang Çin’i birleştirir"
+},
+{
+"y": -44,
+"e": "Julius Caesar is assassinated",
+"tr": "Julius Caesar suikaste kurban gider"
+},
+{
+"y": 79,
+"e": "Mount Vesuvius destroys Pompeii",
+"tr": "Vezüv Yanardağı Pompeii’yi yok eder"
+},
+{
+"y": 122,
+"e": "Construction of Hadrian’s Wall begins",
+"tr": "Hadrian Duvarı’nın yapımına başlanır"
+},
+{
+"y": 330,
+"e": "Constantinople becomes the Roman capital",
+"tr": "Konstantinopolis Roma’nın başkenti olur"
+},
+{
+"y": 476,
+"e": "The Western Roman Empire falls",
+"tr": "Batı Roma İmparatorluğu yıkılır"
+},
+{
+"y": 537,
+"e": "Hagia Sophia is completed",
+"tr": "Ayasofya tamamlanır"
+},
+{
+"y": 622,
+"e": "The Hijra: Muhammad moves to Medina",
+"tr": "Hicret: Hz. Muhammed Medine’ye göç eder"
+},
+{
+"y": 800,
+"e": "Charlemagne is crowned emperor",
+"tr": "Şarlman imparator olarak taç giyer"
+},
+{
+"y": 1066,
+"e": "The Norman conquest of England (Battle of Hastings)",
+"tr": "İngiltere’nin Norman fethi (Hastings Savaşı)"
+},
+{
+"y": 1071,
+"e": "The Battle of Manzikert (Malazgirt)",
+"tr": "Malazgirt Savaşı"
+},
+{
+"y": 1096,
+"e": "The First Crusade begins",
+"tr": "Birinci Haçlı Seferi başlar"
+},
+{
+"y": 1206,
+"e": "Genghis Khan unites the Mongols",
+"tr": "Cengiz Han Moğolları birleştirir"
+},
+{
+"y": 1215,
+"e": "Magna Carta is sealed",
+"tr": "Magna Carta mühürlenir"
+},
+{
+"y": 1299,
+"e": "Traditional founding of the Ottoman state",
+"tr": "Osmanlı Devleti’nin geleneksel kuruluşu"
+},
+{
+"y": 1347,
+"e": "The Black Death reaches Europe",
+"tr": "Kara Ölüm (veba) Avrupa’ya ulaşır"
+},
+{
+"y": 1440,
+"e": "Gutenberg develops his printing press (around this year)",
+"tr": "Gutenberg matbaasını geliştirir (bu yıl civarında)"
+},
+{
+"y": 1453,
+"e": "The Ottoman conquest of Constantinople",
+"tr": "Osmanlıların İstanbul’u fethi"
+},
+{
+"y": 1492,
+"e": "Columbus reaches the Americas",
+"tr": "Kolomb Amerika’ya ulaşır"
+},
+{
+"y": 1503,
+"e": "Leonardo begins painting the Mona Lisa",
+"tr": "Leonardo Mona Lisa’yı yapmaya başlar"
+},
+{
+"y": 1517,
+"e": "Luther posts his 95 Theses",
+"tr": "Luther 95 Tez’ini yayımlar"
+},
+{
+"y": 1520,
+"e": "Suleiman the Magnificent becomes sultan",
+"tr": "Kanuni Sultan Süleyman tahta çıkar"
+},
+{
+"y": 1522,
+"e": "Magellan’s expedition completes the first circumnavigation",
+"tr": "Macellan’ın seferi dünyanın çevresini ilk kez dolaşır"
+},
+{
+"y": 1543,
+"e": "Copernicus publishes his Sun-centred model",
+"tr": "Kopernik Güneş merkezli modelini yayımlar"
+},
+{
+"y": 1564,
+"e": "William Shakespeare is born",
+"tr": "William Shakespeare doğar"
+},
+{
+"y": 1588,
+"e": "The Spanish Armada is defeated",
+"tr": "İspanyol Armadası yenilir"
+},
+{
+"y": 1609,
+"e": "Galileo turns a telescope to the sky",
+"tr": "Galileo teleskobunu gökyüzüne çevirir"
+},
+{
+"y": 1616,
+"e": "Shakespeare dies",
+"tr": "Shakespeare ölür"
+},
+{
+"y": 1666,
+"e": "The Great Fire of London",
+"tr": "Büyük Londra Yangını"
+},
+{
+"y": 1687,
+"e": "Newton publishes the Principia",
+"tr": "Newton Principia’yı yayımlar"
+},
+{
+"y": 1683,
+"e": "The Ottoman siege of Vienna fails",
+"tr": "Osmanlı’nın Viyana kuşatması başarısız olur"
+},
+{
+"y": 1707,
+"e": "England and Scotland unite as Great Britain",
+"tr": "İngiltere ve İskoçya Büyük Britanya olarak birleşir"
+},
+{
+"y": 1769,
+"e": "James Watt patents his improved steam engine",
+"tr": "James Watt geliştirdiği buhar makinesinin patentini alır"
+},
+{
+"y": 1776,
+"e": "The US Declaration of Independence",
+"tr": "ABD Bağımsızlık Bildirgesi"
+},
+{
+"y": 1789,
+"e": "The French Revolution begins",
+"tr": "Fransız Devrimi başlar"
+},
+{
+"y": 1804,
+"e": "Napoleon crowns himself emperor",
+"tr": "Napolyon kendini imparator ilan eder"
+},
+{
+"y": 1815,
+"e": "The Battle of Waterloo",
+"tr": "Waterloo Savaşı"
+},
+{
+"y": 1825,
+"e": "The first public steam railway opens in England",
+"tr": "İngiltere’de ilk halka açık buharlı demiryolu açılır"
+},
+{
+"y": 1837,
+"e": "Queen Victoria begins her reign",
+"tr": "Kraliçe Victoria tahta çıkar"
+},
+{
+"y": 1839,
+"e": "The Ottoman Tanzimat reforms are announced",
+"tr": "Osmanlı’da Tanzimat Fermanı ilan edilir"
+},
+{
+"y": 1859,
+"e": "Darwin publishes On the Origin of Species",
+"tr": "Darwin Türlerin Kökeni’ni yayımlar"
+},
+{
+"y": 1863,
+"e": "The London Underground opens",
+"tr": "Londra Metrosu açılır"
+},
+{
+"y": 1869,
+"e": "The Suez Canal opens",
+"tr": "Süveyş Kanalı açılır"
+},
+{
+"y": 1876,
+"e": "Bell patents the telephone",
+"tr": "Bell telefonun patentini alır"
+},
+{
+"y": 1879,
+"e": "Edison demonstrates a practical light bulb",
+"tr": "Edison kullanışlı bir ampulü tanıtır"
+},
+{
+"y": 1889,
+"e": "The Eiffel Tower opens",
+"tr": "Eyfel Kulesi açılır"
+},
+{
+"y": 1903,
+"e": "The Wright brothers’ first powered flight",
+"tr": "Wright kardeşlerin ilk motorlu uçuşu"
+},
+{
+"y": 1905,
+"e": "Einstein publishes special relativity",
+"tr": "Einstein özel göreliliği yayımlar"
+},
+{
+"y": 1912,
+"e": "The Titanic sinks",
+"tr": "Titanik batar"
+},
+{
+"y": 1914,
+"e": "The First World War begins",
+"tr": "Birinci Dünya Savaşı başlar"
+},
+{
+"y": 1918,
+"e": "Women over 30 win the vote in the UK",
+"tr": "İngiltere’de 30 yaş üstü kadınlar oy hakkı kazanır"
+},
+{
+"y": 1919,
+"e": "Atatürk lands at Samsun",
+"tr": "Atatürk Samsun’a çıkar"
+},
+{
+"y": 1923,
+"e": "The Republic of Turkey is proclaimed",
+"tr": "Türkiye Cumhuriyeti ilan edilir"
+},
+{
+"y": 1928,
+"e": "Fleming discovers penicillin",
+"tr": "Fleming penisilini keşfeder"
+},
+{
+"y": 1929,
+"e": "The Wall Street Crash",
+"tr": "Wall Street Çöküşü"
+},
+{
+"y": 1934,
+"e": "Women in Turkey gain the right to vote in national elections",
+"tr": "Türkiye’de kadınlar milletvekili seçimlerinde oy hakkı kazanır"
+},
+{
+"y": 1939,
+"e": "The Second World War begins",
+"tr": "İkinci Dünya Savaşı başlar"
+},
+{
+"y": 1945,
+"e": "The United Nations is founded",
+"tr": "Birleşmiş Milletler kurulur"
+},
+{
+"y": 1948,
+"e": "The NHS is founded in the UK",
+"tr": "İngiltere’de NHS (ulusal sağlık sistemi) kurulur"
+},
+{
+"y": 1952,
+"e": "Turkey joins NATO",
+"tr": "Türkiye NATO’ya katılır"
+},
+{
+"y": 1953,
+"e": "The structure of DNA is described",
+"tr": "DNA’nın yapısı tanımlanır"
+},
+{
+"y": 1957,
+"e": "Sputnik, the first artificial satellite, is launched",
+"tr": "İlk yapay uydu Sputnik fırlatılır"
+},
+{
+"y": 1961,
+"e": "Yuri Gagarin becomes the first human in space",
+"tr": "Yuri Gagarin uzaya giden ilk insan olur"
+},
+{
+"y": 1963,
+"e": "Martin Luther King gives his “I Have a Dream” speech",
+"tr": "Martin Luther King “Bir Hayalim Var” konuşmasını yapar"
+},
+{
+"y": 1969,
+"e": "Apollo 11 lands on the Moon",
+"tr": "Apollo 11 Ay’a iner"
+},
+{
+"y": 1973,
+"e": "The Bosphorus Bridge opens in Istanbul",
+"tr": "İstanbul’da Boğaziçi Köprüsü açılır"
+},
+{
+"y": 1989,
+"e": "The Berlin Wall falls",
+"tr": "Berlin Duvarı yıkılır"
+},
+{
+"y": 1991,
+"e": "The World Wide Web goes public",
+"tr": "World Wide Web herkese açılır"
+},
+{
+"y": 1994,
+"e": "The Channel Tunnel opens",
+"tr": "Manş Tüneli açılır"
+},
+{
+"y": 1997,
+"e": "Dolly the sheep, the first cloned mammal, is announced",
+"tr": "İlk klonlanmış memeli Koyun Dolly duyurulur"
+},
+{
+"y": 2002,
+"e": "Euro notes and coins enter circulation",
+"tr": "Euro banknot ve madeni paraları tedavüle girer"
+},
+{
+"y": 2004,
+"e": "Facebook is launched",
+"tr": "Facebook kurulur"
+},
+{
+"y": 2007,
+"e": "The first iPhone is released",
+"tr": "İlk iPhone piyasaya çıkar"
+},
+{
+"y": 2012,
+"e": "London hosts the Olympic Games",
+"tr": "Londra Olimpiyat Oyunları’na ev sahipliği yapar"
+},
+{
+"y": 2016,
+"e": "The UK votes to leave the EU",
+"tr": "İngiltere AB’den ayrılmak için oy verir"
+},
+{
+"y": 2020,
+"e": "The WHO declares COVID-19 a pandemic",
+"tr": "DSÖ COVID-19’u pandemi ilan eder"
+},
+{
+"y": 2022,
+"e": "ChatGPT is released",
+"tr": "ChatGPT kullanıma sunulur"
+}
+]

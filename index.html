@@ -146,7 +146,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .rxrow small{display:block;color:var(--mut);font-size:13px;margin-top:6px;line-height:1.3}
 .rxarr{color:var(--mut);font-size:20px;flex:none}
 .tabbed{padding-bottom:28px}
-.tabs{flex:none;position:relative;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px max(22px,env(safe-area-inset-bottom))}
+.tabs{flex:none;position:relative;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px max(22px,env(safe-area-inset-bottom))}
 .tabs[hidden]{display:none}
 .tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;justify-content:center;color:var(--mut);font-size:12px;font-weight:700;border-radius:12px}
 .tabs button.on{color:var(--acc)}
@@ -196,6 +196,21 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .pcard{position:relative}.pcard.hero{min-height:132px;border-color:color-mix(in srgb,var(--g2) 25%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--g1) 28%,var(--sf)) 0%,color-mix(in srgb,var(--g2) 22%,var(--sf)) 55%,color-mix(in srgb,var(--g3) 28%,var(--sf)) 100%)}
 .pcard.hero em{color:#fff}
 .pcard.hero .pill svg circle{opacity:.18}
+.dlo{display:block}.dlo .dltr,.tle .dltr{display:block;font-weight:500;font-size:13px;color:var(--mut);margin-top:3px}
+.opt.dlo.pick{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--sf))}
+.pcard.dlh{display:block;text-align:left}.pcard.dlh>b{font-size:22px;display:block;margin-bottom:6px}.pcard.dlh small{display:block;color:var(--ink);opacity:.85;font-size:15px}
+.pcard.dlh .opt{background:color-mix(in srgb,var(--bg) 55%,transparent)}.pcard.dlh .exp p{color:var(--ink)}
+.fact.twist{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.pcard.soon{opacity:.55;min-height:96px;grid-template-columns:1fr}
+.pbars{display:grid;gap:10px;margin-bottom:10px}.pbar{display:grid;grid-template-columns:110px 1fr 40px;align-items:center;gap:8px;font-size:14px;font-weight:700}
+.pbar i{height:10px;border-radius:6px;background:var(--sf2);overflow:hidden}.pbar i b{display:block;height:100%;background:var(--acc);border-radius:6px}.pbar em{font-style:normal;color:var(--mut);text-align:right}
+.tle{display:flex;align-items:center;gap:12px}.tle .tln{flex:none;min-width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--sf2);font-weight:800;font-size:15px;padding:0 6px}
+.tle.on{border-color:var(--acc)}.tle.on .tln{background:var(--acc);color:#1d0c07}.tle.res .tln{min-width:64px;font-size:13px}
+.wgs{display:grid;gap:8px;margin-bottom:8px}.wgb{border-radius:14px;padding:12px;text-align:center;color:#14161a}.wgb b{display:block;font-size:15px}.wgb small{font-size:13px;font-weight:600;color:#14161a;opacity:.85}
+.wgg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.wt{min-height:66px;border-radius:12px;background:var(--sf2);border:1.5px solid var(--line);font-weight:800;letter-spacing:0;padding:3px;word-break:normal;overflow-wrap:normal;hyphens:none;line-height:1.1;overflow:hidden}
+.wt.sel{background:#e9edf2;color:#0f1114;border-color:#e9edf2}
+.mdots{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--mut);font-size:14px;margin:4px 0 6px}.mdots i{width:11px;height:11px;border-radius:50%;background:var(--sf2)}.mdots i.on{background:var(--ink)}
 .pcards{display:flex;flex-direction:column;gap:14px;margin-top:6px}
 .pcard{display:grid;grid-template-columns:minmax(0,1fr) 92px;align-items:center;gap:10px;text-align:left;min-height:148px;padding:20px 16px 20px 20px;border-radius:22px;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,var(--sf)) 0%,var(--sf) 75%)}
 .pcard b{font-size:22px;display:block}.pcard small{display:block;color:var(--mut);font-size:14px;margin-top:4px;line-height:1.35}
@@ -258,6 +273,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .stools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:min(100%,420px);margin:26px auto 0;padding-top:16px;border-top:1px solid var(--line)}
 .stools button{min-height:42px;border-radius:12px;background:var(--sf);border:1px solid var(--line);color:var(--mut);font-weight:700;font-size:14px}
 .stools button.on{color:var(--acc);border-color:var(--acc)}
+.stools button.go{background:var(--acc);color:#1d0c07;border-color:var(--acc)}
 @keyframes pop{from{transform:translateY(6px);opacity:0}}
 @media(max-width:380px){.cards{gap:8px}.card{padding:12px}h1{font-size:30px}.prow{grid-template-columns:7.5em minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -338,6 +354,7 @@ wf:{name:"Word Finder",sub:"Find the word, fast",col:"#ffad3b"},
 rs:{name:"Reasoning",sub:"Numbers, logic, patterns",col:"#b18cff"},
 rr:{name:"Read & Recall",sub:"Read, then answer from memory",col:"#ffd84d"},
 es:{name:"Estimation",sub:"Smart guesses, fast",col:"#e879f9"},
+tl:{name:"Timeline",sub:"Put history in order",col:"#7cc4ff"},
 ar:{name:"Arts & Culture",sub:"Art, film, books, music",col:"#8b9dff"},
 nw:{name:"News",sub:"Sample: mid-Nov 2026",col:"#3cc8e0"},
 rv:{name:"Review",sub:"Your mistakes, again",col:"#ff9f43"},
@@ -353,7 +370,7 @@ const lvName=(m,l)=>m==='en'||m==='wf'?`${LVN[l]} (${['','B2','C1','C2'][l]})`:L
 const $=s=>document.querySelector(s);
 const app=$('#app');
 const KEY='braingym_v1';
-const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},act:{},goalFrom:null});
+const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},act:{},goalFrom:null,dl:{ans:{},tw:{}},rd:{},rdx:{},tl:{l:1,best:0,rounds:0},wg:{daily:{},done:{}}});
 const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return r};
 let S;
 try{S=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=blank()}
@@ -800,6 +817,7 @@ const HUBS={
   vm:{games:VGAMES,note:'Train how much you can see, hold and recall. Each game gets harder as you improve.'}
 };
 const HOW={
+ wg:['Sixteen words hide four groups of four. Tap four words you think belong together, then Submit. Groups can be anything — categories, word patterns, things that come before or after a word. Careful: some words seem to fit more than one group. You can make four mistakes.','On altı kelime, dörder kelimelik dört grup saklıyor. Birlikte olduğunu düşündüğün dört kelimeye dokun, sonra Submit’e bas. Gruplar her şey olabilir: kategoriler, kelime kalıpları, bir kelimenin önüne ya da arkasına gelen şeyler. Dikkat: bazı kelimeler birden fazla gruba uyuyor gibi görünür. Dört hata hakkın var.','Word Groups'],
  nonogram:['The numbers beside each row and above each column are the lengths of the runs of filled squares in that line, in order, with at least one gap between runs. Fill the right squares to reveal a hidden picture. Use Fill and Cross modes; tap or drag across squares.','Her satırın yanındaki ve her sütunun üstündeki sayılar, o çizgideki dolu kare gruplarının uzunluklarını sırasıyla gösterir; gruplar arasında en az bir boşluk vardır. Doğru kareleri doldurarak gizli resmi ortaya çıkar. Fill (doldur) ve Cross (çarpı) modlarını kullan; karelere dokun ya da üzerlerinde sürükle.','Nonogram'],
  mindfield:['Place one brain 🧠 in every row, every column and every colour zone. Brains may not touch each other — not even diagonally. Tap a square once to cross it out (×), twice to place a brain, and again to clear it.','Her satıra, her sütuna ve her renk bölgesine bir beyin 🧠 yerleştir. Beyinler birbirine değemez, çapraz olarak bile. Bir kareyi elemek (×) için bir kez, beyin koymak için iki kez, temizlemek için tekrar dokun.','Mindfield'],
  sudoku:['Fill the 6×6 grid so every row, every column and every 2×3 box contains 1 to 6 exactly once. Tap a square, then a number. Use Notes for pencil marks.','6×6 ızgarayı her satır, her sütun ve her 2×3 kutu 1’den 6’ya kadar rakamları birer kez içerecek şekilde doldur. Bir kareye, sonra bir rakama dokun. Olasılıkları not etmek için Notes’u kullan.','Mini Sudoku'],
@@ -1103,6 +1121,7 @@ let BRIEF=null;
 const TABS=[['today','Today','<circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2.2M10 16.3v2.2M1.5 10h2.2M16.3 10h2.2M4 4l1.5 1.5M14.5 14.5 16 16M4 16l1.5-1.5M14.5 5.5 16 4"/>'],
  ['play','Play','<rect x="2.5" y="2.5" width="6.5" height="6.5" rx="1.8"/><rect x="11" y="2.5" width="6.5" height="6.5" rx="1.8"/><rect x="2.5" y="11" width="6.5" height="6.5" rx="1.8"/><rect x="11" y="11" width="6.5" height="6.5" rx="1.8"/>'],
  ['learn','Quiz','<circle cx="10" cy="10" r="8"/><path d="M7.6 7.6a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.1-2.4 3.6"/><circle cx="10" cy="14.6" r=".6" fill="currentColor"/>'],
+ ['think','Think','<path d="M7.5 15h5M8.5 17.5h3M10 2.5a5 5 0 0 0-3 9c.5.4.8 1 .8 1.6v.4h4.4v-.4c0-.6.3-1.2.8-1.6a5 5 0 0 0-3-9z"/>'],
  ['progress','Progress','<path d="M4 17V10M10 17V4M16 17v-5"/>']];
 const navHTML=()=>`${TABS.map(([k,l,ic])=>`<button data-act="tab" data-arg="${k}" class="${TAB===k?'on':''}"${TAB===k?' aria-current="page"':''}><svg viewBox="0 0 20 20" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg><span>${l}</span></button>`).join('')}`;
 const tabbar=()=>'';
@@ -1110,7 +1129,7 @@ const showNav=on=>{const n=document.getElementById('nav');if(!n)return;if(on){n.
 document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('[data-act=tab]');if(!b)return;TAB=b.dataset.arg;goTab(TAB)});
 const GEAR='<button class="gear" data-act="gear" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>';
 const tabHead=(title,sub='')=>`<header class="hero slim"><div>${sub?`<p class="date">${sub}</p>`:''}<h1>${title}</h1></div>${GEAR}</header>`;
-function goTab(t){stopTimers();ROUND=false;TIMED=false;LEAVE=null;TAB=t;({today:todayTab,play:playTab,learn:learnTab,progress:progressTab})[t]();showNav(true);onHome=true}
+function goTab(t){stopTimers();ROUND=false;TIMED=false;LEAVE=null;TAB=t;({today:todayTab,play:playTab,learn:learnTab,think:thinkTab,progress:progressTab})[t]();showNav(true);onHome=true}
 const home=()=>goTab(TAB);
 const recallSet=()=>{const t=today(),days=[...new Set(BANK.nw.map(q=>q.day).filter(d=>d&&d<t))].sort().reverse();if(!days.length)return null;return{day:days[0],items:BANK.nw.filter(q=>q.day===days[0])}};
 const bankLen=k=>k==='rr'?RR.length:(BANK[k]||[]).length;
@@ -1139,26 +1158,27 @@ function todayTab(){
   ${navigator.onLine===false?'<p class="note offline">You’re offline — showing the questions saved on this phone.</p>':''}
   <button class="daily${S.daily[t]?' done':''}" data-act="daily"><span><b>Daily Session</b><small>${S.daily[t]?'Done today — go again?':'Quick, standard or deep — you choose'}</small></span><span class="go">Start</span></button>
   ${plan}
+  ${(()=>{const d=todayDL();if(!d)return'';const a=S.dl.ans[d.id];return `<div class="list" style="margin-top:14px"><button class="card" style="--c:${GCOL.dl}" data-act="dlt">${ic('dl')}<span><b>Daily Dilemma</b><small>${esc(d.title)} · ${a==null?'What would you do?':'You chose: '+esc(d.o[a].t)}</small></span><em>${a==null?'Decide':'✓'}</em></button></div>`})()}
   ${brief}
   ${wkq.length>=3?`<div class="list" style="margin-top:14px"><button class="card" style="--c:${MODS.nw.col}" data-act="wkq"><i class="dot"></i><span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><em>${wkq.length} questions</em></button></div>`:''}
   ${new Date().getDay()===0&&week(0).n?`<section class="fact"><p class="tag">Your week</p>${weeklyHTML()}</section>`:''}
   <section class="fact"><p class="tag">Fact of the day</p>${exp(f[0],f[1])}</section>
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
-  H={daily:chooseDaily,review:runReview,sudc:()=>playSudoku(S.sud.cur),mfc:()=>playMind(S.mf.cur),ngc2:()=>playNono(S.ng.cur),
+  H={dlt:()=>{TAB='think';goTab('think')},daily:chooseDaily,review:runReview,sudc:()=>playSudoku(S.sud.cur),mfc:()=>playMind(S.mf.cur),ngc2:()=>playNono(S.ng.cur),
     brief:()=>{const b=$('#brief');if(b){b.scrollIntoView({behavior:'smooth',block:'start'});const d=b.querySelector('details');if(d)d.open=true}},
     recall:()=>quiz(shuffle(rec.items),'News recall',(r,n,rv)=>{S.recall[rec.day]=1;save();quizEnd(r,n,'News recall',null,rv)}),
     wkq:()=>quiz(shuffle(wkq).slice(0,12),'This week’s news',null,null)};
   if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Each day, do the Daily Session — or any two activities you like. Tap <b>?</b> under any explanation to see it in Turkish. Your progress stays on this phone.<span class="tr2">Her gün Daily Session’ı ya da istediğin herhangi iki etkinliği yap. Türkçe açıklama için <b>?</b> butonuna dokun. İlerlemen bu telefonda saklanır.</span>',[['Let’s go',()=>{}]])}
 }
-const ICO={"gk": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3.2 3.2 3.2 14.8 0 18M12 3c-3.2 3.2-3.2 14.8 0 18\"/>", "en": "<path d=\"M4 5h16v11H10l-5 4v-4H4z\"/><path d=\"M8 9.5h8M8 12.5h5\"/>", "ar": "<path d=\"M12 3a9 9 0 1 0 0 18c1.6 0 2.2-1 2.2-2s-1.2-1.6-1.2-2.6 1-1.6 2.2-1.6h2.1A3.7 3.7 0 0 0 21 11c0-4.4-4-8-9-8z\"/><circle cx=\"7.5\" cy=\"11.5\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9.8\" cy=\"7.3\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.6\" cy=\"7.3\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/>", "wf": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6\"/><path d=\"m15 15 5.5 5.5\"/>", "rr": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2.5 2.5 0 0 0-2.5-2.5H3zM21 5h-6a3 3 0 0 0-3 3v12a2.5 2.5 0 0 1 2.5-2.5H21z\"/>", "nw": "<rect x=\"3\" y=\"5\" width=\"14\" height=\"14\" rx=\"2\"/><path d=\"M17 9h3.5v8a2 2 0 0 1-2 2H17M7 9h6M7 12.5h6M7 16h4\"/>", "rs": "<path d=\"M5 8h3a2 2 0 1 1 4 0h3v3a2 2 0 1 1 0 4v4h-4a2 2 0 1 0-4 0H5v-4a2 2 0 1 0 0-4z\"/>", "es": "<path d=\"M12 4v16M7 20h10M5 7h14\"/><path d=\"M5 7 2.5 13a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z\"/>", "stroop": "<circle cx=\"9\" cy=\"12\" r=\"5.5\"/><circle cx=\"15\" cy=\"12\" r=\"5.5\"/>", "digits": "<path d=\"M9.5 4 7.5 20M16.5 4l-2 16M4.5 9h15M3.5 15h15\"/>", "math": "<path d=\"M7 4v6M4 7h6M14 7h6M5 15l4 4M9 15l-4 4M14 15.5h6M14 18.5h6\"/>", "grid": "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/>", "seq": "<circle cx=\"5\" cy=\"18\" r=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"m6.7 16.6 3.6-3.2M13.7 10.6l3.6-3.2\"/>", "next": "<rect x=\"2.5\" y=\"9\" width=\"5\" height=\"5\" rx=\"1\"/><circle cx=\"12\" cy=\"11.5\" r=\"2.6\"/><path d=\"M17 11.5h4.5M19.5 9.5l2 2-2 2\"/>", "rot": "<path d=\"M20 12a8 8 0 1 1-2.3-5.7\"/><path d=\"M20 4v4h-4\"/>", "spot": "<path d=\"M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/>", "sud": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M9 3v18M15 3v18M3 9h18M3 15h18\"/>", "mind": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M12 3v18M3 12h18\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16.5\" cy=\"16.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/>", "nono": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"6\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"6\" y=\"14\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"14\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/>"};
+const ICO={"gk": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3.2 3.2 3.2 14.8 0 18M12 3c-3.2 3.2-3.2 14.8 0 18\"/>", "en": "<path d=\"M4 5h16v11H10l-5 4v-4H4z\"/><path d=\"M8 9.5h8M8 12.5h5\"/>", "ar": "<path d=\"M12 3a9 9 0 1 0 0 18c1.6 0 2.2-1 2.2-2s-1.2-1.6-1.2-2.6 1-1.6 2.2-1.6h2.1A3.7 3.7 0 0 0 21 11c0-4.4-4-8-9-8z\"/><circle cx=\"7.5\" cy=\"11.5\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9.8\" cy=\"7.3\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.6\" cy=\"7.3\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/>", "wf": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6\"/><path d=\"m15 15 5.5 5.5\"/>", "rr": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2.5 2.5 0 0 0-2.5-2.5H3zM21 5h-6a3 3 0 0 0-3 3v12a2.5 2.5 0 0 1 2.5-2.5H21z\"/>", "nw": "<rect x=\"3\" y=\"5\" width=\"14\" height=\"14\" rx=\"2\"/><path d=\"M17 9h3.5v8a2 2 0 0 1-2 2H17M7 9h6M7 12.5h6M7 16h4\"/>", "rs": "<path d=\"M5 8h3a2 2 0 1 1 4 0h3v3a2 2 0 1 1 0 4v4h-4a2 2 0 1 0-4 0H5v-4a2 2 0 1 0 0-4z\"/>", "es": "<path d=\"M12 4v16M7 20h10M5 7h14\"/><path d=\"M5 7 2.5 13a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z\"/>", "stroop": "<circle cx=\"9\" cy=\"12\" r=\"5.5\"/><circle cx=\"15\" cy=\"12\" r=\"5.5\"/>", "digits": "<path d=\"M9.5 4 7.5 20M16.5 4l-2 16M4.5 9h15M3.5 15h15\"/>", "math": "<path d=\"M7 4v6M4 7h6M14 7h6M5 15l4 4M9 15l-4 4M14 15.5h6M14 18.5h6\"/>", "grid": "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/>", "seq": "<circle cx=\"5\" cy=\"18\" r=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"m6.7 16.6 3.6-3.2M13.7 10.6l3.6-3.2\"/>", "next": "<rect x=\"2.5\" y=\"9\" width=\"5\" height=\"5\" rx=\"1\"/><circle cx=\"12\" cy=\"11.5\" r=\"2.6\"/><path d=\"M17 11.5h4.5M19.5 9.5l2 2-2 2\"/>", "rot": "<path d=\"M20 12a8 8 0 1 1-2.3-5.7\"/><path d=\"M20 4v4h-4\"/>", "spot": "<path d=\"M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/>", "sud": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M9 3v18M15 3v18M3 9h18M3 15h18\"/>", "mind": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M12 3v18M3 12h18\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16.5\" cy=\"16.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/>", "nono": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"6\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"6\" y=\"14\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"14\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/>", "dl": "<path d=\"M12 21v-7M12 14 6.5 7.5M12 14l5.5-6.5\"/><path d=\"M4 9V5.5h3.5M20 9V5.5h-3.5\"/>", "pr": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m15.5 8.5-2 5-5 2 2-5z\"/>", "rd": "<path d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/>", "wg": "<rect x=\"3\" y=\"3\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"13\" y=\"3\" width=\"8\" height=\"8\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"3\" y=\"13\" width=\"8\" height=\"8\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"13\" y=\"13\" width=\"8\" height=\"8\" rx=\"2\"/>", "tl": "<path d=\"M3 12h18\"/><circle cx=\"6\" cy=\"12\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"12\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M6 8V5M12 16v3M18 8V5\"/>"};
 const ic=k=>ICO[k]?`<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[k]}</svg></span>`:'<i class="dot"></i>';
 const ILL_BR='<svg viewBox="0 0 96 96" width="88" height="88" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="currentColor" opacity=".14"/><circle cx="48" cy="48" r="28" fill="currentColor" opacity=".18"/><path d="M53 18 30 52h16l-4 26 24-36H50z" fill="currentColor"/></svg>',ILL_VM='<svg viewBox="0 0 96 96" width="88" height="88" aria-hidden="true"><rect x="14" y="14" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="38" y="14" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="62" y="14" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="14" y="38" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="38" y="38" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="62" y="38" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="14" y="62" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="38" y="62" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="62" y="62" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/></svg>',ILL_PZ='<svg viewBox="0 0 96 96" width="88" height="88" aria-hidden="true"><rect x="12" y="12" width="72" height="72" rx="12" fill="currentColor" opacity=".16"/><path d="M36 12v72M60 12v72M12 36h72M12 60h72" stroke="currentColor" stroke-width="2" opacity=".45"/><text x="24" y="31" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor">3</text><text x="72" y="55" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor">1</text><rect x="40" y="64" width="16" height="16" rx="3" fill="currentColor"/><text x="48" y="54" text-anchor="middle" font-size="17">🧠</text></svg>';
 function playTab(){
-  const t=today(),dn=[S.sud.daily[t],S.mf.daily[t],S.ng.daily[t]].filter(Boolean).length,cont=[S.sud.cur,S.mf.cur,S.ng.cur].filter(Boolean).length;
+  const t=today(),dn=[S.sud.daily[t],S.mf.daily[t],S.ng.daily[t],S.wg.daily[t]].filter(Boolean).length,cont=[S.sud.cur,S.mf.cur,S.ng.cur].filter(Boolean).length;
   const C=[['br','Brain Training','Attention, memory and speed in short timed rounds.',`${Object.keys(GAMES).length} games`,'#ff6fae',ILL_BR],
     ['vm','Visual Memory','See it, hold it, recall it. Each game grows with you.',`${Object.keys(VGAMES).length} games`,'#2fd4d0',ILL_VM],
-    ['pz','Puzzles','Pure logic, no guessing. Fresh daily puzzles every morning.',`3 puzzles · ${dn}/3 daily done${cont?` · ${cont} in progress`:''}`,'#ffb35c',ILL_PZ]];
+    ['pz','Puzzles','Pure logic, no guessing. Fresh daily puzzles every morning.',`4 puzzles · ${dn}/4 daily done${cont?` · ${cont} in progress`:''}`,'#ffb35c',ILL_PZ]];
   paint(tabHead('Play','Games that adapt to you')+`<main class="wrap tabbed"><div class="pcards"><button class="pcard hero" style="--c:#f2f4f7;--g1:#ff6fae;--g2:#2fd4d0;--g3:#ffb35c" data-act="qw"><span class="pctx"><b>Quick Workout</b><small>Three random games back to back — a fast all-round warm-up.</small><em>Start · about 3 min</em></span><span class="pill">${ILL_RUN}</span></button>${C.map(([k,n,d,m,c,ill])=>`<button class="pcard" style="--c:${c}" data-act="cat" data-arg="${k}"><span class="pctx"><b>${n}</b><small>${d}</small><em>${m}</em></span><span class="pill">${ill}</span></button>`).join('')}</div></main>`+tabbar());
   H={qw:quickWorkout,cat:k=>k==='pz'?puzzlesHub():hub(k)};
 }
@@ -1169,12 +1189,12 @@ const ILL_RUN='<svg viewBox="0 0 96 96" width="84" height="84" aria-hidden="true
 const sRing=(p,c)=>{const R=9,C=2*Math.PI*R;return `<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="${R}" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle cx="12" cy="12" r="${R}" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-Math.max(0,Math.min(1,p)))}" transform="rotate(-90 12 12)"/></svg>`};
 const qcard=({c,ico,name,sub='',foot='',act,arg='',badge=''})=>`<button class="qc" style="--c:${c}" data-act="${act}" data-arg="${arg}"><span class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" width="74" height="74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[ico]}</svg></span>${badge?`<span class="newb">${badge}</span>`:''}${ic(ico)}<b>${name}</b>${sub?`<small class="qsub">${sub}</small>`:''}<span class="qf">${foot}</span></button>`;
 const seenOf=k=>k==='rr'?[RR.filter(p=>S.seen[p.id]).length,RR.length]:[BANK[k].filter(q=>S.seen[q.id]).length,BANK[k].length];
-const GCOL={stroop:'#ff6fae',digits:'#e863d6',math:'#ff8a7a',grid:'#2fd4d0',seq:'#3cc0f0',next:'#3ddc9a',rot:'#6aa8ff',spot:'#8be8c0',sud:'#ffb35c',mind:'#ff8f6b',nono:'#f5cf4a'};
-const QG=[['kn','Knowledge','History, science, culture and this week’s news',['gk','ar','nw'],'gk'],['la','Language','Vocabulary, grammar and reading',['en','wf','rr'],'en'],['th','Thinking','Logic, numbers and smart guesses',['rs','es'],'rs']];
+const GCOL={dl:'#c6b3f2',pr:'#6aa8ff',rd:'#3ddc9a',wg:'#ff6f91',stroop:'#ff6fae',digits:'#e863d6',math:'#ff8a7a',grid:'#2fd4d0',seq:'#3cc0f0',next:'#3ddc9a',rot:'#6aa8ff',spot:'#8be8c0',sud:'#ffb35c',mind:'#ff8f6b',nono:'#f5cf4a'};
+const QG=[['kn','Knowledge','History, science, culture and this week’s news',['gk','ar','tl','nw'],'gk'],['la','Language','Vocabulary, grammar and reading',['en','wf','rr'],'en'],['th','Logic','Reasoning, numbers and smart guesses',['rs','es'],'rs']];
 function quizGroup(id){
   const g=QG.find(x=>x[0]===id);stopTimers();
-  paint(head(g[1])+`<main class="wrap"><p class="note" style="margin:0 0 14px">${g[2]}.</p><div class="qgrid">${g[3].map(k=>{const [a,b]=seenOf(k);return qcard({c:MODS[k].col,ico:k,name:MODS[k].name,sub:MODS[k].sub,act:'open',arg:k,badge:newCount(k)?`${newCount(k)} new`:'',foot:`${sRing(b?a/b:0,MODS[k].col)}<small>${a}/${b} seen${LEVELED.includes(k)?`<br>${LVN[curLv(k)]}`:''}</small>`})}).join('')}</div></main>`);
-  H={open:k=>{S.bank[k]=bankLen(k);save();runMod(k)}};
+  paint(head(g[1])+`<main class="wrap"><p class="note" style="margin:0 0 14px">${g[2]}.</p><div class="qgrid">${g[3].map(k=>{if(k==='tl')return qcard({c:MODS.tl.col,ico:'tl',name:MODS.tl.name,sub:MODS.tl.sub,act:'open',arg:k,foot:`<small>${TLE.length} events · ${LVN[S.tl.l||1]}${S.tl.rounds?`<br>Best ${S.tl.best}/5 perfect`:''}</small>`});const [a,b]=seenOf(k);return qcard({c:MODS[k].col,ico:k,name:MODS[k].name,sub:MODS[k].sub,act:'open',arg:k,badge:newCount(k)?`${newCount(k)} new`:'',foot:`${sRing(b?a/b:0,MODS[k].col)}<small>${a}/${b} seen${LEVELED.includes(k)?`<br>${LVN[curLv(k)]}`:''}</small>`})}).join('')}</div></main>`);
+  H={open:k=>{if(k==='tl')return playTimeline();S.bank[k]=bankLen(k);save();runMod(k)}};
 }
 function mixedQuiz(){
   const pool=['gk','en','ar','wf','rs','es'],acc=m=>{const x=S.stats[m];return x&&x.r+x.w>=5?x.r/(x.r+x.w):.75};
@@ -1187,14 +1207,138 @@ function quickWorkout(){
   const run=()=>{const [h,k]=ks[i];withHow(k,()=>{stopTimers();ROUND=true;HUBS[h].games[k].run(r=>{recScore(k,r.score);i++;r.title=`Workout ${i}/3 · ${r.title}`;brainEnd(r,quickWorkout,i<3?run:null,null)})})};
   run();
 }
+/* ---------- THINK: DILEMMAS & RIDDLES ---------- */
+let DL=[],RD=[],TLE=[],WG=[];
+const dayIdx=()=>Math.floor(new Date(today()+'T12:00:00').getTime()/864e5);
+const todayDL=()=>DL.length?DL[dayIdx()%DL.length]:null;
+const KN={o:['Outcomes','Sonuçlar'],p:['Principles','İlkeler'],c:['Care & loyalty','Şefkat ve sadakat']};
+function dlProfile(){const c={o:0,p:0,c:0};let n=0;for(const d of DL){const a=S.dl.ans[d.id];if(a==null)continue;const k=d.o[a]&&d.o[a].k;if(!k)continue;c[k]++;n++}return{c,n}}
+function profileHTML(min=3){
+  const {c,n}=dlProfile();if(n<min)return `<p class="note" style="margin:0">Answer ${min-n} more dilemma${min-n>1?'s':''} to unlock your profile.</p>`;
+  const top=Object.keys(c).sort((a,b)=>c[b]-c[a])[0];
+  const D={o:['You tend to judge choices by their results — what leads to the best overall outcome. Philosophers call this a consequentialist leaning.','Seçimleri daha çok sonuçlarına göre değerlendiriyorsun: Toplamda en iyi sonuca ne götürür? Filozoflar buna sonuççu bir eğilim der.'],
+    p:['You tend to hold to principles — honesty, fairness, keeping your word — even when breaking them might pay off. This is close to duty-based (deontological) thinking.','Çiğnemek işine yarayacak olsa bile ilkelere bağlı kalma eğilimindesin: dürüstlük, adalet, sözünü tutmak. Bu, ödev temelli (deontolojik) düşünceye yakın.'],
+    c:['You tend to put relationships and compassion first — what a caring, loyal person would do. This is close to virtue and care ethics.','İlişkileri ve şefkati öne koyma eğilimindesin: Şefkatli ve sadık biri ne yapardı? Bu, erdem ve özen etiğine yakın.']};
+  const tw=Object.values(S.dl.tw),ch=tw.filter(x=>x===1).length;
+  return `<div class="pbars">${Object.keys(KN).map(k=>`<div class="pbar"><span>${KN[k][0]}</span><i><b style="width:${Math.round(c[k]/n*100)}%"></b></i><em>${Math.round(c[k]/n*100)}%</em></div>`).join('')}</div>${exp(D[top][0],D[top][1])}${tw.length?`<p class="note">Twists changed your mind ${ch} of ${tw.length} time${tw.length>1?'s':''}.</p>`:''}`;
+}
+function dilemmaView(id){
+  const d=DL.find(x=>x.id===id);if(!d)return thinkTab();stopTimers();
+  const a=S.dl.ans[id],done=a!=null,isToday=todayDL()&&todayDL().id===id;
+  const opts=d.o.map((o,i)=>`<button class="opt dlo${done?(i===a?' pick':' dim'):''}" data-act="pick" data-arg="${i}"${done?' disabled':''}>${esc(o.t)}<small class="dltr">${esc(o.tr)}</small></button>`).join('');
+  const after=done?`${d.poll?`<section class="fact"><p class="tag">What others choose</p>${exp(esc(d.poll.en),esc(d.poll.tr))}</section>`:`<section class="fact"><p class="tag">What others choose</p>${exp('There’s no right answer here — thoughtful people disagree. Here are the main ways of looking at it.','Burada doğru bir cevap yok; düşünceli insanlar farklı sonuçlara varıyor. İşte bakmanın başlıca yolları.')}</section>`}
+    <h3 class="gh">Perspectives</h3>${d.p.map(p=>`<section class="fact pers"><p class="tag">${esc(p[0])}</p>${exp(esc(p[2]),esc(p[3]))}</section>`).join('')}
+    <section class="fact twist"><p class="tag">Twist</p>${exp(esc(d.tw.en.replace(/^Twist:\s*/,'')),esc(d.tw.tr.replace(/^Twist:\s*/,'')))}${S.dl.tw[id]==null?`<div class="row" style="margin-top:6px"><button class="btn ghost" data-act="tw" data-arg="1">It changes my mind</button><button class="btn ghost" data-act="tw" data-arg="0">Same answer</button></div>`:`<p class="note">${S.dl.tw[id]?'The twist changed your mind.':'You held your position.'}</p>`}</section>
+    <div class="row"><button class="btn" data-act="nextd">${DL.some(x=>S.dl.ans[x.id]==null&&x.id!==id)?'Next dilemma':'All dilemmas'}</button><button class="btn ghost" data-act="home">Done</button></div>`:'';
+  paint(head(isToday?'Daily Dilemma':'Dilemma')+`<main class="wrap"><h2 class="big" style="margin-bottom:8px">${esc(d.title)}</h2>${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:12px">${opts}</div>${after}</main>`);
+  UP=thinkTab;
+  H={pick:i=>{S.dl.ans[id]=+i;save();dilemmaView(id);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},
+    tw:v=>{S.dl.tw[id]=+v;save();const y=app.scrollTop;dilemmaView(id);app.scrollTop=y},
+    nextd:()=>{const n=DL.find(x=>S.dl.ans[x.id]==null&&x.id!==id);n?dilemmaView(n.id):dilemmaList()}};
+}
+function dilemmaList(){
+  stopTimers();const td=todayDL();
+  paint(head('Dilemmas')+`<main class="wrap"><p class="note" style="margin:0 0 14px">${Object.keys(S.dl.ans).length} of ${DL.length} answered. Take your time — there are no wrong answers.</p><div class="list">${DL.map(d=>{const a=S.dl.ans[d.id];return `<button class="card" style="--c:${GCOL.dl}" data-act="o" data-arg="${d.id}">${ic('dl')}<span><b>${esc(d.title)}</b><small>${a!=null?'You chose: '+esc(d.o[a].t):td&&td.id===d.id?'Today’s dilemma':'Not answered yet'}</small></span><em>${a!=null?'✓':'New'}</em></button>`}).join('')}</div></main>`);
+  UP=thinkTab;H={o:dilemmaView};
+}
+function profileView(){stopTimers();paint(head('Your profile')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Based on the dilemmas you’ve answered. It’s a mirror, not a verdict — and it changes as you answer more.</p><section class="fact">${profileHTML()}</section><div class="row"><button class="btn ghost" data-act="dl">All dilemmas</button></div></main>`);UP=thinkTab;H={dl:dilemmaList}}
+function riddleView(i){
+  stopTimers();if(!RD.length)return thinkTab();
+  if(i==null){i=RD.findIndex(r=>S.rd[r.id]==null);if(i<0)i=0}
+  const r=RD[i];let shown=0,rev=false;
+  const draw=()=>{const st=S.rd[r.id];
+    app.innerHTML=head('Riddles',`${i+1} / ${RD.length}`)+`<main class="wrap"><p class="tag" style="color:${GCOL.rd}">${['Warm-up','Tricky','Brain-bender'][r.l-1]||''}${st!=null?` · ${st?'solved ✓':'seen'}`:''}</p>${exp(esc(r.q),esc(r.qtr))}
+    ${r.h.slice(0,shown).map((h,k)=>`<section class="fact"><p class="tag">Hint ${k+1}</p>${exp(esc(h[0]),esc(h[1]))}</section>`).join('')}
+    ${rev?`<section class="fact twist"><p class="tag">Answer</p>${exp(esc(r.a),esc(r.atr))}</section>${st==null?`<p class="note" style="text-align:center">Did you get it?</p><div class="row"><button class="btn" data-act="got" data-arg="1">Yes!</button><button class="btn ghost" data-act="got" data-arg="0">Not this time</button></div>`:''}`:
+    `<div class="row">${shown<r.h.length?`<button class="btn ghost" data-act="hint">Hint ${shown+1}</button>`:''}<button class="btn" data-act="rev">Show answer</button></div>`}
+    <div class="row" style="margin-top:8px"><button class="btn ghost" data-act="prev"${i?'':' disabled'}>‹ Previous</button><button class="btn ghost" data-act="next">Next ›</button></div></main>`};
+  paint('');showNav(false);draw();UP=thinkTab;
+  H={hint:()=>{shown++;draw()},rev:()=>{rev=true;draw()},got:v=>{if(S.rd[r.id]==null){S.rd[r.id]=+v;save();didAct2()}draw()},prev:()=>riddleView(Math.max(0,i-1)),next:()=>riddleView((i+1)%RD.length)};
+}
+const didAct2=()=>{const t=today();S.rdx[t]=(S.rdx[t]||0)+1;if(S.rdx[t]===3)didAct();else save()};
+function thinkTab(){
+  const d=todayDL(),a=d?S.dl.ans[d.id]:null,{n}=dlProfile(),solved=Object.values(S.rd).filter(x=>x===1).length,seenR=Object.keys(S.rd).length;
+  const hero=d?`<section class="pcard hero dlh" style="--c:#f2f4f7;--g1:#c6b3f2;--g2:#6aa8ff;--g3:#3ddc9a"><p class="tag" style="color:#fff;opacity:.85;margin:0 0 4px">Daily Dilemma</p><b>${esc(d.title)}</b>${a==null?`${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:10px">${d.o.map((o,i)=>`<button class="opt dlo" data-act="pick" data-arg="${i}">${esc(o.t)}</button>`).join('')}</div>`:`<small>You chose: <b style="display:inline;font-size:inherit">${esc(d.o[a].t)}</b></small><button class="btn ghost" data-act="open" style="margin-top:12px">See perspectives & the twist</button>`}</section>`:'';
+  const C=[['dl','Dilemmas','Every past dilemma, plus some you haven’t met yet.',`${Object.keys(S.dl.ans).length}/${DL.length} answered`],
+    ['pr','Your profile','How you tend to decide — outcomes, principles or care.',n>=3?'See your profile':`Unlocks after 3 answers (${n}/3)`],
+    ['rd','Riddles','Lateral-thinking puzzles. Change your angle, not your knowledge.',`${solved} solved · ${seenR}/${RD.length} seen`]];
+  paint(tabHead('Think','Questions worth pondering')+`<main class="wrap tabbed"><div class="pcards">${hero}${C.map(([k,t,s,m])=>`<button class="pcard" style="--c:${GCOL[k]}" data-act="${k}"><span class="pctx"><b>${t}</b><small>${s}</small><em>${m}</em></span><span class="pill">${bigIll(k)}</span></button>`).join('')}<div class="pcard soon" style="--c:var(--mut)"><span class="pctx"><b>Behind the news</b><small>The big idea behind one story each week.</small><em>Coming soon</em></span></div></div></main>`+tabbar());
+  H={pick:i=>{S.dl.ans[d.id]=+i;save();dilemmaView(d.id);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},open:()=>dilemmaView(d.id),dl:dilemmaList,pr:profileView,rd:()=>riddleView()};
+}
+/* ---------- TIMELINE ---------- */
+function tlSet(l){const gap=[0,150,40,10][l]||40;for(let t=0;t<400;t++){const p=shuffle(TLE.slice()).slice(0,4).sort((a,b)=>a.y-b.y);if(p.every((e,i)=>!i||e.y-p[i-1].y>=gap))return shuffle(p)}return shuffle(TLE.slice()).slice(0,4)}
+const yr=y=>y<0?`${-y} BC`:`${y}`;
+function playTimeline(){
+  stopTimers();ROUND=true;TIMED=false;LEAVE=null;
+  const L=S.tl.l||1,N=5;let k=0,perfect=0,pos=0;
+  const next=()=>{const set=tlSet(L),order=[];let checked=false;
+    const draw=()=>{const right=set.slice().sort((a,b)=>a.y-b.y);
+      app.innerHTML=head('Timeline',`${k+1} / ${N}`)+`<main class="wrap"><p class="tag" style="color:${MODS.tl.col}">Timeline · ${LVN[L]}</p><h2 class="q">Tap the events in order — earliest first.</h2>
+      ${!checked?`<div class="opts">${set.map((e,i)=>{const o=order.indexOf(i);return `<button class="opt tle${o>=0?' on':''}" data-act="t" data-arg="${i}"><span class="tln">${o>=0?o+1:''}</span><span>${esc(e.e)}</span></button>`}).join('')}</div>
+      <button class="btn" data-act="chk"${order.length<4?' disabled':''}>Check</button><button class="tool" data-act="clr"${order.length?'':' disabled'}>Clear</button>`:
+      `<div class="opts">${right.map((e,i)=>{const ok=set.indexOf(e)===order[i];return `<div class="opt tle res ${ok?'ok':'bad'}"><span class="tln">${yr(e.y)}</span><span>${esc(e.e)}<small class="dltr">${esc(e.tr)}</small></span></div>`}).join('')}</div>
+      ${exp(order.every((o,i)=>set[o]===right[i])?'Perfect order!':'Green rows were in the right place. The correct order is shown with the year of each event.',order.every((o,i)=>set[o]===right[i])?'Sıralama kusursuz!':'Yeşil satırlar doğru yerdeydi. Doğru sıra, her olayın yılıyla birlikte gösteriliyor.')}
+      <button class="btn" data-act="nx">${k+1<N?'Next':'See results'}</button>`}</main>`};
+    paint('');showNav(false);draw();
+    H={t:i=>{i=+i;const o=order.indexOf(i);if(o>=0)order.splice(o);else if(order.length<4)order.push(i);draw()},clr:()=>{order.length=0;draw()},
+      chk:()=>{if(order.length<4)return;checked=true;const right=set.slice().sort((a,b)=>a.y-b.y);const c=order.filter((o,i)=>set[o]===right[i]).length;pos+=c;if(c===4)perfect++;draw()},
+      nx:()=>{k++;k<N?next():end()}};
+  };
+  const end=()=>{ROUND=false;S.tl.rounds=(S.tl.rounds||0)+1;S.tl.best=Math.max(S.tl.best||0,perfect);let msg='';
+    if(perfect>=4&&L<3){S.tl.l=L+1;msg=`Level up — next round is ${LVN[L+1]}: events will be closer together.`}else if(perfect<=1&&L>1){S.tl.l=L-1;msg=`Next round is ${LVN[L-1]}: events will be further apart.`}
+    const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
+    paint(head('Timeline')+`<main class="wrap"><h2 class="big">${perfect>=4?'Time lord!':perfect>=2?'Good sense of history':'History is tricky'}</h2><div class="stats"><div class="st"><b>${perfect}/${N}</b><span>perfect sets</span></div><div class="st"><b>${pos}/${N*4}</b><span>in the right place</span></div></div>${msg?`<p class="note">${msg}</p>`:''}<div class="row"><button class="btn" data-act="again">Another round</button><button class="btn ghost" data-act="home">Done</button></div></main>`);
+    H={again:playTimeline}};
+  next();
+}
+/* ---------- WORD GROUPS ---------- */
+const WGC=['#f5cf4a','#3ddc9a','#6aa8ff','#c6b3f2'];
+function wgHub(){
+  stopTimers();ROUND=false;TIMED=false;LEAVE=null;
+  const t=today(),di=WG.length?dayIdx()%WG.length:0,dw=WG[di],dd=S.wg.daily[t],done=Object.keys(S.wg.done).length;
+  paint(head('Word Groups')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Find four groups of four words that share a hidden link. Watch out — some words seem to fit more than one group. You have four mistakes.</p><div class="list">
+  <button class="card" style="--c:${GCOL.wg}" data-act="d">${ic('wg')}<span><b>Today’s puzzle</b><small>${dd?(dd.ok?`Solved with ${dd.m} mistake${dd.m===1?'':'s'}`:'Not solved today — try again tomorrow'):'A new puzzle every day'}</small></span><em>${dd?'Done':'Play'}</em></button>
+  <button class="card" style="--c:${GCOL.wg}" data-act="p">${ic('wg')}<span><b>Practice puzzle</b><small>${done} of ${WG.length} puzzles played</small></span><em>Play</em></button></div></main>`);
+  UP=puzzlesHub;
+  H={d:()=>{if(dd){overlay('Today’s puzzle is done',dd.ok?`You found all four groups with ${dd.m} mistake${dd.m===1?'':'s'}. Try a practice puzzle, or come back tomorrow.`:'Try a practice puzzle, or come back tomorrow for a new one.',[['OK',()=>{}]]);return}withHow('wg',()=>playWG(dw,'daily'))},
+    p:()=>{const left=WG.filter((w,i)=>i!==di&&!S.wg.done[w.id]),pool=left.length?left:WG.filter((w,i)=>i!==di);withHow('wg',()=>playWG(pool[Math.random()*pool.length|0],'free'))}};
+}
+function playWG(pz,mode){
+  stopTimers();ROUND=true;TIMED=false;LEAVE=['Leave the puzzle?','Your progress on this puzzle will be lost.'];
+  const G=pz.g.map((g,i)=>({...g,i}));let words=shuffle(G.flatMap(g=>g.w)),sel=[],found=[],miss=0,tried=new Set(),msg='';
+  const fs=w=>w.length>=10?'11px':w.length>=9?'12px':w.length>=8?'13px':w.length>=7?'14px':w.length>=6?'15px':'16px';
+  const draw=()=>{
+    app.innerHTML=head('Word Groups',mode==='daily'?'Daily':'Practice')+`<main class="wrap"><div class="wgs">${found.map(g=>`<div class="wgb" style="background:${WGC[g.i]}"><b>${esc(g.n)}</b><small>${g.w.join(', ')}</small></div>`).join('')}</div>
+    <div class="wgg">${words.map(w=>`<button class="wt${sel.includes(w)?' sel':''}" data-act="w" data-arg="${w}" style="font-size:${fs(w)}">${w}</button>`).join('')}</div>
+    <p class="live wgm" style="text-align:center">${msg||'&nbsp;'}</p>
+    <div class="mdots" aria-label="${4-miss} mistakes left">Mistakes left: ${[0,1,2,3].map(k=>`<i class="${k<4-miss?'on':''}"></i>`).join('')}</div>
+    <div class="stools" style="grid-template-columns:repeat(3,minmax(0,1fr))"><button data-act="sh">Shuffle</button><button data-act="ds"${sel.length?'':' disabled'}>Deselect</button><button data-act="sub" class="${sel.length===4?'go':''}"${sel.length===4?'':' disabled'}>Submit</button></div></main>`};
+  const finish=ok=>{
+    ROUND=false;LEAVE=null;const t=today();S.wg.done[pz.id]={m:miss,ok};if(mode==='daily')S.wg.daily[t]={m:miss,ok};S.days[t]=(S.days[t]||0)+1;save();didAct();
+    paint(head('Word Groups')+`<main class="wrap"><h2 class="big">${ok?(miss?'Solved!':'Perfect — no mistakes!'):'Out of mistakes'}</h2><div class="wgs">${G.map(g=>`<div class="wgb" style="background:${WGC[g.i]}"><b>${esc(g.n)}</b><small>${g.w.join(', ')}</small></div>`).join('')}</div>
+    ${exp('The groups run from most obvious (yellow) to trickiest (purple). The hardest ones often hide a word pattern — like a word that comes before or after each one.','Gruplar en belirgin olandan (sarı) en zor olana (mor) doğru sıralanır. En zor gruplar çoğu zaman bir kelime kalıbı saklar; örneğin her kelimenin önüne ya da arkasına gelen ortak bir kelime.')}
+    <section class="fact"><p class="tag">Groups in Turkish</p>${G.map(g=>`<p class="note" style="margin:2px 0"><b style="color:${WGC[g.i]}">${esc(g.n)}</b> — ${esc(g.tr)}</p>`).join('')}</section>
+    <div class="row"><button class="btn" data-act="again">Practice puzzle</button><button class="btn ghost" data-act="hub">All puzzles</button></div></main>`);
+    H={again:()=>{const left=WG.filter(w=>!S.wg.done[w.id]),pool=left.length?left:WG;playWG(pool[Math.random()*pool.length|0],'free')},hub:wgHub};
+  };
+  H={w:w=>{msg='';const k=sel.indexOf(w);if(k>=0)sel.splice(k,1);else if(sel.length<4)sel.push(w);draw()},
+    sh:()=>{words=shuffle(words);draw()},ds:()=>{sel=[];msg='';draw()},
+    sub:()=>{if(sel.length!==4)return;const key=sel.slice().sort().join('|');if(tried.has(key)){msg='Already guessed!';draw();return}tried.add(key);
+      const g=G.find(g=>!found.includes(g)&&g.w.every(x=>sel.includes(x)));
+      if(g){found.push(g);words=words.filter(x=>!g.w.includes(x));sel=[];msg='';if(found.length===4)return finish(true);if(found.length===3){const last=G.find(x=>!found.includes(x));found.push(last);words=[];draw();setTimeout(()=>finish(true),700);return}draw();return}
+      const near=G.some(g=>!found.includes(g)&&g.w.filter(x=>sel.includes(x)).length===3);miss++;msg=near?'One away…':'Not a group';
+      if(miss>=4){draw();setTimeout(()=>finish(false),600);return}draw()}};
+  paint('');showNav(false);draw();
+}
+
 function puzzlesHub(){
   stopTimers();const t=today();
-  const P=[['sud','Mini Sudoku','Fill every row, column and box with 1–6',S.sud,GCOL.sud],['mind','Mindfield','Place the brains — one per row, column and zone',S.mf,GCOL.mind],['nono','Nonogram','Use the number clues to reveal a hidden picture',S.ng,GCOL.nono]];
+  const P=[['sud','Mini Sudoku','Fill every row, column and box with 1–6',S.sud,GCOL.sud],['mind','Mindfield','Place the brains — one per row, column and zone',S.mf,GCOL.mind],['nono','Nonogram','Use the number clues to reveal a hidden picture',S.ng,GCOL.nono],['wg','Word Groups','Sort 16 words into four hidden groups',S.wg,GCOL.wg]];
   paint(head('Puzzles')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Pure logic, no guessing. A new daily puzzle of each kind arrives every morning.</p><div class="qgrid">${P.map(([k,n,d,st,c])=>qcard({c,ico:k,name:n,sub:d,act:k,foot:`<em>${st.cur?'Continue':st.daily[t]?'Daily done ✓':'Daily ready'}</em>`})).join('')}</div></main>`);
-  H={sud:sudokuHub,mind:mindHub,nono:nonoHub};
+  H={sud:sudokuHub,mind:mindHub,nono:nonoHub,wg:wgHub};
 }
 function learnTab(){
-  const nn=ks=>ks.reduce((a,k)=>a+newCount(k),0),tot=ks=>ks.reduce((a,k)=>a+(k==='rr'?0:BANK[k].length),0);
+  const nn=ks=>ks.reduce((a,k)=>a+newCount(k),0),tot=ks=>ks.reduce((a,k)=>a+(BANK[k]?BANK[k].length:0),0);
   paint(tabHead('Quiz','Every answer explained')+`<main class="wrap tabbed"><div class="pcards"><button class="pcard hero" style="--c:#f2f4f7;--g1:#4ea8ff;--g2:#ff7a59;--g3:#b18cff" data-act="mix"><span class="pctx"><b>Mixed Quiz</b><small>10 questions from every section — weighted towards the ones you find hardest.</small><em>Start · about 4 min</em></span><span class="pill">${ILL_MIX}</span></button>${QG.map(([id,n,d,ks,sym])=>`<button class="pcard" style="--c:${MODS[sym].col}" data-act="grp" data-arg="${id}">${nn(ks)?`<span class="newb">${nn(ks)} new</span>`:''}<span class="pctx"><b>${n}</b><small>${d}</small><em>${ks.length} sections · ${tot(ks)} questions</em></span><span class="pill">${bigIll(sym)}</span></button>`).join('')}</div></main>`+tabbar());
   H={mix:mixedQuiz,grp:quizGroup};
 }
@@ -1261,8 +1405,8 @@ const applyOpts=()=>{try{const z={s:.92,m:1,l:1.12}[S.opt.fs]||1;app.style.zoom=
 
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
 const getJ=f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
-Promise.all([...FILES.map(getJ),getJ('rr'),fetch('data/brief.json').then(r=>r.ok?r.json():null).catch(()=>null)])
-  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];['gk','en','wf','rr','nw','rs','es','ar'].forEach(k=>{if(S.bank[k]==null)S.bank[k]=bankLen(k)});if(!S.goalFrom)S.goalFrom=today();save();applyOpts();goTab('today')})
+Promise.all([...FILES.map(getJ),getJ('rr'),fetch('data/brief.json').then(r=>r.ok?r.json():null).catch(()=>null),...['dl','rd','tl','wg'].map(f=>getJ(f).catch(()=>[]))])
+  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];[DL,RD,TLE,WG]=arr.slice(FILES.length+2);['gk','en','wf','rr','nw','rs','es','ar'].forEach(k=>{if(S.bank[k]==null)S.bank[k]=bankLen(k)});if(!S.goalFrom)S.goalFrom=today();save();applyOpts();goTab('today')})
   .catch(()=>paint('<main class="wrap"><h2 class="big">Couldn’t load the questions</h2><p class="note">Check your connection and open the app again.</p></main>'));
 }
 </script>

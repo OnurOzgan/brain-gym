@@ -1,0 +1,902 @@
+[
+{
+"id": "wg1",
+"g": [
+{
+"n": "Shades of blue",
+"tr": "Mavi tonları",
+"w": [
+"NAVY",
+"COBALT",
+"AZURE",
+"INDIGO"
+]
+},
+{
+"n": "Card games",
+"tr": "Kart oyunları",
+"w": [
+"POKER",
+"BRIDGE",
+"SNAP",
+"RUMMY"
+]
+},
+{
+"n": "Things with keys",
+"tr": "Tuşu/anahtarı olan şeyler",
+"w": [
+"PIANO",
+"LOCK",
+"MAP",
+"LAPTOP"
+]
+},
+{
+"n": "___ball",
+"tr": "___ball",
+"w": [
+"SNOW",
+"FOOT",
+"BASKET",
+"EYE"
+]
+}
+]
+},
+{
+"id": "wg2",
+"g": [
+{
+"n": "Planets",
+"tr": "Gezegenler",
+"w": [
+"VENUS",
+"SATURN",
+"JUPITER",
+"NEPTUNE"
+]
+},
+{
+"n": "Dog breeds",
+"tr": "Köpek ırkları",
+"w": [
+"BOXER",
+"POODLE",
+"BEAGLE",
+"PUG"
+]
+},
+{
+"n": "Chemical elements",
+"tr": "Kimyasal elementler",
+"w": [
+"IRON",
+"GOLD",
+"NEON",
+"ZINC"
+]
+},
+{
+"n": "___fish",
+"tr": "___fish",
+"w": [
+"SWORD",
+"STAR",
+"CAT",
+"JELLY"
+]
+}
+]
+},
+{
+"id": "wg3",
+"g": [
+{
+"n": "Coffee drinks",
+"tr": "Kahve içecekleri",
+"w": [
+"LATTE",
+"MOCHA",
+"ESPRESSO",
+"CAPPUCCINO"
+]
+},
+{
+"n": "London football clubs",
+"tr": "Londra futbol kulüpleri",
+"w": [
+"ARSENAL",
+"CHELSEA",
+"FULHAM",
+"BRENTFORD"
+]
+},
+{
+"n": "Shakespeare plays",
+"tr": "Shakespeare oyunları",
+"w": [
+"HAMLET",
+"MACBETH",
+"OTHELLO",
+"CORIOLANUS"
+]
+},
+{
+"n": "___board",
+"tr": "___board",
+"w": [
+"KEY",
+"SKATE",
+"CARD",
+"CHALK"
+]
+}
+]
+},
+{
+"id": "wg4",
+"g": [
+{
+"n": "Musical instruments",
+"tr": "Müzik aletleri",
+"w": [
+"VIOLIN",
+"FLUTE",
+"HARP",
+"DRUM"
+]
+},
+{
+"n": "Turkish cities",
+"tr": "Türk şehirleri",
+"w": [
+"IZMIR",
+"BURSA",
+"KONYA",
+"ADANA"
+]
+},
+{
+"n": "Weather",
+"tr": "Hava durumu",
+"w": [
+"FOG",
+"HAIL",
+"SLEET",
+"DRIZZLE"
+]
+},
+{
+"n": "___stone",
+"tr": "___stone",
+"w": [
+"KIDNEY",
+"MILE",
+"CORNER",
+"BRIM"
+]
+}
+]
+},
+{
+"id": "wg5",
+"g": [
+{
+"n": "Fruits",
+"tr": "Meyveler",
+"w": [
+"CHERRY",
+"PEACH",
+"PLUM",
+"LIME"
+]
+},
+{
+"n": "Famous bears",
+"tr": "Ünlü ayılar",
+"w": [
+"PADDINGTON",
+"BALOO",
+"YOGI",
+"WINNIE"
+]
+},
+{
+"n": "Golf scores",
+"tr": "Golf skorları",
+"w": [
+"BIRDIE",
+"EAGLE",
+"BOGEY",
+"PAR"
+]
+},
+{
+"n": "Shades of green",
+"tr": "Yeşil tonları",
+"w": [
+"MINT",
+"JADE",
+"FOREST",
+"EMERALD"
+]
+}
+]
+},
+{
+"id": "wg6",
+"g": [
+{
+"n": "Rivers",
+"tr": "Nehirler",
+"w": [
+"NILE",
+"AMAZON",
+"THAMES",
+"DANUBE"
+]
+},
+{
+"n": "Sauces",
+"tr": "Soslar",
+"w": [
+"PESTO",
+"GRAVY",
+"AIOLI",
+"MAYO"
+]
+},
+{
+"n": "Dances",
+"tr": "Danslar",
+"w": [
+"SALSA",
+"TANGO",
+"WALTZ",
+"FOXTROT"
+]
+},
+{
+"n": "NATO alphabet",
+"tr": "NATO alfabesi",
+"w": [
+"ALPHA",
+"BRAVO",
+"DELTA",
+"ECHO"
+]
+}
+]
+},
+{
+"id": "wg7",
+"g": [
+{
+"n": "Pasta shapes",
+"tr": "Makarna çeşitleri",
+"w": [
+"PENNE",
+"FUSILLI",
+"RIGATONI",
+"ORZO"
+]
+},
+{
+"n": "Hats",
+"tr": "Şapkalar",
+"w": [
+"BERET",
+"FEDORA",
+"BOWLER",
+"BEANIE"
+]
+},
+{
+"n": "Chess pieces",
+"tr": "Satranç taşları",
+"w": [
+"KING",
+"BISHOP",
+"KNIGHT",
+"ROOK"
+]
+},
+{
+"n": "British bands",
+"tr": "İngiliz grupları",
+"w": [
+"QUEEN",
+"BLUR",
+"OASIS",
+"MUSE"
+]
+}
+]
+},
+{
+"id": "wg8",
+"g": [
+{
+"n": "Breads",
+"tr": "Ekmekler",
+"w": [
+"BAGEL",
+"BAGUETTE",
+"BRIOCHE",
+"CIABATTA"
+]
+},
+{
+"n": "Painters",
+"tr": "Ressamlar",
+"w": [
+"MONET",
+"DALI",
+"GOYA",
+"KLIMT"
+]
+},
+{
+"n": "Things you can break",
+"tr": "Kırılabilecek şeyler",
+"w": [
+"RECORD",
+"PROMISE",
+"HEART",
+"ICE"
+]
+},
+{
+"n": "___ship",
+"tr": "___ship",
+"w": [
+"FRIEND",
+"LEADER",
+"OWNER",
+"HARD"
+]
+}
+]
+},
+{
+"id": "wg9",
+"g": [
+{
+"n": "Olympic sports",
+"tr": "Olimpik sporlar",
+"w": [
+"ROWING",
+"FENCING",
+"ARCHERY",
+"JUDO"
+]
+},
+{
+"n": "Currencies",
+"tr": "Para birimleri",
+"w": [
+"EURO",
+"YEN",
+"RAND",
+"PESO"
+]
+},
+{
+"n": "Things with rings",
+"tr": "Halkası olan şeyler",
+"w": [
+"SATURN",
+"TREE",
+"CIRCUS",
+"PHONE"
+]
+},
+{
+"n": "___fly",
+"tr": "___fly",
+"w": [
+"BUTTER",
+"DRAGON",
+"FIRE",
+"HOUSE"
+]
+}
+]
+},
+{
+"id": "wg10",
+"g": [
+{
+"n": "Breakfast foods",
+"tr": "Kahvaltılıklar",
+"w": [
+"TOAST",
+"CEREAL",
+"PORRIDGE",
+"MUESLI"
+]
+},
+{
+"n": "Composers",
+"tr": "Besteciler",
+"w": [
+"BACH",
+"MOZART",
+"CHOPIN",
+"VERDI"
+]
+},
+{
+"n": "Moons",
+"tr": "Uydular",
+"w": [
+"TITAN",
+"EUROPA",
+"IO",
+"PHOBOS"
+]
+},
+{
+"n": "Things you raise",
+"tr": "Kaldırılan şeyler",
+"w": [
+"FLAG",
+"HAND",
+"EYEBROW",
+"ALARM"
+]
+}
+]
+},
+{
+"id": "wg11",
+"g": [
+{
+"n": "Car brands",
+"tr": "Araba markaları",
+"w": [
+"FORD",
+"FIAT",
+"AUDI",
+"SEAT"
+]
+},
+{
+"n": "Greek gods",
+"tr": "Yunan tanrıları",
+"w": [
+"ZEUS",
+"HERA",
+"APOLLO",
+"ATHENA"
+]
+},
+{
+"n": "Things with shells",
+"tr": "Kabuğu olan şeyler",
+"w": [
+"EGG",
+"TURTLE",
+"SNAIL",
+"NUT"
+]
+},
+{
+"n": "In a theatre",
+"tr": "Tiyatroda",
+"w": [
+"STAGE",
+"CURTAIN",
+"WINGS",
+"AISLE"
+]
+}
+]
+},
+{
+"id": "wg12",
+"g": [
+{
+"n": "Desserts",
+"tr": "Tatlılar",
+"w": [
+"TRIFLE",
+"MOUSSE",
+"SORBET",
+"CRUMBLE"
+]
+},
+{
+"n": "Gemstones",
+"tr": "Değerli taşlar",
+"w": [
+"RUBY",
+"PEARL",
+"OPAL",
+"SAPPHIRE"
+]
+},
+{
+"n": "Birds",
+"tr": "Kuşlar",
+"w": [
+"ROBIN",
+"WREN",
+"KITE",
+"FINCH"
+]
+},
+{
+"n": "Programming languages",
+"tr": "Programlama dilleri",
+"w": [
+"PYTHON",
+"JAVA",
+"SWIFT",
+"RUST"
+]
+}
+]
+},
+{
+"id": "wg13",
+"g": [
+{
+"n": "Shapes",
+"tr": "Şekiller",
+"w": [
+"CIRCLE",
+"SQUARE",
+"TRIANGLE",
+"OVAL"
+]
+},
+{
+"n": "London areas",
+"tr": "Londra semtleri",
+"w": [
+"SOHO",
+"CAMDEN",
+"HACKNEY",
+"BRIXTON"
+]
+},
+{
+"n": "Things with needles",
+"tr": "İğnesi olan şeyler",
+"w": [
+"PINE",
+"COMPASS",
+"CACTUS",
+"SYRINGE"
+]
+},
+{
+"n": "Palindromes",
+"tr": "Tersten de aynı okunan kelimeler",
+"w": [
+"LEVEL",
+"RADAR",
+"KAYAK",
+"CIVIC"
+]
+}
+]
+},
+{
+"id": "wg14",
+"g": [
+{
+"n": "Ice cream flavours",
+"tr": "Dondurma çeşitleri",
+"w": [
+"VANILLA",
+"PISTACHIO",
+"STRAWBERRY",
+"MINT"
+]
+},
+{
+"n": "Fictional detectives",
+"tr": "Kurgusal dedektifler",
+"w": [
+"POIROT",
+"MARPLE",
+"HOLMES",
+"MORSE"
+]
+},
+{
+"n": "Units of time",
+"tr": "Zaman birimleri",
+"w": [
+"SECOND",
+"MINUTE",
+"HOUR",
+"DECADE"
+]
+},
+{
+"n": "Very small",
+"tr": "Çok küçük",
+"w": [
+"TINY",
+"WEE",
+"PETITE",
+"MINI"
+]
+}
+]
+},
+{
+"id": "wg15",
+"g": [
+{
+"n": "Turkish dishes",
+"tr": "Türk yemekleri",
+"w": [
+"KEBAB",
+"BAKLAVA",
+"MANTI",
+"LAHMACUN"
+]
+},
+{
+"n": "Spices",
+"tr": "Baharatlar",
+"w": [
+"CUMIN",
+"SUMAC",
+"PAPRIKA",
+"SAFFRON"
+]
+},
+{
+"n": "In the sky",
+"tr": "Gökyüzünde",
+"w": [
+"CLOUD",
+"KITE",
+"RAINBOW",
+"MOON"
+]
+},
+{
+"n": "Hidden numbers",
+"tr": "Gizli sayılar",
+"w": [
+"OFTEN",
+"WEIGHT",
+"CANINE",
+"PHONE"
+]
+}
+]
+},
+{
+"id": "wg16",
+"g": [
+{
+"n": "Cheeses",
+"tr": "Peynirler",
+"w": [
+"BRIE",
+"FETA",
+"GOUDA",
+"CHEDDAR"
+]
+},
+{
+"n": "Footwear",
+"tr": "Ayakkabılar",
+"w": [
+"BOOT",
+"SANDAL",
+"LOAFER",
+"CLOG"
+]
+},
+{
+"n": "Car parts",
+"tr": "Araba parçaları",
+"w": [
+"BONNET",
+"BUMPER",
+"CLUTCH",
+"WHEEL"
+]
+},
+{
+"n": "___cake",
+"tr": "___cake",
+"w": [
+"CUP",
+"PAN",
+"CHEESE",
+"FISH"
+]
+}
+]
+},
+{
+"id": "wg17",
+"g": [
+{
+"n": "In a bathroom",
+"tr": "Banyoda",
+"w": [
+"SINK",
+"TAP",
+"TOWEL",
+"MIRROR"
+]
+},
+{
+"n": "Scientists",
+"tr": "Bilim insanları",
+"w": [
+"NEWTON",
+"DARWIN",
+"CURIE",
+"EINSTEIN"
+]
+},
+{
+"n": "Australian cities",
+"tr": "Avustralya şehirleri",
+"w": [
+"PERTH",
+"HOBART",
+"CAIRNS",
+"ADELAIDE"
+]
+},
+{
+"n": "Tennis terms",
+"tr": "Tenis terimleri",
+"w": [
+"LOVE",
+"ACE",
+"DEUCE",
+"LET"
+]
+}
+]
+},
+{
+"id": "wg18",
+"g": [
+{
+"n": "Board games",
+"tr": "Kutu oyunları",
+"w": [
+"CHESS",
+"MONOPOLY",
+"SCRABBLE",
+"CLUEDO"
+]
+},
+{
+"n": "Cocktails",
+"tr": "Kokteyller",
+"w": [
+"MOJITO",
+"NEGRONI",
+"MARTINI",
+"DAIQUIRI"
+]
+},
+{
+"n": "Peter Pan characters",
+"tr": "Peter Pan karakterleri",
+"w": [
+"WENDY",
+"HOOK",
+"SMEE",
+"TINKERBELL"
+]
+},
+{
+"n": "Home___",
+"tr": "Home___",
+"w": [
+"WORK",
+"SICK",
+"MADE",
+"TOWN"
+]
+}
+]
+},
+{
+"id": "wg19",
+"g": [
+{
+"n": "Striped things",
+"tr": "Çizgili şeyler",
+"w": [
+"ZEBRA",
+"TIGER",
+"BARCODE",
+"BEE"
+]
+},
+{
+"n": "Sports with a net",
+"tr": "Fileli sporlar",
+"w": [
+"TENNIS",
+"VOLLEYBALL",
+"BADMINTON",
+"NETBALL"
+]
+},
+{
+"n": "___ Sea",
+"tr": "___ Denizi",
+"w": [
+"BLACK",
+"RED",
+"DEAD",
+"NORTH"
+]
+},
+{
+"n": "___jack",
+"tr": "___jack",
+"w": [
+"JUMPING",
+"LUMBER",
+"UNION",
+"FLAP"
+]
+}
+]
+},
+{
+"id": "wg20",
+"g": [
+{
+"n": "Units of measure",
+"tr": "Ölçü birimleri",
+"w": [
+"INCH",
+"PINT",
+"ACRE",
+"OUNCE"
+]
+},
+{
+"n": "Musicals",
+"tr": "Müzikaller",
+"w": [
+"CATS",
+"EVITA",
+"GREASE",
+"HAIR"
+]
+},
+{
+"n": "Things with tails",
+"tr": "Kuyruğu olan şeyler",
+"w": [
+"COMET",
+"KITE",
+"COAT",
+"COIN"
+]
+},
+{
+"n": "Add S at the start",
+"tr": "Başına S ekle",
+"w": [
+"TAR",
+"PEAR",
+"HOP",
+"LICE"
+]
+}
+]
+}
+]

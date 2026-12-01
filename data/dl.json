@@ -1,0 +1,843 @@
+[
+{
+"id": "trolley",
+"title": "The runaway trolley",
+"s": {
+"en": "A runaway trolley is heading towards five workers on the track. You are standing next to a lever. If you pull it, the trolley switches to a side track — where it will hit one worker instead. Do you pull the lever?",
+"tr": "Kontrolden çıkmış bir tramvay raydaki beş işçiye doğru gidiyor. Bir makasın yanındasın. Kolu çekersen tramvay yan raya geçecek ve orada tek bir işçiye çarpacak. Kolu çeker misin?"
+},
+"o": [
+{
+"t": "Pull the lever",
+"tr": "Kolu çekerim",
+"k": "o"
+},
+{
+"t": "Don’t touch it",
+"tr": "Dokunmam",
+"k": "p"
+}
+],
+"poll": {
+"en": "In large studies across many countries, roughly 8–9 in 10 people say they would pull the lever.",
+"tr": "Birçok ülkede yapılan büyük çalışmalarda insanların yaklaşık 10’da 8–9’u kolu çekeceğini söylüyor."
+},
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"Five lives are more than one. If the outcome is what matters most, pulling the lever is clearly right.",
+"Beş hayat birden fazladır. En önemli şey sonuçsa, kolu çekmek açıkça doğrudur."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Pulling the lever makes you the cause of someone’s death. Some argue that actively harming one person is different from failing to save five.",
+"Kolu çekmek seni birinin ölümünün nedeni yapar. Bazılarına göre birine aktif olarak zarar vermek, beş kişiyi kurtaramamaktan farklıdır."
+],
+[
+"Character",
+"Karakter",
+"What would a wise, caring person do? Many feel they would act — but with real grief, not as a simple calculation.",
+"Bilge ve şefkatli biri ne yapardı? Çoğu kişi harekete geçeceğini düşünür, ama basit bir hesapla değil, gerçek bir üzüntüyle."
+],
+[
+"Psychology",
+"Psikoloji",
+"Brain-imaging studies suggest this version feels like an impersonal maths problem, so our reasoning side takes the lead.",
+"Beyin görüntüleme çalışmaları bu versiyonun kişisel olmayan bir matematik problemi gibi algılandığını, bu yüzden akıl yürütme tarafımızın öne çıktığını gösteriyor."
+]
+],
+"tw": {
+"en": "Now there is no lever. You are on a footbridge above the track, next to a very large stranger. Pushing him off would stop the trolley and save the five. Far fewer people say they would push. Same numbers — so why does it feel so different?",
+"tr": "Bu kez kol yok. Rayın üstündeki bir yaya köprüsündesin, yanında iri yapılı bir yabancı var. Onu aşağı itersen tramvay durur ve beş kişi kurtulur. Çok daha az kişi iteceğini söylüyor. Sayılar aynı; peki neden bu kadar farklı hissettiriyor?"
+}
+},
+{
+"id": "wallet",
+"title": "The lost wallet",
+"s": {
+"en": "You find a wallet on the pavement with £80 in cash and a business card inside. Nobody saw you pick it up. What do you do?",
+"tr": "Kaldırımda içinde 80 sterlin nakit ve bir kartvizit olan bir cüzdan buluyorsun. Aldığını kimse görmedi. Ne yaparsın?"
+},
+"o": [
+{
+"t": "Contact the owner and return it all",
+"tr": "Sahibine ulaşıp her şeyi iade ederim",
+"k": "p"
+},
+{
+"t": "Hand it in to the police or a shop",
+"tr": "Polise ya da bir dükkâna teslim ederim",
+"k": "p"
+},
+{
+"t": "Keep the cash, return the wallet",
+"tr": "Parayı alır, cüzdanı iade ederim",
+"k": "o"
+}
+],
+"poll": {
+"en": "A 2019 study in Science ‘lost’ over 17,000 wallets in 40 countries. Surprisingly, wallets with more money were returned MORE often — people disliked seeing themselves as a thief.",
+"tr": "2019’da Science dergisinde yayımlanan bir çalışmada 40 ülkede 17.000’den fazla cüzdan “kaybedildi”. Şaşırtıcı şekilde, içinde daha fazla para olan cüzdanlar DAHA SIK iade edildi; insanlar kendilerini hırsız olarak görmekten hoşlanmadı."
+},
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"£80 may matter far more to the owner than to you — and the stress of losing cards and ID is real.",
+"80 sterlin sahibi için senden çok daha önemli olabilir; kart ve kimlik kaybetmenin stresi de gerçektir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"It isn’t yours. For many, that settles it — whether or not anyone would ever find out.",
+"Senin değil. Birçokları için bu kadarı yeterli; kimsenin öğrenip öğrenmemesi fark etmez."
+],
+[
+"Character",
+"Karakter",
+"Small, unseen choices shape who we are. Returning it all is a quiet vote for the person you want to be.",
+"Kimsenin görmediği küçük seçimler kim olduğumuzu şekillendirir. Her şeyi iade etmek, olmak istediğin kişi için sessiz bir oydur."
+],
+[
+"Psychology",
+"Psikoloji",
+"We keep a ‘moral self-image’. Bigger sums make keeping the money feel more like theft, so honesty often rises with the stakes.",
+"Ahlaki bir “benlik imajı” koruruz. Miktar büyüdükçe parayı almak daha çok hırsızlık gibi hissettirir, bu yüzden dürüstlük çoğu zaman miktarla birlikte artar."
+]
+],
+"tw": {
+"en": "The wallet also contains a key. In the same study, adding a key raised return rates further. Why would something useless to you make you more likely to give it back?",
+"tr": "Cüzdanda bir de anahtar var. Aynı çalışmada anahtar eklemek iade oranını daha da artırdı. Senin işine yaramayan bir şey, neden onu geri verme olasılığını artırsın?"
+}
+},
+{
+"id": "promise",
+"title": "The promise",
+"s": {
+"en": "Months ago you promised a close friend you’d come to their small exhibition opening. The same evening, you’re invited to a rare networking dinner that could really help your career. You can’t do both.",
+"tr": "Aylar önce yakın bir arkadaşına küçük sergisinin açılışına geleceğine söz verdin. Aynı akşam kariyerine gerçekten yardımcı olabilecek nadir bir networking yemeğine davet edildin. İkisine birden gidemezsin."
+},
+"o": [
+{
+"t": "Keep the promise",
+"tr": "Sözümü tutarım",
+"k": "p"
+},
+{
+"t": "Explain honestly and go to the dinner",
+"tr": "Dürüstçe açıklar, yemeğe giderim",
+"k": "o"
+},
+{
+"t": "Ask my friend what they’d prefer",
+"tr": "Arkadaşıma ne tercih edeceğini sorarım",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"The dinner could change your career; your friend may understand. Total happiness might be higher if you go.",
+"Yemek kariyerini değiştirebilir; arkadaşın anlayabilir. Gidersen toplam mutluluk daha yüksek olabilir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"A promise is only meaningful if it holds when it becomes inconvenient. Breaking it treats your word as cheap.",
+"Söz ancak zahmetli hale geldiğinde de tutuluyorsa anlamlıdır. Bozmak, verdiğin sözü ucuzlatır."
+],
+[
+"Character",
+"Karakter",
+"Friendship is built on showing up. But a good friend might also want you to grab a rare chance.",
+"Dostluk orada olmak üzerine kurulur. Ama iyi bir arkadaş senin nadir bir fırsatı yakalamanı da isteyebilir."
+],
+[
+"Psychology",
+"Psikoloji",
+"We often underestimate how much our presence means to others — and overestimate how much one event will change our future.",
+"Varlığımızın başkaları için ne kadar önemli olduğunu sık sık hafife alır, tek bir etkinliğin geleceğimizi ne kadar değiştireceğini ise abartırız."
+]
+],
+"tw": {
+"en": "Your friend would never find out you had another option. Does that make breaking the promise easier — or does it change nothing?",
+"tr": "Arkadaşın başka bir seçeneğin olduğunu asla öğrenmeyecek. Bu, sözü bozmayı kolaylaştırır mı, yoksa hiçbir şeyi değiştirmez mi?"
+}
+},
+{
+"id": "experience",
+"title": "The experience machine",
+"s": {
+"en": "Scientists offer you a machine that gives you a lifetime of wonderful experiences — success, love, adventure. Inside, it feels completely real, and you’d never know it wasn’t. Would you plug in for the rest of your life?",
+"tr": "Bilim insanları sana bir ömür boyu harika deneyimler yaşatan bir makine sunuyor: başarı, aşk, macera. İçeride her şey tamamen gerçek hissettiriyor ve gerçek olmadığını asla bilmeyeceksin. Hayatının geri kalanı için makineye bağlanır mısın?"
+},
+"o": [
+{
+"t": "Plug in",
+"tr": "Bağlanırım",
+"k": "o"
+},
+{
+"t": "Stay in the real world",
+"tr": "Gerçek dünyada kalırım",
+"k": "p"
+}
+],
+"poll": {
+"en": "Philosopher Robert Nozick proposed this in 1974. In surveys, most people refuse to plug in.",
+"tr": "Filozof Robert Nozick bunu 1974’te ortaya attı. Anketlerde insanların çoğu makineye bağlanmayı reddediyor."
+},
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"If only feelings matter, the machine wins: more pleasure, less pain. Refusing suggests we value more than how life feels.",
+"Yalnızca hisler önemliyse makine kazanır: daha fazla zevk, daha az acı. Reddetmek, hayatın nasıl hissettirdiğinden fazlasına değer verdiğimizi gösterir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Plugging in abandons the people who rely on you and your real commitments.",
+"Makineye bağlanmak sana güvenen insanları ve gerçek sorumluluklarını terk etmek demektir."
+],
+[
+"Character",
+"Karakter",
+"We want to actually BE someone and DO things — not just have the feeling of it.",
+"Biri gibi hissetmek değil, gerçekten biri OLMAK ve bir şeyler YAPMAK isteriz."
+],
+[
+"Psychology",
+"Psikoloji",
+"Part of the refusal may be status quo bias: we prefer whatever world we’re already in.",
+"Reddin bir kısmı statüko yanlılığı olabilir: zaten içinde olduğumuz dünyayı tercih ederiz."
+]
+],
+"tw": {
+"en": "You wake up and are told your whole life so far has been inside the machine. You can unplug into an unknown real world — or stay. A 2010 study found many people would choose to STAY. If you’d refuse to plug in but also refuse to unplug, what do you really value?",
+"tr": "Uyanıyorsun ve şimdiye kadarki tüm hayatının makinenin içinde geçtiği söyleniyor. Bilinmeyen gerçek dünyaya çıkabilir ya da kalabilirsin. 2010’daki bir çalışmada birçok kişi KALMAYI seçti. Hem bağlanmayı hem de çıkmayı reddediyorsan, gerçekte neye değer veriyorsun?"
+}
+},
+{
+"id": "drowning",
+"title": "The drowning child",
+"s": {
+"en": "On your way to an important meeting you pass a shallow pond where a small child is drowning. Wading in to save them will ruin your expensive new shoes and make you late. Do you go in?",
+"tr": "Önemli bir toplantıya giderken, küçük bir çocuğun boğulmakta olduğu sığ bir göletin yanından geçiyorsun. Onu kurtarmak için suya girersen pahalı yeni ayakkabıların mahvolacak ve geç kalacaksın. Suya girer misin?"
+},
+"o": [
+{
+"t": "Of course — go in",
+"tr": "Elbette, girerim",
+"k": "c"
+},
+{
+"t": "Call for help but stay on the path",
+"tr": "Yardım çağırırım ama yolda kalırım",
+"k": "p"
+}
+],
+"poll": {
+"en": "Almost everyone says they would go in. That’s exactly why philosopher Peter Singer chose this example in 1972.",
+"tr": "Neredeyse herkes gireceğini söylüyor. Filozof Peter Singer de 1972’de tam da bu yüzden bu örneği seçti."
+},
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A child’s life outweighs a pair of shoes by any measure.",
+"Bir çocuğun hayatı her ölçüde bir çift ayakkabıdan ağır basar."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"When you can prevent something terrible at small cost, many argue you have a duty to do so.",
+"Küçük bir bedelle korkunç bir şeyi önleyebiliyorsan, birçok kişiye göre bunu yapmak bir ödevdir."
+],
+[
+"Character",
+"Karakter",
+"Walking past would reveal something troubling about a person. Compassion acts first and counts the cost later.",
+"Yürüyüp gitmek bir insan hakkında rahatsız edici bir şey ortaya koyar. Şefkat önce harekete geçer, bedeli sonra hesaplar."
+],
+[
+"Psychology",
+"Psikoloji",
+"A single, visible person in front of us triggers strong empathy — the ‘identifiable victim effect’.",
+"Gözümüzün önündeki tek ve görünür bir kişi güçlü bir empati uyandırır: “tanımlanabilir kurban etkisi”."
+]
+],
+"tw": {
+"en": "The same amount of money as your shoes could, through a reliable charity, help save a child far away. Singer asks: if distance doesn’t change the child’s worth, why do we feel so differently about giving?",
+"tr": "Ayakkabıların kadar para, güvenilir bir hayır kurumu aracılığıyla uzaklardaki bir çocuğun hayatını kurtarmaya yardım edebilir. Singer soruyor: Mesafe çocuğun değerini değiştirmiyorsa, bağış konusunda neden bu kadar farklı hissediyoruz?"
+}
+},
+{
+"id": "gyges",
+"title": "The invisible ring",
+"s": {
+"en": "You find a ring that makes you completely invisible whenever you wear it. Nobody could ever know what you did while wearing it. Would you behave any differently?",
+"tr": "Taktığında seni tamamen görünmez yapan bir yüzük buluyorsun. Onu takarken ne yaptığını kimse asla bilemeyecek. Farklı davranır mıydın?"
+},
+"o": [
+{
+"t": "No — I’d act exactly the same",
+"tr": "Hayır, tamamen aynı davranırdım",
+"k": "p"
+},
+{
+"t": "Only small things, harming nobody",
+"tr": "Sadece kimseye zarar vermeyen küçük şeyler",
+"k": "o"
+},
+{
+"t": "Honestly, yes",
+"tr": "Dürüst olmak gerekirse, evet",
+"k": "o"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"If nobody is harmed — sneaking into a concert, say — is anything really wrong?",
+"Kimse zarar görmüyorsa, örneğin bir konsere gizlice girmek gerçekten yanlış mı?"
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Right and wrong don’t depend on being watched. A rule you only follow under observation isn’t really your rule.",
+"Doğru ve yanlış izlenip izlenmediğine bağlı değildir. Sadece izlenirken uyduğun bir kural gerçekte senin kuralın değildir."
+],
+[
+"Character",
+"Karakter",
+"Plato told this story (the Ring of Gyges) to ask whether people are good because they value goodness — or only because they fear getting caught.",
+"Platon bu hikâyeyi (Gyges’in Yüzüğü) insanların iyiliğe değer verdikleri için mi, yoksa sadece yakalanmaktan korktukları için mi iyi olduklarını sormak için anlattı."
+],
+[
+"Psychology",
+"Psikoloji",
+"Studies show that simply feeling observed — even by a picture of eyes — makes people more honest.",
+"Çalışmalar sadece izlendiğini hissetmenin, hatta bir göz resminin bile, insanları daha dürüst yaptığını gösteriyor."
+]
+],
+"tw": {
+"en": "Everyone else gets a ring too. Does that make you more careful — or does it feel like the rules are off for everyone?",
+"tr": "Herkese birer yüzük veriliyor. Bu seni daha dikkatli mi yapar, yoksa herkes için kurallar kalkmış gibi mi hissettirir?"
+}
+},
+{
+"id": "car",
+"title": "The self-driving car",
+"s": {
+"en": "You are designing the software for a self-driving car. In an unavoidable crash, the car can either stay on course and hit three pedestrians, or swerve into a wall and seriously injure its single passenger. What should it be programmed to do?",
+"tr": "Sürücüsüz bir aracın yazılımını tasarlıyorsun. Kaçınılmaz bir kazada araç ya rotasında kalıp üç yayaya çarpacak ya da bir duvara saparak tek yolcusunu ağır yaralayacak. Nasıl programlanmalı?"
+},
+"o": [
+{
+"t": "Protect the most people",
+"tr": "En fazla insanı korusun",
+"k": "o"
+},
+{
+"t": "Always protect the passenger",
+"tr": "Her zaman yolcuyu korusun",
+"k": "c"
+},
+{
+"t": "Never swerve — stay on course",
+"tr": "Asla sapmasın, rotada kalsın",
+"k": "p"
+}
+],
+"poll": {
+"en": "In a famous 2016 study, most people said cars SHOULD protect the greater number — but said they would rather BUY a car that protects its passengers.",
+"tr": "2016’daki ünlü bir çalışmada insanların çoğu araçların daha fazla kişiyi KORUMASI gerektiğini söyledi; ama kendileri yolcuyu koruyan bir araç SATIN ALMAYI tercih edeceklerini belirtti."
+},
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"Three injured or killed is worse than one. A fair system should minimise total harm.",
+"Üç kişinin yaralanması ya da ölmesi bir kişiden kötüdür. Adil bir sistem toplam zararı en aza indirmelidir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Programming a car to deliberately hit someone is different from an accident. ‘Don’t actively choose victims’ is a rule many prefer.",
+"Bir aracı bilerek birine çarpacak şekilde programlamak bir kazadan farklıdır. “Kurbanları aktif olarak seçme” birçoklarının tercih ettiği bir kuraldır."
+],
+[
+"Character",
+"Karakter",
+"A car is like a promise to its owner. Would you trust a car that might sacrifice you?",
+"Bir araç sahibine verilmiş bir söz gibidir. Seni feda edebilecek bir araca güvenir miydin?"
+],
+[
+"Psychology",
+"Psikoloji",
+"This gap between what we think is right for society and what we want for ourselves is a classic ‘social dilemma’.",
+"Toplum için doğru bulduğumuz ile kendimiz için istediğimiz arasındaki bu fark klasik bir “sosyal ikilem”dir."
+]
+],
+"tw": {
+"en": "If cars that protect passengers are the only ones people buy, more people overall may die from slower adoption of safer cars. Should governments decide the rule instead of buyers?",
+"tr": "İnsanlar yalnızca yolcuyu koruyan araçları satın alırsa, daha güvenli araçlar daha yavaş yayılacağı için toplamda daha fazla insan ölebilir. Kuralı alıcılar yerine hükümetler mi belirlemeli?"
+}
+},
+{
+"id": "colleague",
+"title": "The colleague’s mistake",
+"s": {
+"en": "Your manager praises a report from your teammate in front of everyone. You notice it contains a significant error in the numbers that nobody else has spotted. The report goes to senior leaders tomorrow.",
+"tr": "Yöneticin herkesin önünde takım arkadaşının raporunu övüyor. Raporda kimsenin fark etmediği ciddi bir sayısal hata olduğunu görüyorsun. Rapor yarın üst yönetime gidecek."
+},
+"o": [
+{
+"t": "Tell my teammate privately first",
+"tr": "Önce takım arkadaşıma özelden söylerim",
+"k": "c"
+},
+{
+"t": "Tell the manager straight away",
+"tr": "Hemen yöneticiye söylerim",
+"k": "p"
+},
+{
+"t": "Say nothing — not my report",
+"tr": "Bir şey söylemem, benim raporum değil",
+"k": "o"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"Wrong numbers reaching senior leaders could lead to bad decisions. The error must be fixed — the question is how.",
+"Yanlış sayıların üst yönetime ulaşması kötü kararlara yol açabilir. Hatanın düzeltilmesi şart; soru, nasıl düzeltileceği."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Accuracy and honesty at work are duties to the whole organisation, not just to your colleague.",
+"İş yerinde doğruluk ve dürüstlük, sadece meslektaşına değil tüm kuruma karşı bir ödevdir."
+],
+[
+"Character",
+"Karakter",
+"Giving your colleague the chance to correct it themselves protects both the work and their dignity.",
+"Meslektaşına hatayı kendisinin düzeltme şansını vermek, hem işi hem de onun onurunu korur."
+],
+[
+"Psychology",
+"Psikoloji",
+"Teams with high ‘psychological safety’ surface mistakes early. Silence often comes from fear, not indifference.",
+"“Psikolojik güvenliği” yüksek ekipler hataları erkenden ortaya çıkarır. Sessizlik çoğu zaman umursamazlıktan değil, korkudan kaynaklanır."
+]
+],
+"tw": {
+"en": "You tell your teammate privately, and they ask you to keep quiet — ‘it’s too late to change it now’. What do you do?",
+"tr": "Takım arkadaşına özelden söylüyorsun, o da senden sessiz kalmanı istiyor: “Artık değiştirmek için çok geç.” Ne yaparsın?"
+}
+},
+{
+"id": "ultimatum",
+"title": "Splitting £100",
+"s": {
+"en": "You are given £100 to split with a stranger. You decide the split; they can accept or reject. If they reject, you both get nothing. You will never meet. What do you offer?",
+"tr": "Bir yabancıyla paylaşman için sana 100 sterlin veriliyor. Bölüşümü sen belirliyorsun; o kabul ya da reddedebiliyor. Reddederse ikiniz de hiçbir şey alamıyorsunuz. Hiç karşılaşmayacaksınız. Ne teklif edersin?"
+},
+"o": [
+{
+"t": "£50 — a fair half",
+"tr": "50 sterlin, adil bir yarı",
+"k": "p"
+},
+{
+"t": "£30 — enough to be accepted",
+"tr": "30 sterlin, kabul edilecek kadar",
+"k": "o"
+},
+{
+"t": "£10 — something beats nothing",
+"tr": "10 sterlin, hiç yoktan iyidir",
+"k": "o"
+}
+],
+"poll": {
+"en": "In this ‘ultimatum game’, many people offer 40–50%, and offers below about 20% are often rejected — people pay to punish unfairness.",
+"tr": "Bu “ültimatom oyununda” birçok kişi %40–50 teklif ediyor; yaklaşık %20’nin altındaki teklifler sık sık reddediliyor. İnsanlar adaletsizliği cezalandırmak için bedel ödüyor."
+},
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A purely ‘rational’ stranger should accept even £1 — it’s better than nothing. But real people don’t behave that way.",
+"Tamamen “rasyonel” bir yabancı 1 sterlini bile kabul etmeli, hiç yoktan iyidir. Ama gerçek insanlar böyle davranmıyor."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"The money came from luck, not effort. Many feel luck should be shared equally.",
+"Para emekle değil şansla geldi. Birçoğu şansın eşit paylaşılması gerektiğini düşünüyor."
+],
+[
+"Character",
+"Karakter",
+"How you treat a stranger you’ll never see again says a lot about your values.",
+"Bir daha asla görmeyeceğin bir yabancıya nasıl davrandığın değerlerin hakkında çok şey söyler."
+],
+[
+"Psychology",
+"Psikoloji",
+"Rejecting a low offer activates brain areas linked to disgust. Our sense of fairness runs deep.",
+"Düşük bir teklifi reddetmek, tiksintiyle ilişkili beyin bölgelerini harekete geçiriyor. Adalet duygumuz derinlere işlemiş."
+]
+],
+"tw": {
+"en": "Now the stranger CANNOT reject — they must accept whatever you give (the ‘dictator game’). Does your offer change? In studies, average offers drop, but many still give something.",
+"tr": "Bu kez yabancı reddedemiyor, ne verirsen kabul etmek zorunda (“diktatör oyunu”). Teklifin değişir mi? Çalışmalarda ortalama teklifler düşüyor ama birçok kişi yine de bir şey veriyor."
+}
+},
+{
+"id": "theseus",
+"title": "The Ship of Theseus",
+"s": {
+"en": "A famous ship is kept in a museum. Over the years, every plank is replaced one by one as it rots. Eventually, not a single original piece remains. Is it still the same ship?",
+"tr": "Ünlü bir gemi bir müzede saklanıyor. Yıllar içinde çürüyen her tahta tek tek değiştiriliyor. Sonunda tek bir orijinal parça bile kalmıyor. Hâlâ aynı gemi mi?"
+},
+"o": [
+{
+"t": "Yes — it’s the same ship",
+"tr": "Evet, aynı gemi",
+"k": null
+},
+{
+"t": "No — it’s a new ship",
+"tr": "Hayır, yeni bir gemi",
+"k": null
+},
+{
+"t": "It depends what we mean by ‘same’",
+"tr": "“Aynı” derken ne kastettiğimize bağlı",
+"k": null
+}
+],
+"poll": null,
+"p": [
+[
+"Continuity",
+"Süreklilik",
+"It changed gradually and was always recognised as that ship. Identity can survive change — just as you aren’t made of the same cells as ten years ago.",
+"Gemi yavaş yavaş değişti ve hep o gemi olarak tanındı. Kimlik değişimden sağ çıkabilir; tıpkı senin de on yıl önceki hücrelerden oluşmaman gibi."
+],
+[
+"Material",
+"Madde",
+"If ‘ship’ means the physical wood, then the original is gone and this is a replica.",
+"“Gemi” fiziksel ahşap demekse, orijinal yok olmuştur ve bu bir kopyadır."
+],
+[
+"Function & story",
+"İşlev ve hikâye",
+"Perhaps what makes it ‘the ship’ is its role, name and history — not its parts.",
+"Belki onu “o gemi” yapan parçaları değil; rolü, adı ve geçmişidir."
+],
+[
+"Why it matters",
+"Neden önemli",
+"The same question applies to people, companies and countries: what stays ‘the same’ when everything changes?",
+"Aynı soru insanlar, şirketler ve ülkeler için de geçerli: Her şey değişirken ne “aynı” kalır?"
+]
+],
+"tw": {
+"en": "Someone collected all the old planks and rebuilt them into a ship. Now there are two. Which one is the Ship of Theseus?",
+"tr": "Biri tüm eski tahtaları toplayıp onlardan yeniden bir gemi yaptı. Artık iki gemi var. Hangisi Theseus’un Gemisi?"
+}
+},
+{
+"id": "feedback",
+"title": "The honest opinion",
+"s": {
+"en": "A close friend is about to put their savings into opening a café. They proudly show you the plan and ask what you think. You honestly believe it has serious problems.",
+"tr": "Yakın bir arkadaşın birikimlerini bir kafe açmaya yatırmak üzere. Sana planı gururla gösteriyor ve ne düşündüğünü soruyor. Sen ise planda ciddi sorunlar olduğunu düşünüyorsun."
+},
+"o": [
+{
+"t": "Tell them my concerns clearly",
+"tr": "Endişelerimi açıkça söylerim",
+"k": "p"
+},
+{
+"t": "Encourage them, gently raise a few questions",
+"tr": "Cesaretlendirir, nazikçe birkaç soru sorarım",
+"k": "c"
+},
+{
+"t": "Be supportive — it’s their dream",
+"tr": "Destek olurum, bu onun hayali",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"Their savings are at stake. Honest feedback now could prevent a painful loss later.",
+"Birikimleri tehlikede. Şimdi dürüst geri bildirim vermek, ileride acı bir kaybı önleyebilir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"They asked for your opinion. Many feel that a direct question deserves a truthful answer.",
+"Senin fikrini sordular. Birçoklarına göre doğrudan sorulan bir soru dürüst bir cevabı hak eder."
+],
+[
+"Character",
+"Karakter",
+"A true friend combines honesty with kindness — truth delivered in a way the person can hear.",
+"Gerçek bir arkadaş dürüstlüğü nezaketle birleştirir: gerçeği karşısındakinin duyabileceği şekilde söyler."
+],
+[
+"Psychology",
+"Psikoloji",
+"Asking questions (‘How will you handle quiet months?’) often works better than verdicts — people trust conclusions they reach themselves.",
+"Hüküm vermek yerine soru sormak (“Sakin aylarda ne yapacaksın?”) çoğu zaman daha iyi işe yarar; insanlar kendi ulaştıkları sonuçlara daha çok güvenir."
+]
+],
+"tw": {
+"en": "They’ve already signed the lease and paid the deposit. Does honesty still help — or is support now the kinder choice?",
+"tr": "Kira sözleşmesini çoktan imzalamış ve depozitoyu ödemişler. Dürüstlük hâlâ işe yarar mı, yoksa artık destek olmak daha mı nazik bir seçim?"
+}
+},
+{
+"id": "whistle",
+"title": "The safety report",
+"s": {
+"en": "At work you discover that a product has a safety flaw that management decided not to disclose. Raising it could cost you your job, and your family depends on your income.",
+"tr": "İş yerinde bir üründe yönetimin açıklamamaya karar verdiği bir güvenlik kusuru olduğunu keşfediyorsun. Bunu dile getirmek işine mal olabilir ve ailen senin gelirine bağlı."
+},
+"o": [
+{
+"t": "Report it to a regulator",
+"tr": "Düzenleyici kuruma bildiririm",
+"k": "p"
+},
+{
+"t": "Push hard internally first",
+"tr": "Önce şirket içinde ısrarla dile getiririm",
+"k": "c"
+},
+{
+"t": "Stay quiet and protect my family",
+"tr": "Sessiz kalır, ailemi korurum",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"If people could be hurt, the harm prevented may far outweigh the cost to your career.",
+"İnsanlar zarar görebilecekse, önlenen zarar kariyerine vereceği bedelden çok daha ağır basabilir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Duty to the public’s safety can override loyalty to an employer. Many countries legally protect whistleblowers for this reason.",
+"Kamu güvenliğine karşı ödev, işverene sadakatin önüne geçebilir. Birçok ülke bu nedenle muhbirleri yasal olarak korur."
+],
+[
+"Character",
+"Karakter",
+"Courage and loyalty pull in different directions here. Trying internal routes first respects both.",
+"Burada cesaret ve sadakat farklı yönlere çekiyor. Önce şirket içi yolları denemek ikisine de saygı gösterir."
+],
+[
+"Psychology",
+"Psikoloji",
+"People are much more likely to speak up when they believe it will make a difference and that they’ll be protected.",
+"İnsanlar bir fark yaratacağına ve korunacaklarına inandıklarında konuşmaya çok daha yatkın olurlar."
+]
+],
+"tw": {
+"en": "A colleague already reported it anonymously, and nothing happened. Does that make your responsibility greater — or smaller?",
+"tr": "Bir meslektaşın bunu zaten isimsiz olarak bildirmiş ve hiçbir şey olmamış. Bu senin sorumluluğunu büyütür mü, küçültür mü?"
+}
+},
+{
+"id": "hiring",
+"title": "Your friend’s application",
+"s": {
+"en": "You’re on a hiring panel. Your good friend has applied, and so has a stranger who is slightly stronger on paper. The panel is split and your vote decides.",
+"tr": "Bir işe alım panelindesin. İyi bir arkadaşın başvurmuş, kâğıt üzerinde biraz daha güçlü olan bir yabancı da. Panel ikiye bölünmüş ve senin oyun belirleyici olacak."
+},
+"o": [
+{
+"t": "Vote for the stronger candidate",
+"tr": "Daha güçlü adaya oy veririm",
+"k": "p"
+},
+{
+"t": "Vote for my friend — I know they’ll deliver",
+"tr": "Arkadaşıma oy veririm, işini yapacağını biliyorum",
+"k": "c"
+},
+{
+"t": "Declare the conflict and step aside",
+"tr": "Çıkar çatışmasını bildirip çekilirim",
+"k": "p"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"The organisation should get the best person. But you may genuinely know your friend’s strengths better than any CV shows.",
+"Kurum en iyi kişiyi almalı. Ama arkadaşının güçlü yanlarını herhangi bir özgeçmişin gösterdiğinden daha iyi biliyor olabilirsin."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Fair process means everyone is judged the same way. A personal connection is a conflict of interest.",
+"Adil süreç herkesin aynı şekilde değerlendirilmesi demektir. Kişisel bir bağ, çıkar çatışmasıdır."
+],
+[
+"Character",
+"Karakter",
+"Loyalty to friends is a virtue — until it becomes unfair to someone who isn’t in the room.",
+"Arkadaşlara sadakat bir erdemdir; ta ki odada olmayan birine haksızlık olana kadar."
+],
+[
+"Psychology",
+"Psikoloji",
+"We rate people we like as more competent — the ‘halo effect’. Stepping aside protects you from your own bias.",
+"Sevdiğimiz insanları daha yetkin buluruz: “hale etkisi”. Çekilmek seni kendi önyargından korur."
+]
+],
+"tw": {
+"en": "Your friend has been out of work for a year and is struggling; the stranger already has a good job. Should that count?",
+"tr": "Arkadaşın bir yıldır işsiz ve zor durumda; yabancının ise zaten iyi bir işi var. Bu hesaba katılmalı mı?"
+}
+},
+{
+"id": "prisoners",
+"title": "The prisoner’s dilemma",
+"s": {
+"en": "You and a stranger each secretly choose to Cooperate or Defect. Both cooperate: you each get £50. Both defect: you each get £10. If one defects and the other cooperates, the defector gets £80 and the cooperator gets nothing. What do you choose?",
+"tr": "Sen ve bir yabancı gizlice İşbirliği ya da İhanet seçiyorsunuz. İkiniz de işbirliği yaparsanız her biriniz 50 sterlin alıyor. İkiniz de ihanet ederseniz 10’ar sterlin. Biri ihanet, diğeri işbirliği yaparsa ihanet eden 80 alıyor, işbirliği yapan hiçbir şey almıyor. Ne seçersin?"
+},
+"o": [
+{
+"t": "Cooperate",
+"tr": "İşbirliği",
+"k": "c"
+},
+{
+"t": "Defect",
+"tr": "İhanet",
+"k": "o"
+}
+],
+"poll": {
+"en": "In one-shot lab experiments, a large share of people — often around half — choose to cooperate, even though defecting is ‘safer’.",
+"tr": "Tek seferlik laboratuvar deneylerinde insanların büyük bir kısmı, çoğu zaman yaklaşık yarısı, ihanet etmek “daha güvenli” olsa da işbirliğini seçiyor."
+},
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"Whatever the other person does, defecting pays you more. Yet if both think this way, both end up worse off.",
+"Karşı taraf ne yaparsa yapsın, ihanet sana daha fazla kazandırır. Ama ikiniz de böyle düşünürseniz ikiniz de daha kötü durumda kalırsınız."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"‘Treat others as you’d want to be treated’ points clearly to cooperation.",
+"“Başkalarına sana davranılmasını istediğin gibi davran” ilkesi açıkça işbirliğini gösterir."
+],
+[
+"Character",
+"Karakter",
+"Trust is a choice. Cooperating says something about the kind of world you want to help create.",
+"Güven bir seçimdir. İşbirliği yapmak, yaratılmasına katkıda bulunmak istediğin dünya hakkında bir şey söyler."
+],
+[
+"Psychology",
+"Psikoloji",
+"When the game repeats, the simple strategy ‘tit for tat’ — cooperate first, then copy the other player — famously does very well.",
+"Oyun tekrarlandığında, basit “kısasa kısas” stratejisi (önce işbirliği yap, sonra karşı tarafı taklit et) bilindiği gibi çok iyi sonuç veriyor."
+]
+],
+"tw": {
+"en": "You’ll play this with the same person every week for a year. Does your first move change?",
+"tr": "Bu oyunu bir yıl boyunca her hafta aynı kişiyle oynayacaksın. İlk hamlen değişir mi?"
+}
+},
+{
+"id": "lie",
+"title": "The kind lie",
+"s": {
+"en": "Your elderly neighbour knits you a jumper as a gift. It’s not your style at all, and you’ll never wear it. She asks if you like it.",
+"tr": "Yaşlı komşun sana hediye olarak bir kazak örüyor. Hiç tarzın değil ve asla giymeyeceksin. Sana beğenip beğenmediğini soruyor."
+},
+"o": [
+{
+"t": "Say I love it",
+"tr": "Bayıldığımı söylerim",
+"k": "c"
+},
+{
+"t": "Thank her warmly without saying I like it",
+"tr": "Beğendiğimi söylemeden içtenlikle teşekkür ederim",
+"k": "p"
+},
+{
+"t": "Be honest, kindly",
+"tr": "Nazikçe dürüst olurum",
+"k": "p"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A small lie brings her joy and costs nothing. Who is harmed?",
+"Küçük bir yalan ona mutluluk verir ve hiçbir şeye mal olmaz. Kim zarar görüyor?"
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Kant argued lying is always wrong — even with good intentions — because it treats the other person as someone to be managed.",
+"Kant’a göre yalan, iyi niyetle söylense bile her zaman yanlıştır, çünkü karşıdaki kişiyi yönetilecek biri gibi görür."
+],
+[
+"Character",
+"Karakter",
+"What she’s really asking may be ‘Do you appreciate me?’ — which you can answer truthfully.",
+"Asıl sorduğu belki “Beni takdir ediyor musun?” sorusudur; buna dürüstçe cevap verebilirsin."
+],
+[
+"Psychology",
+"Psikoloji",
+"Most people tell small ‘prosocial’ lies daily. Research suggests people often prefer kind honesty more than we expect.",
+"Çoğu insan her gün küçük “toplum yanlısı” yalanlar söyler. Araştırmalar, insanların nazik dürüstlüğü beklediğimizden daha çok tercih ettiğini gösteriyor."
+]
+],
+"tw": {
+"en": "She says she’ll knit you three more for Christmas. Does your answer change?",
+"tr": "Yılbaşı için sana üç tane daha öreceğini söylüyor. Cevabın değişir mi?"
+}
+}
+]

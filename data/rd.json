@@ -1,0 +1,362 @@
+[
+{
+"id": "rd1",
+"l": 1,
+"q": "A man lives on the 10th floor. Every morning he takes the lift down to the ground floor. In the evening he takes the lift to the 7th floor and walks the rest — unless it’s raining. Why?",
+"qtr": "Bir adam 10. katta yaşıyor. Her sabah asansörle zemin kata iniyor. Akşamları asansörle 7. kata çıkıp gerisini yürüyor; yağmur yağdığı günler hariç. Neden?",
+"h": [
+[
+"Think about the man himself, not the building.",
+"Binayı değil, adamın kendisini düşün."
+],
+[
+"What might he carry on rainy days?",
+"Yağmurlu günlerde yanında ne olabilir?"
+]
+],
+"a": "He is short and can only reach the button for the 7th floor. On rainy days he uses his umbrella to press 10.",
+"atr": "Adam kısa boylu ve sadece 7. katın düğmesine yetişebiliyor. Yağmurlu günlerde 10’a şemsiyesiyle basıyor."
+},
+{
+"id": "rd2",
+"l": 2,
+"q": "A man walks into a bar and asks for a glass of water. The bartender pulls out a gun and points it at him. The man says “Thank you” and leaves. What happened?",
+"qtr": "Bir adam bara girip bir bardak su istiyor. Barmen bir silah çıkarıp ona doğrultuyor. Adam “Teşekkürler” deyip çıkıyor. Ne oldu?",
+"h": [
+[
+"He didn’t actually want to drink the water.",
+"Aslında suyu içmek istemiyordu."
+],
+[
+"He had a common, harmless problem that a sudden shock can cure.",
+"Ani bir korkunun geçirebileceği yaygın ve zararsız bir sorunu vardı."
+]
+],
+"a": "He had hiccups. The bartender scared them away, so he no longer needed the water.",
+"atr": "Adamın hıçkırığı vardı. Barmen onu korkutarak hıçkırığını geçirdi, artık suya ihtiyacı kalmadı."
+},
+{
+"id": "rd3",
+"l": 1,
+"q": "A man pushes his car up to a hotel and tells the owner he is bankrupt. Why?",
+"qtr": "Bir adam arabasını bir otelin önüne kadar itiyor ve otel sahibine iflas ettiğini söylüyor. Neden?",
+"h": [
+[
+"Nobody is really losing any money.",
+"Aslında kimse para kaybetmiyor."
+],
+[
+"The car is very small.",
+"Araba çok küçük."
+]
+],
+"a": "He is playing Monopoly. His piece is the car, and he landed on a property with a hotel he couldn’t afford.",
+"atr": "Monopoly oynuyor. Piyonu araba ve parasının yetmediği, üzerinde otel olan bir mülke geldi."
+},
+{
+"id": "rd4",
+"l": 1,
+"q": "A father and son are in a car crash. The father dies, and the son is rushed to hospital. The surgeon says, “I can’t operate — this boy is my son.” How?",
+"qtr": "Bir baba ve oğlu trafik kazası geçiriyor. Baba ölüyor, oğul hastaneye yetiştiriliyor. Cerrah, “Ameliyat edemem, bu çocuk benim oğlum” diyor. Nasıl olabilir?",
+"h": [
+[
+"Question your first mental picture of the surgeon.",
+"Cerrahı ilk nasıl hayal ettiğini sorgula."
+],
+[
+"The boy has two parents.",
+"Çocuğun iki ebeveyni var."
+]
+],
+"a": "The surgeon is the boy’s mother. The riddle works because many people instinctively picture a male surgeon.",
+"atr": "Cerrah çocuğun annesi. Bilmece, birçok kişinin içgüdüsel olarak erkek bir cerrah hayal etmesi sayesinde işe yarıyor."
+},
+{
+"id": "rd5",
+"l": 2,
+"q": "A woman shoots her husband, holds him under water for five minutes, then hangs him. Later, they go out to dinner together. How?",
+"qtr": "Bir kadın kocasını vuruyor, beş dakika su altında tutuyor, sonra asıyor. Daha sonra birlikte akşam yemeğine çıkıyorlar. Nasıl?",
+"h": [
+[
+"No one is hurt at all.",
+"Kimse zarar görmüyor."
+],
+[
+"Think about other meanings of ‘shoot’ and ‘hang’.",
+"“Shoot” (vurmak/çekmek) ve “hang” (asmak) kelimelerinin başka anlamlarını düşün."
+]
+],
+"a": "She is a photographer. She shoots (takes) a photo, develops it in water, then hangs it up to dry.",
+"atr": "Kadın bir fotoğrafçı. Bir fotoğraf çekiyor (shoot), suda banyo ediyor, sonra kurusun diye asıyor (hang)."
+},
+{
+"id": "rd6",
+"l": 1,
+"q": "I have two coins that add up to 30p. One of them is not a 20p. What are they?",
+"qtr": "Toplamı 30 peni eden iki madeni param var. Biri 20 penilik değil. Bunlar ne?",
+"h": [
+[
+"Read the second sentence very carefully.",
+"İkinci cümleyi çok dikkatli oku."
+],
+[
+"It says ONE of them isn’t a 20p…",
+"BİRİ 20 penilik değil diyor…"
+]
+],
+"a": "A 20p and a 10p. The 10p is the one that isn’t a 20p.",
+"atr": "Bir 20 peni ve bir 10 peni. 20 penilik olmayan, 10 penilik olanı."
+},
+{
+"id": "rd7",
+"l": 2,
+"q": "Antony and Cleopatra lie dead on the floor. There is water and broken glass around them. Nobody else is in the room. What happened?",
+"qtr": "Antonius ve Kleopatra yerde ölü yatıyor. Etraflarında su ve kırık camlar var. Odada başka kimse yok. Ne oldu?",
+"h": [
+[
+"They are not people.",
+"Bunlar insan değil."
+],
+[
+"Something on a shelf fell over.",
+"Raftaki bir şey devrildi."
+]
+],
+"a": "They are goldfish. Their bowl was knocked off a shelf (perhaps by a cat) and smashed.",
+"atr": "Bunlar japon balığı. Akvaryumları raftan düşüp kırıldı (belki bir kedi devirdi)."
+},
+{
+"id": "rd8",
+"l": 1,
+"q": "What gets wetter the more it dries?",
+"qtr": "Kuruttukça daha çok ıslanan şey nedir?",
+"h": [
+[
+"You use it every day.",
+"Her gün kullanırsın."
+],
+[
+"You’ll find it in the bathroom.",
+"Banyoda bulursun."
+]
+],
+"a": "A towel.",
+"atr": "Havlu."
+},
+{
+"id": "rd9",
+"l": 2,
+"q": "There are three light switches downstairs. One controls a bulb upstairs. You can flip the switches as much as you like, but you may only go upstairs once. How do you know which switch it is?",
+"qtr": "Alt katta üç ışık düğmesi var. Biri üst kattaki bir ampulü kontrol ediyor. Düğmelerle istediğin kadar oynayabilirsin ama üst kata sadece bir kez çıkabilirsin. Hangi düğme olduğunu nasıl bilirsin?",
+"h": [
+[
+"A bulb gives off more than light.",
+"Ampul ışıktan fazlasını yayar."
+],
+[
+"Use time.",
+"Zamanı kullan."
+]
+],
+"a": "Turn switch 1 on for a few minutes, then off. Turn switch 2 on and go up. If the bulb is on, it’s 2. If it’s off but warm, it’s 1. If it’s off and cold, it’s 3.",
+"atr": "1. düğmeyi birkaç dakika açık tutup kapat. 2. düğmeyi aç ve yukarı çık. Ampul yanıyorsa 2. Sönük ama sıcaksa 1. Sönük ve soğuksa 3."
+},
+{
+"id": "rd10",
+"l": 3,
+"q": "You have two ropes. Each takes exactly one hour to burn, but they burn unevenly. How can you measure exactly 45 minutes?",
+"qtr": "İki ipin var. Her biri tam bir saatte yanıp bitiyor ama düzensiz yanıyorlar. Tam 45 dakikayı nasıl ölçersin?",
+"h": [
+[
+"You can light a rope at more than one place.",
+"Bir ipi birden fazla yerden yakabilirsin."
+],
+[
+"A rope lit at both ends burns out in half the time.",
+"İki ucundan yakılan bir ip yarı sürede yanıp biter."
+]
+],
+"a": "Light rope A at both ends and rope B at one end. When A burns out (30 minutes), light the other end of B. B finishes 15 minutes later: 45 minutes in total.",
+"atr": "A ipini iki ucundan, B ipini tek ucundan yak. A bittiğinde (30 dakika) B’nin diğer ucunu da yak. B 15 dakika sonra biter: toplam 45 dakika."
+},
+{
+"id": "rd11",
+"l": 2,
+"q": "A man is found dead in the middle of a field. Next to him is an unopened package. There are no footprints. What happened?",
+"qtr": "Bir adam bir tarlanın ortasında ölü bulunuyor. Yanında açılmamış bir paket var. Hiç ayak izi yok. Ne oldu?",
+"h": [
+[
+"He didn’t walk into the field.",
+"Tarlaya yürüyerek girmedi."
+],
+[
+"The package should have opened.",
+"Paketin açılması gerekiyordu."
+]
+],
+"a": "He jumped from a plane, and his parachute (the package) failed to open.",
+"atr": "Uçaktan atladı ve paraşütü (paket) açılmadı."
+},
+{
+"id": "rd12",
+"l": 1,
+"q": "You walk into a dark room with one match. There’s a candle, an oil lamp and a fireplace. What do you light first?",
+"qtr": "Elinde tek bir kibritle karanlık bir odaya giriyorsun. Bir mum, bir gaz lambası ve bir şömine var. İlk neyi yakarsın?",
+"h": [
+[
+"It’s not about which is best.",
+"Hangisinin en iyi olduğuyla ilgili değil."
+],
+[
+"What do you need before anything else can be lit?",
+"Herhangi bir şeyi yakmadan önce neye ihtiyacın var?"
+]
+],
+"a": "The match.",
+"atr": "Kibriti."
+},
+{
+"id": "rd13",
+"l": 1,
+"q": "Some months have 31 days and some have 30. How many have 28 days?",
+"qtr": "Bazı aylar 31, bazıları 30 gün çeker. Kaç ayda 28 gün vardır?",
+"h": [
+[
+"Don’t think only of February.",
+"Sadece Şubat’ı düşünme."
+],
+[
+"Does January have 28 days?",
+"Ocak ayında 28 gün var mı?"
+]
+],
+"a": "All twelve — every month has at least 28 days.",
+"atr": "On ikisinde de; her ayın en az 28 günü vardır."
+},
+{
+"id": "rd14",
+"l": 1,
+"q": "The more you take, the more you leave behind. What are they?",
+"qtr": "Ne kadar çok alırsan, o kadar çok geride bırakırsın. Nedir bunlar?",
+"h": [
+[
+"‘Take’ doesn’t mean pick up.",
+"“Almak” burada elinle almak demek değil."
+],
+[
+"Think of walking on a sandy beach.",
+"Kumlu bir sahilde yürümeyi düşün."
+]
+],
+"a": "Footsteps.",
+"atr": "Ayak izleri (adımlar)."
+},
+{
+"id": "rd15",
+"l": 1,
+"q": "What weighs more: a kilogram of feathers or a kilogram of iron?",
+"qtr": "Hangisi daha ağır: bir kilo tüy mü, bir kilo demir mi?",
+"h": [
+[
+"Read the question again slowly.",
+"Soruyu yavaşça tekrar oku."
+],
+[
+"Look at the amount, not the material.",
+"Malzemeye değil, miktara bak."
+]
+],
+"a": "They weigh the same — one kilogram each.",
+"atr": "İkisi de aynı ağırlıkta; her biri bir kilo."
+},
+{
+"id": "rd16",
+"l": 2,
+"q": "A doctor gives you three pills and says to take one every half hour. How long will they last?",
+"qtr": "Bir doktor sana üç hap verip yarım saatte bir tane almanı söylüyor. Haplar ne kadar süre yeter?",
+"h": [
+[
+"When do you take the first one?",
+"İlkini ne zaman alırsın?"
+],
+[
+"Count the gaps, not the pills.",
+"Hapları değil, aradaki boşlukları say."
+]
+],
+"a": "One hour. You take the first immediately, the second after 30 minutes and the third after 60.",
+"atr": "Bir saat. İlkini hemen, ikincisini 30 dakika sonra, üçüncüsünü 60. dakikada alırsın."
+},
+{
+"id": "rd17",
+"l": 3,
+"q": "A farmer must cross a river with a fox, a chicken and a sack of grain. His boat carries only him and one item. Left alone, the fox eats the chicken and the chicken eats the grain. How does he do it?",
+"qtr": "Bir çiftçi bir tilki, bir tavuk ve bir çuval tahılla nehri geçmeli. Teknesi sadece onu ve bir şeyi taşıyabiliyor. Yalnız kalırlarsa tilki tavuğu, tavuk da tahılı yer. Nasıl geçer?",
+"h": [
+[
+"The chicken is the problem in both pairs.",
+"Her iki ikilide de sorun tavuk."
+],
+[
+"Something can travel back across the river.",
+"Bir şey nehri geri geçebilir."
+]
+],
+"a": "Take the chicken across. Return, take the fox across, and bring the chicken back. Take the grain across. Return and take the chicken.",
+"atr": "Tavuğu karşıya geçir. Dön, tilkiyi götür ve tavuğu geri getir. Tahılı karşıya götür. Dön ve tavuğu al."
+},
+{
+"id": "rd18",
+"l": 2,
+"q": "A woman gave birth to two boys on the same day of the same month of the same year, but they are not twins. How?",
+"qtr": "Bir kadın aynı yılın aynı ayının aynı gününde iki erkek çocuk doğuruyor ama çocuklar ikiz değil. Nasıl?",
+"h": [
+[
+"There may be more children.",
+"Daha fazla çocuk olabilir."
+],
+[
+"Twins aren’t the only option for a multiple birth.",
+"Çoğul doğumda tek seçenek ikiz değil."
+]
+],
+"a": "They were two of triplets (or more).",
+"atr": "Üçüzlerden (ya da daha fazlasından) ikisiydiler."
+},
+{
+"id": "rd19",
+"l": 2,
+"q": "Two fathers and two sons go fishing. Each catches one fish, and they bring home three fish in total. How?",
+"qtr": "İki baba ve iki oğul balığa gidiyor. Her biri bir balık tutuyor ve eve toplam üç balık getiriyorlar. Nasıl?",
+"h": [
+[
+"Nobody lost a fish.",
+"Kimse balık kaybetmedi."
+],
+[
+"One person can be both a father and a son.",
+"Bir kişi hem baba hem oğul olabilir."
+]
+],
+"a": "There are only three people: a grandfather, his son and his grandson.",
+"atr": "Sadece üç kişiler: bir dede, oğlu ve torunu."
+},
+{
+"id": "rd20",
+"l": 2,
+"q": "How can a man go eight days without sleep?",
+"qtr": "Bir adam sekiz gün boyunca uyumadan nasıl durabilir?",
+"h": [
+[
+"He’s perfectly healthy and well rested.",
+"Tamamen sağlıklı ve dinlenmiş."
+],
+[
+"‘Days’ is the key word.",
+"Anahtar kelime “gün”."
+]
+],
+"a": "He sleeps at night.",
+"atr": "Geceleri uyuyor."
+}
+]
