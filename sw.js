@@ -1,7 +1,7 @@
 // Brain Gym service worker: app shell cached for offline use; question data
 // is fetched fresh when online (so weekly news updates arrive) and falls back
 // to the cached copy when offline.
-const V='bg-v26';
+const V='bg-v27';
 const SHELL=['./','index.html','manifest.webmanifest','icon-v2-192.png','icon-v2-512.png','apple-touch-icon-v2.png'];
 const DATA=['gk','en','wf','rs','nw','nw-archive','es','rr','ar'].map(f=>`data/${f}.json`);
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll([...SHELL,...DATA])).then(()=>self.skipWaiting())));

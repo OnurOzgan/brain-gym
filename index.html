@@ -186,6 +186,14 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .ic svg{width:22px;height:22px}
 .list .card span.ic,.cards .card span.ic{flex:0 0 38px;width:38px;height:38px;display:grid}
 .cards .card .ic{margin-bottom:8px}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qc{position:relative;overflow:hidden;text-align:left;min-height:150px;padding:14px;border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 20%,var(--sf)) 0%,var(--sf) 80%);display:flex;flex-direction:column;gap:4px}
+.qc b{font-size:16px;line-height:1.2;margin-top:6px;position:relative}.qc .qsub{color:var(--mut);font-size:12.5px;line-height:1.3;position:relative}
+.qc .wm{position:absolute;right:-14px;bottom:-14px;color:var(--c);opacity:.12}
+.qc .qf{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:8px;position:relative}.qc .qf small{color:var(--mut);font-size:12px;line-height:1.25}
+.qc .qf em{font-style:normal;font-weight:700;font-size:13px;color:var(--c)}
+.qc .newb,.pcard .newb{position:absolute;top:12px;right:12px}
+.pcard{position:relative}.pcard.hero{min-height:132px}
 .pcards{display:flex;flex-direction:column;gap:14px;margin-top:6px}
 .pcard{display:grid;grid-template-columns:minmax(0,1fr) 92px;align-items:center;gap:10px;text-align:left;min-height:148px;padding:20px 16px 20px 20px;border-radius:22px;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,var(--sf)) 0%,var(--sf) 75%)}
 .pcard b{font-size:22px;display:block}.pcard small{display:block;color:var(--mut);font-size:14px;margin-top:4px;line-height:1.35}
@@ -807,7 +815,7 @@ const withHow=(k,go)=>{if(S.howto[k]){go();return}const h=HOW[k];if(!h){go();ret
 const playGame=(h,k)=>withHow(k,()=>{stopTimers();ROUND=true;HUBS[h].games[k].run(r=>{recScore(k,r.score);brainEnd(r,()=>playGame(h,k),null,h)})});
 function hub(h){
   stopTimers();
-  paint(head(MODS[h].name)+`<main class="wrap"><p class="note" style="margin:0 0 14px">${HUBS[h].note}</p><div class="list">${Object.entries(HUBS[h].games).map(([k,g])=>`<button class="card" style="--c:${MODS[h].col}" data-act="play" data-arg="${k}">${ic(k)}<span><b>${g.name}</b><small>${g.sub}</small></span><em>${g.info()}</em></button>`).join('')}</div></main>`);
+  paint(head(MODS[h].name)+`<main class="wrap"><p class="note" style="margin:0 0 14px">${HUBS[h].note}</p><div class="qgrid">${Object.entries(HUBS[h].games).map(([k,g])=>qcard({c:MODS[h].col,ico:k,name:g.name,sub:g.sub,act:'play',arg:k,foot:`<em>${g.info()}</em>`})).join('')}</div></main>`);
   H={play:k=>playGame(h,k)};
 }
 
@@ -1149,19 +1157,43 @@ function playTab(){
   const C=[['br','Brain Training','Attention, memory and speed in short timed rounds.',`${Object.keys(GAMES).length} games`,'#ff6fae',ILL_BR],
     ['vm','Visual Memory','See it, hold it, recall it. Each game grows with you.',`${Object.keys(VGAMES).length} games`,'#2fd4d0',ILL_VM],
     ['pz','Puzzles','Pure logic, no guessing. Fresh daily puzzles every morning.',`3 puzzles · ${dn}/3 daily done${cont?` · ${cont} in progress`:''}`,'#ffb35c',ILL_PZ]];
-  paint(tabHead('Play','Games that adapt to you')+`<main class="wrap tabbed"><div class="pcards">${C.map(([k,n,d,m,c,ill])=>`<button class="pcard" style="--c:${c}" data-act="cat" data-arg="${k}"><span class="pctx"><b>${n}</b><small>${d}</small><em>${m}</em></span><span class="pill">${ill}</span></button>`).join('')}</div></main>`+tabbar());
-  H={cat:k=>k==='pz'?puzzlesHub():hub(k)};
+  paint(tabHead('Play','Games that adapt to you')+`<main class="wrap tabbed"><div class="pcards"><button class="pcard hero" style="--c:var(--acc)" data-act="qw"><span class="pctx"><b>Quick Workout</b><small>Three random games back to back — a fast all-round warm-up.</small><em>Start · about 3 min</em></span><span class="pill">${ILL_RUN}</span></button>${C.map(([k,n,d,m,c,ill])=>`<button class="pcard" style="--c:${c}" data-act="cat" data-arg="${k}"><span class="pctx"><b>${n}</b><small>${d}</small><em>${m}</em></span><span class="pill">${ill}</span></button>`).join('')}</div></main>`+tabbar());
+  H={qw:quickWorkout,cat:k=>k==='pz'?puzzlesHub():hub(k)};
+}
+
+const bigIll=sym=>`<svg viewBox="0 0 96 96" width="88" height="88" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="currentColor" opacity=".14"/><circle cx="48" cy="48" r="28" fill="currentColor" opacity=".18"/><g transform="translate(24 24) scale(2)" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICO[sym]}</g></svg>`;
+const ILL_MIX='<svg viewBox="0 0 96 96" width="84" height="84" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="currentColor" opacity=".14"/><path d="M28 34h10l20 28h10M28 62h10l6-8M58 34h10M64 28l6 6-6 6M64 56l6 6-6 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ILL_RUN='<svg viewBox="0 0 96 96" width="84" height="84" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="currentColor" opacity=".14"/><circle cx="48" cy="52" r="20" fill="none" stroke="currentColor" stroke-width="5"/><path d="M48 52V41M42 24h12M48 24v8M64 34l4-4" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>';
+const sRing=(p,c)=>{const R=9,C=2*Math.PI*R;return `<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="${R}" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle cx="12" cy="12" r="${R}" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-Math.max(0,Math.min(1,p)))}" transform="rotate(-90 12 12)"/></svg>`};
+const qcard=({c,ico,name,sub='',foot='',act,arg='',badge=''})=>`<button class="qc" style="--c:${c}" data-act="${act}" data-arg="${arg}"><span class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" width="74" height="74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[ico]}</svg></span>${badge?`<span class="newb">${badge}</span>`:''}${ic(ico)}<b>${name}</b>${sub?`<small class="qsub">${sub}</small>`:''}<span class="qf">${foot}</span></button>`;
+const seenOf=k=>k==='rr'?[RR.filter(p=>S.seen[p.id]).length,RR.length]:[BANK[k].filter(q=>S.seen[q.id]).length,BANK[k].length];
+const QG=[['kn','Knowledge','History, science, culture and this week’s news',['gk','ar','nw'],'gk'],['la','Language','Vocabulary, grammar and reading',['en','wf','rr'],'en'],['th','Thinking','Logic, numbers and smart guesses',['rs','es'],'rs']];
+function quizGroup(id){
+  const g=QG.find(x=>x[0]===id);stopTimers();
+  paint(head(g[1])+`<main class="wrap"><p class="note" style="margin:0 0 14px">${g[2]}.</p><div class="qgrid">${g[3].map(k=>{const [a,b]=seenOf(k);return qcard({c:MODS[k].col,ico:k,name:MODS[k].name,sub:MODS[k].sub,act:'open',arg:k,badge:newCount(k)?`${newCount(k)} new`:'',foot:`${sRing(b?a/b:0,MODS[k].col)}<small>${a}/${b} seen${LEVELED.includes(k)?`<br>${LVN[curLv(k)]}`:''}</small>`})}).join('')}</div></main>`);
+  H={open:k=>{S.bank[k]=bankLen(k);save();runMod(k)}};
+}
+function mixedQuiz(){
+  const pool=['gk','en','ar','wf','rs','es'],acc=m=>{const x=S.stats[m];return x&&x.r+x.w>=5?x.r/(x.r+x.w):.75};
+  const items=[],ids=new Set();dueIds().slice(0,3).forEach(id=>{const q=ALL[id];if(q&&!q.gen&&!ids.has(id)){items.push(q);ids.add(id)}});
+  let guard=0;while(items.length<10&&guard++<300){const w=pool.map(m=>1.3-acc(m));let r=Math.random()*w.reduce((a,b)=>a+b,0),i=0;while(i<pool.length-1&&r>w[i]){r-=w[i];i++}const q=pickItems(pool[i],5).find(q=>!ids.has(q.id));if(q){items.push(q);ids.add(q.id)}}
+  quiz(shuffle(items),'Mixed Quiz',null,mixedQuiz);
+}
+function quickWorkout(){
+  const ks=shuffle([...Object.keys(GAMES).map(k=>['br',k]),...Object.keys(VGAMES).map(k=>['vm',k])]).slice(0,3);let i=0;
+  const run=()=>{const [h,k]=ks[i];withHow(k,()=>{stopTimers();ROUND=true;HUBS[h].games[k].run(r=>{recScore(k,r.score);i++;r.title=`Workout ${i}/3 · ${r.title}`;brainEnd(r,quickWorkout,i<3?run:null,null)})})};
+  run();
 }
 function puzzlesHub(){
   stopTimers();const t=today();
   const P=[['sud','Mini Sudoku','Fill every row, column and box with 1–6',S.sud,'#ffb35c'],['mind','Mindfield','Place the brains — one per row, column and zone',S.mf,'#bcb0d9'],['nono','Nonogram','Use the number clues to reveal a hidden picture',S.ng,'#7ea7ef']];
-  paint(head('Puzzles')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Pure logic, no guessing. A new daily puzzle of each kind arrives every morning.</p><div class="list">${P.map(([k,n,d,st,c])=>`<button class="card" style="--c:${c}" data-act="${k}">${ic(k)}<span><b>${n}</b><small>${d}</small></span><em>${st.cur?'Continue':st.daily[t]?'Daily done':'Daily ready'}</em></button>`).join('')}</div></main>`);
+  paint(head('Puzzles')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Pure logic, no guessing. A new daily puzzle of each kind arrives every morning.</p><div class="qgrid">${P.map(([k,n,d,st,c])=>qcard({c,ico:k,name:n,sub:d,act:k,foot:`<em>${st.cur?'Continue':st.daily[t]?'Daily done ✓':'Daily ready'}</em>`})).join('')}</div></main>`);
   H={sud:sudokuHub,mind:mindHub,nono:nonoHub};
 }
 function learnTab(){
-  const ks=['gk','en','ar','wf','rr','nw','rs','es'];
-  paint(tabHead('Quiz','Every answer explained')+`<main class="wrap tabbed"><div class="cards">${ks.map(k=>`<button class="card" style="--c:${MODS[k].col}" data-act="open" data-arg="${k}">${ic(k)}${newCount(k)?`<span class="newb">${newCount(k)} new</span>`:''}<b>${MODS[k].name}</b><small>${MODS[k].sub}</small><em>${cardInfo(k)}</em></button>`).join('')}</div></main>`+tabbar());
-  H={open:k=>{S.bank[k]=bankLen(k);save();runMod(k)}};
+  const nn=ks=>ks.reduce((a,k)=>a+newCount(k),0),tot=ks=>ks.reduce((a,k)=>a+(k==='rr'?0:BANK[k].length),0);
+  paint(tabHead('Quiz','Every answer explained')+`<main class="wrap tabbed"><div class="pcards"><button class="pcard hero" style="--c:var(--acc)" data-act="mix"><span class="pctx"><b>Mixed Quiz</b><small>10 questions from every section — weighted towards the ones you find hardest.</small><em>Start · about 4 min</em></span><span class="pill">${ILL_MIX}</span></button>${QG.map(([id,n,d,ks,sym])=>`<button class="pcard" style="--c:${MODS[sym].col}" data-act="grp" data-arg="${id}">${nn(ks)?`<span class="newb">${nn(ks)} new</span>`:''}<span class="pctx"><b>${n}</b><small>${d}</small><em>${ks.length} sections · ${tot(ks)} questions</em></span><span class="pill">${bigIll(sym)}</span></button>`).join('')}</div></main>`+tabbar());
+  H={mix:mixedQuiz,grp:quizGroup};
 }
 const gameHist=()=>{const all={...GAMES,...VGAMES},rows=Object.keys(all).filter(k=>(S.hist[k]||[]).length).map(k=>{const a=S.hist[k].slice(-10),mx=Math.max(1,...a.map(x=>x.v)),last=a[a.length-1].v,first=a[0].v,tr=a.length>1?(last>first?'up':last<first?'dn':''):'';return `<div class="ghr"><span><b>${all[k].name}</b><small>${a.length} round${a.length>1?'s':''} · latest ${last}</small></span><div class="spark">${a.map(x=>`<i style="height:${Math.max(8,x.v/mx*100)}%"></i>`).join('')}</div><em class="${tr}">${tr==='up'?'▲':tr==='dn'?'▼':''}</em></div>`}).join('');
   return `<section class="sec"><h3>Game progress</h3>${rows||'<p class="note">Play a few rounds and your recent scores will appear here.</p>'}${rows?'<p class="note">Your last 10 rounds per game, oldest on the left.</p>':''}</section>`};
