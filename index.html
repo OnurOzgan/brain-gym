@@ -217,7 +217,8 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .mgrid.solved .mb{font-size:clamp(15px,4.6vw,22px)}
 .ngrid{display:grid;gap:1px;width:min(100%,440px);margin:4px auto 10px;touch-action:none;-webkit-user-select:none;user-select:none}
 .ngc{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:1px;padding-bottom:4px;font-size:13px;color:var(--ink);line-height:1.15}
-.ngr{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding-right:7px;font-size:13px;color:var(--ink)}
+.ngr{display:flex;justify-content:flex-end;align-items:center;gap:4px;padding-right:7px;font-size:13px;color:var(--ink)}
+.ngr b+b::before{content:'·';color:var(--mut);opacity:.6;margin-right:4px;font-weight:400}
 .ngc.ok,.ngr.ok{color:var(--mut);opacity:.45}
 .ngrid.n5 .ngc,.ngrid.n5 .ngr{font-size:16px}
 .ng{aspect-ratio:1;background:var(--sf2);border:0;padding:0;display:grid;place-items:center;border-radius:2px}
