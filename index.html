@@ -199,6 +199,9 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .dlo{display:block}.dlo .dltr,.tle .dltr{display:block;font-weight:500;font-size:13px;color:var(--mut);margin-top:3px}
 .opt.dlo.pick{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--sf))}
 .pcard.dlh{display:block;text-align:left;width:100%;box-sizing:border-box}
+.cmp{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:14px;border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 16%,var(--sf)),var(--sf) 80%);margin:14px 0}
+.cmp b{display:block;font-size:19px;margin:2px 0 4px}.cmp small{color:var(--mut);font-size:13px;line-height:1.35}.cmp .exp p{font-size:14px}.cmp.slim{padding:10px 14px}.cmp.slim b{font-size:16px}
+.lg{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:8px;font-size:12px;color:var(--mut)}.lg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
 .pmini{display:grid;gap:4px;width:100%}.pmini i{display:block;height:6px;border-radius:4px;background:var(--sf2);overflow:hidden}.pmini i b{display:block;height:100%;background:var(--c)}
 .qc .qf:has(.pmini){flex-direction:column;align-items:flex-start;gap:5px}
 .rdc{position:relative;overflow:hidden;display:block;width:100%;text-align:left;padding:16px;border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 18%,var(--sf)) 0%,var(--sf) 80%)}
@@ -376,7 +379,7 @@ const lvName=(m,l)=>m==='en'||m==='wf'?`${LVN[l]} (${['','B2','C1','C2'][l]})`:L
 const $=s=>document.querySelector(s);
 const app=$('#app');
 const KEY='braingym_v1';
-const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},act:{},goalFrom:null,dl:{ans:{},tw:{}},rd:{},rdx:{},tl:{l:1,best:0,rounds:0},wg:{daily:{},done:{}}});
+const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},act:{},goalFrom:null,dl:{ans:{},tw:{}},rd:{},rdx:{},dt:{},dtr:{},dtd:{},tl:{l:1,best:0,rounds:0},wg:{daily:{},done:{}}});
 const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return r};
 let S;
 try{S=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=blank()}
@@ -1164,14 +1167,14 @@ function todayTab(){
   ${navigator.onLine===false?'<p class="note offline">You’re offline — showing the questions saved on this phone.</p>':''}
   <button class="daily${S.daily[t]?' done':''}" data-act="daily"><span><b>Daily Session</b><small>${S.daily[t]?'Done today — go again?':'Quick, standard or deep — you choose'}</small></span><span class="go">Start</span></button>
   ${plan}
-  ${(()=>{const d=todayDL();if(!d)return'';const a=S.dl.ans[d.id];return `<div class="list" style="margin-top:14px"><button class="card" style="--c:${GCOL.dl}" data-act="dlt">${ic('dl')}<span><b>Daily Dilemma</b><small>${esc(d.title)} · ${a==null?'What would you do?':'You chose: '+esc(d.o[a].t)}</small></span><em>${a==null?'Decide':'✓'}</em></button></div>`})()}
+  ${(()=>{const st=dtState();if(!st.d)return'';return `<div class="list" style="margin-top:14px"><button class="card" style="--c:${GCOL.dl}" data-act="dlt">${ic('rd')}<span><b>Daily Think</b><small>${st.done?'Done today — dilemma and riddle':st.dDone?'Dilemma done · today’s riddle is waiting':esc(st.d.title)+' · then a riddle'}</small></span><em>${st.done?'✓':st.dDone?'Continue':'Start'}</em></button></div>`})()}
   ${brief}
   ${wkq.length>=3?`<div class="list" style="margin-top:14px"><button class="card" style="--c:${MODS.nw.col}" data-act="wkq"><i class="dot"></i><span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><em>${wkq.length} questions</em></button></div>`:''}
   ${new Date().getDay()===0&&week(0).n?`<section class="fact"><p class="tag">Your week</p>${weeklyHTML()}</section>`:''}
   <section class="fact"><p class="tag">Fact of the day</p>${exp(f[0],f[1])}</section>
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
-  H={dlt:()=>{TAB='think';goTab('think')},daily:chooseDaily,review:runReview,sudc:()=>playSudoku(S.sud.cur),mfc:()=>playMind(S.mf.cur),ngc2:()=>playNono(S.ng.cur),
+  H={dlt:()=>{const st=dtState();if(st.done){TAB='think';goTab('think')}else dailyThink()},daily:chooseDaily,review:runReview,sudc:()=>playSudoku(S.sud.cur),mfc:()=>playMind(S.mf.cur),ngc2:()=>playNono(S.ng.cur),
     brief:()=>{const b=$('#brief');if(b){b.scrollIntoView({behavior:'smooth',block:'start'});const d=b.querySelector('details');if(d)d.open=true}},
     recall:()=>quiz(shuffle(rec.items),'News recall',(r,n,rv)=>{S.recall[rec.day]=1;save();quizEnd(r,n,'News recall',null,rv)}),
     wkq:()=>quiz(shuffle(wkq).slice(0,12),'This week’s news',null,null)};
@@ -1228,51 +1231,71 @@ function profileHTML(min=3){
   const tw=Object.values(S.dl.tw),ch=tw.filter(x=>x===1).length;
   return `<div class="pbars">${Object.keys(KN).map(k=>`<div class="pbar"><span>${KN[k][0]}</span><i><b style="width:${Math.round(c[k]/n*100)}%"></b></i><em>${Math.round(c[k]/n*100)}%</em></div>`).join('')}</div>${exp(D[top][0],D[top][1])}${tw.length?`<p class="note">Twists changed your mind ${ch} of ${tw.length} time${tw.length>1?'s':''}.</p>`:''}`;
 }
-function dilemmaView(id){
+const CMPN={o:['Outcome-focused','You tend to judge choices by their results — what leads to the best overall outcome. Philosophers call this a consequentialist leaning.','Seçimleri daha çok sonuçlarına göre değerlendiriyorsun: Toplamda en iyi sonuca ne götürür? Filozoflar buna sonuççu bir eğilim der.'],
+  p:['Principled','You tend to stick to honesty, fairness and your word — even when breaking them might pay off. This is close to duty-based (deontological) thinking.','Çiğnemek işine yarayacak olsa bile dürüstlüğe, adalete ve sözüne bağlı kalma eğilimindesin. Bu, ödev temelli (deontolojik) düşünceye yakın.'],
+  c:['Caring','You tend to put relationships and compassion first — what a caring, loyal person would do. This is close to virtue and care ethics.','İlişkileri ve şefkati öne koyma eğilimindesin: Şefkatli ve sadık biri ne yapardı? Bu, erdem ve özen etiğine yakın.']};
+const CMPC={o:'#ff8a7a',p:'#6aa8ff',c:'#3ddc9a'};
+function triSVG(W=120){const {c,n}=dlProfile(),w=n?{o:c.o/n,p:c.p/n,c:c.c/n}:{o:1/3,p:1/3,c:1/3},A=[W/2,12],B=[12,W-14],C=[W-12,W-14];
+  const x=w.o*A[0]+w.p*B[0]+w.c*C[0],y=w.o*A[1]+w.p*B[1]+w.c*C[1],on=n>=3;
+  return `<svg viewBox="0 0 ${W} ${W}" width="${W}" height="${W}" aria-hidden="true"><polygon points="${A} ${B} ${C}" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/><line x1="${A[0]}" y1="${A[1]}" x2="${(B[0]+C[0])/2}" y2="${B[1]}" stroke="rgba(255,255,255,.08)"/><line x1="${B[0]}" y1="${B[1]}" x2="${(A[0]+C[0])/2}" y2="${(A[1]+C[1])/2}" stroke="rgba(255,255,255,.08)"/><line x1="${C[0]}" y1="${C[1]}" x2="${(A[0]+B[0])/2}" y2="${(A[1]+B[1])/2}" stroke="rgba(255,255,255,.08)"/><circle cx="${A[0]}" cy="${A[1]}" r="5" fill="${CMPC.o}"/><circle cx="${B[0]}" cy="${B[1]}" r="5" fill="${CMPC.p}"/><circle cx="${C[0]}" cy="${C[1]}" r="5" fill="${CMPC.c}"/>${on?`<circle cx="${x}" cy="${y}" r="${W/7.5}" fill="#c6b3f2" opacity=".22"/><circle cx="${x}" cy="${y}" r="${W/15}" fill="#c6b3f2" stroke="#fff" stroke-width="2"/>`:`<text x="${W/2}" y="${W*.66}" text-anchor="middle" font-size="${W/5}" font-weight="800" fill="rgba(255,255,255,.35)">?</text>`}</svg>`}
+const cmpTop=()=>{const {c,n}=dlProfile();return n>=3?Object.keys(c).sort((a,b)=>c[b]-c[a])[0]:null};
+const CMPLG=`<div class="lg"><span><i style="background:${CMPC.o}"></i>Outcomes</span><span><i style="background:${CMPC.p}"></i>Principles</span><span><i style="background:${CMPC.c}"></i>Care</span></div>`;
+function compassCard(slim){const {n}=dlProfile(),t=cmpTop(),tw=Object.values(S.dl.tw),ch=tw.filter(x=>x===1).length;
+  if(!t)return `<div class="cmp${slim?' slim':''}" style="--c:${GCOL.dl}"><div>${triSVG(slim?84:116)}</div><div><p class="tag" style="color:var(--c)">Your compass</p><b>Not revealed yet</b><small>Answer ${3-n} more dilemma${3-n>1?'s':''} to see how you tend to decide.</small>${slim?'':CMPLG}</div></div>`;
+  return `<div class="cmp${slim?' slim':''}" style="--c:${GCOL.dl}"><div>${triSVG(slim?84:116)}</div><div><p class="tag" style="color:var(--c)">Your compass</p><b>${CMPN[t][0]}</b>${slim?`<small>Based on ${n} dilemmas</small>`:exp(CMPN[t][1],CMPN[t][2])+CMPLG+(tw.length?`<small style="display:block;margin-top:6px">Twists changed your mind ${ch} of ${tw.length} time${tw.length>1?'s':''}.</small>`:'')}</div></div>`}
+/* Daily Think: today's dilemma, then a riddle */
+const dtRiddle=()=>{const t=today();if(S.dtr[t]==null){let i=RD.findIndex(r=>S.rd[r.id]==null);if(i<0)i=dayIdx()%Math.max(1,RD.length);S.dtr[t]=i;save()}return S.dtr[t]};
+const dtState=()=>{const t=today(),d=todayDL(),ri=dtRiddle(),r=RD[ri];return{d,r,ri,dDone:!!d&&S.dl.ans[d.id]!=null,rDone:!!r&&S.rd[r.id]!=null&&S.dtr[t]!=null&&!!S.dtd[t+'r'],done:!!S.dt[t]}};
+function dailyThink(){const st=dtState();if(st.done||!st.d)return thinkTab();if(!st.dDone)return dilemmaView(st.d.id,true);return riddleView(st.ri,true)}
+function finishDT(){const t=today();if(!S.dt[t]){S.dt[t]=1;save();didAct()}thinkTab();overlay('Daily Think done','A dilemma weighed and a riddle cracked — that’s today’s thinking done. See you tomorrow.',[['Nice',()=>{}]])}
+function dilemmaView(id,flow){
   const d=DL.find(x=>x.id===id);if(!d)return thinkTab();stopTimers();
   const a=S.dl.ans[id],done=a!=null,isToday=todayDL()&&todayDL().id===id;
   const opts=d.o.map((o,i)=>`<button class="opt dlo${done?(i===a?' pick':' dim'):''}" data-act="pick" data-arg="${i}"${done?' disabled':''}>${esc(o.t)}<small class="dltr">${esc(o.tr)}</small></button>`).join('');
-  const after=done?`${d.poll?`<section class="fact"><p class="tag">What others choose</p>${exp(esc(d.poll.en),esc(d.poll.tr))}</section>`:`<section class="fact"><p class="tag">What others choose</p>${exp('There’s no right answer here — thoughtful people disagree. Here are the main ways of looking at it.','Burada doğru bir cevap yok; düşünceli insanlar farklı sonuçlara varıyor. İşte bakmanın başlıca yolları.')}</section>`}
+  const nextBtn=flow?`<button class="btn" data-act="tord">Next: riddle ›</button>`:`<button class="btn" data-act="nextd">${DL.some(x=>S.dl.ans[x.id]==null&&x.id!==id)?'Next dilemma':'All dilemmas'}</button>`;
+  const after=done?`<section class="fact"><p class="tag">What others choose</p>${d.poll?exp(esc(d.poll.en),esc(d.poll.tr)):exp('There’s no right answer here — thoughtful people disagree. Here are the main ways of looking at it.','Burada doğru bir cevap yok; düşünceli insanlar farklı sonuçlara varıyor. İşte bakmanın başlıca yolları.')}</section>
     <h3 class="gh">Perspectives</h3>${d.p.map(p=>`<section class="fact pers"><p class="tag">${esc(p[0])}</p>${exp(esc(p[2]),esc(p[3]))}</section>`).join('')}
-    <section class="fact twist"><p class="tag">Twist</p>${exp(esc(d.tw.en.replace(/^Twist:\s*/,'')),esc(d.tw.tr.replace(/^Twist:\s*/,'')))}${S.dl.tw[id]==null?`<div class="row" style="margin-top:6px"><button class="btn ghost" data-act="tw" data-arg="1">It changes my mind</button><button class="btn ghost" data-act="tw" data-arg="0">Same answer</button></div>`:`<p class="note">${S.dl.tw[id]?'The twist changed your mind.':'You held your position.'}</p>`}</section>
-    <div class="row"><button class="btn" data-act="nextd">${DL.some(x=>S.dl.ans[x.id]==null&&x.id!==id)?'Next dilemma':'All dilemmas'}</button><button class="btn ghost" data-act="home">Done</button></div>`:'';
-  paint(head(isToday?'Daily Dilemma':'Dilemma')+`<main class="wrap"><h2 class="big" style="margin-bottom:8px">${esc(d.title)}</h2>${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:12px">${opts}</div>${after}</main>`);
-  UP=thinkTab;
-  H={pick:i=>{S.dl.ans[id]=+i;save();dilemmaView(id);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},
-    tw:v=>{S.dl.tw[id]=+v;save();const y=app.scrollTop;dilemmaView(id);app.scrollTop=y},
+    <section class="fact twist"><p class="tag">Twist</p>${exp(esc(d.tw.en),esc(d.tw.tr))}${S.dl.tw[id]==null?`<div class="row" style="margin-top:6px"><button class="btn ghost" data-act="tw" data-arg="1">It changes my mind</button><button class="btn ghost" data-act="tw" data-arg="0">Same answer</button></div>`:`<p class="note">${S.dl.tw[id]?'The twist changed your mind.':'You held your position.'}</p>`}</section>
+    ${compassCard(true)}
+    <div class="row">${nextBtn}<button class="btn ghost" data-act="home">${flow?'Later':'Done'}</button></div>`:'';
+  paint(head(flow?'Daily Think · 1/2':isToday?'Today’s dilemma':'Dilemma')+`<main class="wrap"><h2 class="big" style="margin-bottom:8px">${esc(d.title)}</h2>${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:12px">${opts}</div>${after}</main>`);
+  UP=flow?thinkTab:dilemmaList;
+  H={pick:i=>{S.dl.ans[id]=+i;save();dilemmaView(id,flow);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},
+    tw:v=>{S.dl.tw[id]=+v;save();const y=app.scrollTop;dilemmaView(id,flow);app.scrollTop=y},
+    tord:()=>riddleView(dtRiddle(),true),
     nextd:()=>{const n=DL.find(x=>S.dl.ans[x.id]==null&&x.id!==id);n?dilemmaView(n.id):dilemmaList()}};
 }
 function dilemmaList(){
   stopTimers();const td=todayDL();
-  paint(head('Dilemmas')+`<main class="wrap"><p class="note" style="margin:0 0 14px">${Object.keys(S.dl.ans).length} of ${DL.length} answered. Take your time — there are no wrong answers.</p><div class="list">${DL.map(d=>{const a=S.dl.ans[d.id];return `<button class="card" style="--c:${GCOL.dl}" data-act="o" data-arg="${d.id}">${ic('dl')}<span><b>${esc(d.title)}</b><small>${a!=null?'You chose: '+esc(d.o[a].t):td&&td.id===d.id?'Today’s dilemma':'Not answered yet'}</small></span><em>${a!=null?'✓':'New'}</em></button>`}).join('')}</div></main>`);
-  UP=thinkTab;H={o:dilemmaView};
+  paint(head('Dilemmas')+`<main class="wrap">${compassCard(false)}<p class="note" style="margin:14px 0 10px">${Object.keys(S.dl.ans).length} of ${DL.length} answered. There are no wrong answers.</p><div class="qgrid">${(td?[td,...DL.filter(x=>x!==td)]:DL).map(d=>{const a=S.dl.ans[d.id],isT=td&&td.id===d.id;return qcard({c:GCOL.dl,ico:'dl',name:esc(d.title),sub:a!=null?'You chose: '+esc(d.o[a].t):'Not answered yet',act:'o',arg:d.id,foot:`<em>${isT?'Today'+(a!=null?' ✓':''):a!=null?'✓':'New'}</em>`})}).join('')}</div></main>`);
+  UP=thinkTab;H={o:id=>dilemmaView(id)};
 }
-function profileView(){stopTimers();paint(head('Your profile')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Based on the dilemmas you’ve answered. It’s a mirror, not a verdict — and it changes as you answer more.</p><section class="fact">${profileHTML()}</section><div class="row"><button class="btn ghost" data-act="dl">All dilemmas</button></div></main>`);UP=thinkTab;H={dl:dilemmaList}}
-function riddleView(i){
+function riddleView(i,flow){
   stopTimers();if(!RD.length)return thinkTab();
   if(i==null){i=RD.findIndex(r=>S.rd[r.id]==null);if(i<0)i=0}
-  const r=RD[i];let shown=0,rev=false;
+  const r=RD[i];let shown=0,rev=S.rd[r.id]!=null&&flow;
   const draw=()=>{const st=S.rd[r.id];
-    app.innerHTML=head('Riddles',`${i+1} / ${RD.length}`)+`<main class="wrap"><p class="tag" style="color:${GCOL.rd}">${['Warm-up','Tricky','Brain-bender'][r.l-1]||''}${st!=null?` · ${st?'solved ✓':'seen'}`:''}</p>${exp(esc(r.q),esc(r.qtr))}
+    app.innerHTML=head(flow?'Daily Think · 2/2':'Riddles',flow?'':`${i+1} / ${RD.length}`)+`<main class="wrap"><p class="tag" style="color:${GCOL.rd}">${flow?'Today’s riddle · ':''}${['Warm-up','Tricky','Brain-bender'][r.l-1]||''}${st!=null?` · ${st?'solved ✓':'seen'}`:''}</p>${exp(esc(r.q),esc(r.qtr))}
     ${r.h.slice(0,shown).map((h,k)=>`<section class="fact"><p class="tag">Hint ${k+1}</p>${exp(esc(h[0]),esc(h[1]))}</section>`).join('')}
-    ${rev?`<section class="fact twist"><p class="tag">Answer</p>${exp(esc(r.a),esc(r.atr))}</section>${st==null?`<p class="note" style="text-align:center">Did you get it?</p><div class="row"><button class="btn" data-act="got" data-arg="1">Yes!</button><button class="btn ghost" data-act="got" data-arg="0">Not this time</button></div>`:''}`:
+    ${rev?`<section class="fact twist"><p class="tag">Answer</p>${exp(esc(r.a),esc(r.atr))}</section>${st==null?`<p class="note" style="text-align:center">Did you get it?</p><div class="row"><button class="btn" data-act="got" data-arg="1">Yes!</button><button class="btn ghost" data-act="got" data-arg="0">Not this time</button></div>`:flow?`<button class="btn" data-act="fin">Finish Daily Think</button>`:''}`:
     `<div class="row">${shown<r.h.length?`<button class="btn ghost" data-act="hint">Hint ${shown+1}</button>`:''}<button class="btn" data-act="rev">Show answer</button></div>`}
-    <div class="row" style="margin-top:8px"><button class="btn ghost" data-act="prev"${i?'':' disabled'}>‹ Previous</button><button class="btn ghost" data-act="next">Next ›</button></div></main>`};
+    ${flow?'':`<div class="row" style="margin-top:8px"><button class="btn ghost" data-act="prev"${i?'':' disabled'}>‹ Previous</button><button class="btn ghost" data-act="next">Next ›</button></div>`}</main>`};
   paint('');showNav(false);draw();UP=thinkTab;
-  H={hint:()=>{shown++;draw()},rev:()=>{rev=true;draw()},got:v=>{if(S.rd[r.id]==null){S.rd[r.id]=+v;save();didAct2()}draw()},prev:()=>riddleView(Math.max(0,i-1)),next:()=>riddleView((i+1)%RD.length)};
+  H={hint:()=>{shown++;draw()},rev:()=>{rev=true;draw()},
+    got:v=>{if(S.rd[r.id]==null){S.rd[r.id]=+v;if(flow){S.dtd[today()+'r']=1;save()}else didAct2()}draw()},
+    fin:finishDT,prev:()=>riddleView(Math.max(0,i-1)),next:()=>riddleView((i+1)%RD.length)};
 }
 const didAct2=()=>{const t=today();S.rdx[t]=(S.rdx[t]||0)+1;if(S.rdx[t]===3)didAct();else save()};
+const ILL_TH='<svg viewBox="0 0 96 96" width="84" height="84" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="currentColor" opacity=".14"/><path d="M30 52a14 14 0 0 1 6-26 16 16 0 0 1 28 2 12 12 0 0 1 4 23z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle cx="36" cy="64" r="4.5" fill="currentColor"/><circle cx="28" cy="74" r="3" fill="currentColor"/></svg>';
 function thinkTab(){
-  const d=todayDL(),a=d?S.dl.ans[d.id]:null,{c,n}=dlProfile(),solved=Object.values(S.rd).filter(x=>x===1).length;
-  let ri=RD.findIndex(r=>S.rd[r.id]==null);const allDone=ri<0;if(ri<0)ri=0;const r=RD[ri];
-  const hero=d?`<section class="pcard hero dlh" style="--c:#f2f4f7;--g1:#c6b3f2;--g2:#6aa8ff;--g3:#3ddc9a"><p class="tag" style="color:#fff;opacity:.85;margin:0 0 4px">Today’s dilemma</p><b>${esc(d.title)}</b>${a==null?`${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:10px">${d.o.map((o,i)=>`<button class="opt dlo" data-act="pick" data-arg="${i}">${esc(o.t)}</button>`).join('')}</div>`:`<small>You chose: <b style="display:inline;font-size:inherit">${esc(d.o[a].t)}</b></small><button class="btn ghost" data-act="open" style="margin-top:12px">See perspectives & the twist</button>`}</section>`:'';
-  const mini=n>=3?`<span class="pmini">${Object.keys(KN).map(k=>`<i title="${KN[k][0]}"><b style="width:${Math.round(c[k]/n*100)}%"></b></i>`).join('')}</span><small>Outcomes · Principles · Care</small>`:`${sRing(n/3,GCOL.pr)}<small>Unlocks after 3 answers (${n}/3)</small>`;
-  paint(tabHead('Think','Questions worth pondering')+`<main class="wrap tabbed">
-  <h3 class="gh" style="margin-top:4px">Dilemmas</h3>${hero}
-  <div class="qgrid" style="margin-top:10px">${qcard({c:GCOL.dl,ico:'dl',name:'All dilemmas',sub:'Past days and ones you haven’t met yet',act:'dl',foot:`${sRing(Object.keys(S.dl.ans).length/(DL.length||1),GCOL.dl)}<small>${Object.keys(S.dl.ans).length}/${DL.length} answered</small>`})}${qcard({c:GCOL.pr,ico:'pr',name:'Your profile',sub:'How you tend to decide',act:'pr',foot:mini})}</div>
-  ${r?`<h3 class="gh">Riddles</h3><button class="rdc" style="--c:${GCOL.rd}" data-act="rd"><span class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" width="90" height="90" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO.rd}</svg></span><p class="tag" style="color:var(--c)">${allDone?'All riddles seen — play again':`Riddle ${ri+1} of ${RD.length}`} · ${['Warm-up','Tricky','Brain-bender'][r.l-1]||''}</p><span class="rq">${esc(r.q)}</span><span class="qf"><em>Solve it ›</em><small>${solved} solved</small></span></button>`:''}
-  </main>`+tabbar());
-  H={pick:i=>{S.dl.ans[d.id]=+i;save();dilemmaView(d.id);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},open:()=>dilemmaView(d.id),dl:dilemmaList,pr:profileView,rd:()=>riddleView(ri)};
+  const st=dtState(),{n}=dlProfile(),t=cmpTop(),solved=Object.values(S.rd).filter(x=>x===1).length,nextR=RD.findIndex(r=>S.rd[r.id]==null);
+  const dtm=st.done?'Done today ✓':st.dDone?'Continue · today’s riddle':'Start · about 3 min';
+  paint(tabHead('Think','Questions worth pondering')+`<main class="wrap tabbed"><div class="pcards">
+  ${st.d?`<button class="pcard hero" style="--c:#f2f4f7;--g1:#c6b3f2;--g2:#6aa8ff;--g3:#3ddc9a" data-act="dt"><span class="pctx"><b>Daily Think</b><small>Today’s dilemma and a riddle — a few minutes to stretch how you think.</small><em>${dtm}</em></span><span class="pill">${ILL_TH}</span></button>`:''}
+  <button class="pcard" style="--c:${GCOL.dl}" data-act="dl"><span class="pctx"><b>Dilemmas</b><small>${t?`Your compass so far: <b style="display:inline;font-size:inherit;color:var(--ink)">${CMPN[t][0].toLowerCase()}</b>`:`Answer 3 to reveal your compass (${n}/3)`}</small><em>${Object.keys(S.dl.ans).length}/${DL.length} answered</em></span><span class="pill">${triSVG(92)}</span></button>
+  <button class="pcard" style="--c:${GCOL.rd}" data-act="rd"><span class="pctx"><b>Riddles</b><small>Lateral-thinking puzzles. Change your angle, not your knowledge.</small><em>${solved} solved${nextR>=0?` · next: Riddle ${nextR+1}`:''}</em></span><span class="pill">${bigIll('rd')}</span></button>
+  </div></main>`+tabbar());
+  H={dt:()=>{if(st.done){overlay('Daily Think done','You’ve done today’s dilemma and riddle. Explore more dilemmas or riddles below — a new Daily Think arrives tomorrow.',[['OK',()=>{}]]);return}dailyThink()},dl:dilemmaList,rd:()=>riddleView()};
 }
 /* ---------- TIMELINE ---------- */
 function tlSet(l){const gap=[0,150,40,10][l]||40;for(let t=0;t<400;t++){const p=shuffle(TLE.slice()).slice(0,4).sort((a,b)=>a.y-b.y);if(p.every((e,i)=>!i||e.y-p[i-1].y>=gap))return shuffle(p)}return shuffle(TLE.slice()).slice(0,4)}
