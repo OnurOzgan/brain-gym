@@ -757,5 +757,423 @@
 "a": 2,
 "en": "Add up squares of each size: 8² + 7² + … + 1² = 204.",
 "tr": "Her boyuttaki kareleri topla: 8² + 7² + … + 1² = 204."
+},
+{
+"l": 1,
+"q": "What comes next? 3, 6, 12, 24, …",
+"o": [
+"30",
+"36",
+"48",
+"42"
+],
+"a": 2,
+"en": "Each number doubles: 24 × 2 = 48.",
+"tr": "Her sayı iki katına çıkıyor: 24 × 2 = 48."
+},
+{
+"l": 1,
+"q": "What comes next? 100, 91, 82, 73, …",
+"o": [
+"62",
+"64",
+"65",
+"66"
+],
+"a": 1,
+"en": "Subtract 9 each time: 73 − 9 = 64.",
+"tr": "Her seferinde 9 çıkar: 73 − 9 = 64."
+},
+{
+"l": 2,
+"q": "What comes next? 1, 1, 2, 3, 5, 8, 13, …",
+"o": [
+"18",
+"20",
+"21",
+"26"
+],
+"a": 2,
+"en": "Fibonacci: each term is the sum of the two before. 8 + 13 = 21.",
+"tr": "Fibonacci: her terim önceki ikisinin toplamı. 8 + 13 = 21."
+},
+{
+"l": 2,
+"q": "What comes next? 2, 5, 10, 17, 26, …",
+"o": [
+"35",
+"36",
+"37",
+"39"
+],
+"a": 2,
+"en": "These are n² + 1: 1+1, 4+1, 9+1, 16+1, 25+1, so next is 36 + 1 = 37.",
+"tr": "Bunlar n² + 1: sıradaki 36 + 1 = 37."
+},
+{
+"l": 3,
+"q": "What comes next? 1, 8, 27, 64, …",
+"o": [
+"100",
+"121",
+"125",
+"128"
+],
+"a": 2,
+"en": "Cubes: 1³, 2³, 3³, 4³, so next is 5³ = 125.",
+"tr": "Küpler: 1³, 2³, 3³, 4³; sıradaki 5³ = 125."
+},
+{
+"l": 3,
+"q": "Which letter comes next? Z, X, U, Q, …",
+"o": [
+"M",
+"L",
+"N",
+"K"
+],
+"a": 1,
+"en": "Going backwards, the gaps grow: −2, −3, −4, then −5. Q − 5 = L.",
+"tr": "Geriye doğru aralıklar büyüyor: −2, −3, −4, sonra −5. Q − 5 = L."
+},
+{
+"l": 1,
+"q": "Which is the odd one out? Square, triangle, circle, cube",
+"o": [
+"Square",
+"Triangle",
+"Circle",
+"Cube"
+],
+"a": 3,
+"en": "A cube is three-dimensional; the others are flat (2D) shapes.",
+"tr": "Küp üç boyutludur; diğerleri düz (2B) şekillerdir."
+},
+{
+"l": 2,
+"q": "Which is the odd one out? London, Paris, Madrid, Barcelona",
+"o": [
+"London",
+"Paris",
+"Madrid",
+"Barcelona"
+],
+"a": 3,
+"en": "Barcelona is not a capital city; the others are national capitals.",
+"tr": "Barselona başkent değildir; diğerleri ülke başkentleridir."
+},
+{
+"l": 2,
+"q": "Doctor is to hospital as teacher is to…",
+"o": [
+"pupil",
+"school",
+"lesson",
+"book"
+],
+"a": 1,
+"en": "The relationship is person → place of work.",
+"tr": "İlişki: kişi → çalıştığı yer."
+},
+{
+"l": 2,
+"q": "Bird is to flock as fish is to…",
+"o": [
+"pond",
+"school",
+"fin",
+"net"
+],
+"a": 1,
+"en": "A group of birds is a flock; a group of fish is a school (or shoal).",
+"tr": "Kuş grubuna flock, balık grubuna school (veya shoal) denir."
+},
+{
+"l": 1,
+"q": "A meeting starts at 14:50 and lasts 1 hour 25 minutes. When does it end?",
+"o": [
+"15:75",
+"16:05",
+"16:15",
+"16:25"
+],
+"a": 2,
+"en": "14:50 + 1 h = 15:50; + 25 min = 16:15.",
+"tr": "14:50 + 1 saat = 15:50; + 25 dk = 16:15."
+},
+{
+"l": 1,
+"q": "A survey has 40 questions. You’ve answered 30%. How many questions are left?",
+"o": [
+"12",
+"26",
+"28",
+"30"
+],
+"a": 2,
+"en": "30% of 40 = 12 answered, so 40 − 12 = 28 left.",
+"tr": "40’ın %30’u = 12 cevaplandı; 40 − 12 = 28 kaldı."
+},
+{
+"l": 2,
+"q": "A shirt costs £40. It’s reduced by 25%, then a further 10% at the till. What do you pay?",
+"o": [
+"£26",
+"£27",
+"£28",
+"£26.50"
+],
+"a": 1,
+"en": "£40 × 0.75 = £30; £30 × 0.9 = £27. Discounts multiply — it isn’t 35% off.",
+"tr": "£40 × 0,75 = £30; £30 × 0,9 = £27. İndirimler çarpılır; %35 indirim değildir."
+},
+{
+"l": 2,
+"q": "A car travels 180 km in 2 hours 15 minutes. What is its average speed?",
+"o": [
+"75 km/h",
+"80 km/h",
+"85 km/h",
+"90 km/h"
+],
+"a": 1,
+"en": "2 h 15 min = 2.25 h. 180 ÷ 2.25 = 80 km/h.",
+"tr": "2 saat 15 dk = 2,25 saat. 180 ÷ 2,25 = 80 km/s."
+},
+{
+"l": 2,
+"c": "Team scores: Mon 6, Tue 9, Wed 7, Thu 10, Fri 8.",
+"q": "What is the mean score?",
+"o": [
+"7",
+"7.5",
+"8",
+"8.5"
+],
+"a": 2,
+"en": "Total = 40, divided by 5 days = 8.",
+"tr": "Toplam = 40, 5 güne bölünce = 8."
+},
+{
+"l": 2,
+"c": "Survey: 240 responses. 40% chose A, 35% chose B, the rest chose C.",
+"q": "How many people chose C?",
+"o": [
+"55",
+"60",
+"62",
+"65"
+],
+"a": 1,
+"en": "C = 100 − 40 − 35 = 25%; 25% of 240 = 60.",
+"tr": "C = 100 − 40 − 35 = %25; 240’ın %25’i = 60."
+},
+{
+"l": 3,
+"q": "A price rises 10% one year and another 10% the next. What is the total rise?",
+"o": [
+"20%",
+"21%",
+"22%",
+"19%"
+],
+"a": 1,
+"en": "1.1 × 1.1 = 1.21, so the total rise is 21%, not 20%.",
+"tr": "1,1 × 1,1 = 1,21; toplam artış %21’dir, %20 değil."
+},
+{
+"l": 3,
+"q": "Two taps fill a tank in 6 hours and 3 hours respectively. Together, how long do they take?",
+"o": [
+"2 hours",
+"2.5 hours",
+"4.5 hours",
+"3 hours"
+],
+"a": 0,
+"en": "Rates: 1/6 + 1/3 = 1/6 + 2/6 = 1/2 tank per hour, so 2 hours.",
+"tr": "Hızlar: 1/6 + 1/3 = 1/2 depo/saat; yani 2 saat."
+},
+{
+"l": 3,
+"q": "How many minutes are there between 09:40 and 13:15?",
+"o": [
+"195",
+"205",
+"215",
+"225"
+],
+"a": 2,
+"en": "09:40 → 13:40 = 240 min; minus 25 min = 215.",
+"tr": "09:40 → 13:40 = 240 dk; 25 dk çıkarınca 215."
+},
+{
+"l": 1,
+"c": "Everyone in the sales team speaks Spanish. Leo is in the sales team.",
+"q": "Statement: Leo speaks Spanish.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "If everyone in the team speaks Spanish and Leo is in the team, he must speak Spanish.",
+"tr": "Takımdaki herkes İspanyolca konuşuyorsa ve Leo takımdaysa, o da konuşur."
+},
+{
+"l": 1,
+"c": "The office is closed on public holidays. Monday is a public holiday.",
+"q": "Statement: The office is open on Monday.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "The office closes on public holidays, and Monday is one.",
+"tr": "Ofis resmî tatillerde kapalıdır ve Pazartesi resmî tatildir."
+},
+{
+"l": 2,
+"c": "Only staff with a red badge may enter the lab. Nadia does not have a red badge.",
+"q": "Statement: Nadia may enter the lab.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "Only red-badge holders may enter, and Nadia has no red badge, so she may not.",
+"tr": "Yalnızca kırmızı kartlılar girebilir; Nadia’nın kartı yok, dolayısıyla giremez."
+},
+{
+"l": 2,
+"c": "Most of the new hires joined in January. Kemal is a new hire.",
+"q": "Statement: Kemal joined in January.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "“Most” is not “all” — Kemal could be one of the exceptions.",
+"tr": "“Çoğu” “hepsi” demek değildir; Kemal istisnalardan biri olabilir."
+},
+{
+"l": 2,
+"c": "The company sells only in the north and the south. This year sales rose in the north and fell in the south, and total sales were unchanged.",
+"q": "Statement: Sales in the south fell by the same amount that northern sales rose.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "If the total was flat, the rise and fall must have cancelled each other out.",
+"tr": "Toplam değişmediyse artış ve düşüş birbirini götürmüş olmalı."
+},
+{
+"l": 3,
+"c": "No contractors receive the annual bonus. Some designers are contractors.",
+"q": "Statement: Some designers do not receive the annual bonus.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "The designers who are contractors cannot receive the bonus, so at least some designers don’t get it.",
+"tr": "Yüklenici olan tasarımcılar ikramiye alamaz; yani en az bazı tasarımcılar almaz."
+},
+{
+"l": 3,
+"c": "All projects over £1m need board approval. Project Delta got board approval.",
+"q": "Statement: Project Delta is over £1m.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "Board approval is required for big projects, but smaller ones could get it too.",
+"tr": "Büyük projeler için kurul onayı gerekir, ama küçük projeler de onay almış olabilir."
+},
+{
+"l": 2,
+"q": "Five friends sit in a row. Ali is in the middle. Bea sits at the far right. Can sits next to Bea. Where is Can?",
+"o": [
+"Second from left",
+"Middle",
+"Fourth from left",
+"Far left"
+],
+"a": 2,
+"en": "Positions 1–5: Ali is 3, Bea is 5, so Can (next to Bea) is 4 — fourth from left.",
+"tr": "Sıralar 1–5: Ali 3, Bea 5; Bea’nın yanındaki Can 4’tür, yani soldan dördüncü."
+},
+{
+"l": 2,
+"q": "If you rearrange “LISTEN”, which word can you make?",
+"o": [
+"SILENT",
+"LISTED",
+"TINSEL",
+"Both SILENT and TINSEL"
+],
+"a": 3,
+"en": "LISTEN, SILENT and TINSEL use exactly the same six letters. LISTED has a D.",
+"tr": "LISTEN, SILENT ve TINSEL aynı altı harfi kullanır. LISTED’de D vardır."
+},
+{
+"l": 3,
+"q": "A clock shows 9:00. What is the smaller angle between the hands?",
+"o": [
+"45°",
+"60°",
+"90°",
+"120°"
+],
+"a": 2,
+"en": "At 9:00 the hands are a quarter-turn apart: 90°.",
+"tr": "9:00’da akrep ile yelkovan arasında çeyrek tur vardır: 90°."
+},
+{
+"l": 3,
+"q": "In a family, each of 4 sisters has one brother. How many children are there?",
+"o": [
+"5",
+"8",
+"6",
+"4"
+],
+"a": 0,
+"en": "They all share the same brother: 4 sisters + 1 brother = 5.",
+"tr": "Hepsinin erkek kardeşi aynı kişidir: 4 kız + 1 erkek = 5."
+},
+{
+"l": 3,
+"q": "A snail climbs 3 m up a 10 m wall each day and slides back 2 m each night. On which day does it reach the top?",
+"o": [
+"Day 7",
+"Day 8",
+"Day 10",
+"Day 9"
+],
+"a": 1,
+"en": "After 7 days and nights it’s at 7 m. On day 8 it climbs 3 m to reach 10 m before sliding back.",
+"tr": "7 gün ve gecenin sonunda 7 m’dedir. 8. gün 3 m tırmanarak geri kaymadan 10 m’ye ulaşır."
+},
+{
+"l": 1,
+"q": "Which number is the odd one out? 3, 5, 7, 9, 11",
+"o": [
+"3",
+"7",
+"9",
+"11"
+],
+"a": 2,
+"en": "9 is not prime (3 × 3); the others are prime.",
+"tr": "9 asal değildir (3 × 3); diğerleri asaldır."
 }
 ]

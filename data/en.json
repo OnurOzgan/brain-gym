@@ -1298,5 +1298,668 @@
 "a": 3,
 "en": "To substantiate = to provide evidence for a claim. “Can you substantiate that claim?”",
 "tr": "To substantiate = kanıtlamak, temellendirmek. Örnek: “Can you substantiate that claim?”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “reluctant”",
+"o": [
+"unwilling and hesitant",
+"very excited",
+"completely sure",
+"easily angered"
+],
+"a": 0,
+"en": "Reluctant = unwilling and hesitant. “She was reluctant to share her results.”",
+"tr": "Reluctant = isteksiz, gönülsüz. Örnek: “She was reluctant to share her results.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to postpone”",
+"o": [
+"to cancel completely",
+"to move to a later time",
+"to bring forward",
+"to repeat"
+],
+"a": 1,
+"en": "To postpone = to delay until a later time. “The launch was postponed until May.”",
+"tr": "To postpone = ertelemek. Örnek: “The launch was postponed until May.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “reliable”",
+"o": [
+"able to be trusted",
+"very expensive",
+"easy to break",
+"hard to find"
+],
+"a": 0,
+"en": "Reliable = consistently good and trustworthy.",
+"tr": "Reliable = güvenilir."
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to clarify”",
+"o": [
+"to make something clearer",
+"to hide something",
+"to criticise",
+"to shorten"
+],
+"a": 0,
+"en": "To clarify = to make something easier to understand. “Could you clarify the deadline?”",
+"tr": "To clarify = açıklığa kavuşturmak. Örnek: “Could you clarify the deadline?”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “outcome”",
+"o": [
+"a result",
+"a cost",
+"a way out",
+"a beginning"
+],
+"a": 0,
+"en": "Outcome = the result or effect of an action or situation.",
+"tr": "Outcome = sonuç."
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to acknowledge”",
+"o": [
+"to accept or admit that something exists or is true",
+"to refuse",
+"to forget",
+"to argue about"
+],
+"a": 0,
+"en": "To acknowledge = to accept or admit. Also to confirm you’ve received something: “Please acknowledge this email.”",
+"tr": "To acknowledge = kabul etmek; bir şeyi aldığını teyit etmek de olabilir: “Please acknowledge this email.”"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “deadline”",
+"o": [
+"the latest time by which something must be done",
+"a cancelled project",
+"a phone line",
+"a long meeting"
+],
+"a": 0,
+"en": "Deadline = the time or date by which something must be finished.",
+"tr": "Deadline = son teslim tarihi."
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to undermine”",
+"o": [
+"to weaken gradually",
+"to support strongly",
+"to explain",
+"to rush"
+],
+"a": 0,
+"en": "To undermine = to weaken, often gradually or secretly. “Constant changes undermine trust.”",
+"tr": "To undermine = (yavaş yavaş) zayıflatmak, baltalamak. Örnek: “Constant changes undermine trust.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “prerequisite”",
+"o": [
+"something required before something else can happen",
+"a bonus",
+"a later stage",
+"an optional extra"
+],
+"a": 0,
+"en": "Prerequisite = a condition that must be met first. “Trust is a prerequisite for honest feedback.”",
+"tr": "Prerequisite = ön koşul. Örnek: “Trust is a prerequisite for honest feedback.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “tentative”",
+"o": [
+"not certain or fixed; provisional",
+"very loud",
+"finished",
+"aggressive"
+],
+"a": 0,
+"en": "Tentative = not definite. “We’ve made a tentative booking for Thursday.”",
+"tr": "Tentative = kesin olmayan, geçici. Örnek: “We’ve made a tentative booking for Thursday.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to advocate”",
+"o": [
+"to publicly support",
+"to oppose",
+"to replace",
+"to ignore"
+],
+"a": 0,
+"en": "To advocate = to publicly recommend or support. An advocate is a supporter (or a lawyer in some countries).",
+"tr": "To advocate = savunmak, desteklemek. Advocate aynı zamanda destekçi (bazı ülkelerde avukat) anlamına gelir."
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “inherent”",
+"o": [
+"existing as a natural, permanent part of something",
+"added later",
+"borrowed",
+"temporary"
+],
+"a": 0,
+"en": "Inherent = built in. “There are risks inherent in any change programme.”",
+"tr": "Inherent = doğasında olan, içkin. Örnek: “There are risks inherent in any change programme.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to deteriorate”",
+"o": [
+"to become worse",
+"to improve",
+"to stay the same",
+"to disappear suddenly"
+],
+"a": 0,
+"en": "To deteriorate = to get worse. “Morale deteriorated after the announcement.”",
+"tr": "To deteriorate = kötüleşmek. Örnek: “Morale deteriorated after the announcement.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “arbitrary”",
+"o": [
+"based on random choice rather than reason",
+"carefully planned",
+"legally required",
+"very old"
+],
+"a": 0,
+"en": "Arbitrary = not based on a reason or system. “The cut-off seemed arbitrary.”",
+"tr": "Arbitrary = keyfî, gelişigüzel. Örnek: “The cut-off seemed arbitrary.”"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to foster”",
+"o": [
+"to encourage the development of",
+"to stop",
+"to measure",
+"to hide"
+],
+"a": 0,
+"en": "To foster = to encourage or develop. “We want to foster a culture of openness.”",
+"tr": "To foster = teşvik etmek, geliştirmek. Örnek: “We want to foster a culture of openness.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “ostensibly”",
+"o": [
+"apparently, but perhaps not really",
+"definitely",
+"secretly",
+"rarely"
+],
+"a": 0,
+"en": "Ostensibly = as it appears or is claimed, though perhaps not true. “The meeting was ostensibly about budgets.”",
+"tr": "Ostensibly = görünüşte, sözde. Örnek: “The meeting was ostensibly about budgets.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to exacerbate”",
+"o": [
+"to make worse",
+"to make easier",
+"to investigate",
+"to delay"
+],
+"a": 0,
+"en": "To exacerbate = to make a problem worse. “The cuts exacerbated the workload issue.”",
+"tr": "To exacerbate = (sorunu) kötüleştirmek. Örnek: “The cuts exacerbated the workload issue.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “pivotal”",
+"o": [
+"of crucial importance",
+"slightly useful",
+"turning slowly",
+"old-fashioned"
+],
+"a": 0,
+"en": "Pivotal = central and crucial. “She played a pivotal role in the merger.”",
+"tr": "Pivotal = kilit, belirleyici. Örnek: “She played a pivotal role in the merger.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to circumvent”",
+"o": [
+"to find a way around a rule or obstacle",
+"to follow strictly",
+"to draw a circle",
+"to explain in detail"
+],
+"a": 0,
+"en": "To circumvent = to get around something, often cleverly. “They circumvented the approval process.”",
+"tr": "To circumvent = (kuralı/engeli) dolanmak, atlatmak. Örnek: “They circumvented the approval process.”"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “candour”",
+"o": [
+"honesty and openness",
+"fear",
+"politeness",
+"anger"
+],
+"a": 0,
+"en": "Candour = the quality of being open and honest. “I appreciated her candour.”",
+"tr": "Candour = açık sözlülük, samimiyet. Örnek: “I appreciated her candour.”"
+},
+{
+"l": 1,
+"q": "“Let’s call it a day.” What does it mean?",
+"o": [
+"Let’s stop working for now",
+"Let’s phone someone",
+"Let’s plan tomorrow",
+"Let’s take a photo"
+],
+"a": 0,
+"en": "Call it a day = stop the current activity, usually work.",
+"tr": "Call it a day = (genelde iş için) bugünlük bırakmak."
+},
+{
+"l": 1,
+"q": "“I’ll look into it.” What does “look into” mean?",
+"o": [
+"investigate",
+"ignore",
+"look forward to",
+"complain about"
+],
+"a": 0,
+"en": "Look into = examine or investigate.",
+"tr": "Look into = araştırmak, incelemek."
+},
+{
+"l": 1,
+"q": "“Please fill in this form.” What does “fill in” mean?",
+"o": [
+"complete by writing information",
+"throw away",
+"print",
+"sign only"
+],
+"a": 0,
+"en": "Fill in (UK) / fill out (US) = complete a form.",
+"tr": "Fill in (İng.) / fill out (ABD) = formu doldurmak."
+},
+{
+"l": 2,
+"q": "“The deal fell through.” What happened?",
+"o": [
+"It failed to happen",
+"It was signed",
+"It became cheaper",
+"It was announced"
+],
+"a": 0,
+"en": "Fall through = fail to happen or be completed.",
+"tr": "Fall through = suya düşmek, gerçekleşmemek."
+},
+{
+"l": 2,
+"q": "“She’s on the fence about the offer.” She is…",
+"o": [
+"undecided",
+"excited",
+"angry",
+"uninterested"
+],
+"a": 0,
+"en": "On the fence = not yet decided between options.",
+"tr": "On the fence = kararsız."
+},
+{
+"l": 2,
+"q": "“That’s a bit of a grey area.” It is…",
+"o": [
+"not clearly defined by rules",
+"forbidden",
+"boring",
+"very important"
+],
+"a": 0,
+"en": "A grey area = a situation where rules aren’t clear.",
+"tr": "Grey area = kuralların net olmadığı belirsiz durum."
+},
+{
+"l": 2,
+"q": "“We need to think outside the box.” This means…",
+"o": [
+"think creatively",
+"think about packaging",
+"stay within the rules",
+"work from home"
+],
+"a": 0,
+"en": "Think outside the box = think in an original, unconventional way.",
+"tr": "Think outside the box = kalıpların dışında, yaratıcı düşünmek."
+},
+{
+"l": 2,
+"q": "“Can you run me through the plan?” They want you to…",
+"o": [
+"explain it step by step",
+"cancel it",
+"print it",
+"shorten it"
+],
+"a": 0,
+"en": "Run someone through something = explain it in detail, usually in order.",
+"tr": "Run someone through = birine bir şeyi adım adım anlatmak."
+},
+{
+"l": 2,
+"q": "“He tends to go off on a tangent.” He…",
+"o": [
+"suddenly changes to an unrelated subject",
+"leaves early",
+"gets angry",
+"speaks too quietly"
+],
+"a": 0,
+"en": "Go off on a tangent = start talking about something unrelated.",
+"tr": "Go off on a tangent = konudan sapmak."
+},
+{
+"l": 3,
+"q": "“Let’s not reinvent the wheel.” This means…",
+"o": [
+"don’t waste time creating something that already exists",
+"don’t change anything",
+"work faster",
+"buy new equipment"
+],
+"a": 0,
+"en": "Reinvent the wheel = waste effort recreating an existing solution.",
+"tr": "Reinvent the wheel = zaten var olanı baştan yaratmaya çalışmak, boşa emek harcamak."
+},
+{
+"l": 3,
+"q": "“The new manager is a breath of fresh air.” This is…",
+"o": [
+"positive — new and refreshing",
+"negative — too strict",
+"neutral — just arrived",
+"about the office ventilation"
+],
+"a": 0,
+"en": "A breath of fresh air = someone or something new and pleasantly different.",
+"tr": "A breath of fresh air = yenilik getiren, ferahlatıcı biri/şey."
+},
+{
+"l": 3,
+"q": "“We’re cutting it fine.” This means…",
+"o": [
+"we have only just enough time",
+"we’re reducing costs",
+"we’re being very precise",
+"we’re about to finish"
+],
+"a": 0,
+"en": "Cut it fine (UK) = leave very little time or margin.",
+"tr": "Cut it fine = son dakikaya bırakmak, çok az pay bırakmak."
+},
+{
+"l": 1,
+"q": "I ___ to London in 2015.",
+"o": [
+"move",
+"moved",
+"have moved",
+"am moving"
+],
+"a": 1,
+"en": "A finished time in the past (in 2015) takes the past simple: moved.",
+"tr": "Geçmişte bitmiş belirli bir zaman (in 2015) past simple ister: moved."
+},
+{
+"l": 1,
+"q": "She can’t come because she ___ a cold.",
+"o": [
+"have",
+"has",
+"having",
+"haves"
+],
+"a": 1,
+"en": "Third person singular: she has.",
+"tr": "Üçüncü tekil şahıs: she has."
+},
+{
+"l": 1,
+"q": "We arrived ___ the airport at six.",
+"o": [
+"to",
+"at",
+"in",
+"on"
+],
+"a": 1,
+"en": "Arrive at a specific place (airport, station); arrive in a city or country.",
+"tr": "Belirli bir yere arrive at (airport, station); şehir veya ülkeye arrive in denir."
+},
+{
+"l": 1,
+"q": "How ___ money do we have left?",
+"o": [
+"many",
+"much",
+"few",
+"lot"
+],
+"a": 1,
+"en": "Money is uncountable, so “how much”.",
+"tr": "Money sayılamaz, bu yüzden “how much”."
+},
+{
+"l": 1,
+"q": "This task is ___ than the last one.",
+"o": [
+"easyer",
+"more easy",
+"easier",
+"most easy"
+],
+"a": 2,
+"en": "One-syllable and -y adjectives take -er: easy → easier.",
+"tr": "Tek heceli ve -y ile biten sıfatlar -er alır: easy → easier."
+},
+{
+"l": 1,
+"q": "I’m not sure ___ he’ll agree.",
+"o": [
+"that",
+"whether",
+"what",
+"which"
+],
+"a": 1,
+"en": "Use whether (or if) for yes/no uncertainty.",
+"tr": "Evet/hayır belirsizliği için whether (veya if) kullanılır."
+},
+{
+"l": 2,
+"q": "I’ve been waiting here ___ twenty minutes.",
+"o": [
+"since",
+"for",
+"during",
+"from"
+],
+"a": 1,
+"en": "For + a period of time; since + a starting point.",
+"tr": "For + süre; since + başlangıç noktası."
+},
+{
+"l": 2,
+"q": "If you ___ any questions, just ask.",
+"o": [
+"will have",
+"have",
+"had",
+"would have"
+],
+"a": 1,
+"en": "First conditional: if + present simple, (will / imperative).",
+"tr": "Birinci tip koşul: if + present simple, (will / emir kipi)."
+},
+{
+"l": 2,
+"q": "The results ___ shared with all staff next week.",
+"o": [
+"will be",
+"will",
+"are be",
+"have"
+],
+"a": 0,
+"en": "Future passive: will be + past participle.",
+"tr": "Gelecek zaman edilgen: will be + V3."
+},
+{
+"l": 2,
+"q": "He asked me where ___.",
+"o": [
+"do I work",
+"I worked",
+"did I work",
+"I am work"
+],
+"a": 1,
+"en": "Reported questions use statement word order: “where I worked”.",
+"tr": "Dolaylı sorularda düz cümle sırası kullanılır: “where I worked”."
+},
+{
+"l": 2,
+"q": "She’s one of the ___ people I know.",
+"o": [
+"kindest",
+"most kind",
+"kinder",
+"kind"
+],
+"a": 0,
+"en": "Superlative of kind: kindest.",
+"tr": "Kind’ın üstünlük derecesi: kindest."
+},
+{
+"l": 2,
+"q": "You ___ have told me — I would have helped!",
+"o": [
+"should",
+"must",
+"can",
+"will"
+],
+"a": 0,
+"en": "Should have + past participle = criticism or regret about the past.",
+"tr": "Should have + V3 = geçmişle ilgili eleştiri veya pişmanlık."
+},
+{
+"l": 2,
+"q": "I’m really looking forward ___ the holiday.",
+"o": [
+"for",
+"to",
+"at",
+"on"
+],
+"a": 1,
+"en": "Look forward to (+ noun or -ing).",
+"tr": "Look forward to (+ isim veya -ing)."
+},
+{
+"l": 3,
+"q": "Under no circumstances ___ share your password.",
+"o": [
+"you should",
+"should you",
+"you must",
+"must not you"
+],
+"a": 1,
+"en": "Negative adverbials at the start cause inversion: “should you”.",
+"tr": "Cümle başındaki olumsuz zarflar devrik yapı gerektirir: “should you”."
+},
+{
+"l": 3,
+"q": "The data, ___ were collected in May, show a clear trend.",
+"o": [
+"which",
+"what",
+"that",
+"who"
+],
+"a": 0,
+"en": "Non-defining relative clauses (with commas) use which, never that.",
+"tr": "Virgüllü (tanımlamayan) sıfat cümlelerinde that değil which kullanılır."
+},
+{
+"l": 3,
+"q": "I’d sooner you ___ the client yourself.",
+"o": [
+"call",
+"called",
+"will call",
+"calling"
+],
+"a": 1,
+"en": "Would sooner / would rather + someone + past simple.",
+"tr": "Would sooner / would rather + kişi + past simple."
+},
+{
+"l": 3,
+"q": "Were the proposal ___, we would start in January.",
+"o": [
+"approve",
+"approved",
+"to approving",
+"approving"
+],
+"a": 1,
+"en": "Inverted conditional: Were it approved = If it were approved.",
+"tr": "Devrik koşul: Were it approved = If it were approved."
+},
+{
+"l": 3,
+"q": "No sooner had we sat down ___ the fire alarm rang.",
+"o": [
+"when",
+"than",
+"then",
+"that"
+],
+"a": 1,
+"en": "No sooner … than (Hardly/Scarcely … when).",
+"tr": "No sooner … than (Hardly/Scarcely … when)."
+},
+{
+"l": 2,
+"q": "Which sentence is correct?",
+"o": [
+"The company changed it’s logo.",
+"The company changed its logo.",
+"The company changed its’ logo.",
+"The company changed it is logo."
+],
+"a": 1,
+"en": "Its = belonging to it. It’s = it is / it has.",
+"tr": "Its = onun (iyelik). It’s = it is / it has."
 }
 ]

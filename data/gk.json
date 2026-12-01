@@ -1363,5 +1363,733 @@
 "a": 1,
 "en": "Venus’s thick carbon dioxide atmosphere traps heat, making its surface around 465 °C — hotter than Mercury.",
 "tr": "Venüs’ün kalın karbondioksit atmosferi ısıyı hapseder; yüzeyi yaklaşık 465 °C ile Merkür’den daha sıcaktır."
+},
+{
+"l": 1,
+"q": "What is the capital of Egypt?",
+"o": [
+"Alexandria",
+"Cairo",
+"Luxor",
+"Giza"
+],
+"a": 1,
+"en": "Cairo is Egypt’s capital and its largest city, on the Nile.",
+"tr": "Kahire, Mısır’ın başkenti ve en büyük şehridir; Nil kıyısındadır."
+},
+{
+"l": 1,
+"q": "How many players does a football (soccer) team have on the pitch?",
+"o": [
+"9",
+"10",
+"11",
+"12"
+],
+"a": 2,
+"en": "Eleven per side, including the goalkeeper.",
+"tr": "Kaleci dahil her takımda on bir oyuncu sahada olur."
+},
+{
+"l": 1,
+"q": "Which is the closest star to Earth?",
+"o": [
+"Proxima Centauri",
+"Sirius",
+"The Sun",
+"Polaris"
+],
+"a": 2,
+"en": "The Sun is a star — about 8 light-minutes away. Proxima Centauri is the next closest, at about 4.2 light-years.",
+"tr": "Güneş bir yıldızdır ve yaklaşık 8 ışık dakikası uzaklıktadır. Ondan sonraki en yakın yıldız yaklaşık 4,2 ışık yılı ötedeki Proxima Centauri’dir."
+},
+{
+"l": 1,
+"q": "Which organ pumps blood around the body?",
+"o": [
+"Lungs",
+"Liver",
+"Heart",
+"Kidneys"
+],
+"a": 2,
+"en": "The heart pumps blood through arteries and veins.",
+"tr": "Kalp, kanı atardamarlar ve toplardamarlar yoluyla vücuda pompalar."
+},
+{
+"l": 1,
+"q": "Which instrument has 88 keys in its standard form?",
+"o": [
+"Organ",
+"Piano",
+"Accordion",
+"Harpsichord"
+],
+"a": 1,
+"en": "A standard modern piano has 88 keys: 52 white and 36 black.",
+"tr": "Standart modern piyanoda 88 tuş vardır: 52 beyaz ve 36 siyah."
+},
+{
+"l": 1,
+"q": "Which is the largest country in the world by area?",
+"o": [
+"Canada",
+"China",
+"United States",
+"Russia"
+],
+"a": 3,
+"en": "Russia covers about 17 million km² — roughly one-ninth of Earth’s land.",
+"tr": "Rusya yaklaşık 17 milyon km² ile dünyadaki karaların yaklaşık dokuzda birini kaplar."
+},
+{
+"l": 1,
+"q": "What do bees collect from flowers to make honey?",
+"o": [
+"Pollen",
+"Nectar",
+"Sap",
+"Dew"
+],
+"a": 1,
+"en": "Bees turn nectar into honey; pollen is mainly food for their young.",
+"tr": "Arılar balı nektardan yapar; polen ise daha çok yavrular için besindir."
+},
+{
+"l": 1,
+"q": "Which famous ship sank on its first voyage in April 1912?",
+"o": [
+"Lusitania",
+"Titanic",
+"Britannic",
+"Queen Mary"
+],
+"a": 1,
+"en": "RMS Titanic hit an iceberg in the North Atlantic on its maiden voyage.",
+"tr": "RMS Titanik ilk seferinde Kuzey Atlantik’te bir buzdağına çarptı."
+},
+{
+"l": 1,
+"q": "Which gas do plants absorb from the air for photosynthesis?",
+"o": [
+"Oxygen",
+"Nitrogen",
+"Carbon dioxide",
+"Hydrogen"
+],
+"a": 2,
+"en": "Plants take in carbon dioxide and release oxygen.",
+"tr": "Bitkiler karbondioksit alır ve oksijen verir."
+},
+{
+"l": 1,
+"q": "What is the capital of Spain?",
+"o": [
+"Barcelona",
+"Seville",
+"Madrid",
+"Valencia"
+],
+"a": 2,
+"en": "Madrid is Spain’s capital.",
+"tr": "İspanya’nın başkenti Madrid’dir."
+},
+{
+"l": 1,
+"q": "How many sides does a hexagon have?",
+"o": [
+"5",
+"6",
+"7",
+"8"
+],
+"a": 1,
+"en": "Hexa- means six. A honeycomb cell is a hexagon.",
+"tr": "Hexa- altı demektir. Bal peteği gözü bir altıgendir."
+},
+{
+"l": 1,
+"q": "Which city is known as the “Big Apple”?",
+"o": [
+"Chicago",
+"Los Angeles",
+"New York",
+"Boston"
+],
+"a": 2,
+"en": "New York City’s nickname became popular in the 1920s.",
+"tr": "New York’un bu takma adı 1920’lerde yaygınlaştı."
+},
+{
+"l": 1,
+"q": "Which planet is closest to the Sun?",
+"o": [
+"Venus",
+"Mercury",
+"Mars",
+"Earth"
+],
+"a": 1,
+"en": "Mercury is the innermost planet.",
+"tr": "Merkür Güneş’e en yakın gezegendir."
+},
+{
+"l": 1,
+"q": "In which city is the Colosseum?",
+"o": [
+"Athens",
+"Rome",
+"Naples",
+"Istanbul"
+],
+"a": 1,
+"en": "The Colosseum, completed in 80 AD, is in the centre of Rome.",
+"tr": "MS 80’de tamamlanan Kolezyum, Roma’nın merkezindedir."
+},
+{
+"l": 1,
+"q": "Which sea lies between Turkey and Greece, full of islands?",
+"o": [
+"Black Sea",
+"Aegean Sea",
+"Red Sea",
+"Caspian Sea"
+],
+"a": 1,
+"en": "The Aegean Sea lies between the Greek and Anatolian peninsulas.",
+"tr": "Ege Denizi, Yunan ve Anadolu yarımadaları arasında yer alır."
+},
+{
+"l": 2,
+"q": "Which element has the chemical symbol “Au”?",
+"o": [
+"Silver",
+"Gold",
+"Aluminium",
+"Argon"
+],
+"a": 1,
+"en": "Au comes from the Latin “aurum”, meaning gold. Silver is Ag.",
+"tr": "Au, altın anlamındaki Latince “aurum”dan gelir. Gümüşün sembolü Ag’dir."
+},
+{
+"l": 2,
+"q": "Which city was the first capital of the Ottoman Empire after Söğüt?",
+"o": [
+"Edirne",
+"Bursa",
+"İznik",
+"Konya"
+],
+"a": 1,
+"en": "Bursa became the capital in 1326 under Orhan Gazi, then Edirne, then Istanbul from 1453.",
+"tr": "Bursa 1326’da Orhan Gazi döneminde başkent oldu; sonra Edirne, 1453’ten itibaren de İstanbul."
+},
+{
+"l": 2,
+"q": "Who painted “The Last Supper” in Milan?",
+"o": [
+"Michelangelo",
+"Raphael",
+"Leonardo da Vinci",
+"Titian"
+],
+"a": 2,
+"en": "Leonardo painted it on a monastery wall in the 1490s.",
+"tr": "Leonardo bu eseri 1490’larda bir manastır duvarına yaptı."
+},
+{
+"l": 2,
+"q": "Which war was fought between 1950 and 1953, and included Turkish troops?",
+"o": [
+"The Vietnam War",
+"The Korean War",
+"The Suez Crisis",
+"The Gulf War"
+],
+"a": 1,
+"en": "Turkey sent a brigade to the Korean War under the UN command.",
+"tr": "Türkiye, BM komutası altında Kore Savaşı’na bir tugay gönderdi."
+},
+{
+"l": 2,
+"q": "What is the largest island in the world (not counting continents)?",
+"o": [
+"Borneo",
+"Madagascar",
+"Greenland",
+"New Guinea"
+],
+"a": 2,
+"en": "Greenland, at about 2.2 million km², is the largest island.",
+"tr": "Yaklaşık 2,2 milyon km² ile Grönland dünyanın en büyük adasıdır."
+},
+{
+"l": 2,
+"q": "Which scientist is known for the laws of motion and universal gravitation?",
+"o": [
+"Galileo",
+"Newton",
+"Kepler",
+"Copernicus"
+],
+"a": 1,
+"en": "Isaac Newton set them out in the Principia (1687).",
+"tr": "Isaac Newton bunları Principia’da (1687) ortaya koydu."
+},
+{
+"l": 2,
+"q": "What is the main ingredient of traditional hummus?",
+"o": [
+"Lentils",
+"Chickpeas",
+"Broad beans",
+"Aubergine"
+],
+"a": 1,
+"en": "Hummus is made from chickpeas, tahini, lemon and garlic.",
+"tr": "Humus nohut, tahin, limon ve sarımsakla yapılır."
+},
+{
+"l": 2,
+"q": "In computing, what does “CPU” stand for?",
+"o": [
+"Central Processing Unit",
+"Computer Power Unit",
+"Core Program Utility",
+"Central Peripheral Unit"
+],
+"a": 0,
+"en": "The CPU is the main processor that executes instructions.",
+"tr": "CPU, komutları yürüten ana işlemcidir (Merkezi İşlem Birimi)."
+},
+{
+"l": 2,
+"q": "Which country has the largest number of pyramids?",
+"o": [
+"Egypt",
+"Mexico",
+"Sudan",
+"Peru"
+],
+"a": 2,
+"en": "Sudan has more than 200 Nubian pyramids — more than Egypt’s roughly 120.",
+"tr": "Sudan’da 200’den fazla Nubya piramidi vardır; Mısır’daki yaklaşık 120 piramitten fazladır."
+},
+{
+"l": 2,
+"q": "Which empire did Genghis Khan found?",
+"o": [
+"The Ottoman Empire",
+"The Mongol Empire",
+"The Timurid Empire",
+"The Seljuk Empire"
+],
+"a": 1,
+"en": "He united the Mongol tribes in 1206; the empire became the largest contiguous land empire in history.",
+"tr": "1206’da Moğol boylarını birleştirdi; imparatorluk tarihin en büyük bitişik kara imparatorluğu oldu."
+},
+{
+"l": 2,
+"q": "What is the freezing point of water in Fahrenheit?",
+"o": [
+"0 °F",
+"32 °F",
+"100 °F",
+"212 °F"
+],
+"a": 1,
+"en": "Water freezes at 32 °F (0 °C) and boils at 212 °F (100 °C) at sea level.",
+"tr": "Su deniz seviyesinde 32 °F’ta (0 °C) donar ve 212 °F’ta (100 °C) kaynar."
+},
+{
+"l": 2,
+"q": "Which body of water separates Africa from the Arabian Peninsula?",
+"o": [
+"Persian Gulf",
+"Red Sea",
+"Gulf of Oman",
+"Arabian Sea"
+],
+"a": 1,
+"en": "The Red Sea runs between north-east Africa and Arabia, linked to the Mediterranean by the Suez Canal.",
+"tr": "Kızıldeniz, Kuzeydoğu Afrika ile Arabistan arasında uzanır ve Süveyş Kanalı ile Akdeniz’e bağlanır."
+},
+{
+"l": 2,
+"q": "Which philosopher was the teacher of Alexander the Great?",
+"o": [
+"Plato",
+"Socrates",
+"Aristotle",
+"Diogenes"
+],
+"a": 2,
+"en": "Aristotle tutored the young Alexander in Macedonia.",
+"tr": "Aristoteles genç İskender’e Makedonya’da hocalık yaptı."
+},
+{
+"l": 2,
+"q": "Which city was formerly called Constantinople?",
+"o": [
+"Athens",
+"Istanbul",
+"Thessaloniki",
+"Ankara"
+],
+"a": 1,
+"en": "Constantinople became widely known as Istanbul; the name was made official in 1930.",
+"tr": "Konstantinopolis yaygın olarak İstanbul diye anıldı; bu ad 1930’da resmîleşti."
+},
+{
+"l": 2,
+"q": "What is a group of lions called?",
+"o": [
+"A pack",
+"A pride",
+"A herd",
+"A colony"
+],
+"a": 1,
+"en": "A pride; a group of wolves is a pack.",
+"tr": "Pride denir; kurt grubuna ise pack denir."
+},
+{
+"l": 2,
+"q": "Which part of a plant cell carries out photosynthesis?",
+"o": [
+"Nucleus",
+"Mitochondrion",
+"Chloroplast",
+"Vacuole"
+],
+"a": 2,
+"en": "Chloroplasts contain chlorophyll, which captures light energy.",
+"tr": "Kloroplastlar ışık enerjisini yakalayan klorofil içerir."
+},
+{
+"l": 2,
+"q": "The ancient city of Troy is in which modern country?",
+"o": [
+"Greece",
+"Turkey",
+"Italy",
+"Cyprus"
+],
+"a": 1,
+"en": "Troy’s ruins are at Hisarlık, near Çanakkale.",
+"tr": "Truva kalıntıları Çanakkale yakınlarındaki Hisarlık’tadır."
+},
+{
+"l": 2,
+"q": "What is the term for an animal that eats both plants and meat?",
+"o": [
+"Herbivore",
+"Carnivore",
+"Omnivore",
+"Insectivore"
+],
+"a": 2,
+"en": "Omnivores, like bears and humans, eat both.",
+"tr": "Ayılar ve insanlar gibi omnivorlar (hepçiller) her ikisini de yer."
+},
+{
+"l": 2,
+"q": "Which country is home to the ancient city of Angkor Wat?",
+"o": [
+"Thailand",
+"Vietnam",
+"Cambodia",
+"Laos"
+],
+"a": 2,
+"en": "Angkor Wat, the world’s largest religious monument, is in Cambodia.",
+"tr": "Dünyanın en büyük dinî yapısı olan Angkor Wat Kamboçya’dadır."
+},
+{
+"l": 2,
+"q": "Which inventor is credited with the first practical telephone patent (1876)?",
+"o": [
+"Thomas Edison",
+"Alexander Graham Bell",
+"Nikola Tesla",
+"Guglielmo Marconi"
+],
+"a": 1,
+"en": "Alexander Graham Bell received the US patent in 1876.",
+"tr": "Alexander Graham Bell 1876’da ABD patentini aldı."
+},
+{
+"l": 2,
+"q": "In economics, what does “inflation” mean?",
+"o": [
+"Prices generally rising over time",
+"Interest rates falling",
+"The economy shrinking",
+"A currency getting stronger"
+],
+"a": 0,
+"en": "Inflation is a general rise in prices, which reduces what money can buy.",
+"tr": "Enflasyon, fiyatların genel olarak artması ve paranın alım gücünün düşmesidir."
+},
+{
+"l": 2,
+"q": "Which river forms much of the border between the US and Mexico?",
+"o": [
+"Colorado",
+"Mississippi",
+"Rio Grande",
+"Missouri"
+],
+"a": 2,
+"en": "The Rio Grande (Río Bravo in Mexico) marks the border along Texas.",
+"tr": "Rio Grande (Meksika’da Río Bravo) Teksas boyunca sınırı oluşturur."
+},
+{
+"l": 2,
+"q": "Who was the first President of the Republic of Turkey?",
+"o": [
+"İsmet İnönü",
+"Mustafa Kemal Atatürk",
+"Celal Bayar",
+"Fevzi Çakmak"
+],
+"a": 1,
+"en": "Atatürk served from 1923 until his death in 1938; İnönü succeeded him.",
+"tr": "Atatürk 1923’ten 1938’deki ölümüne kadar görev yaptı; yerine İnönü geçti."
+},
+{
+"l": 2,
+"q": "What does a seismograph measure?",
+"o": [
+"Wind speed",
+"Earthquakes",
+"Air pressure",
+"Rainfall"
+],
+"a": 1,
+"en": "Seismographs record ground movements caused by earthquakes.",
+"tr": "Sismograf, depremlerin yol açtığı yer hareketlerini kaydeder."
+},
+{
+"l": 2,
+"q": "Which country invented paper, according to most historians?",
+"o": [
+"Egypt",
+"China",
+"India",
+"Greece"
+],
+"a": 1,
+"en": "Papermaking is traditionally credited to Cai Lun in China around 105 AD.",
+"tr": "Kâğıt yapımı geleneksel olarak MS 105 civarında Çin’de Cai Lun’a atfedilir."
+},
+{
+"l": 3,
+"q": "What is the most abundant element in the universe?",
+"o": [
+"Oxygen",
+"Helium",
+"Hydrogen",
+"Carbon"
+],
+"a": 2,
+"en": "Hydrogen makes up roughly three-quarters of ordinary matter by mass.",
+"tr": "Hidrojen, sıradan maddenin kütlece yaklaşık dörtte üçünü oluşturur."
+},
+{
+"l": 3,
+"q": "The Battle of Manzikert (Malazgirt) in 1071 was between the Seljuks and…",
+"o": [
+"the Byzantines",
+"the Crusaders",
+"the Mongols",
+"the Abbasids"
+],
+"a": 0,
+"en": "Alp Arslan defeated the Byzantine emperor Romanos IV, opening Anatolia to Turkish settlement.",
+"tr": "Alp Arslan Bizans imparatoru IV. Romanos’u yendi ve Anadolu Türk yerleşimine açıldı."
+},
+{
+"l": 3,
+"q": "Which economist is associated with the “invisible hand”?",
+"o": [
+"Karl Marx",
+"Adam Smith",
+"David Ricardo",
+"Milton Friedman"
+],
+"a": 1,
+"en": "Adam Smith used the phrase to describe how self-interest can benefit society through markets.",
+"tr": "Adam Smith bu ifadeyi, kişisel çıkarın piyasalar yoluyla topluma nasıl fayda sağlayabileceğini anlatmak için kullandı."
+},
+{
+"l": 3,
+"q": "Which part of the brain is most associated with forming new memories?",
+"o": [
+"Cerebellum",
+"Hippocampus",
+"Medulla",
+"Hypothalamus"
+],
+"a": 1,
+"en": "The hippocampus is key for turning experiences into long-term memories. The cerebellum mainly coordinates movement.",
+"tr": "Hipokampus, deneyimleri uzun süreli belleğe dönüştürmede kilit roldedir. Beyincik ise daha çok hareketi koordine eder."
+},
+{
+"l": 3,
+"q": "What is the name for a word that reads the same backwards, like “level”?",
+"o": [
+"Anagram",
+"Palindrome",
+"Homonym",
+"Acronym"
+],
+"a": 1,
+"en": "A palindrome reads the same in both directions.",
+"tr": "Palindrom her iki yönden de aynı okunur."
+},
+{
+"l": 3,
+"q": "Which treaty in 1494 divided newly discovered lands between Spain and Portugal?",
+"o": [
+"Treaty of Utrecht",
+"Treaty of Tordesillas",
+"Treaty of Paris",
+"Treaty of Westphalia"
+],
+"a": 1,
+"en": "The Treaty of Tordesillas drew a line west of the Cape Verde islands — which is why Brazil speaks Portuguese.",
+"tr": "Tordesillas Antlaşması Yeşil Burun Adaları’nın batısından bir çizgi çekti; Brezilya’da Portekizce konuşulmasının nedeni budur."
+},
+{
+"l": 3,
+"q": "In psychology, “confirmation bias” is the tendency to…",
+"o": [
+"favour information that supports what you already believe",
+"remember the first item in a list",
+"copy what most people do",
+"overestimate your own abilities"
+],
+"a": 0,
+"en": "We look for, notice and remember evidence that fits our existing beliefs.",
+"tr": "Mevcut inançlarımıza uyan kanıtları arar, fark eder ve hatırlarız."
+},
+{
+"l": 3,
+"q": "Which is the only continent with no native ant species?",
+"o": [
+"Australia",
+"Antarctica",
+"Europe",
+"South America"
+],
+"a": 1,
+"en": "Antarctica is too cold for native ants.",
+"tr": "Antarktika yerli karıncalar için fazla soğuktur."
+},
+{
+"l": 3,
+"q": "What is the SI unit of force?",
+"o": [
+"Joule",
+"Watt",
+"Newton",
+"Pascal"
+],
+"a": 2,
+"en": "The newton: the force needed to accelerate 1 kg by 1 m/s².",
+"tr": "Newton: 1 kg kütleyi 1 m/s² hızlandırmak için gereken kuvvet."
+},
+{
+"l": 3,
+"q": "Which ancient wonder stood in the city of Halicarnassus, today’s Bodrum?",
+"o": [
+"The Colossus",
+"The Mausoleum",
+"The Lighthouse",
+"The Temple of Artemis"
+],
+"a": 1,
+"en": "The Mausoleum of Mausolus gave us the word “mausoleum”. The Temple of Artemis was at Ephesus.",
+"tr": "Mausolos’un Mozolesi “mozole” kelimesinin kaynağıdır. Artemis Tapınağı ise Efes’teydi."
+},
+{
+"l": 3,
+"q": "In finance, a “bear market” means prices are…",
+"o": [
+"rising strongly",
+"falling for a sustained period",
+"not moving",
+"very volatile but flat"
+],
+"a": 1,
+"en": "A bear market is usually a fall of 20% or more from a recent peak. A bull market is the opposite.",
+"tr": "Ayı piyasası genellikle son zirveden %20 veya daha fazla düşüştür. Boğa piyasası bunun tersidir."
+},
+{
+"l": 3,
+"q": "Which country was the first to reach the South Pole, in 1911?",
+"o": [
+"Britain",
+"Norway",
+"USA",
+"Russia"
+],
+"a": 1,
+"en": "Roald Amundsen’s Norwegian team arrived five weeks before Scott’s British team.",
+"tr": "Roald Amundsen’in Norveç ekibi, Scott’ın İngiliz ekibinden beş hafta önce ulaştı."
+},
+{
+"l": 3,
+"q": "What is the name of the effect where people work harder simply because they know they are being observed?",
+"o": [
+"Placebo effect",
+"Hawthorne effect",
+"Halo effect",
+"Pygmalion effect"
+],
+"a": 1,
+"en": "Named after the Hawthorne Works studies. The Pygmalion effect is about others’ expectations raising performance.",
+"tr": "Adını Hawthorne fabrikasındaki çalışmalardan alır. Pygmalion etkisi ise başkalarının beklentilerinin performansı yükseltmesidir."
+},
+{
+"l": 3,
+"q": "Which language family does Turkish belong to?",
+"o": [
+"Indo-European",
+"Semitic",
+"Turkic",
+"Uralic"
+],
+"a": 2,
+"en": "Turkish is the most widely spoken Turkic language, alongside Azerbaijani, Uzbek, Kazakh and others.",
+"tr": "Türkçe; Azerice, Özbekçe, Kazakça gibi dillerle birlikte Türk dilleri ailesinin en çok konuşulan dilidir."
+},
+{
+"l": 3,
+"q": "Which scientist first measured Earth’s circumference, around 240 BC?",
+"o": [
+"Archimedes",
+"Eratosthenes",
+"Ptolemy",
+"Pythagoras"
+],
+"a": 1,
+"en": "Eratosthenes compared shadows in Syene and Alexandria and got remarkably close.",
+"tr": "Eratosthenes, Syene ve İskenderiye’deki gölgeleri karşılaştırarak şaşırtıcı derecede yakın bir sonuç buldu."
+},
+{
+"l": 3,
+"q": "What does the “Gini coefficient” measure?",
+"o": [
+"Inflation",
+"Income inequality",
+"Unemployment",
+"Trade balance"
+],
+"a": 1,
+"en": "0 means perfect equality; 1 (or 100) means one person has everything.",
+"tr": "0 tam eşitlik, 1 (veya 100) ise her şeyin tek bir kişide olması demektir."
 }
 ]

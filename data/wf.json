@@ -1116,5 +1116,525 @@
 "a": 0,
 "en": "Pertinent = directly relevant. Other options: impertinent = rude, disrespectful; permanent = lasting for ever or for a very long time; persistent = continuing firmly despite difficulty.",
 "tr": "Pertinent = ilgili, yerinde. Diğer şıklar: impertinent = küstah, saygısız; permanent = kalıcı; persistent = ısrarcı, kalıcı."
+},
+{
+"l": 1,
+"q": "To make something less severe or painful",
+"o": [
+"ease",
+"lease",
+"tease",
+"cease"
+],
+"a": 0,
+"en": "Ease = to make less severe or painful. Other options: tease = to make fun of someone playfully; cease = to stop; lease = a contract to rent property.",
+"tr": "Ease = hafifletmek. Diğer şıklar: tease = takılmak; cease = durmak, son vermek; lease = kira sözleşmesi."
+},
+{
+"l": 1,
+"q": "Very careful to avoid mistakes or danger",
+"o": [
+"curious",
+"conscious",
+"cautious",
+"courteous"
+],
+"a": 2,
+"en": "Cautious = careful to avoid mistakes or danger. Other options: curious = eager to know or learn; conscious = aware of something; awake; courteous = polite and respectful.",
+"tr": "Cautious = temkinli, dikkatli. Diğer şıklar: curious = meraklı; conscious = bilinçli, farkında; courteous = nazik."
+},
+{
+"l": 1,
+"q": "To say that something will happen in the future",
+"o": [
+"prevent",
+"project",
+"protect",
+"predict"
+],
+"a": 3,
+"en": "Predict = to say what will happen in the future. Other options: protect = to keep safe from harm; project = a planned piece of work; prevent = to stop something from happening.",
+"tr": "Predict = tahmin etmek. Diğer şıklar: protect = korumak; project = proje; prevent = önlemek."
+},
+{
+"l": 1,
+"q": "A short, informal meeting to share quick updates",
+"o": [
+"cut-back",
+"check-out",
+"catch-up",
+"set-up"
+],
+"a": 2,
+"en": "Catch-up = a short informal meeting to share updates. Other options: check-out = leaving a hotel, or paying at a shop till; cut-back = a reduction, especially in spending; set-up = the way something is arranged.",
+"tr": "Catch-up = kısa bilgilendirme görüşmesi. Diğer şıklar: check-out = otelden çıkış; kasa; cut-back = kesinti; set-up = düzen, kurulum."
+},
+{
+"l": 1,
+"q": "Full of energy and enthusiasm",
+"o": [
+"pathetic",
+"energetic",
+"synthetic",
+"sympathetic"
+],
+"a": 1,
+"en": "Energetic = full of energy and enthusiasm. Other options: sympathetic = showing that you care about someone’s problems; pathetic = making you feel pity, or very poor in quality; synthetic = artificial, made by chemical processes.",
+"tr": "Energetic = enerjik. Diğer şıklar: sympathetic = anlayışlı, şefkatli; pathetic = acınası; berbat; synthetic = sentetik."
+},
+{
+"l": 1,
+"q": "To find out the truth about something by examining it",
+"o": [
+"instigate",
+"investigate",
+"integrate",
+"invigorate"
+],
+"a": 1,
+"en": "Investigate = to examine carefully to find the truth. Other options: invigorate = to give energy or strength; instigate = to start something, often trouble; integrate = to combine into a whole.",
+"tr": "Investigate = soruşturmak, araştırmak. Diğer şıklar: invigorate = canlandırmak; instigate = başlatmak, kışkırtmak; integrate = bütünleştirmek."
+},
+{
+"l": 1,
+"q": "Showing thanks for something",
+"o": [
+"greedy",
+"grating",
+"grateful",
+"graceful"
+],
+"a": 2,
+"en": "Grateful = feeling or showing thanks. Other options: graceful = moving in a smooth, elegant way; greedy = wanting more than you need; grating = harsh and irritating, especially a sound.",
+"tr": "Grateful = minnettar. Diğer şıklar: graceful = zarif; greedy = açgözlü; grating = tırmalayıcı, sinir bozucu."
+},
+{
+"l": 1,
+"q": "To make or become larger in amount",
+"o": [
+"decrease",
+"crease",
+"release",
+"increase"
+],
+"a": 3,
+"en": "Increase = to become larger in amount. Other options: decrease = to become smaller in amount; crease = a line made by folding; release = to let go or make available.",
+"tr": "Increase = artmak, artırmak. Diğer şıklar: decrease = azalmak; crease = kırışık, kat izi; release = serbest bırakmak, yayımlamak."
+},
+{
+"l": 1,
+"q": "A person who buys goods or services",
+"o": [
+"custodian",
+"consumer",
+"customer",
+"costume"
+],
+"a": 2,
+"en": "Customer = a person who buys goods or services. Other options: costume = clothes worn to look like someone else; custodian = a person responsible for looking after something; consumer = a person who buys and uses goods or services.",
+"tr": "Customer = müşteri. Diğer şıklar: costume = kostüm; custodian = bekçi, muhafız; consumer = tüketici."
+},
+{
+"l": 1,
+"q": "Clear and easy to understand",
+"o": [
+"stranded",
+"straightaway",
+"straightforward",
+"strenuous"
+],
+"a": 2,
+"en": "Straightforward = clear and easy to understand. Other options: straightaway = immediately; stranded = left without a way to move on; strenuous = needing great effort.",
+"tr": "Straightforward = açık, kolay anlaşılır. Diğer şıklar: straightaway = hemen; stranded = mahsur kalmış; strenuous = yorucu."
+},
+{
+"l": 1,
+"q": "To keep something at the same level or in good condition",
+"o": [
+"obtain",
+"contain",
+"maintain",
+"entertain"
+],
+"a": 2,
+"en": "Maintain = to keep in the same state or good condition. Other options: obtain = to get something; contain = to have something inside; entertain = to amuse people.",
+"tr": "Maintain = sürdürmek, korumak. Diğer şıklar: obtain = elde etmek; contain = içermek; entertain = eğlendirmek."
+},
+{
+"l": 1,
+"q": "Not likely to happen",
+"o": [
+"unlike",
+"unlucky",
+"untidy",
+"unlikely"
+],
+"a": 3,
+"en": "Unlikely = not likely to happen. Other options: unlucky = having bad luck; unlike = different from; untidy = not neat.",
+"tr": "Unlikely = olası olmayan. Diğer şıklar: unlucky = şanssız; unlike = -in aksine; untidy = dağınık."
+},
+{
+"l": 2,
+"q": "To make something seem less important than it is",
+"o": [
+"downgrade",
+"downplay",
+"downsize",
+"download"
+],
+"a": 1,
+"en": "Downplay = to make something seem less important. Other options: download = to copy data from the internet to a device; downsize = to reduce in size, especially staff numbers; downgrade = to reduce to a lower level.",
+"tr": "Downplay = önemsizmiş gibi göstermek. Diğer şıklar: download = indirmek; downsize = küçülmek, personel azaltmak; downgrade = seviyesini düşürmek."
+},
+{
+"l": 2,
+"q": "Willing to wait without becoming annoyed",
+"o": [
+"potent",
+"pageant",
+"patent",
+"patient"
+],
+"a": 3,
+"en": "Patient = able to wait calmly. Other options: potent = very powerful; patent = an official right to an invention; pageant = a public show or parade.",
+"tr": "Patient = sabırlı. Diğer şıklar: potent = güçlü, etkili; patent = patent; pageant = gösteri, yarışma."
+},
+{
+"l": 2,
+"q": "To gather information or opinions from many people",
+"o": [
+"surge",
+"survey",
+"surrender",
+"survive"
+],
+"a": 1,
+"en": "Survey = a set of questions to gather opinions. Other options: survive = to continue to live or exist; surge = a sudden large increase; surrender = to give up.",
+"tr": "Survey = anket. Diğer şıklar: survive = hayatta kalmak; surge = ani artış; surrender = teslim olmak."
+},
+{
+"l": 2,
+"q": "A feeling of worry about something uncertain",
+"o": [
+"anxiety",
+"antiquity",
+"anxious",
+"ambiguity"
+],
+"a": 0,
+"en": "Anxiety = a feeling of worry about something uncertain. Other options: anxious = worried and nervous; ambiguity = the quality of having more than one meaning; antiquity = the ancient past.",
+"tr": "Anxiety = kaygı, endişe. Diğer şıklar: anxious = endişeli; ambiguity = belirsizlik, muğlaklık; antiquity = antik çağ."
+},
+{
+"l": 2,
+"q": "To officially approve something",
+"o": [
+"notify",
+"rectify",
+"gratify",
+"ratify"
+],
+"a": 3,
+"en": "Ratify = to officially approve. Other options: rectify = to correct something wrong; gratify = to please or satisfy; notify = to inform officially.",
+"tr": "Ratify = onaylamak. Diğer şıklar: rectify = düzeltmek; gratify = memnun etmek; notify = bildirmek."
+},
+{
+"l": 2,
+"q": "To correct something that is wrong",
+"o": [
+"rectify",
+"testify",
+"ratify",
+"certify"
+],
+"a": 0,
+"en": "Rectify = to correct something wrong. Other options: ratify = to officially approve; certify = to officially confirm that something is true; testify = to give evidence, especially in court.",
+"tr": "Rectify = düzeltmek. Diğer şıklar: ratify = onaylamak; certify = onaylamak, belgelemek; testify = tanıklık etmek."
+},
+{
+"l": 2,
+"q": "Unfair treatment of a group of people",
+"o": [
+"discretion",
+"discrimination",
+"dissemination",
+"determination"
+],
+"a": 1,
+"en": "Discrimination = unfair treatment of a group of people. Other options: determination = firmness of purpose; dissemination = the spreading of information; discretion = freedom to decide; also tact and privacy.",
+"tr": "Discrimination = ayrımcılık. Diğer şıklar: determination = kararlılık; dissemination = yayma, dağıtma; discretion = takdir yetkisi; ağzı sıkılık."
+},
+{
+"l": 2,
+"q": "The freedom to decide what should be done",
+"o": [
+"discretion",
+"discrepancy",
+"distraction",
+"direction"
+],
+"a": 0,
+"en": "Discretion = freedom to decide; also tact and privacy. Other options: discrepancy = a difference between things that should match; direction = the way something is moving or facing; distraction = something that takes your attention away.",
+"tr": "Discretion = takdir yetkisi; ağzı sıkılık. Diğer şıklar: discrepancy = tutarsızlık; direction = yön; distraction = dikkat dağıtan şey."
+},
+{
+"l": 2,
+"q": "Able to be seen or noticed easily",
+"o": [
+"conscientious",
+"continuous",
+"contiguous",
+"conspicuous"
+],
+"a": 3,
+"en": "Conspicuous = easy to see or notice. Other options: contiguous = sharing a border; next to each other; continuous = without a break or interruption; conscientious = careful to do work thoroughly and well.",
+"tr": "Conspicuous = göze çarpan, dikkat çekici. Diğer şıklar: contiguous = bitişik; continuous = sürekli, kesintisiz; conscientious = vicdanlı, işini titizlikle yapan."
+},
+{
+"l": 2,
+"q": "Careful to do work thoroughly and well",
+"o": [
+"conscious",
+"contentious",
+"conscientious",
+"conspicuous"
+],
+"a": 2,
+"en": "Conscientious = careful to do work thoroughly and well. Other options: conscious = aware of something; awake; contentious = likely to cause disagreement; conspicuous = easy to see or notice.",
+"tr": "Conscientious = vicdanlı, işini titizlikle yapan. Diğer şıklar: conscious = bilinçli, farkında; contentious = tartışmalı; conspicuous = göze çarpan, dikkat çekici."
+},
+{
+"l": 2,
+"q": "Likely to cause disagreement or argument",
+"o": [
+"contentious",
+"continuous",
+"contagious",
+"conscientious"
+],
+"a": 0,
+"en": "Contentious = likely to cause disagreement. Other options: conscientious = careful to do work thoroughly and well; contagious = spreading easily from person to person; continuous = without a break or interruption.",
+"tr": "Contentious = tartışmalı. Diğer şıklar: conscientious = vicdanlı, işini titizlikle yapan; contagious = bulaşıcı; continuous = sürekli, kesintisiz."
+},
+{
+"l": 2,
+"q": "To persuade someone to do something by offering a reward",
+"o": [
+"incite",
+"incorporate",
+"incentivise",
+"incriminate"
+],
+"a": 2,
+"en": "Incentivise = to motivate with a reward. Other options: incite = to encourage violent or unlawful behaviour; incorporate = to include as part of something; incriminate = to make someone appear guilty.",
+"tr": "Incentivise = teşvik etmek. Diğer şıklar: incite = kışkırtmak; incorporate = dahil etmek; incriminate = suçlu göstermek."
+},
+{
+"l": 2,
+"q": "To introduce a new system or plan and make it work",
+"o": [
+"impede",
+"implement",
+"implore",
+"implicate"
+],
+"a": 1,
+"en": "Implement = to put a plan or system into action. Other options: implicate = to show someone is involved in a crime; impede = to slow down or block progress; implore = to beg someone urgently.",
+"tr": "Implement = uygulamak, hayata geçirmek. Diğer şıklar: implicate = suça karıştırmak; impede = engellemek; implore = yalvarmak."
+},
+{
+"l": 2,
+"q": "To slow down or block progress",
+"o": [
+"impose",
+"impede",
+"implement",
+"impel"
+],
+"a": 1,
+"en": "Impede = to slow down or block progress. Other options: implement = to put a plan or system into action; impel = to drive or force someone to act; impose = to force a rule or burden on someone.",
+"tr": "Impede = engellemek. Diğer şıklar: implement = uygulamak, hayata geçirmek; impel = zorlamak, itmek; impose = dayatmak."
+},
+{
+"l": 2,
+"q": "Clear, sharp and easy to remember",
+"o": [
+"vapid",
+"vivid",
+"valid",
+"void"
+],
+"a": 1,
+"en": "Vivid = clear, bright and easy to remember. Other options: valid = legally or logically acceptable; void = empty, or not legally valid; vapid = dull and lacking interest.",
+"tr": "Vivid = canlı. Diğer şıklar: valid = geçerli; void = boş; geçersiz; vapid = sıkıcı, yavan."
+},
+{
+"l": 3,
+"q": "Lacking flavour, energy or interest",
+"o": [
+"valid",
+"vivid",
+"vapid",
+"rapid"
+],
+"a": 2,
+"en": "Vapid = dull and lacking interest. Other options: vivid = clear, bright and easy to remember; valid = legally or logically acceptable; rapid = very fast.",
+"tr": "Vapid = sıkıcı, yavan. Diğer şıklar: vivid = canlı; valid = geçerli; rapid = hızlı."
+},
+{
+"l": 3,
+"q": "Hidden or not yet developed",
+"o": [
+"blatant",
+"latent",
+"lenient",
+"patent"
+],
+"a": 1,
+"en": "Latent = hidden, not yet developed. Other options: blatant = obvious and shameless; patent = an official right to an invention; lenient = tolerant; not strict.",
+"tr": "Latent = gizli, örtük. Diğer şıklar: blatant = bariz, utanmazca; patent = patent; lenient = hoşgörülü."
+},
+{
+"l": 3,
+"q": "Tolerant; not strict in punishing",
+"o": [
+"latent",
+"salient",
+"lenient",
+"resilient"
+],
+"a": 2,
+"en": "Lenient = tolerant; not strict. Other options: latent = hidden, not yet developed; salient = most noticeable or important; resilient = able to recover quickly.",
+"tr": "Lenient = hoşgörülü. Diğer şıklar: latent = gizli, örtük; salient = göze çarpan, en önemli; resilient = dayanıklı, çabuk toparlanan."
+},
+{
+"l": 3,
+"q": "Showing a lack of respect for something serious or sacred",
+"o": [
+"irresolute",
+"irrelevant",
+"reverent",
+"irreverent"
+],
+"a": 3,
+"en": "Irreverent = disrespectful towards serious things. Other options: irrelevant = not connected to the matter; reverent = showing deep respect; irresolute = uncertain how to act.",
+"tr": "Irreverent = saygısız. Diğer şıklar: irrelevant = alakasız; reverent = saygılı, hürmetkâr; irresolute = kararsız."
+},
+{
+"l": 3,
+"q": "Unable to make decisions",
+"o": [
+"indecisive",
+"incisive",
+"divisive",
+"derisive"
+],
+"a": 0,
+"en": "Indecisive = unable to make decisions. Other options: incisive = sharp and clear in thinking; derisive = mocking; showing contempt; divisive = causing disagreement between people.",
+"tr": "Indecisive = kararsız. Diğer şıklar: incisive = keskin, net; derisive = alaycı, küçümseyici; divisive = bölücü, ayrılığa yol açan."
+},
+{
+"l": 3,
+"q": "Sharp and clear in thinking or expression",
+"o": [
+"decisive",
+"incisive",
+"indecisive",
+"invasive"
+],
+"a": 1,
+"en": "Incisive = sharp and clear in thinking. Other options: indecisive = unable to make decisions; decisive = able to make decisions quickly and firmly; invasive = spreading in a harmful way; intrusive.",
+"tr": "Incisive = keskin, net. Diğer şıklar: indecisive = kararsız; decisive = kararlı, belirleyici; invasive = istilacı; müdahaleci."
+},
+{
+"l": 3,
+"q": "Causing disagreement between people",
+"o": [
+"devious",
+"derisive",
+"divisive",
+"decisive"
+],
+"a": 2,
+"en": "Divisive = causing disagreement between people. Other options: decisive = able to make decisions quickly and firmly; derisive = mocking; showing contempt; devious = clever in dishonest ways.",
+"tr": "Divisive = bölücü, ayrılığa yol açan. Diğer şıklar: decisive = kararlı, belirleyici; derisive = alaycı, küçümseyici; devious = sinsi, dolambaçlı."
+},
+{
+"l": 3,
+"q": "To criticise someone strongly and formally",
+"o": [
+"reprieve",
+"remand",
+"reprise",
+"reprimand"
+],
+"a": 3,
+"en": "Reprimand = to criticise formally. Other options: remand = to send someone back into custody; reprieve = a short break from something unpleasant; reprise = a repeat of a performance or piece.",
+"tr": "Reprimand = azarlamak, kınamak. Diğer şıklar: remand = tutukluluğun devamına karar vermek; reprieve = erteleme, nefes alma; reprise = tekrar."
+},
+{
+"l": 3,
+"q": "A short break from something unpleasant",
+"o": [
+"retrieve",
+"reprieve",
+"reprimand",
+"reproach"
+],
+"a": 1,
+"en": "Reprieve = a short break from something unpleasant. Other options: reprimand = to criticise formally; reproach = to express disappointment in someone; retrieve = to get something back.",
+"tr": "Reprieve = erteleme, nefes alma. Diğer şıklar: reprimand = azarlamak, kınamak; reproach = sitem etmek; retrieve = geri almak."
+},
+{
+"l": 3,
+"q": "To make something seem better or more valuable than it is",
+"o": [
+"embezzle",
+"embody",
+"embolden",
+"embellish"
+],
+"a": 3,
+"en": "Embellish = to make something seem better than it is; to decorate. Other options: embezzle = to steal money you are responsible for; embody = to represent an idea or quality; embolden = to give someone courage.",
+"tr": "Embellish = süslemek, abartmak. Diğer şıklar: embezzle = zimmetine geçirmek; embody = somutlaştırmak, temsil etmek; embolden = cesaretlendirmek."
+},
+{
+"l": 3,
+"q": "To steal money that you are responsible for looking after",
+"o": [
+"embellish",
+"embezzle",
+"embark",
+"emboss"
+],
+"a": 1,
+"en": "Embezzle = to steal money you are responsible for. Other options: embellish = to make something seem better than it is; to decorate; emboss = to carve a raised design onto a surface; embark = to start something new; to get on a ship.",
+"tr": "Embezzle = zimmetine geçirmek. Diğer şıklar: embellish = süslemek, abartmak; emboss = kabartma yapmak; embark = (bir işe) girişmek; gemiye binmek."
+},
+{
+"l": 3,
+"q": "Hard-working and careful; persistent in effort",
+"o": [
+"arduous",
+"ambiguous",
+"assiduous",
+"assertive"
+],
+"a": 2,
+"en": "Assiduous = hard-working and persistent. Other options: arduous = needing a lot of effort and hard work; ambiguous = open to more than one meaning; assertive = confident and direct in stating your views.",
+"tr": "Assiduous = çalışkan, gayretli. Diğer şıklar: arduous = zahmetli, çetin; ambiguous = belirsiz, muğlak; assertive = kendinden emin, iddialı."
+},
+{
+"l": 3,
+"q": "Needing a lot of effort and hard work",
+"o": [
+"assiduous",
+"arduous",
+"ardent",
+"ardour"
+],
+"a": 1,
+"en": "Arduous = needing a lot of effort and hard work. Other options: assiduous = hard-working and persistent; ardent = very enthusiastic and passionate; ardour = great enthusiasm or passion.",
+"tr": "Arduous = zahmetli, çetin. Diğer şıklar: assiduous = çalışkan, gayretli; ardent = ateşli, tutkulu; ardour = şevk, tutku."
 }
 ]

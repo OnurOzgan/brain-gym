@@ -823,5 +823,280 @@
 "tr": "Gerald e-posta kullanmadığı için Priya her pazar akşamı onu arayıp nöbet saatlerini bildirmeyi kabul etti."
 }
 ]
+},
+{
+"l": 1,
+"title": "The new coffee machine",
+"text": "On Monday morning a new coffee machine arrived in the fifth-floor kitchen. It replaced the old one, which had broken twice in October. The new machine makes six different drinks and takes both cards and phones, but not cash. Facilities manager Joanna sent an email asking everyone to rinse the milk jug after use and to report any problems to her team on extension 214. By Wednesday, the most popular drink was the flat white, and a small queue formed every day at about 10am.",
+"qs": [
+{
+"q": "Which floor is the kitchen on?",
+"o": [
+"Third",
+"Fourth",
+"Fifth",
+"Sixth"
+],
+"a": 2,
+"en": "The machine arrived in the fifth-floor kitchen.",
+"tr": "Makine beşinci kattaki mutfağa geldi."
+},
+{
+"q": "How many times had the old machine broken in October?",
+"o": [
+"Once",
+"Twice",
+"Three times",
+"Four times"
+],
+"a": 1,
+"en": "It had broken twice in October.",
+"tr": "Eski makine Ekim’de iki kez bozulmuştu."
+},
+{
+"q": "Which payment does the new machine NOT accept?",
+"o": [
+"Cards",
+"Phones",
+"Cash",
+"None — it takes all three"
+],
+"a": 2,
+"en": "It takes cards and phones, but not cash.",
+"tr": "Kart ve telefon kabul ediyor ama nakit kabul etmiyor."
+},
+{
+"q": "Which extension should problems be reported to?",
+"o": [
+"124",
+"214",
+"241",
+"412"
+],
+"a": 1,
+"en": "Joanna asked people to call extension 214.",
+"tr": "Joanna sorunların 214 numaralı dahiliye bildirilmesini istedi."
+}
+]
+},
+{
+"l": 2,
+"title": "The Silk Road",
+"text": "The Silk Road was not a single road but a network of trade routes linking China with the Mediterranean for more than 1,500 years. It took its name from Chinese silk, which was highly prized in Rome, but many other goods travelled along it: spices, glass, horses, paper and precious metals. Ideas moved too. Buddhism spread from India into China along these routes, and papermaking reached the Islamic world in the eighth century before later arriving in Europe. Few merchants travelled the whole distance; instead, goods passed from trader to trader through cities such as Samarkand and Kashgar. Caravanserais — roadside inns with space for camels — offered shelter, and many survive in Turkey today.",
+"qs": [
+{
+"q": "Why was it called the Silk Road?",
+"o": [
+"It was paved with silk",
+"Chinese silk was highly prized in Rome",
+"Silk was the only good traded",
+"A merchant called Silk founded it"
+],
+"a": 1,
+"en": "It was named after Chinese silk, which was highly prized in Rome.",
+"tr": "Adını Roma’da çok değerli olan Çin ipeğinden aldı."
+},
+{
+"q": "Which religion spread from India to China along the routes?",
+"o": [
+"Islam",
+"Christianity",
+"Buddhism",
+"Hinduism"
+],
+"a": 2,
+"en": "Buddhism spread from India into China.",
+"tr": "Budizm Hindistan’dan Çin’e yayıldı."
+},
+{
+"q": "How did most goods travel the full distance?",
+"o": [
+"One merchant carried them all the way",
+"They passed from trader to trader",
+"By sea only",
+"They were sent by government couriers"
+],
+"a": 1,
+"en": "Few merchants travelled the whole way; goods passed from trader to trader.",
+"tr": "Pek az tüccar yolun tamamını kat etti; mallar tüccardan tüccara geçti."
+},
+{
+"q": "What were caravanserais?",
+"o": [
+"Market squares",
+"Roadside inns with space for camels",
+"Silk factories",
+"Border checkpoints"
+],
+"a": 1,
+"en": "They were roadside inns with room for camels.",
+"tr": "Develer için yeri olan yol kenarı hanlarıydı."
+}
+]
+},
+{
+"l": 2,
+"title": "Feedback that works",
+"text": "Researchers at a London business school followed 300 managers for a year to see what kind of feedback helped employees improve. The most effective feedback had three features. First, it was specific: “your summary slide was too long” worked better than “the presentation needs work”. Second, it came soon — within 48 hours of the event. Third, it focused on behaviour that the person could change, not on personality. Surprisingly, the ratio of praise to criticism mattered less than expected. Employees who received frequent, specific comments improved most, whether the comments were positive or negative. The study’s authors recommend short, regular conversations rather than relying on the annual review.",
+"qs": [
+{
+"q": "How many managers were followed?",
+"o": [
+"30",
+"130",
+"300",
+"3,000"
+],
+"a": 2,
+"en": "The researchers followed 300 managers for a year.",
+"tr": "Araştırmacılar 300 yöneticiyi bir yıl boyunca izledi."
+},
+{
+"q": "Within what time should feedback ideally come?",
+"o": [
+"24 hours",
+"48 hours",
+"One week",
+"One month"
+],
+"a": 1,
+"en": "Effective feedback came within 48 hours of the event.",
+"tr": "Etkili geri bildirim olaydan sonraki 48 saat içinde verildi."
+},
+{
+"q": "What mattered less than the researchers expected?",
+"o": [
+"How specific the feedback was",
+"How quickly it came",
+"The ratio of praise to criticism",
+"Whether it focused on behaviour"
+],
+"a": 2,
+"en": "The praise-to-criticism ratio mattered less than expected.",
+"tr": "Övgü-eleştiri oranı beklenenden daha az önemliydi."
+},
+{
+"q": "What do the authors recommend?",
+"o": [
+"A longer annual review",
+"Short, regular conversations",
+"Written feedback only",
+"Feedback from peers only"
+],
+"a": 1,
+"en": "They recommend short, regular conversations instead of relying on the annual review.",
+"tr": "Yıllık değerlendirmeye güvenmek yerine kısa ve düzenli konuşmalar öneriyorlar."
+}
+]
+},
+{
+"l": 3,
+"title": "Why bridges hum",
+"text": "In June 2000, crowds crossing London’s new Millennium Bridge on its opening day noticed it swaying from side to side. Engineers later explained the cause, known as “synchronous lateral excitation”. When a bridge moves slightly sideways, walkers instinctively adjust their steps to keep their balance, and in doing so they push in time with the movement — making it larger. The more people on the bridge, the stronger the effect, and above a critical number of walkers the swaying grew suddenly. The bridge closed two days after opening. Engineers fitted 37 viscous dampers, which work like car shock absorbers, along with other dampers, and it reopened in February 2002. The problem had not been predicted because standard design codes considered only vertical footfall forces.",
+"qs": [
+{
+"q": "When did the Millennium Bridge first open?",
+"o": [
+"June 2000",
+"December 2000",
+"February 2002",
+"June 2002"
+],
+"a": 0,
+"en": "It opened in June 2000.",
+"tr": "Köprü Haziran 2000’de açıldı."
+},
+{
+"q": "Why did the swaying increase?",
+"o": [
+"Strong winds",
+"Walkers adjusted their steps in time with the movement",
+"Faulty steel",
+"Traffic vibration"
+],
+"a": 1,
+"en": "Walkers adjusted their steps in time with the movement, making it larger.",
+"tr": "Yürüyenler adımlarını harekete uydurdukça salınım büyüdü."
+},
+{
+"q": "How many viscous dampers were fitted?",
+"o": [
+"17",
+"27",
+"37",
+"47"
+],
+"a": 2,
+"en": "Engineers fitted 37 viscous dampers.",
+"tr": "Mühendisler 37 viskoz sönümleyici taktı."
+},
+{
+"q": "Why wasn’t the problem predicted?",
+"o": [
+"The bridge was built too quickly",
+"Design codes only considered vertical footfall forces",
+"Nobody tested it with people",
+"The engineers ignored warnings"
+],
+"a": 1,
+"en": "Standard codes considered only vertical forces from footsteps.",
+"tr": "Standart tasarım kuralları yalnızca adımların dikey kuvvetlerini dikkate alıyordu."
+}
+]
+},
+{
+"l": 3,
+"title": "The four-day week trial",
+"text": "In 2022, 61 British companies took part in a six-month trial of a four-day working week, with no loss of pay. Around 2,900 employees were involved, from small marketing agencies to a fish-and-chip shop. Firms were not required to cut hours in the same way: some gave everyone Fridays off, others staggered days, and a few set annual hours targets. At the end of the trial, 56 of the 61 companies said they would continue, at least for now. Employees reported less burnout and better sleep, and the number of people leaving fell sharply compared with the same period a year earlier. Revenue stayed broadly the same on average. Critics noted that the companies had volunteered, so they may have been better suited to the change than a typical firm.",
+"qs": [
+{
+"q": "How many companies took part?",
+"o": [
+"29",
+"56",
+"61",
+"2,900"
+],
+"a": 2,
+"en": "61 British companies took part; 2,900 was the number of employees.",
+"tr": "61 İngiliz şirketi katıldı; 2.900 ise çalışan sayısıydı."
+},
+{
+"q": "How long did the trial last?",
+"o": [
+"Three months",
+"Six months",
+"One year",
+"Two years"
+],
+"a": 1,
+"en": "It was a six-month trial.",
+"tr": "Deneme altı ay sürdü."
+},
+{
+"q": "How many companies said they would continue?",
+"o": [
+"All 61",
+"56",
+"45",
+"Fewer than half"
+],
+"a": 1,
+"en": "56 of the 61 said they would continue, at least for now.",
+"tr": "61 şirketten 56’sı en azından şimdilik devam edeceğini söyledi."
+},
+{
+"q": "What was the critics’ main concern?",
+"o": [
+"Revenue fell sharply",
+"Employees worked longer days",
+"The companies had volunteered, so may not be typical",
+"The trial was too short to measure sleep"
+],
+"a": 2,
+"en": "The firms volunteered, so they might suit the change better than typical firms.",
+"tr": "Şirketler gönüllü katıldığı için değişime tipik bir firmadan daha uygun olabilirlerdi."
+}
+]
 }
 ]

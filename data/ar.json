@@ -950,5 +950,607 @@
 "a": 1,
 "en": "Frank Gehry’s building opened in 1997 and transformed Bilbao’s image.",
 "tr": "Frank Gehry’nin tasarladığı bina 1997’de açıldı ve Bilbao’nun imajını değiştirdi."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Who painted “The Night Watch” (1642)?",
+"o": [
+"Rembrandt",
+"Vermeer",
+"Rubens",
+"Van Dyck"
+],
+"a": 0,
+"en": "Rembrandt’s huge group portrait hangs in the Rijksmuseum, Amsterdam.",
+"tr": "Rembrandt’ın dev grup portresi Amsterdam’daki Rijksmuseum’da sergileniyor."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Andy Warhol is the best-known figure of which movement?",
+"o": [
+"Cubism",
+"Pop Art",
+"Surrealism",
+"Impressionism"
+],
+"a": 1,
+"en": "Warhol’s Campbell’s Soup Cans and Marilyn prints made him the face of Pop Art.",
+"tr": "Warhol, Campbell’s Çorba Kutuları ve Marilyn baskılarıyla Pop Art’ın simgesi oldu."
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Which Dutch artist is famous for paintings of sunflowers?",
+"o": [
+"Rembrandt",
+"Vincent van Gogh",
+"Piet Mondrian",
+"M. C. Escher"
+],
+"a": 1,
+"en": "Van Gogh painted several Sunflowers canvases in Arles in 1888–89.",
+"tr": "Van Gogh 1888–89’da Arles’da birkaç Ayçiçekleri tablosu yaptı."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Piet Mondrian is known for paintings made of…",
+"o": [
+"swirling brushstrokes",
+"black grid lines and blocks of primary colours",
+"dots of colour",
+"melting objects"
+],
+"a": 1,
+"en": "Mondrian’s abstract grids use only black lines, white, and red, yellow and blue.",
+"tr": "Mondrian’ın soyut ızgaraları yalnızca siyah çizgiler, beyaz ve kırmızı, sarı, mavi kullanır."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Who painted “The Great Wave off Kanagawa”?",
+"o": [
+"Hiroshige",
+"Hokusai",
+"Utamaro",
+"Sesshū"
+],
+"a": 1,
+"en": "Katsushika Hokusai made this famous woodblock print around 1831.",
+"tr": "Katsushika Hokusai bu ünlü ağaç baskıyı 1831 civarında yaptı."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Georges Seurat created pictures from tiny dots of colour. The technique is called…",
+"o": [
+"Pointillism",
+"Fauvism",
+"Cubism",
+"Futurism"
+],
+"a": 0,
+"en": "Pointillism — the eye blends the dots. See A Sunday on La Grande Jatte.",
+"tr": "Puantilizm; göz noktaları birleştirir. Örnek: La Grande Jatte Adası’nda Bir Pazar."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which Turkish painter is famous for portraits of Atatürk and scenes of Istanbul, and led the “1914 Generation”?",
+"o": [
+"Osman Hamdi Bey",
+"İbrahim Çallı",
+"Bedri Rahmi Eyüboğlu",
+"Abidin Dino"
+],
+"a": 1,
+"en": "İbrahim Çallı was a leading figure of the Çallı (1914) Generation of Turkish Impressionists.",
+"tr": "İbrahim Çallı, Türk izlenimcilerinden oluşan Çallı (1914) Kuşağı’nın önde gelen ismiydi."
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Edward Hopper’s “Nighthawks” shows people in…",
+"o": [
+"a late-night diner",
+"a train station",
+"a theatre",
+"a park"
+],
+"a": 0,
+"en": "Nighthawks (1942) shows customers in a brightly lit diner on a dark street.",
+"tr": "Nighthawks (1942), karanlık bir sokaktaki aydınlık bir lokantadaki müşterileri gösterir."
+},
+{
+"l": 3,
+"cat": "Painting",
+"q": "Which artist painted “The Arnolfini Portrait” (1434)?",
+"o": [
+"Jan van Eyck",
+"Hieronymus Bosch",
+"Pieter Bruegel",
+"Albrecht Dürer"
+],
+"a": 0,
+"en": "Jan van Eyck — famous for the tiny convex mirror reflecting the room. It’s in the National Gallery, London.",
+"tr": "Jan van Eyck; odayı yansıtan küçük dışbükey aynasıyla ünlüdür. Londra’daki National Gallery’de."
+},
+{
+"l": 3,
+"cat": "Painting",
+"q": "Caravaggio is known for dramatic contrasts of light and dark. What is this technique called?",
+"o": [
+"Sfumato",
+"Chiaroscuro",
+"Impasto",
+"Fresco"
+],
+"a": 1,
+"en": "Chiaroscuro (Italian: light-dark). Sfumato is Leonardo’s soft blending.",
+"tr": "Chiaroscuro (İtalyanca: aydınlık-karanlık). Sfumato ise Leonardo’nun yumuşak geçiş tekniğidir."
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Who directed “Jaws” (1975), often called the first summer blockbuster?",
+"o": [
+"George Lucas",
+"Steven Spielberg",
+"Ridley Scott",
+"James Cameron"
+],
+"a": 1,
+"en": "Steven Spielberg; its success shaped how Hollywood releases big films.",
+"tr": "Steven Spielberg; başarısı Hollywood’un büyük filmleri vizyona sokma biçimini değiştirdi."
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Who directed “Titanic” (1997) and “Avatar” (2009)?",
+"o": [
+"James Cameron",
+"Christopher Nolan",
+"Peter Jackson",
+"Ridley Scott"
+],
+"a": 0,
+"en": "James Cameron directed both.",
+"tr": "İkisini de James Cameron yönetti."
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Which film series features the wizard school Hogwarts?",
+"o": [
+"The Lord of the Rings",
+"Harry Potter",
+"Narnia",
+"Fantastic Mr Fox"
+],
+"a": 1,
+"en": "Based on J. K. Rowling’s novels.",
+"tr": "J. K. Rowling’in romanlarına dayanır."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which director made “Pulp Fiction” (1994)?",
+"o": [
+"Quentin Tarantino",
+"the Coen brothers",
+"David Fincher",
+"Guy Ritchie"
+],
+"a": 0,
+"en": "Tarantino’s film won the Palme d’Or in 1994.",
+"tr": "Tarantino’nun filmi 1994’te Altın Palmiye kazandı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Christopher Nolan won his first Best Director Oscar for which film?",
+"o": [
+"Inception",
+"Interstellar",
+"Oppenheimer",
+"Dunkirk"
+],
+"a": 2,
+"en": "Oppenheimer won seven Oscars in 2024, including Best Picture and Director.",
+"tr": "Oppenheimer 2024’te En İyi Film ve Yönetmen dahil yedi Oscar kazandı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which Turkish film by Yılmaz Güney won the Palme d’Or in 1982?",
+"o": [
+"Sürü",
+"Yol",
+"Umut",
+"Duvar"
+],
+"a": 1,
+"en": "Yol (The Way) shared the Palme d’Or with Costa-Gavras’s Missing.",
+"tr": "Yol, Altın Palmiye’yi Costa-Gavras’ın Missing filmiyle paylaştı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which silent-film star created the character “the Tramp”?",
+"o": [
+"Buster Keaton",
+"Charlie Chaplin",
+"Harold Lloyd",
+"Stan Laurel"
+],
+"a": 1,
+"en": "Charlie Chaplin’s Tramp appeared in films like The Kid and Modern Times.",
+"tr": "Charlie Chaplin’in Şarlo karakteri The Kid ve Modern Zamanlar gibi filmlerde yer aldı."
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which director is known as the “Master of Suspense”?",
+"o": [
+"Stanley Kubrick",
+"Alfred Hitchcock",
+"Orson Welles",
+"Fritz Lang"
+],
+"a": 1,
+"en": "Hitchcock made Psycho, Vertigo and Rear Window.",
+"tr": "Hitchcock; Sapık, Vertigo ve Arka Pencere’yi yaptı."
+},
+{
+"l": 3,
+"cat": "Film",
+"q": "Who directed “2001: A Space Odyssey” (1968)?",
+"o": [
+"Stanley Kubrick",
+"Ridley Scott",
+"Andrei Tarkovsky",
+"George Lucas"
+],
+"a": 0,
+"en": "Stanley Kubrick, co-written with Arthur C. Clarke.",
+"tr": "Stanley Kubrick; senaryoyu Arthur C. Clarke ile birlikte yazdı."
+},
+{
+"l": 3,
+"cat": "Film",
+"q": "“Once Upon a Time in Anatolia” (2011) won which prize at Cannes?",
+"o": [
+"Palme d’Or",
+"Grand Prix",
+"Best Director",
+"Jury Prize"
+],
+"a": 1,
+"en": "Nuri Bilge Ceylan’s film shared the Grand Prix; he later won the Palme d’Or for Winter Sleep.",
+"tr": "Nuri Bilge Ceylan’ın filmi Büyük Ödül’ü paylaştı; yönetmen daha sonra Kış Uykusu ile Altın Palmiye kazandı."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “Harry Potter and the Philosopher’s Stone”?",
+"o": [
+"J. R. R. Tolkien",
+"J. K. Rowling",
+"Roald Dahl",
+"Philip Pullman"
+],
+"a": 1,
+"en": "J. K. Rowling; it was published in 1997.",
+"tr": "J. K. Rowling; 1997’de yayımlandı."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Sherlock Holmes was created by…",
+"o": [
+"Agatha Christie",
+"Arthur Conan Doyle",
+"Charles Dickens",
+"Edgar Allan Poe"
+],
+"a": 1,
+"en": "Arthur Conan Doyle; Holmes first appeared in A Study in Scarlet (1887).",
+"tr": "Arthur Conan Doyle; Holmes ilk kez Kızıl Dosya’da (1887) göründü."
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “Oliver Twist” and “A Christmas Carol”?",
+"o": [
+"Charles Dickens",
+"Thomas Hardy",
+"Jane Austen",
+"Oscar Wilde"
+],
+"a": 0,
+"en": "Charles Dickens, the great Victorian novelist.",
+"tr": "Büyük Viktorya dönemi romancısı Charles Dickens."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Who wrote “Saatleri Ayarlama Enstitüsü” (The Time Regulation Institute)?",
+"o": [
+"Oğuz Atay",
+"Ahmet Hamdi Tanpınar",
+"Peyami Safa",
+"Halit Ziya Uşaklıgil"
+],
+"a": 1,
+"en": "Ahmet Hamdi Tanpınar’s satirical novel was published in 1961.",
+"tr": "Ahmet Hamdi Tanpınar’ın hiciv romanı 1961’de yayımlandı."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Which Turkish writer wrote “Kürk Mantolu Madonna” (Madonna in a Fur Coat)?",
+"o": [
+"Sabahattin Ali",
+"Orhan Kemal",
+"Sait Faik",
+"Halide Edib"
+],
+"a": 0,
+"en": "Sabahattin Ali’s 1943 novel became an international bestseller decades later.",
+"tr": "Sabahattin Ali’nin 1943 tarihli romanı yıllar sonra uluslararası çok satan oldu."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Who wrote “Tutunamayanlar” (The Disconnected)?",
+"o": [
+"Oğuz Atay",
+"Yusuf Atılgan",
+"Bilge Karasu",
+"Orhan Pamuk"
+],
+"a": 0,
+"en": "Oğuz Atay’s 1972 novel is a landmark of modern Turkish literature.",
+"tr": "Oğuz Atay’ın 1972 tarihli romanı modern Türk edebiyatının dönüm noktalarındandır."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Gabriel García Márquez is most associated with which style?",
+"o": [
+"Magic realism",
+"Stream of consciousness",
+"Gothic horror",
+"Minimalism"
+],
+"a": 0,
+"en": "Magic realism blends everyday reality with magical events.",
+"tr": "Büyülü gerçekçilik, gündelik gerçeklikle büyülü olayları harmanlar."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Who wrote the dystopian novel “Brave New World” (1932)?",
+"o": [
+"George Orwell",
+"Aldous Huxley",
+"Ray Bradbury",
+"H. G. Wells"
+],
+"a": 1,
+"en": "Aldous Huxley. Orwell wrote Nineteen Eighty-Four.",
+"tr": "Aldous Huxley. Bin Dokuz Yüz Seksen Dört’ü ise Orwell yazdı."
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Which Shakespeare play includes the line “To be, or not to be”?",
+"o": [
+"Macbeth",
+"Hamlet",
+"King Lear",
+"Othello"
+],
+"a": 1,
+"en": "Hamlet’s famous soliloquy in Act 3.",
+"tr": "Hamlet’in 3. perdedeki ünlü monoloğu."
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "Who wrote “The Divine Comedy”, with its journey through Hell, Purgatory and Paradise?",
+"o": [
+"Petrarch",
+"Boccaccio",
+"Dante Alighieri",
+"Virgil"
+],
+"a": 2,
+"en": "Dante wrote it in the early 1300s; Virgil appears as his guide.",
+"tr": "Dante eseri 1300’lerin başında yazdı; Vergilius rehberi olarak görünür."
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "Which poet wrote “The Waste Land” (1922)?",
+"o": [
+"W. B. Yeats",
+"T. S. Eliot",
+"Ezra Pound",
+"W. H. Auden"
+],
+"a": 1,
+"en": "T. S. Eliot’s poem is a cornerstone of modernist poetry.",
+"tr": "T. S. Eliot’ın şiiri modernist şiirin temel taşlarındandır."
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "The term “Kafkaesque” describes situations that are…",
+"o": [
+"romantic and dreamy",
+"nightmarishly complex and bureaucratic",
+"funny and light",
+"heroic"
+],
+"a": 1,
+"en": "From Franz Kafka’s novels, like The Trial, where people face absurd, faceless systems.",
+"tr": "Franz Kafka’nın Dava gibi romanlarından gelir; insanın absürt, yüzsüz sistemlerle karşılaşması."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Which composer wrote “The Nutcracker” ballet?",
+"o": [
+"Tchaikovsky",
+"Mozart",
+"Chopin",
+"Vivaldi"
+],
+"a": 0,
+"en": "Tchaikovsky’s The Nutcracker premiered in 1892.",
+"tr": "Çaykovski’nin Fındıkkıran balesi 1892’de prömiyer yaptı."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Which singer was known as the “King of Pop”?",
+"o": [
+"Elvis Presley",
+"Michael Jackson",
+"Prince",
+"Freddie Mercury"
+],
+"a": 1,
+"en": "Michael Jackson; Thriller (1982) is one of the best-selling albums ever. Elvis was the “King of Rock and Roll”.",
+"tr": "Michael Jackson; Thriller (1982) tüm zamanların en çok satan albümlerinden. Elvis ise “Rock and Roll’un Kralı”ydı."
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "How many strings does a standard guitar have?",
+"o": [
+"4",
+"5",
+"6",
+"7"
+],
+"a": 2,
+"en": "Six. A standard bass guitar has four.",
+"tr": "Altı. Standart bas gitarda dört tel vardır."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Frédéric Chopin wrote mostly for which instrument?",
+"o": [
+"Violin",
+"Piano",
+"Cello",
+"Organ"
+],
+"a": 1,
+"en": "Almost all of Chopin’s works are for solo piano.",
+"tr": "Chopin’in eserlerinin neredeyse tamamı solo piyano içindir."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Which Turkish singer is often called the “Megastar”?",
+"o": [
+"Barış Manço",
+"Tarkan",
+"Sezen Aksu",
+"Ajda Pekkan"
+],
+"a": 1,
+"en": "Tarkan, famous for “Şımarık” (Kiss Kiss). Ajda Pekkan is known as the “Superstar”.",
+"tr": "“Şımarık” ile ünlü Tarkan. Ajda Pekkan ise “Süperstar” olarak bilinir."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Which band released the album “The Dark Side of the Moon” (1973)?",
+"o": [
+"Led Zeppelin",
+"Pink Floyd",
+"The Rolling Stones",
+"Genesis"
+],
+"a": 1,
+"en": "Pink Floyd; it stayed on the US Billboard chart for over 900 weeks.",
+"tr": "Pink Floyd; albüm ABD Billboard listesinde 900 haftadan fazla kaldı."
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Who composed “Boléro” (1928)?",
+"o": [
+"Maurice Ravel",
+"Claude Debussy",
+"Erik Satie",
+"Igor Stravinsky"
+],
+"a": 0,
+"en": "Maurice Ravel’s Boléro repeats one melody over a steady snare-drum rhythm.",
+"tr": "Maurice Ravel’in Boléro’su sabit bir trampet ritmi üzerinde tek bir ezgiyi tekrarlar."
+},
+{
+"l": 3,
+"cat": "Music",
+"q": "Johann Sebastian Bach belongs to which musical period?",
+"o": [
+"Renaissance",
+"Baroque",
+"Classical",
+"Romantic"
+],
+"a": 1,
+"en": "Bach (1685–1750) is a giant of the Baroque. Mozart and Haydn are Classical; Chopin is Romantic.",
+"tr": "Bach (1685–1750) Barok dönemin devidir. Mozart ve Haydn Klasik, Chopin ise Romantik dönemdendir."
+},
+{
+"l": 3,
+"cat": "Music",
+"q": "Which composer wrote the opera “Carmen”?",
+"o": [
+"Verdi",
+"Puccini",
+"Bizet",
+"Rossini"
+],
+"a": 2,
+"en": "Georges Bizet; it premiered in Paris in 1875.",
+"tr": "Georges Bizet; 1875’te Paris’te prömiyer yaptı."
+},
+{
+"l": 2,
+"cat": "Architecture",
+"q": "Which architect designed the Sydney Opera House?",
+"o": [
+"Jørn Utzon",
+"Frank Lloyd Wright",
+"Renzo Piano",
+"Oscar Niemeyer"
+],
+"a": 0,
+"en": "Danish architect Jørn Utzon won the competition in 1957; it opened in 1973.",
+"tr": "Danimarkalı mimar Jørn Utzon 1957’de yarışmayı kazandı; bina 1973’te açıldı."
+},
+{
+"l": 3,
+"cat": "Architecture",
+"q": "The “Bauhaus” was a famous school of art and design founded in 1919 in which country?",
+"o": [
+"France",
+"Germany",
+"Netherlands",
+"Austria"
+],
+"a": 1,
+"en": "Founded by Walter Gropius in Weimar, Germany.",
+"tr": "Walter Gropius tarafından Almanya’nın Weimar şehrinde kuruldu."
 }
 ]
