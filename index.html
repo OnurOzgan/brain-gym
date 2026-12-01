@@ -210,8 +210,8 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .mgrid{display:grid;gap:1px;background:#0f1114;width:min(100%,420px);margin:8px auto 10px;border:3px solid #0f1114;border-radius:12px;overflow:hidden}
 .mc{aspect-ratio:1;display:grid;place-items:center;border:0;padding:0;position:relative}
 .mc .mb{font-size:clamp(20px,6.4vw,30px);line-height:1}
-.mc .mx{font-size:clamp(18px,5vw,24px);font-weight:700;color:rgba(255,255,255,.75);line-height:1}
-.mc .mx.auto{color:rgba(255,255,255,.35)}
+.mc .mx{font-size:clamp(18px,5vw,24px);font-weight:700;color:rgba(15,17,20,.55);line-height:1}
+.mc .mx.auto{color:rgba(15,17,20,.25)}
 .solved{pointer-events:none;width:min(100%,300px)!important;margin:6px auto 18px!important}
 .sgrid6.solved .sc{font-size:clamp(16px,5vw,21px)}
 .mgrid.solved .mb{font-size:clamp(15px,4.6vw,22px)}
@@ -911,7 +911,7 @@ function playSudoku(st){
 
 /* ---------- MINDFIELD (Queens-style) ---------- */
 const MFN={e:6,m:7,h:8};
-const MFC=['#4f9d69','#3c8dbc','#8e6cc8','#d08a3c','#c95c6b','#3aa6a0','#b8a13a','#6b7a8f'];
+const MFC=['#d9a5a0','#e3c39b','#d9d19a','#b3cfa3','#9cc9c1','#a8bfdf','#bcb0d9','#c9c3bb'];
 const mfNB=(i,n)=>{const y=i/n|0,x=i%n,o=[];if(y)o.push(i-n);if(y<n-1)o.push(i+n);if(x)o.push(i-1);if(x<n-1)o.push(i+1);return o};
 function mfSolve(n,reg,skip){const col=Array(n).fill(0),ru=Array(n).fill(0),cur=[];let found=null;
   const go=(y,px)=>{if(found)return;if(y===n){if(!skip||cur.some((x,i)=>x!==skip[i]))found=cur.slice();return}for(let x=0;x<n&&!found;x++){if(col[x]||ru[reg[y*n+x]]||(px>=0&&Math.abs(px-x)<2))continue;col[x]=ru[reg[y*n+x]]=1;cur.push(x);go(y+1,x);cur.pop();col[x]=ru[reg[y*n+x]]=0}};
