@@ -1,0 +1,126 @@
+[
+{
+"id": "bn-rates-2026-11-30",
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"title": "Why do central banks raise interest rates?",
+"hook": {
+"en": "This week the Bank of Japan’s governor hinted at a rate rise, and UK shop prices rose at their fastest pace in two years. Both stories are about the same big idea: how central banks try to control inflation.",
+"tr": "Bu hafta Japonya Merkez Bankası başkanı faiz artışının sinyalini verdi, İngiltere’de ise mağaza fiyatları son iki yılın en hızlı artışını gösterdi. İki haber de aynı büyük fikirle ilgili: Merkez bankaları enflasyonu nasıl kontrol etmeye çalışır?"
+},
+"p": [
+[
+"Inflation means prices rising across the economy, so each pound or lira buys a little less. A bit of inflation is normal — most central banks aim for about 2% a year — but high inflation hurts savers and people on fixed incomes, and makes planning hard.",
+"Enflasyon, ekonomide fiyatların genel olarak artması demektir; böylece her sterlin ya da lira biraz daha az şey satın alır. Biraz enflasyon normaldir (çoğu merkez bankası yılda yaklaşık %2 hedefler), ama yüksek enflasyon tasarruf sahiplerine ve sabit gelirlilere zarar verir, plan yapmayı zorlaştırır."
+],
+[
+"The main tool is the interest rate the central bank sets. When it goes up, borrowing becomes more expensive and saving more rewarding. People and companies spend and borrow less, demand cools, and over time prices rise more slowly.",
+"Ana araç, merkez bankasının belirlediği faiz oranıdır. Faiz yükseldiğinde borçlanmak pahalılaşır, tasarruf etmek daha cazip hale gelir. İnsanlar ve şirketler daha az harcar ve borçlanır, talep yavaşlar ve zamanla fiyatlar daha yavaş artar."
+],
+[
+"There’s a trade-off. Raise rates too much and the economy can slow sharply, costing jobs. Raise them too little and inflation can become stubborn. Rate changes also take many months to have their full effect, so central banks must act on forecasts, not just today’s numbers.",
+"Burada bir denge var. Faizi fazla artırırsan ekonomi sert biçimde yavaşlayıp iş kayıplarına yol açabilir. Az artırırsan enflasyon kalıcı hale gelebilir. Faiz değişikliklerinin tam etkisi de aylar sürer, bu yüzden merkez bankaları sadece bugünkü rakamlara değil tahminlere göre hareket etmek zorundadır."
+]
+],
+"qs": [
+{
+"q": "When a central bank raises interest rates, what usually happens to borrowing?",
+"o": [
+"It becomes cheaper",
+"It becomes more expensive",
+"It stays the same",
+"It becomes illegal"
+],
+"a": 1,
+"en": "Higher rates make loans and mortgages more expensive, so people borrow less.",
+"tr": "Daha yüksek faiz kredileri ve konut kredilerini pahalılaştırır, bu yüzden insanlar daha az borçlanır."
+},
+{
+"q": "Roughly what inflation rate do most central banks aim for?",
+"o": [
+"0%",
+"About 2%",
+"About 10%",
+"As high as possible"
+],
+"a": 1,
+"en": "Most central banks target around 2% a year — low and stable, but not zero.",
+"tr": "Çoğu merkez bankası yılda yaklaşık %2 hedefler: düşük ve istikrarlı, ama sıfır değil."
+},
+{
+"q": "Why do central banks rely on forecasts when setting rates?",
+"o": [
+"Because rate changes take months to work fully",
+"Because current data is secret",
+"Because forecasts are always right",
+"Because the law requires it"
+],
+"a": 0,
+"en": "Rate changes work with a long delay, so banks try to act on where inflation is heading.",
+"tr": "Faiz değişiklikleri uzun bir gecikmeyle etki eder, bu yüzden bankalar enflasyonun nereye gittiğine göre hareket etmeye çalışır."
+}
+]
+},
+{
+"id": "bn-sweden-2026-11-30",
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"title": "How can a prime minister win when more MPs vote against?",
+"hook": {
+"en": "This week Sweden’s parliament re-elected Ulf Kristersson as prime minister, even though more MPs voted against him than for him. The reason is an unusual rule called “negative parliamentarism”.",
+"tr": "Bu hafta İsveç parlamentosu, aleyhine oy veren milletvekili lehine oy verenlerden fazla olmasına rağmen Ulf Kristersson’u yeniden başbakan seçti. Bunun nedeni “negatif parlamentarizm” adlı alışılmadık bir kural."
+},
+"p": [
+[
+"In most parliaments, a new government needs a majority to vote FOR it. Sweden works the other way round: a prime-ministerial candidate is approved unless an absolute majority of all MPs — at least 175 of the 349 — votes AGAINST.",
+"Çoğu parlamentoda yeni bir hükümetin göreve gelmesi için çoğunluğun LEHİNE oy vermesi gerekir. İsveç’te ise tersi geçerli: Başbakan adayı, tüm milletvekillerinin salt çoğunluğu (349 kişiden en az 175’i) ALEYHİNE oy vermediği sürece onaylanır."
+],
+[
+"Abstentions therefore effectively help the candidate. A party that doesn’t want to be part of a government, but doesn’t want to block it either, can simply abstain. This makes it easier to form minority governments, which are common in Sweden and the other Nordic countries.",
+"Bu yüzden çekimser oylar aslında adaya yardım eder. Hükümetin parçası olmak istemeyen ama onu engellemek de istemeyen bir parti sadece çekimser kalabilir. Bu da İsveç’te ve diğer İskandinav ülkelerinde yaygın olan azınlık hükümetlerinin kurulmasını kolaylaştırır."
+],
+[
+"Supporters say the rule avoids long deadlocks. Critics say it can produce governments that struggle to pass laws, because they never had a positive majority behind them. It’s a good example of how the details of voting rules can shape political outcomes.",
+"Destekçilerine göre bu kural uzun tıkanıklıkları önlüyor. Eleştirmenlere göre ise arkasında hiçbir zaman olumlu bir çoğunluk olmadığı için yasa çıkarmakta zorlanan hükümetler doğurabiliyor. Oylama kurallarının ayrıntılarının siyasi sonuçları nasıl şekillendirebildiğine iyi bir örnek."
+]
+],
+"qs": [
+{
+"q": "Under Sweden’s rule, when is a prime-ministerial candidate rejected?",
+"o": [
+"If fewer than half vote for them",
+"If at least 175 of 349 MPs vote against",
+"If any party abstains",
+"If the King objects"
+],
+"a": 1,
+"en": "Only an absolute majority voting against (175 of 349) blocks the candidate.",
+"tr": "Adayı sadece salt çoğunluğun (349’dan 175) aleyhte oyu engelleyebilir."
+},
+{
+"q": "How do abstentions affect the vote in this system?",
+"o": [
+"They count against the candidate",
+"They effectively help the candidate",
+"They cancel the vote",
+"They count double"
+],
+"a": 1,
+"en": "Abstentions don’t count as ‘against’, so they make it easier for the candidate to pass.",
+"tr": "Çekimser oylar ‘aleyhte’ sayılmaz, bu yüzden adayın onaylanmasını kolaylaştırır."
+},
+{
+"q": "What kind of government does this rule make easier to form?",
+"o": [
+"Military governments",
+"Minority governments",
+"Single-party supermajorities",
+"Governments with no prime minister"
+],
+"a": 1,
+"en": "Because a government doesn’t need a majority voting for it, minority governments can be formed more easily.",
+"tr": "Hükümetin lehine oy veren bir çoğunluğa ihtiyacı olmadığı için azınlık hükümetleri daha kolay kurulabilir."
+}
+]
+}
+]

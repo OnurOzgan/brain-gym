@@ -1,0 +1,422 @@
+[
+{
+"l": 1,
+"c": "A shop marks a jacket “Was £300, now £150”. Even though you’d never have paid £300, £150 suddenly feels like a bargain.",
+"q": "Which thinking trap is this?",
+"o": [
+"Anchoring",
+"Sunk cost fallacy",
+"Halo effect",
+"Survivorship bias"
+],
+"a": 0,
+"en": "Anchoring: the first number you see (£300) becomes a reference point that skews how you judge the next one.",
+"tr": "Çapa etkisi: Gördüğün ilk sayı (300 sterlin) bir referans noktası olur ve sonraki sayıyı nasıl değerlendirdiğini çarpıtır."
+},
+{
+"l": 1,
+"c": "You’ve paid for a concert ticket. On the night you feel ill and would rather stay home, but you go anyway because “I’ve already paid for it”.",
+"q": "Which thinking trap is this?",
+"o": [
+"Loss aversion",
+"Sunk cost fallacy",
+"Planning fallacy",
+"Bandwagon effect"
+],
+"a": 1,
+"en": "Sunk cost fallacy: the money is spent either way, so it shouldn’t decide what you do now — only future costs and benefits should.",
+"tr": "Batık maliyet yanılgısı: Para her durumda harcandı, bu yüzden şimdi ne yapacağına karar vermemeli; sadece gelecekteki fayda ve maliyetler önemli."
+},
+{
+"l": 1,
+"c": "After seeing several news stories about plane crashes, Ali decides to drive 800 km instead of flying, believing it’s safer.",
+"q": "Which thinking trap is this?",
+"o": [
+"Availability heuristic",
+"Confirmation bias",
+"Anchoring",
+"Hindsight bias"
+],
+"a": 0,
+"en": "Availability heuristic: vivid, easily recalled events feel more common than they are. Per kilometre, flying is far safer than driving.",
+"tr": "Bulunabilirlik yanılgısı: Akılda canlı kalan olaylar olduğundan daha yaygın görünür. Kilometre başına uçmak araba kullanmaktan çok daha güvenlidir."
+},
+{
+"l": 1,
+"c": "Selin believes a new diet works. She reads every positive review carefully but skips the negative ones as “probably fake”.",
+"q": "Which thinking trap is this?",
+"o": [
+"Confirmation bias",
+"Self-serving bias",
+"Status quo bias",
+"Gambler’s fallacy"
+],
+"a": 0,
+"en": "Confirmation bias: we seek out and trust information that supports what we already believe, and dismiss what doesn’t.",
+"tr": "Doğrulama yanlılığı: Zaten inandığımızı destekleyen bilgiyi arar ve ona güveniriz, desteklemeyeni ise önemsemeyiz."
+},
+{
+"l": 2,
+"c": "“Most successful entrepreneurs dropped out of university — so dropping out increases your chances of success.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Survivorship bias",
+"Anchoring",
+"Framing effect",
+"Halo effect"
+],
+"a": 0,
+"en": "Survivorship bias: we only hear about the dropouts who succeeded, not the many who didn’t. Also, the claim itself isn’t true for most entrepreneurs.",
+"tr": "Hayatta kalan yanılgısı: Sadece başarılı olan okul terklerini duyarız, başaramayan çok sayıda kişiyi değil. Ayrıca iddia çoğu girişimci için doğru da değil."
+},
+{
+"l": 1,
+"c": "A roulette wheel lands on red six times in a row. Can is sure black is now “due”, so he bets big on black.",
+"q": "Which thinking trap is this?",
+"o": [
+"Gambler’s fallacy",
+"Hot-hand fallacy",
+"Sunk cost fallacy",
+"Overconfidence"
+],
+"a": 0,
+"en": "Gambler’s fallacy: each spin is independent. Past results don’t make black any more likely next time.",
+"tr": "Kumarbaz yanılgısı: Her dönüş bağımsızdır. Geçmiş sonuçlar bir sonraki seferde siyahın gelme olasılığını artırmaz."
+},
+{
+"l": 2,
+"c": "A candidate is tall, confident and well dressed, so the interview panel assumes she’s also more competent and hard-working.",
+"q": "Which thinking trap is this?",
+"o": [
+"Halo effect",
+"Anchoring",
+"In-group bias",
+"Recency bias"
+],
+"a": 0,
+"en": "Halo effect: one positive trait (appearance, confidence) spills over into how we judge unrelated qualities.",
+"tr": "Hale etkisi: Olumlu bir özellik (görünüş, özgüven) alakasız diğer özellikleri nasıl değerlendirdiğimize de yayılır."
+},
+{
+"l": 2,
+"c": "Patients are more willing to have surgery when told it has a “90% survival rate” than when told it has a “10% mortality rate”.",
+"q": "Which thinking trap is this?",
+"o": [
+"Framing effect",
+"Base rate neglect",
+"Anchoring",
+"Availability heuristic"
+],
+"a": 0,
+"en": "Framing effect: the same facts, presented as gains or losses, lead to different choices.",
+"tr": "Çerçeveleme etkisi: Aynı bilgi kazanç ya da kayıp olarak sunulduğunda farklı seçimlere yol açar."
+},
+{
+"l": 1,
+"c": "Emre estimates a work project will take two weeks. It takes six — just like his last three projects, which he also thought would take two weeks.",
+"q": "Which thinking trap is this?",
+"o": [
+"Planning fallacy",
+"Hindsight bias",
+"Sunk cost fallacy",
+"Confirmation bias"
+],
+"a": 0,
+"en": "Planning fallacy: we underestimate how long tasks will take, even when we know similar tasks ran over before.",
+"tr": "Planlama yanılgısı: Benzer işlerin daha önce uzadığını bilsek bile, işlerin ne kadar süreceğini hafife alırız."
+},
+{
+"l": 2,
+"c": "After the market crashes, an analyst says, “It was obvious this was going to happen.” Before the crash, he hadn’t predicted it.",
+"q": "Which thinking trap is this?",
+"o": [
+"Hindsight bias",
+"Overconfidence",
+"Survivorship bias",
+"Framing effect"
+],
+"a": 0,
+"en": "Hindsight bias: once we know the outcome, it feels as if we knew it all along.",
+"tr": "Sonradan görme yanlılığı: Sonucu öğrendikten sonra, sanki baştan beri biliyormuşuz gibi hissederiz."
+},
+{
+"l": 1,
+"c": "Losing £50 upsets Deniz far more than finding £50 pleases her.",
+"q": "Which thinking trap is this?",
+"o": [
+"Loss aversion",
+"Endowment effect",
+"Anchoring",
+"Status quo bias"
+],
+"a": 0,
+"en": "Loss aversion: losses feel roughly twice as powerful as equal gains.",
+"tr": "Kayıptan kaçınma: Kayıplar, eşit büyüklükteki kazançlardan yaklaşık iki kat daha güçlü hissedilir."
+},
+{
+"l": 2,
+"c": "Asked how much he’d sell his old mug for, Mert says £10. Asked how much he’d pay for the identical mug, he says £3.",
+"q": "Which thinking trap is this?",
+"o": [
+"Endowment effect",
+"Sunk cost fallacy",
+"Bandwagon effect",
+"Gambler’s fallacy"
+],
+"a": 0,
+"en": "Endowment effect: we value things more simply because we own them.",
+"tr": "Sahiplik etkisi: Bir şeye sırf bize ait olduğu için daha fazla değer veririz."
+},
+{
+"l": 2,
+"c": "Every year Ayşe’s pension sits in the default fund, though she admits another option would suit her better. Switching just feels like a hassle.",
+"q": "Which thinking trap is this?",
+"o": [
+"Status quo bias",
+"Loss aversion",
+"Planning fallacy",
+"Halo effect"
+],
+"a": 0,
+"en": "Status quo bias: we prefer to keep things as they are, even when change would help.",
+"tr": "Statüko yanlılığı: Değişim işimize yarayacak olsa bile işleri olduğu gibi bırakmayı tercih ederiz."
+},
+{
+"l": 2,
+"c": "When Ece’s team wins, she credits her leadership. When it loses, she blames bad luck and the other departments.",
+"q": "Which thinking trap is this?",
+"o": [
+"Self-serving bias",
+"Fundamental attribution error",
+"Hindsight bias",
+"Overconfidence"
+],
+"a": 0,
+"en": "Self-serving bias: we take credit for successes and blame outside factors for failures.",
+"tr": "Kendine hizmet eden yanlılık: Başarıları kendimize, başarısızlıkları dış etkenlere bağlarız."
+},
+{
+"l": 3,
+"c": "A colleague is late to a meeting. You assume he’s disorganised. When you’re late, you blame the traffic.",
+"q": "Which thinking trap is this?",
+"o": [
+"Fundamental attribution error",
+"Self-serving bias",
+"Halo effect",
+"Availability heuristic"
+],
+"a": 0,
+"en": "Fundamental attribution error: we explain others’ behaviour by their character, but our own by the situation.",
+"tr": "Temel yükleme hatası: Başkalarının davranışını karakterleriyle, kendi davranışımızı ise koşullarla açıklarız."
+},
+{
+"l": 3,
+"c": "A test for a rare disease is 95% accurate. Only 1 in 1,000 people have the disease. Kaan tests positive and assumes he’s almost certainly ill.",
+"q": "Which thinking trap is this?",
+"o": [
+"Base rate neglect",
+"Gambler’s fallacy",
+"Framing effect",
+"Confirmation bias"
+],
+"a": 0,
+"en": "Base rate neglect: because the disease is so rare, most positive results are false positives — here, only about 2% of positives are real.",
+"tr": "Taban oranı ihmali: Hastalık çok nadir olduğu için pozitif sonuçların çoğu yanlış pozitiftir; burada pozitiflerin sadece yaklaşık %2’si gerçek."
+},
+{
+"l": 1,
+"c": "“Everyone in the office has bought one, so it must be good.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Bandwagon effect",
+"Halo effect",
+"Anchoring",
+"Sunk cost fallacy"
+],
+"a": 0,
+"en": "Bandwagon effect (appeal to popularity): something isn’t good just because many people do it.",
+"tr": "Sürü etkisi (popülerliğe başvurma): Bir şeyi çok kişinin yapması onu iyi yapmaz."
+},
+{
+"l": 2,
+"c": "Mehmet spent hours assembling a flat-pack bookcase. He now rates it far higher than an identical ready-made one.",
+"q": "Which thinking trap is this?",
+"o": [
+"IKEA effect",
+"Endowment effect",
+"Halo effect",
+"Status quo bias"
+],
+"a": 0,
+"en": "IKEA effect: we place extra value on things we helped make. (The endowment effect is close, but here the key is the effort, not just ownership.)",
+"tr": "IKEA etkisi: Yapımında emeğimiz olan şeylere fazladan değer veririz. (Sahiplik etkisi yakındır, ama burada belirleyici olan emek, sadece sahip olmak değil.)"
+},
+{
+"l": 2,
+"c": "After a few easy online lessons, Burak says he speaks Spanish “basically fluently”. Native speakers disagree.",
+"q": "Which thinking trap is this?",
+"o": [
+"Overconfidence (Dunning–Kruger)",
+"Confirmation bias",
+"Anchoring",
+"Planning fallacy"
+],
+"a": 0,
+"en": "Overconfidence, often linked to the Dunning–Kruger effect: a little knowledge can make us overestimate how good we are.",
+"tr": "Aşırı özgüven, sıklıkla Dunning–Kruger etkisiyle ilişkilendirilir: Biraz bilgi, ne kadar iyi olduğumuzu abartmamıza yol açabilir."
+},
+{
+"l": 2,
+"c": "In annual reviews, a manager rates people mainly on what happened in the last month, forgetting the rest of the year.",
+"q": "Which thinking trap is this?",
+"o": [
+"Recency bias",
+"Halo effect",
+"Anchoring",
+"Survivorship bias"
+],
+"a": 0,
+"en": "Recency bias: recent events weigh more heavily in our judgement than earlier ones.",
+"tr": "Yakınlık yanlılığı: Yakın zamandaki olaylar değerlendirmemizde öncekilerden daha ağır basar."
+},
+{
+"l": 1,
+"c": "“Either we cut the budget by half, or the company will go bankrupt.”",
+"q": "Which thinking trap is this?",
+"o": [
+"False dilemma",
+"Straw man",
+"Slippery slope",
+"Ad hominem"
+],
+"a": 0,
+"en": "False dilemma: presenting only two options when others exist (smaller cuts, new income, delays…).",
+"tr": "Yanlış ikilem: Başka seçenekler varken (daha küçük kesintiler, yeni gelir, erteleme…) sadece iki seçenek sunmak."
+},
+{
+"l": 1,
+"c": "Zeynep: “We should have more flexible working hours.” Murat: “So you think people should just work whenever they feel like it? That’s chaos.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Straw man",
+"Red herring",
+"False dilemma",
+"Appeal to authority"
+],
+"a": 0,
+"en": "Straw man: misrepresenting someone’s argument as a weaker or extreme version, then attacking that.",
+"tr": "Saman adam: Birinin argümanını daha zayıf ya da aşırı bir versiyona çevirip ona saldırmak."
+},
+{
+"l": 1,
+"c": "“Why should we listen to her views on the economy? She can’t even keep her own garden tidy.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Ad hominem",
+"Straw man",
+"Circular reasoning",
+"Bandwagon effect"
+],
+"a": 0,
+"en": "Ad hominem: attacking the person instead of their argument.",
+"tr": "Ad hominem (kişiye saldırı): Argüman yerine kişiye saldırmak."
+},
+{
+"l": 2,
+"c": "“If we let staff work from home one day a week, soon they’ll want two days, then the office will empty, and the company will collapse.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Slippery slope",
+"False dilemma",
+"Post hoc",
+"Hasty generalisation"
+],
+"a": 0,
+"en": "Slippery slope: assuming one small step must lead to an extreme chain of events, without evidence.",
+"tr": "Kaygan zemin: Kanıt olmadan, küçük bir adımın mutlaka uç bir olaylar zincirine yol açacağını varsaymak."
+},
+{
+"l": 2,
+"c": "“I started wearing my lucky socks on Monday, and we won three matches in a row. The socks clearly work.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Post hoc fallacy",
+"Gambler’s fallacy",
+"Confirmation bias",
+"Anchoring"
+],
+"a": 0,
+"en": "Post hoc (ergo propter hoc): assuming that because B followed A, A caused B.",
+"tr": "Post hoc yanılgısı: B, A’dan sonra geldi diye A’nın B’ye neden olduğunu varsaymak."
+},
+{
+"l": 1,
+"c": "“I met two rude people from that city on holiday, so people from there are rude.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Hasty generalisation",
+"Halo effect",
+"Survivorship bias",
+"Post hoc fallacy"
+],
+"a": 0,
+"en": "Hasty generalisation: drawing a broad conclusion from a tiny, unrepresentative sample.",
+"tr": "Aceleci genelleme: Küçük ve temsil gücü olmayan bir örnekten geniş bir sonuç çıkarmak."
+},
+{
+"l": 2,
+"c": "“This book is trustworthy because it says so in the introduction, and the introduction is part of a trustworthy book.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Circular reasoning",
+"Appeal to authority",
+"Straw man",
+"Red herring"
+],
+"a": 0,
+"en": "Circular reasoning: the conclusion is used as one of the reasons for it.",
+"tr": "Döngüsel akıl yürütme: Sonucun kendisi, sonuca gerekçe olarak kullanılır."
+},
+{
+"l": 2,
+"c": "Asked about rising complaints, a manager replies: “Let’s not forget how hard everyone worked at the summer party.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Red herring",
+"Straw man",
+"Ad hominem",
+"False dilemma"
+],
+"a": 0,
+"en": "Red herring: changing the subject to distract from the real issue.",
+"tr": "Konu saptırma (kırmızı ringa): Asıl konudan dikkati dağıtmak için konuyu değiştirmek."
+},
+{
+"l": 3,
+"c": "“A famous actor says this supplement improves memory, so it must work.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Appeal to authority",
+"Bandwagon effect",
+"Halo effect",
+"Post hoc fallacy"
+],
+"a": 0,
+"en": "Appeal to (false) authority: the actor is not an expert on memory or supplements. Real expertise must be relevant.",
+"tr": "Otoriteye (yanlış) başvurma: Oyuncu hafıza ya da takviyeler konusunda uzman değil. Gerçek uzmanlık konuyla ilgili olmalı."
+},
+{
+"l": 3,
+"c": "A basketball player scores five shots in a row. Fans are sure he’s “on fire” and will score the next one too, though studies of such streaks are mixed.",
+"q": "Which thinking trap is this?",
+"o": [
+"Hot-hand fallacy",
+"Gambler’s fallacy",
+"Sunk cost fallacy",
+"Anchoring"
+],
+"a": 0,
+"en": "Hot-hand fallacy: believing a streak makes success more likely. It’s the mirror image of the gambler’s fallacy (which expects a streak to end).",
+"tr": "Sıcak el yanılgısı: Bir seriye girmenin başarı olasılığını artırdığına inanmak. Kumarbaz yanılgısının (serinin biteceğini beklemek) ayna görüntüsüdür."
+}
+]

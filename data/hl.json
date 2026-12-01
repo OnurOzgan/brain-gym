@@ -1,0 +1,253 @@
+[
+{
+"cat": "mountain",
+"m": "height",
+"u": "m",
+"items": [
+{
+"n": "Mount Everest",
+"v": 8849
+},
+{
+"n": "K2",
+"v": 8611
+},
+{
+"n": "Aconcagua",
+"v": 6961
+},
+{
+"n": "Denali",
+"v": 6190
+},
+{
+"n": "Kilimanjaro",
+"v": 5895
+},
+{
+"n": "Mount Elbrus",
+"v": 5642
+},
+{
+"n": "Mount Ararat (Ağrı Dağı)",
+"v": 5137
+},
+{
+"n": "Mont Blanc",
+"v": 4806
+},
+{
+"n": "Mount Erciyes",
+"v": 3917
+},
+{
+"n": "Mount Fuji",
+"v": 3776
+},
+{
+"n": "Mount Olympus (Greece)",
+"v": 2918
+},
+{
+"n": "Uludağ",
+"v": 2543
+},
+{
+"n": "Ben Nevis",
+"v": 1345
+}
+]
+},
+{
+"cat": "river",
+"m": "length",
+"u": "km",
+"items": [
+{
+"n": "The Nile",
+"v": 6650
+},
+{
+"n": "The Yangtze",
+"v": 6300
+},
+{
+"n": "The Mekong",
+"v": 4900
+},
+{
+"n": "The Volga",
+"v": 3530
+},
+{
+"n": "The Danube",
+"v": 2850
+},
+{
+"n": "The Ganges",
+"v": 2525
+},
+{
+"n": "The Kızılırmak",
+"v": 1355
+},
+{
+"n": "The Rhine",
+"v": 1230
+},
+{
+"n": "The Seine",
+"v": 777
+},
+{
+"n": "The Thames",
+"v": 346
+}
+]
+},
+{
+"cat": "building",
+"m": "height",
+"u": "m",
+"items": [
+{
+"n": "Burj Khalifa",
+"v": 828
+},
+{
+"n": "Shanghai Tower",
+"v": 632
+},
+{
+"n": "One World Trade Center",
+"v": 541
+},
+{
+"n": "Empire State Building (to tip)",
+"v": 443
+},
+{
+"n": "Çamlıca TV Tower",
+"v": 369
+},
+{
+"n": "Eiffel Tower",
+"v": 330
+},
+{
+"n": "The Shard",
+"v": 310
+},
+{
+"n": "Great Pyramid of Giza (today)",
+"v": 139
+},
+{
+"n": "Big Ben’s Elizabeth Tower",
+"v": 96
+},
+{
+"n": "Leaning Tower of Pisa",
+"v": 56
+}
+]
+},
+{
+"cat": "country",
+"m": "area",
+"u": "km²",
+"items": [
+{
+"n": "Russia",
+"v": 17098000
+},
+{
+"n": "Canada",
+"v": 9985000
+},
+{
+"n": "Brazil",
+"v": 8516000
+},
+{
+"n": "Australia",
+"v": 7692000
+},
+{
+"n": "India",
+"v": 3287000
+},
+{
+"n": "Egypt",
+"v": 1001000
+},
+{
+"n": "Turkey",
+"v": 783600
+},
+{
+"n": "Spain",
+"v": 506000
+},
+{
+"n": "Germany",
+"v": 357600
+},
+{
+"n": "Italy",
+"v": 301300
+},
+{
+"n": "United Kingdom",
+"v": 243600
+},
+{
+"n": "Greece",
+"v": 132000
+},
+{
+"n": "Netherlands",
+"v": 41500
+}
+]
+},
+{
+"cat": "space",
+"m": "diameter",
+"u": "km",
+"items": [
+{
+"n": "The Sun",
+"v": 1392700
+},
+{
+"n": "Jupiter",
+"v": 139820
+},
+{
+"n": "Saturn",
+"v": 116460
+},
+{
+"n": "Uranus",
+"v": 50724
+},
+{
+"n": "Earth",
+"v": 12742
+},
+{
+"n": "Mars",
+"v": 6779
+},
+{
+"n": "Mercury",
+"v": 4879
+},
+{
+"n": "The Moon",
+"v": 3474
+}
+]
+}
+]
