@@ -193,7 +193,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .qc .qf{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:8px;position:relative}.qc .qf small{color:var(--mut);font-size:12px;line-height:1.25}
 .qc .qf em{font-style:normal;font-weight:700;font-size:13px;color:var(--c)}
 .qc .newb,.pcard .newb{position:absolute;top:12px;right:12px}
-.pcard{position:relative}.pcard.hero{min-height:132px;border-color:color-mix(in srgb,var(--g2) 25%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--g1) 28%,var(--sf)) 0%,color-mix(in srgb,var(--g2) 22%,var(--sf)) 55%,color-mix(in srgb,var(--g3) 28%,var(--sf)) 100%)}
+.pcard{position:relative}.pcard.hero{min-height:150px;border-color:color-mix(in srgb,var(--g2) 25%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--g1) 28%,var(--sf)) 0%,color-mix(in srgb,var(--g2) 22%,var(--sf)) 55%,color-mix(in srgb,var(--g3) 28%,var(--sf)) 100%)}
 .pcard.hero em{color:#fff}
 .pcard.hero .pill svg circle{opacity:.18}
 .dlo{display:block}.dlo .dltr,.tle .dltr{display:block;font-weight:500;font-size:13px;color:var(--mut);margin-top:3px}
@@ -1429,7 +1429,7 @@ function puzzlesHub(){
 }
 function learnTab(){
   const nn=ks=>ks.reduce((a,k)=>a+newCount(k),0),tot=ks=>ks.reduce((a,k)=>a+(BANK[k]?BANK[k].length:0),0);
-  paint(tabHead('Quiz','Every answer explained')+`<main class="wrap tabbed"><div class="pcards"><button class="pcard hero" style="--c:#f2f4f7;--g1:#4ea8ff;--g2:#ff7a59;--g3:#b18cff" data-act="mix"><span class="pctx"><b>Mixed Quiz</b><small>10 questions from every section — weighted towards the ones you find hardest.</small><em>Start · about 4 min</em></span><span class="pill">${ILL_MIX}</span></button>${QG.map(([id,n,d,ks,sym])=>`<button class="pcard" style="--c:${MODS[sym].col}" data-act="grp" data-arg="${id}">${nn(ks)?`<span class="newb">${nn(ks)} new</span>`:''}<span class="pctx"><b>${n}</b><small>${d}</small><em>${ks.length} sections · ${tot(ks)} questions</em></span><span class="pill">${bigIll(sym)}</span></button>`).join('')}</div></main>`+tabbar());
+  paint(tabHead('Quiz','Every answer explained')+`<main class="wrap tabbed"><div class="pcards"><button class="pcard hero" style="--c:#f2f4f7;--g1:#4ea8ff;--g2:#ff7a59;--g3:#b18cff" data-act="mix"><span class="pctx"><b>Mixed Quiz</b><small>Questions from every section — more from the ones you find hardest.</small><em>Start · about 4 min</em></span><span class="pill">${ILL_MIX}</span></button>${QG.map(([id,n,d,ks,sym])=>`<button class="pcard" style="--c:${MODS[sym].col}" data-act="grp" data-arg="${id}">${nn(ks)?`<span class="newb">${nn(ks)} new</span>`:''}<span class="pctx"><b>${n}</b><small>${d}</small><em>${ks.length} sections · ${tot(ks)} questions</em></span><span class="pill">${bigIll(sym)}</span></button>`).join('')}</div></main>`+tabbar());
   H={mix:mixedQuiz,grp:quizGroup};
 }
 const gameHist=()=>{const all={...GAMES,...VGAMES},rows=Object.keys(all).filter(k=>(S.hist[k]||[]).length).map(k=>{const a=S.hist[k].slice(-10),mx=Math.max(1,...a.map(x=>x.v)),last=a[a.length-1].v,first=a[0].v,tr=a.length>1?(last>first?'up':last<first?'dn':''):'';return `<div class="ghr"><span><b>${all[k].name}</b><small>${a.length} round${a.length>1?'s':''} · latest ${last}</small></span><div class="spark">${a.map(x=>`<i style="height:${Math.max(8,x.v/mx*100)}%"></i>`).join('')}</div><em class="${tr}">${tr==='up'?'▲':tr==='dn'?'▼':''}</em></div>`}).join('');
