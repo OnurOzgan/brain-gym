@@ -212,6 +212,9 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .mc .mb{font-size:clamp(20px,6.4vw,30px);line-height:1}
 .mc .mx{font-size:clamp(18px,5vw,24px);font-weight:700;color:rgba(15,17,20,.55);line-height:1}
 .mc .mx.auto{color:rgba(15,17,20,.25)}
+.solved{pointer-events:none;width:min(100%,300px)!important;margin:6px auto 18px!important}
+.sgrid6.solved .sc{font-size:clamp(16px,5vw,21px)}
+.mgrid.solved .mb{font-size:clamp(15px,4.6vw,22px)}
 .mgrid{touch-action:none;-webkit-user-select:none;user-select:none}
 .mc.bad::after{content:'';position:absolute;inset:3px;border:3px solid #e5484d;border-radius:50%}
 .sc.bad{color:var(--r)}
@@ -829,6 +832,7 @@ const sFill=(g,r)=>{const i=g.indexOf(0);if(i<0)return true;const y=i/6|0,x=i%6;
 const sCount=(g,lim=2)=>{const i=g.indexOf(0);if(i<0)return 1;const y=i/6|0,x=i%6;let n=0;for(let d=1;d<=6&&n<lim;d++)if(sOk(g,y,x,d)){g[i]=d;n+=sCount(g,lim-n);g[i]=0}return n};
 function sudGen(seed,diff){const r=mul32(seed),sol=Array(36).fill(0);sFill(sol,r);const puz=sol.slice(),target={e:20,m:15,h:11}[diff];let clues=36;
   for(const i of rshuf([...Array(36).keys()],r)){if(clues<=target)break;const v=puz[i];puz[i]=0;if(sCount(puz.slice())!==1)puz[i]=v;else clues--}return{puz,sol}}
+const snapBoard=sel=>{const g=app.querySelector(sel);if(!g)return'';const c=g.cloneNode(true);c.classList.add('solved');c.setAttribute('aria-hidden','true');c.querySelectorAll('.mx').forEach(x=>x.remove());c.querySelectorAll('button').forEach(b=>{b.removeAttribute('data-act');b.tabIndex=-1;b.classList.remove('sel','peer','same','bad')});return c.outerHTML};
 const SDN={e:'Easy',m:'Medium',h:'Hard'};
 const mmss=sec=>`${Math.floor(sec/60)}:${String(Math.floor(sec%60)).padStart(2,'0')}`;
 const sPeers=i=>{const y=i/6|0,x=i%6,br=y-y%2,bc=x-x%3,p=new Set();for(let k=0;k<6;k++){p.add(y*6+k);p.add(k*6+x)}for(let a=br;a<br+2;a++)for(let b=bc;b<bc+3;b++)p.add(a*6+b);p.delete(i);return[...p]};
@@ -868,11 +872,11 @@ function playSudoku(st){
   const push=i=>undo.push({i,v:st.val[i],n:st.notes[i].slice()});
   const check=()=>{if(st.val.every((v,i)=>v===st.sol[i]))finish()};
   const finish=()=>{
-    stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.sud.cur=null;S.sud.solved++;
+    const board=snapBoard('.sgrid6');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.sud.cur=null;S.sud.solved++;
     let best=false;if(!st.hints&&st.mode!=='daily'||!st.hints&&st.mode==='daily'){const k=st.diff;if(!S.sud.best[k]||sec<S.sud.best[k]){S.sud.best[k]=sec;best=true}}
     if(st.mode==='daily')S.sud.daily[st.day]={t:sec,h:st.hints};
     const td=today();S.days[td]=(S.days[td]||0)+1;save();
-    paint(head('Mini Sudoku')+`<main class="wrap"><h2 class="big">Solved!</h2><div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
+    paint(head('Mini Sudoku')+`<main class="wrap"><h2 class="big">Solved!</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
     ${exp(st.hints?'Nicely done. Next time try spotting the square with only one possible number before reaching for a hint.':'Solved without hints — that’s the real workout. Logic puzzles train working memory and planning.',st.hints?'Güzel iş. Bir dahaki sefere ipucuna başvurmadan önce yalnızca tek bir rakamın girebileceği kareyi bulmayı dene.':'İpucu kullanmadan çözdün; asıl egzersiz bu. Mantık bulmacaları çalışma belleğini ve planlama becerisini geliştirir.')}
     <div class="row"><button class="btn" data-act="again">New ${SDN[st.diff]} puzzle</button><button class="btn ghost" data-act="hub">All puzzles</button></div></main>`);
     H={again:()=>playSudoku(newSudoku('free',st.diff)),hub:sudokuHub};
@@ -958,11 +962,11 @@ function playMind(st){
   const persist=()=>{st.el=total();S.mf.cur=st;save()};
   const check=()=>{if(st.m.filter(v=>v===2).length===n&&!bad().size)finish()};
   const finish=()=>{
-    stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.mf.cur=null;S.mf.solved++;
+    const board=snapBoard('.mgrid');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.mf.cur=null;S.mf.solved++;
     let best=false;if(!st.hints){const k=st.diff;if(!S.mf.best[k]||sec<S.mf.best[k]){S.mf.best[k]=sec;best=true}}
     if(st.mode==='daily')S.mf.daily[st.day]={t:sec,h:st.hints};
     const td=today();S.days[td]=(S.days[td]||0)+1;save();
-    paint(head('Mindfield')+`<main class="wrap"><h2 class="big">Solved!</h2><div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
+    paint(head('Mindfield')+`<main class="wrap"><h2 class="big">Solved!</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
     ${exp(st.hints?'Nicely done. Next time, look for a colour zone squeezed into a single row or column — it tells you where that row’s brain must go, so you can cross out the rest.':'Solved without hints. Spotting forced moves and crossing out what can’t work is exactly the step-by-step reasoning this puzzle trains.',st.hints?'Güzel iş. Bir dahaki sefere tek bir satıra ya da sütuna sıkışmış renk bölgesini ara; o satırın beyninin nereye gideceğini söyler, böylece geri kalanını çarpıyla işaretleyebilirsin.':'İpucu kullanmadan çözdün. Zorunlu hamleleri görmek ve olamayacakları elemek, bu bulmacanın çalıştırdığı adım adım akıl yürütmenin ta kendisi.')}
     <div class="row"><button class="btn" data-act="again">New ${SDN[st.diff]} puzzle</button><button class="btn ghost" data-act="hub">All puzzles</button></div></main>`);
     H={again:()=>playMind(newMind('free',st.diff)),hub:mindHub};
