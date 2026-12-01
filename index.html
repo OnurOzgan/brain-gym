@@ -198,7 +198,13 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .pcard.hero .pill svg circle{opacity:.18}
 .dlo{display:block}.dlo .dltr,.tle .dltr{display:block;font-weight:500;font-size:13px;color:var(--mut);margin-top:3px}
 .opt.dlo.pick{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--sf))}
-.pcard.dlh{display:block;text-align:left}.pcard.dlh>b{font-size:22px;display:block;margin-bottom:6px}.pcard.dlh small{display:block;color:var(--ink);opacity:.85;font-size:15px}
+.pcard.dlh{display:block;text-align:left;width:100%;box-sizing:border-box}
+.pmini{display:grid;gap:4px;width:100%}.pmini i{display:block;height:6px;border-radius:4px;background:var(--sf2);overflow:hidden}.pmini i b{display:block;height:100%;background:var(--c)}
+.qc .qf:has(.pmini){flex-direction:column;align-items:flex-start;gap:5px}
+.rdc{position:relative;overflow:hidden;display:block;width:100%;text-align:left;padding:16px;border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 18%,var(--sf)) 0%,var(--sf) 80%)}
+.rdc .rq{position:relative;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;line-height:1.4;font-weight:600}
+.rdc .wm{position:absolute;right:-12px;bottom:-12px;color:var(--c);opacity:.12}
+.rdc .qf{position:relative;display:flex;justify-content:space-between;align-items:center;margin-top:12px}.rdc .qf em{font-style:normal;font-weight:800;color:var(--c)}.rdc .qf small{color:var(--mut)}.pcard.dlh>b{font-size:22px;display:block;margin-bottom:6px}.pcard.dlh small{display:block;color:var(--ink);opacity:.85;font-size:15px}
 .pcard.dlh .opt{background:color-mix(in srgb,var(--bg) 55%,transparent)}.pcard.dlh .exp p{color:var(--ink)}
 .fact.twist{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
 .pcard.soon{opacity:.55;min-height:96px;grid-template-columns:1fr}
@@ -1257,13 +1263,16 @@ function riddleView(i){
 }
 const didAct2=()=>{const t=today();S.rdx[t]=(S.rdx[t]||0)+1;if(S.rdx[t]===3)didAct();else save()};
 function thinkTab(){
-  const d=todayDL(),a=d?S.dl.ans[d.id]:null,{n}=dlProfile(),solved=Object.values(S.rd).filter(x=>x===1).length,seenR=Object.keys(S.rd).length;
-  const hero=d?`<section class="pcard hero dlh" style="--c:#f2f4f7;--g1:#c6b3f2;--g2:#6aa8ff;--g3:#3ddc9a"><p class="tag" style="color:#fff;opacity:.85;margin:0 0 4px">Daily Dilemma</p><b>${esc(d.title)}</b>${a==null?`${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:10px">${d.o.map((o,i)=>`<button class="opt dlo" data-act="pick" data-arg="${i}">${esc(o.t)}</button>`).join('')}</div>`:`<small>You chose: <b style="display:inline;font-size:inherit">${esc(d.o[a].t)}</b></small><button class="btn ghost" data-act="open" style="margin-top:12px">See perspectives & the twist</button>`}</section>`:'';
-  const C=[['dl','Dilemmas','Every past dilemma, plus some you haven’t met yet.',`${Object.keys(S.dl.ans).length}/${DL.length} answered`],
-    ['pr','Your profile','How you tend to decide — outcomes, principles or care.',n>=3?'See your profile':`Unlocks after 3 answers (${n}/3)`],
-    ['rd','Riddles','Lateral-thinking puzzles. Change your angle, not your knowledge.',`${solved} solved · ${seenR}/${RD.length} seen`]];
-  paint(tabHead('Think','Questions worth pondering')+`<main class="wrap tabbed"><div class="pcards">${hero}${C.map(([k,t,s,m])=>`<button class="pcard" style="--c:${GCOL[k]}" data-act="${k}"><span class="pctx"><b>${t}</b><small>${s}</small><em>${m}</em></span><span class="pill">${bigIll(k)}</span></button>`).join('')}<div class="pcard soon" style="--c:var(--mut)"><span class="pctx"><b>Behind the news</b><small>The big idea behind one story each week.</small><em>Coming soon</em></span></div></div></main>`+tabbar());
-  H={pick:i=>{S.dl.ans[d.id]=+i;save();dilemmaView(d.id);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},open:()=>dilemmaView(d.id),dl:dilemmaList,pr:profileView,rd:()=>riddleView()};
+  const d=todayDL(),a=d?S.dl.ans[d.id]:null,{c,n}=dlProfile(),solved=Object.values(S.rd).filter(x=>x===1).length;
+  let ri=RD.findIndex(r=>S.rd[r.id]==null);const allDone=ri<0;if(ri<0)ri=0;const r=RD[ri];
+  const hero=d?`<section class="pcard hero dlh" style="--c:#f2f4f7;--g1:#c6b3f2;--g2:#6aa8ff;--g3:#3ddc9a"><p class="tag" style="color:#fff;opacity:.85;margin:0 0 4px">Today’s dilemma</p><b>${esc(d.title)}</b>${a==null?`${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:10px">${d.o.map((o,i)=>`<button class="opt dlo" data-act="pick" data-arg="${i}">${esc(o.t)}</button>`).join('')}</div>`:`<small>You chose: <b style="display:inline;font-size:inherit">${esc(d.o[a].t)}</b></small><button class="btn ghost" data-act="open" style="margin-top:12px">See perspectives & the twist</button>`}</section>`:'';
+  const mini=n>=3?`<span class="pmini">${Object.keys(KN).map(k=>`<i title="${KN[k][0]}"><b style="width:${Math.round(c[k]/n*100)}%"></b></i>`).join('')}</span><small>Outcomes · Principles · Care</small>`:`${sRing(n/3,GCOL.pr)}<small>Unlocks after 3 answers (${n}/3)</small>`;
+  paint(tabHead('Think','Questions worth pondering')+`<main class="wrap tabbed">
+  <h3 class="gh" style="margin-top:4px">Dilemmas</h3>${hero}
+  <div class="qgrid" style="margin-top:10px">${qcard({c:GCOL.dl,ico:'dl',name:'All dilemmas',sub:'Past days and ones you haven’t met yet',act:'dl',foot:`${sRing(Object.keys(S.dl.ans).length/(DL.length||1),GCOL.dl)}<small>${Object.keys(S.dl.ans).length}/${DL.length} answered</small>`})}${qcard({c:GCOL.pr,ico:'pr',name:'Your profile',sub:'How you tend to decide',act:'pr',foot:mini})}</div>
+  ${r?`<h3 class="gh">Riddles</h3><button class="rdc" style="--c:${GCOL.rd}" data-act="rd"><span class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" width="90" height="90" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO.rd}</svg></span><p class="tag" style="color:var(--c)">${allDone?'All riddles seen — play again':`Riddle ${ri+1} of ${RD.length}`} · ${['Warm-up','Tricky','Brain-bender'][r.l-1]||''}</p><span class="rq">${esc(r.q)}</span><span class="qf"><em>Solve it ›</em><small>${solved} solved</small></span></button>`:''}
+  </main>`+tabbar());
+  H={pick:i=>{S.dl.ans[d.id]=+i;save();dilemmaView(d.id);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},open:()=>dilemmaView(d.id),dl:dilemmaList,pr:profileView,rd:()=>riddleView(ri)};
 }
 /* ---------- TIMELINE ---------- */
 function tlSet(l){const gap=[0,150,40,10][l]||40;for(let t=0;t<400;t++){const p=shuffle(TLE.slice()).slice(0,4).sort((a,b)=>a.y-b.y);if(p.every((e,i)=>!i||e.y-p[i-1].y>=gap))return shuffle(p)}return shuffle(TLE.slice()).slice(0,4)}
