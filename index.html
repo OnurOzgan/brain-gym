@@ -182,6 +182,12 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .hero .hr{display:flex;gap:10px;align-items:flex-start}
 .hero.slim{align-items:flex-start}
 @media(max-width:360px){.hero{padding-top:16px}.hero h1{font-size:28px}.hero.slim h1{font-size:26px}.hero .date{font-size:13px}.streak{padding:6px 10px}.streak b{font-size:22px}.streak span{font-size:12px}.gear{width:40px;height:40px}}
+.pcards{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.pcard{display:grid;grid-template-columns:minmax(0,1fr) 92px;align-items:center;gap:10px;text-align:left;min-height:148px;padding:20px 16px 20px 20px;border-radius:22px;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,var(--sf)) 0%,var(--sf) 75%)}
+.pcard b{font-size:22px;display:block}.pcard small{display:block;color:var(--mut);font-size:14px;margin-top:4px;line-height:1.35}
+.pcard em{display:inline-block;font-style:normal;font-weight:700;font-size:13px;color:var(--c);margin-top:10px}
+.pill{color:var(--c);display:grid;place-items:center}
+.prow2 .pi{width:22px;text-align:center;color:var(--acc);font-weight:800;font-size:18px}
 .plan{margin:14px 0;background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:14px 14px 6px}
 .planh{display:flex;align-items:center;gap:14px;margin-bottom:6px}.planh .pt{font-size:18px}
 .ring circle{transition:stroke-dashoffset .6s ease}
@@ -333,7 +339,7 @@ const lvName=(m,l)=>m==='en'||m==='wf'?`${LVN[l]} (${['','B2','C1','C2'][l]})`:L
 const $=s=>document.querySelector(s);
 const app=$('#app');
 const KEY='braingym_v1';
-const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}}});
+const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},act:{},goalFrom:null});
 const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return r};
 let S;
 try{S=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=blank()}
@@ -358,7 +364,9 @@ const adapt=(m,ok)=>{
 };
 
 const addStats=(m,r,w)=>{const s=S.stats[m]||(S.stats[m]={r:0,w:0});s.r+=r;s.w+=w;const t=today();const L=(S.log[t]=S.log[t]||{}),e=L[m]||(L[m]={r:0,w:0});e.r+=r;e.w+=w;S.days[t]=(S.days[t]||0)+r+w;save()};
-const streak=()=>{let d=today();if(!S.days[d])d=dayOff(d,-1);let n=0;while(S.days[d]){n++;d=dayOff(d,-1)}return n};
+const didAct=()=>{const t=today();S.act[t]=(S.act[t]||0)+1;save()};
+const goalMet=d=>!!S.daily[d]||(S.act[d]||0)>=2||(!!S.goalFrom&&d<S.goalFrom&&!!S.days[d]);
+const streak=()=>{let d=today();if(!goalMet(d))d=dayOff(d,-1);let n=0;while(goalMet(d)){n++;d=dayOff(d,-1)}return n};
 const IV=[1,3,7,14,30];
 const rv=id=>{const v=S.review[id];return v==null?null:typeof v==='string'?{due:v,b:0}:v};
 const markReview=(id,ok)=>{const t=today(),v=rv(id);if(!ok){S.review[id]={due:dayOff(t,1),b:0};return}if(!v||v.due>t)return;const b=v.b+1;if(b>=IV.length)delete S.review[id];else S.review[id]={due:dayOff(t,IV[b]),b}};
@@ -373,17 +381,18 @@ let pausedAt=0,pausedTotal=0,ROUND=false,TIMED=false,TAB='today';
 const now=()=>(pausedAt||Date.now())-pausedTotal;
 const PZ='<button class="pz" data-act="pause" aria-label="Pause"><svg viewBox="0 0 20 20" width="18" height="18"><rect x="4" y="3" width="4" height="14" rx="1" fill="currentColor"/><rect x="12" y="3" width="4" height="14" rx="1" fill="currentColor"/></svg></button>';
 const head=(t,meta='')=>`<header class="top"><button class="back" data-act="home">‹ Back</button><span class="ttl">${t}</span><span class="meta">${meta}${TIMED?PZ:''}</span></header>`;
-const overlay=(title,text,btns)=>{const o=document.createElement('div');o.className='modal';o.innerHTML=`<div class="mbox" role="dialog" aria-modal="true"><h3>${title}</h3><p class="note">${text}</p><div class="row">${btns.map((b,i)=>`<button class="btn${i?' ghost':''}" data-i="${i}">${b[0]}</button>`).join('')}</div></div>`;document.body.appendChild(o);o.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;o.remove();btns[+b.dataset.i][1]()})};
+const overlay=(title,text,btns,pri=0)=>{const o=document.createElement('div');o.className='modal';o.innerHTML=`<div class="mbox" role="dialog" aria-modal="true"><h3>${title}</h3><p class="note">${text}</p><div class="row">${btns.map((b,i)=>`<button class="btn${i!==pri?' ghost':''}" data-i="${i}">${b[0]}</button>`).join('')}</div></div>`;document.body.appendChild(o);o.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;o.remove();btns[+b.dataset.i][1]()})};
 const pauseGame=()=>{if(!pausedAt)pausedAt=Date.now()};
 const resumeGame=()=>{if(pausedAt){pausedTotal+=Date.now()-pausedAt;pausedAt=0}};
 let LEAVE=null;
 const askLeave=()=>{pauseGame();overlay(LEAVE?LEAVE[0]:'Leave this round?',LEAVE?LEAVE[1]:'Answers you’ve already given are saved, but the round will end.',[['Keep going',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])};
 const exp=(en,tr)=>{const on=typeof S!=='undefined'&&S.opt&&S.opt.tr;return `<div class="exp"><div class="exph"><p>${en}</p><button class="qm" data-act="tr" aria-label="Show Turkish" aria-expanded="${on?'true':'false'}"></button></div><p class="tr"${on?'':' hidden'}>${tr}</p></div>`};
 let onHome=false,loadedAt=Date.now();
-const paint=html=>{onHome=false;showNav(false);app.innerHTML=html;app.scrollTop=0};
+let UP=null;
+const paint=html=>{UP=null;onHome=false;showNav(false);app.innerHTML=html;app.scrollTop=0};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&TIMED&&!pausedAt){pauseGame();overlay('Paused','Your round is on hold.',[['Resume',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])}if(document.visibilityState==='visible'&&onHome&&Date.now()-loadedAt>30*60e3)location.reload()});
 
-const goBack=()=>{if(document.querySelector('.modal'))return;if(ROUND)askLeave();else{stopTimers();goTab(TAB)}};
+const goBack=()=>{if(document.querySelector('.modal'))return;if(ROUND)askLeave();else{stopTimers();if(UP){const f=UP;UP=null;f()}else goTab(TAB)}};
 let sw=null;
 app.addEventListener('touchstart',e=>{const t=e.touches[0];sw=t.clientX<28?{x:t.clientX,y:t.clientY}:null},{passive:true});
 app.addEventListener('touchend',e=>{if(!sw||onHome)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=Math.abs(t.clientY-sw.y);sw=null;if(dx>70&&dy<60)goBack()},{passive:true});
@@ -445,6 +454,7 @@ function quiz(items,title,done,again){
   step();
 }
 function quizEnd(r,n,title,again,rvn=0){
+  didAct();
   const p=Math.round(r/n*100),miss=n-r;
   const en=!miss?'A clean sheet — nothing to review.':rvn?`${rvn} question${rvn>1?'s':''} you missed will come back in Review tomorrow, then again after a few days, so the right answer sticks.`:'This round’s questions are made fresh each time, so they don’t go into Review — read the explanations to learn from the misses.';
   const tr=!miss?'Hepsi doğru, tekrar edilecek soru yok.':rvn?`Kaçırdığın ${rvn} soru yarın Review’da tekrar karşına çıkacak, ardından birkaç gün arayla yeniden gelecek; böylece doğru cevap kalıcı olur.`:'Bu turdaki sorular her seferinde yeniden üretildiği için Review’a eklenmez; kaçırdıklarının açıklamalarını okuyarak öğrenebilirsin.';
@@ -529,14 +539,14 @@ function mathGame(fin){
 }
 
 const GAMES={
-  stroop:{name:'Colour Clash',sub:'Attention & focus',run:stroop,info:()=>`Best: ${S.brain.stroop||0}`},
+  stroop:{name:'Colour Clash',sub:'Attention & focus',run:stroop,info:()=>S.brain.stroop?`Best: ${S.brain.stroop}`:'New'},
   digits:{name:'Number Memory',sub:'Working memory',run:digits,info:()=>`${S.brain.span||5} digits`},
   math:{name:'Speed Maths',sub:'Processing speed',run:mathGame,info:()=>`Level ${S.brain.math||1}/5`}
 };
 function brainEnd(r,again,cont,h){
-  ROUND=false;TIMED=false;
+  ROUND=false;TIMED=false;if(!cont)didAct();
   paint(head(r.title)+`<main class="wrap"><h2 class="big">Round complete</h2><div class="stats">${r.lines.map(([k,v])=>`<div class="st"><b>${v}</b><span>${k}</span></div>`).join('')}</div>${exp(r.en,r.tr)}<div class="row">${cont?'<button class="btn" data-act="cont">Continue</button>':'<button class="btn" data-act="again">Play again</button><button class="btn ghost" data-act="hub">All games</button>'}</div></main>`);
-  H={again,cont,hub:()=>goTab('play')};
+  H={again,cont,hub:()=>h?hub(h):goTab('play')};
 }
 /* ---------- VISUAL MEMORY ---------- */
 const board=n=>`<div class="vgrid" style="--n:${n}">${Array.from({length:n*n},(_,i)=>`<button class="cell" id="c${i}" data-act="c" data-arg="${i}" aria-label="Square ${i+1}"></button>`).join('')}</div>`;
@@ -821,7 +831,7 @@ function runReview(){
   }
   quiz(shuffle(d).slice(0,10).map(id=>ALL[id]),'Review',null,runReview);
 }
-function chooseDaily(){overlay('Daily Session','How much time do you have today?',[['Standard · 12 min',()=>daily('m')],['Quick · 5 min',()=>daily('s')],['Deep · 20 min',()=>daily('l')],['Cancel',()=>{}]])}
+function chooseDaily(){overlay('Daily Session','How much time do you have today?',[['Quick · 5 min',()=>daily('s')],['Standard · 12 min',()=>daily('m')],['Deep · 20 min',()=>daily('l')],['Cancel',()=>{}]],1)}
 function daily(mode='m'){
   stopTimers();
   const C={s:{rv:2,gk:2,en:2,wf:1,rs:1,vis:0,num:0,es:1,nw:1,ar:1,game:false},m:{rv:3,gk:3,en:3,wf:2,rs:1,vis:1,num:0,es:1,nw:2,ar:1,game:true},l:{rv:5,gk:5,en:5,wf:3,rs:2,vis:1,num:1,es:2,nw:3,ar:2,game:true}}[mode];
@@ -859,7 +869,7 @@ function sudokuHub(){
   <button class="card" style="--c:var(--acc)" data-act="sd"><i class="dot"></i><span><b>Today’s puzzle</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
   ${curFree?`<button class="card" style="--c:var(--acc)" data-act="sc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
   </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:var(--acc)" data-act="sn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${{e:'About 20 numbers given',m:'About 15 numbers given',h:'About 11 numbers given'}[k]}</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
-  <p class="note">${S.sud.solved} puzzle${S.sud.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);
+  <p class="note">${S.sud.solved} puzzle${S.sud.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);UP=puzzlesHub;
   H={sd:()=>{if(dd){overlay('Today’s puzzle is done',`You solved it in ${mmss(dd.t)}. Try a new Easy, Medium or Hard puzzle — a fresh daily one arrives tomorrow.`,[['OK',()=>{}]]);return}withHow('sudoku',()=>playSudoku(curToday?cur:newSudoku('daily','m')))},
     sc:()=>playSudoku(cur),
     sn:k=>{const go=()=>withHow('sudoku',()=>playSudoku(newSudoku('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
@@ -888,7 +898,7 @@ function playSudoku(st){
     const board=snapBoard('.sgrid6');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.sud.cur=null;S.sud.solved++;
     let best=false;if(!st.hints&&st.mode!=='daily'||!st.hints&&st.mode==='daily'){const k=st.diff;if(!S.sud.best[k]||sec<S.sud.best[k]){S.sud.best[k]=sec;best=true}}
     if(st.mode==='daily')S.sud.daily[st.day]={t:sec,h:st.hints};
-    const td=today();S.days[td]=(S.days[td]||0)+1;save();
+    const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
     paint(head('Mini Sudoku')+`<main class="wrap"><h2 class="big">Solved!</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
     ${exp(st.hints?'Nicely done. Next time try spotting the square with only one possible number before reaching for a hint.':'Solved without hints — that’s the real workout. Logic puzzles train working memory and planning.',st.hints?'Güzel iş. Bir dahaki sefere ipucuna başvurmadan önce yalnızca tek bir rakamın girebileceği kareyi bulmayı dene.':'İpucu kullanmadan çözdün; asıl egzersiz bu. Mantık bulmacaları çalışma belleğini ve planlama becerisini geliştirir.')}
     <div class="row"><button class="btn" data-act="again">New ${SDN[st.diff]} puzzle</button><button class="btn ghost" data-act="hub">All puzzles</button></div></main>`);
@@ -943,7 +953,7 @@ function mindHub(){
   <button class="card" style="--c:#c6b3f2" data-act="md"><i class="dot"></i><span><b>Today’s puzzle</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 7×7 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
   ${curFree?`<button class="card" style="--c:#c6b3f2" data-act="mc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
   </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#c6b3f2" data-act="mn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${MFN[k]}×${MFN[k]} grid · ${MFN[k]} brains</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
-  <p class="note">${S.mf.solved} puzzle${S.mf.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);
+  <p class="note">${S.mf.solved} puzzle${S.mf.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);UP=puzzlesHub;
   H={md:()=>{if(dd){overlay('Today’s puzzle is done',`You solved it in ${mmss(dd.t)}. Try a new Easy, Medium or Hard puzzle — a fresh daily one arrives tomorrow.`,[['OK',()=>{}]]);return}withHow('mindfield',()=>playMind(curToday?cur:newMind('daily','m')))},
     mc:()=>playMind(cur),
     mn:k=>{const go=()=>withHow('mindfield',()=>playMind(newMind('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
@@ -978,7 +988,7 @@ function playMind(st){
     const board=snapBoard('.mgrid');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.mf.cur=null;S.mf.solved++;
     let best=false;if(!st.hints){const k=st.diff;if(!S.mf.best[k]||sec<S.mf.best[k]){S.mf.best[k]=sec;best=true}}
     if(st.mode==='daily')S.mf.daily[st.day]={t:sec,h:st.hints};
-    const td=today();S.days[td]=(S.days[td]||0)+1;save();
+    const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
     paint(head('Mindfield')+`<main class="wrap"><h2 class="big">Solved!</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
     ${exp(st.hints?'Nicely done. Next time, look for a colour zone squeezed into a single row or column — it tells you where that row’s brain must go, so you can cross out the rest.':'Solved without hints. Spotting forced moves and crossing out what can’t work is exactly the step-by-step reasoning this puzzle trains.',st.hints?'Güzel iş. Bir dahaki sefere tek bir satıra ya da sütuna sıkışmış renk bölgesini ara; o satırın beyninin nereye gideceğini söyler, böylece geri kalanını çarpıyla işaretleyebilirsin.':'İpucu kullanmadan çözdün. Zorunlu hamleleri görmek ve olamayacakları elemek, bu bulmacanın çalıştırdığı adım adım akıl yürütmenin ta kendisi.')}
     <div class="row"><button class="btn" data-act="again">New ${SDN[st.diff]} puzzle</button><button class="btn ghost" data-act="hub">All puzzles</button></div></main>`);
@@ -1021,7 +1031,7 @@ function nonoHub(){
   <button class="card" style="--c:#7ea7ef" data-act="gd"><i class="dot"></i><span><b>Today’s picture</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 8×8 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
   ${curFree?`<button class="card" style="--c:#7ea7ef" data-act="gc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
   </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#7ea7ef" data-act="gn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${NGN[k]}×${NGN[k]} · ${left(k)?`${left(k)} new picture${left(k)>1?'s':''}`:'random patterns'}</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
-  <p class="note">${S.ng.solved} puzzle${S.ng.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);
+  <p class="note">${S.ng.solved} puzzle${S.ng.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);UP=puzzlesHub;
   H={gd:()=>{if(dd){overlay('Today’s picture is done',`You solved it in ${mmss(dd.t)}. Try a new Easy, Medium or Hard puzzle — a fresh daily one arrives tomorrow.`,[['OK',()=>{}]]);return}withHow('nonogram',()=>playNono(curToday?cur:newNono('daily','m')))},
     gc:()=>playNono(cur),
     gn:k=>{const go=()=>withHow('nonogram',()=>playNono(newNono('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
@@ -1055,7 +1065,7 @@ function playNono(st){
     if(st.name){const d=S.ng.done[n]=S.ng.done[n]||[];if(!d.includes(st.name))d.push(st.name)}
     let best=false;if(!st.hints){const k=st.diff;if(!S.ng.best[k]||sec<S.ng.best[k]){S.ng.best[k]=sec;best=true}}
     if(st.mode==='daily')S.ng.daily[st.day]={t:sec,h:st.hints};
-    const td=today();S.days[td]=(S.days[td]||0)+1;save();
+    const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
     paint(head('Nonogram')+`<main class="wrap"><h2 class="big">${st.name?`It’s a ${esc(st.name.toLowerCase())}!`:'Solved!'}</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
     ${exp(st.hints?'Nicely done. Next time start with the biggest numbers: in a row of 8, a clue of 6 must cover the middle 4 squares wherever it sits.':'Solved without hints. Working out what must be true from overlapping possibilities is great training for logical deduction.',st.hints?'Güzel iş. Bir dahaki sefere en büyük sayılardan başla: 8 karelik bir satırda 6 ipucu nereye konursa konsun ortadaki 4 kareyi mutlaka kaplar.':'İpucu kullanmadan çözdün. Örtüşen olasılıklardan kesin olanı çıkarmak, mantıksal akıl yürütme için harika bir egzersiz.')}
     <div class="row"><button class="btn" data-act="again">New ${SDN[st.diff]} puzzle</button><button class="btn ghost" data-act="hub">All puzzles</button></div></main>`);
@@ -1078,7 +1088,7 @@ const fmtDay=d=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'lon
 let BRIEF=null;
 const TABS=[['today','Today','<circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2.2M10 16.3v2.2M1.5 10h2.2M16.3 10h2.2M4 4l1.5 1.5M14.5 14.5 16 16M4 16l1.5-1.5M14.5 5.5 16 4"/>'],
  ['play','Play','<rect x="2.5" y="2.5" width="6.5" height="6.5" rx="1.8"/><rect x="11" y="2.5" width="6.5" height="6.5" rx="1.8"/><rect x="2.5" y="11" width="6.5" height="6.5" rx="1.8"/><rect x="11" y="11" width="6.5" height="6.5" rx="1.8"/>'],
- ['learn','Learn','<path d="M2.5 4.5h5a2.5 2.5 0 0 1 2.5 2.5v10a2 2 0 0 0-2-2H2.5zM17.5 4.5h-5A2.5 2.5 0 0 0 10 7v10a2 2 0 0 1 2-2h5.5z"/>'],
+ ['learn','Quiz','<circle cx="10" cy="10" r="8"/><path d="M7.6 7.6a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.1-2.4 3.6"/><circle cx="10" cy="14.6" r=".6" fill="currentColor"/>'],
  ['progress','Progress','<path d="M4 17V10M10 17V4M16 17v-5"/>']];
 const navHTML=()=>`${TABS.map(([k,l,ic])=>`<button data-act="tab" data-arg="${k}" class="${TAB===k?'on':''}"${TAB===k?' aria-current="page"':''}><svg viewBox="0 0 20 20" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg><span>${l}</span></button>`).join('')}`;
 const tabbar=()=>'';
@@ -1103,18 +1113,12 @@ function todayTab(){
   if(!S.plan[t]){S.plan={[t]:{rv:due}};save()}
   const mon=dayOff(t,-6),wkq=new Date().getDay()===0?BANK.nw.filter(q=>q.day&&q.day>=mon):[];
   const hasBrief=BRIEF&&BRIEF.items&&BRIEF.items.length;
-  const tasks=[
-    {k:'daily',l:'Daily Session',s:'Games and questions',done:!!S.daily[t]},
-    ...(hasBrief&&BRIEF.date===t?[{k:'brief',l:'Read today’s briefing',s:`${BRIEF.items.length} stories, 2 minutes`,done:!!S.brd[t]}]:[]),
-    ...(rec?[{k:'recall',l:'News recall',s:`${rec.items.length} questions on ${esc(fmtDay(rec.day))}’s news`,done:!!S.recall[rec.day]}]:[]),
-    ...(S.plan[t].rv>0?[{k:'review',l:'Review',s:due?`${due} question${due>1?'s':''} due`:'All caught up',done:due===0}]:[]),
-    {k:'rr',l:'Read & Recall',s:'One short passage',done:!!S.rrd[t]},
-    {k:'puz',l:'Daily puzzle',s:'Sudoku, Mindfield or Nonogram',done:!!(S.sud.daily[t]||S.mf.daily[t]||S.ng.daily[t])}];
-  const nd=tasks.filter(x=>x.done).length,pct=nd/tasks.length,R=26,Cc=2*Math.PI*R;
-  const ring=`<svg class="ring" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="${R}" fill="none" stroke="var(--sf2)" stroke-width="7"/><circle cx="32" cy="32" r="${R}" fill="none" stroke="var(--acc)" stroke-width="7" stroke-linecap="round" stroke-dasharray="${Cc}" stroke-dashoffset="${Cc*(1-pct)}" transform="rotate(-90 32 32)"/><text x="32" y="37" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ink)">${nd}/${tasks.length}</text></svg>`;
-  const CK='<svg viewBox="0 0 20 20" width="22" height="22" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="var(--g)"/><path d="m6 10.5 2.6 2.5L14 7.5" stroke="#0f1114" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  const OC='<svg viewBox="0 0 20 20" width="22" height="22" aria-hidden="true"><circle cx="10" cy="10" r="8.5" fill="none" stroke="var(--line)" stroke-width="2"/></svg>';
-  const plan=`<section class="plan"><div class="planh">${ring}<div><p class="tag" style="margin:0">Today’s plan</p><b class="pt">${nd===tasks.length?'All done — nice work!':nd?'Keep going':'Let’s get started'}</b></div></div><div class="prows">${tasks.map(x=>`<button class="prow2${x.done?' dn':''}" data-act="${x.k}">${x.done?CK:OC}<span><b>${x.l}</b><small>${x.s}</small></span></button>`).join('')}</div></section>`;
+  const act=S.act[t]||0,met=goalMet(t),pct=S.daily[t]||met?1:Math.min(act,2)/2,R=26,Cc=2*Math.PI*R;
+  const ring=`<svg class="ring" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="${R}" fill="none" stroke="var(--sf2)" stroke-width="7"/><circle cx="32" cy="32" r="${R}" fill="none" stroke="${met?'var(--g)':'var(--acc)'}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${Cc}" stroke-dashoffset="${Cc*(1-pct)}" transform="rotate(-90 32 32)"/>${met?'<path d="m22 33 7 7 14-15" stroke="var(--g)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>':`<text x="32" y="37" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ink)">${Math.min(act,2)}/2</text>`}</svg>`;
+  const cont=[[S.sud.cur,'Mini Sudoku','sudc'],[S.mf.cur,'Mindfield','mfc'],[S.ng.cur,'Nonogram','ngc2']].filter(x=>x[0]);
+  const rows=[...(due?[`<button class="prow2" data-act="review"><span class="pi">↻</span><span><b>Review</b><small>${due} question${due>1?'s':''} due · optional</small></span></button>`]:[]),
+    ...cont.map(([c,n,k])=>`<button class="prow2" data-act="${k}"><span class="pi">▶</span><span><b>Continue ${n}</b><small>${c.mode==='daily'?'Daily puzzle':SDN[c.diff]} · ${mmss(c.el/1000)} so far</small></span></button>`)];
+  const plan=`<section class="plan"><div class="planh">${ring}<div><p class="tag" style="margin:0">Today’s goal</p><b class="pt">${met?'Goal reached — nice work!':act===1?'One more activity':'Daily Session, or any 2 activities'}</b><small class="note" style="display:block;margin-top:2px">${met?'Anything else today is a bonus.':'A quiz round, a game or a puzzle each count as one.'}</small></div></div>${rows.length?`<div class="prows">${rows.join('')}</div>`:''}</section>`;
   const brief=hasBrief?`<section class="fact brief" id="brief"><p class="tag">${BRIEF.date===t?'Today’s briefing':'Latest briefing · '+esc(fmtDay(BRIEF.date))}</p>${BRIEF.items.map(it=>`<details class="bi"><summary>${esc(it.h)}</summary>${exp(esc(it.en),esc(it.tr))}${it.src?`<p class="note">Source: ${esc(it.src)}</p>`:''}</details>`).join('')}<p class="note">Questions on these stories arrive tomorrow — read them now, recall them later.</p></section>`:'';
   paint(`<header class="hero"><div><p class="date">${new Date().toLocaleDateString('en-GB',{weekday:innerWidth<380?'short':'long',day:'numeric',month:innerWidth<380?'short':'long'})}</p><h1>Brain Gym</h1></div><div class="hr"><div class="streak"><b>${streak()}</b><span>day streak</span></div>${GEAR}</div></header>
   <main class="wrap tabbed">
@@ -1127,20 +1131,30 @@ function todayTab(){
   <section class="fact"><p class="tag">Fact of the day</p>${exp(f[0],f[1])}</section>
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
-  H={daily:chooseDaily,review:runReview,rr:readRecall,puz:()=>goTab('play'),
+  H={daily:chooseDaily,review:runReview,sudc:()=>playSudoku(S.sud.cur),mfc:()=>playMind(S.mf.cur),ngc2:()=>playNono(S.ng.cur),
     brief:()=>{const b=$('#brief');if(b){b.scrollIntoView({behavior:'smooth',block:'start'});const d=b.querySelector('details');if(d)d.open=true}},
     recall:()=>quiz(shuffle(rec.items),'News recall',(r,n,rv)=>{S.recall[rec.day]=1;save();quizEnd(r,n,'News recall',null,rv)}),
     wkq:()=>quiz(shuffle(wkq).slice(0,12),'This week’s news',null,null)};
-  if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Start each day with the Daily Session, then work through Today’s plan. Tap <b>?</b> under any explanation to see it in Turkish. Your progress stays on this phone.<span class="tr2">Her güne Daily Session ile başla, sonra Today’s plan’daki adımları tamamla. Türkçe açıklama için <b>?</b> butonuna dokun. İlerlemen bu telefonda saklanır.</span>',[['Let’s go',()=>{}]])}
+  if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Each day, do the Daily Session — or any two activities you like. Tap <b>?</b> under any explanation to see it in Turkish. Your progress stays on this phone.<span class="tr2">Her gün Daily Session’ı ya da istediğin herhangi iki etkinliği yap. Türkçe açıklama için <b>?</b> butonuna dokun. İlerlemen bu telefonda saklanır.</span>',[['Let’s go',()=>{}]])}
 }
+const ILL_BR='<svg viewBox="0 0 96 96" width="88" height="88" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="currentColor" opacity=".14"/><circle cx="48" cy="48" r="28" fill="currentColor" opacity=".18"/><path d="M53 18 30 52h16l-4 26 24-36H50z" fill="currentColor"/></svg>',ILL_VM='<svg viewBox="0 0 96 96" width="88" height="88" aria-hidden="true"><rect x="14" y="14" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="38" y="14" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="62" y="14" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="14" y="38" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="38" y="38" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="62" y="38" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="14" y="62" width="20" height="20" rx="5" fill="currentColor" opacity="1"/><rect x="38" y="62" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/><rect x="62" y="62" width="20" height="20" rx="5" fill="currentColor" opacity="0.18"/></svg>',ILL_PZ='<svg viewBox="0 0 96 96" width="88" height="88" aria-hidden="true"><rect x="12" y="12" width="72" height="72" rx="12" fill="currentColor" opacity=".16"/><path d="M36 12v72M60 12v72M12 36h72M12 60h72" stroke="currentColor" stroke-width="2" opacity=".45"/><text x="24" y="31" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor">3</text><text x="72" y="55" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor">1</text><rect x="40" y="64" width="16" height="16" rx="3" fill="currentColor"/><text x="48" y="54" text-anchor="middle" font-size="17">🧠</text></svg>';
 function playTab(){
-  const sec=(h,title)=>`<section class="sec"><h3>${title}</h3><p class="note" style="margin:-4px 0 10px">${HUBS[h].note}</p><div class="list">${Object.entries(HUBS[h].games).map(([k,g])=>`<button class="card" style="--c:${MODS[h].col}" data-act="play" data-arg="${h}:${k}"><i class="dot"></i><span><b>${g.name}</b><small>${g.sub}</small></span><em>${g.info()}</em></button>`).join('')}</div></section>`;
-  paint(tabHead('Play','Games that adapt to you')+`<main class="wrap tabbed">${sec('br','Brain Training')}${sec('vm','Visual Memory')}<section class="sec"><h3>Puzzles</h3><p class="note" style="margin:-4px 0 10px">Pure logic, no guessing. A new daily puzzle every morning.</p><div class="list"><button class="card" style="--c:var(--acc)" data-act="sud"><i class="dot"></i><span><b>Mini Sudoku</b><small>6×6 grid · daily and on demand</small></span><em>${S.sud.daily[today()]?'Daily done':'Daily ready'}</em></button><button class="card" style="--c:#c6b3f2" data-act="mind"><i class="dot"></i><span><b>Mindfield</b><small>Place the brains · daily and on demand</small></span><em>${S.mf.daily[today()]?'Daily done':'Daily ready'}</em></button><button class="card" style="--c:#7ea7ef" data-act="nono"><i class="dot"></i><span><b>Nonogram</b><small>Reveal the hidden picture · daily and on demand</small></span><em>${S.ng.daily[today()]?'Daily done':'Daily ready'}</em></button></div></section></main>`+tabbar());
-  H={play:a=>{const [h,k]=a.split(':');playGame(h,k)},sud:sudokuHub,mind:mindHub,nono:nonoHub};
+  const t=today(),dn=[S.sud.daily[t],S.mf.daily[t],S.ng.daily[t]].filter(Boolean).length,cont=[S.sud.cur,S.mf.cur,S.ng.cur].filter(Boolean).length;
+  const C=[['br','Brain Training','Attention, memory and speed in short timed rounds.',`${Object.keys(GAMES).length} games`,'#ff6fae',ILL_BR],
+    ['vm','Visual Memory','See it, hold it, recall it. Each game grows with you.',`${Object.keys(VGAMES).length} games`,'#2fd4d0',ILL_VM],
+    ['pz','Puzzles','Pure logic, no guessing. Fresh daily puzzles every morning.',`3 puzzles · ${dn}/3 daily done${cont?` · ${cont} in progress`:''}`,'#ffb35c',ILL_PZ]];
+  paint(tabHead('Play','Games that adapt to you')+`<main class="wrap tabbed"><div class="pcards">${C.map(([k,n,d,m,c,ill])=>`<button class="pcard" style="--c:${c}" data-act="cat" data-arg="${k}"><span class="pctx"><b>${n}</b><small>${d}</small><em>${m}</em></span><span class="pill">${ill}</span></button>`).join('')}</div></main>`+tabbar());
+  H={cat:k=>k==='pz'?puzzlesHub():hub(k)};
+}
+function puzzlesHub(){
+  stopTimers();const t=today();
+  const P=[['sud','Mini Sudoku','Fill every row, column and box with 1–6',S.sud,'#ffb35c'],['mind','Mindfield','Place the brains — one per row, column and zone',S.mf,'#bcb0d9'],['nono','Nonogram','Use the number clues to reveal a hidden picture',S.ng,'#7ea7ef']];
+  paint(head('Puzzles')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Pure logic, no guessing. A new daily puzzle of each kind arrives every morning.</p><div class="list">${P.map(([k,n,d,st,c])=>`<button class="card" style="--c:${c}" data-act="${k}"><i class="dot"></i><span><b>${n}</b><small>${d}</small></span><em>${st.cur?'Continue':st.daily[t]?'Daily done':'Daily ready'}</em></button>`).join('')}</div></main>`);
+  H={sud:sudokuHub,mind:mindHub,nono:nonoHub};
 }
 function learnTab(){
   const ks=['gk','en','ar','wf','rr','nw','rs','es'];
-  paint(tabHead('Learn','Questions with explanations')+`<main class="wrap tabbed"><div class="cards">${ks.map(k=>`<button class="card" style="--c:${MODS[k].col}" data-act="open" data-arg="${k}"><i class="dot"></i>${newCount(k)?`<span class="newb">${newCount(k)} new</span>`:''}<b>${MODS[k].name}</b><small>${MODS[k].sub}</small><em>${cardInfo(k)}</em></button>`).join('')}</div></main>`+tabbar());
+  paint(tabHead('Quiz','Every answer explained')+`<main class="wrap tabbed"><div class="cards">${ks.map(k=>`<button class="card" style="--c:${MODS[k].col}" data-act="open" data-arg="${k}"><i class="dot"></i>${newCount(k)?`<span class="newb">${newCount(k)} new</span>`:''}<b>${MODS[k].name}</b><small>${MODS[k].sub}</small><em>${cardInfo(k)}</em></button>`).join('')}</div></main>`+tabbar());
   H={open:k=>{S.bank[k]=bankLen(k);save();runMod(k)}};
 }
 const gameHist=()=>{const all={...GAMES,...VGAMES},rows=Object.keys(all).filter(k=>(S.hist[k]||[]).length).map(k=>{const a=S.hist[k].slice(-10),mx=Math.max(1,...a.map(x=>x.v)),last=a[a.length-1].v,first=a[0].v,tr=a.length>1?(last>first?'up':last<first?'dn':''):'';return `<div class="ghr"><span><b>${all[k].name}</b><small>${a.length} round${a.length>1?'s':''} · latest ${last}</small></span><div class="spark">${a.map(x=>`<i style="height:${Math.max(8,x.v/mx*100)}%"></i>`).join('')}</div><em class="${tr}">${tr==='up'?'▲':tr==='dn'?'▼':''}</em></div>`}).join('');
@@ -1207,7 +1221,7 @@ const applyOpts=()=>{try{const z={s:.92,m:1,l:1.12}[S.opt.fs]||1;app.style.zoom=
 paint('<main class="wrap"><p class="hint" style="margin-top:40vh">Loading…</p></main>');
 const getJ=f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
 Promise.all([...FILES.map(getJ),getJ('rr'),fetch('data/brief.json').then(r=>r.ok?r.json():null).catch(()=>null)])
-  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];['gk','en','wf','rr','nw','rs','es','ar'].forEach(k=>{if(S.bank[k]==null)S.bank[k]=bankLen(k)});save();applyOpts();goTab('today')})
+  .then(arr=>{FILES.forEach((f,i)=>ingest(f,arr[i]));{const lw=weeksOf(BANK.nw)[0];if(lw&&lw.w)MODS.nw.sub=lw.w}RR=arr[FILES.length].map(p=>({...p,id:'rr'+hid(p.title)}));BRIEF=arr[FILES.length+1];['gk','en','wf','rr','nw','rs','es','ar'].forEach(k=>{if(S.bank[k]==null)S.bank[k]=bankLen(k)});if(!S.goalFrom)S.goalFrom=today();save();applyOpts();goTab('today')})
   .catch(()=>paint('<main class="wrap"><h2 class="big">Couldn’t load the questions</h2><p class="note">Check your connection and open the app again.</p></main>'));
 }
 </script>
