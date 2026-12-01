@@ -1,35 +1,35 @@
 {
-"date": "2026-11-30",
+"date": "2026-12-01",
 "items": [
 {
-"h": "Conservative bloc wins Spain’s snap election",
-"en": "Spain’s People’s Party (PP) and the far-right Vox together won an absolute majority of 186 seats in Sunday’s snap general election, ending Pedro Sánchez’s Socialist-led government. Turnout rose to about 68%, around 15 points higher than in 2023.",
-"tr": "İspanya’da Pazar günkü erken genel seçimde Halk Partisi (PP) ile aşırı sağcı Vox birlikte 186 sandalyeyle salt çoğunluğu kazandı ve Pedro Sánchez liderliğindeki Sosyalist hükümet sona erdi. Katılım yaklaşık %68’e çıktı; bu, 2023’e göre yaklaşık 15 puan fazla.",
-"src": "Newsquawk, Euronews"
+"h": "Sweden re-elects Kristersson as prime minister",
+"en": "Sweden’s parliament elected Ulf Kristersson to a second term as prime minister on Monday, ending a deadlock of almost three months after September’s election. The vote was 127 for, 158 against and 63 abstentions; he passed because fewer than 175 MPs voted against him. He will lead a centre-right minority government of four parties after the Centre Party agreed to back him.",
+"tr": "İsveç parlamentosu pazartesi günü Ulf Kristersson’u ikinci kez başbakan seçti; böylece eylüldeki seçimin ardından yaklaşık üç ay süren tıkanıklık sona erdi. Oylamada 127 evet, 158 hayır ve 63 çekimser oy çıktı; Kristersson, 175’ten az milletvekili aleyhte oy verdiği için seçildi. Merkez Parti’nin desteğini açıklamasının ardından dört partili merkez sağ bir azınlık hükümetine liderlik edecek.",
+"src": "Euronews"
 },
 {
-"h": "Kim Jong Un to make a state visit to China",
-"en": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of President Xi Jinping. The visit was announced on Monday by both North Korea’s KCNA and China’s Xinhua news agencies.",
-"tr": "Kuzey Kore lideri Kim Jong Un, Devlet Başkanı Şi Cinping’in daveti üzerine Çin’e resmî ziyarette bulunacak. Ziyaret Pazartesi günü hem Kuzey Kore’nin KCNA ajansı hem de Çin’in Xinhua ajansı tarafından duyuruldu.",
-"src": "SBS News"
+"h": "UK shop prices rise at fastest pace in two years",
+"en": "UK shop price inflation rose to 2.2% in November from 2.1% in October, the highest since February 2024, according to the British Retail Consortium. Food inflation climbed to 3.3%, driven by dearer fruit and vegetables after weaker harvests, while non-food inflation eased to 1.6% thanks to pre-Black Friday discounts.",
+"tr": "İngiliz Perakende Konsorsiyumu’na (BRC) göre İngiltere’de mağaza fiyatlarındaki enflasyon ekimdeki %2,1’den kasımda %2,2’ye çıkarak Şubat 2024’ten bu yana en yüksek düzeye ulaştı. Zayıf hasat nedeniyle pahalanan meyve ve sebzeler gıda enflasyonunu %3,3’e taşırken, Black Friday öncesi indirimler sayesinde gıda dışı enflasyon %1,6’ya geriledi.",
+"src": "PA / British Retail Consortium"
 },
 {
-"h": "UK prime minister seeks a G20 deal on AI safety",
-"en": "Prime Minister Andy Burnham warned that AI capabilities could advance faster than humans’ ability to control them. He said he wants a G20 agreement to make sure AI benefits humanity when the UK hosts the summit next year.",
-"tr": "Başbakan Andy Burnham, yapay zekâ yeteneklerinin insanların onu kontrol etme kapasitesinden daha hızlı gelişebileceği uyarısında bulundu. İngiltere’nin gelecek yıl ev sahipliği yapacağı G20 zirvesinde yapay zekânın insanlığın yararına çalışmasını güvenceye alacak bir anlaşma istediğini söyledi.",
-"src": "Reuters"
+"h": "Sánchez quits as leader of Spain’s Socialists",
+"en": "Pedro Sánchez announced on Monday that he is stepping down as leader of Spain’s Socialist Party (PSOE) after its defeat by the People’s Party in Sunday’s election. He will stay on as acting prime minister until a new government is formed; the PP, led by Alberto Núñez Feijóo, is expected to govern with Vox.",
+"tr": "Pedro Sánchez, pazar günkü seçimde Halk Partisi’ne (PP) yenilmesinin ardından İspanya Sosyalist Partisi (PSOE) liderliğinden çekildiğini pazartesi günü açıkladı. Yeni hükümet kurulana kadar vekâleten başbakanlık görevini sürdürecek; Alberto Núñez Feijóo liderliğindeki PP’nin Vox ile birlikte hükümet kurması bekleniyor.",
+"src": "Al Jazeera / Reuters"
 },
 {
-"h": "OPEC+ keeps oil output quotas unchanged",
-"en": "The OPEC+ group of oil producers left its production quotas unchanged for the first quarter of 2027. It also extended its review of members’ output capacity into 2027.",
-"tr": "Petrol üreticileri grubu OPEC+, 2027’nin ilk çeyreği için üretim kotalarını değiştirmedi. Grup ayrıca üyelerin üretim kapasitesine ilişkin incelemeyi 2027’ye uzattı.",
-"src": "Newsquawk"
+"h": "Nvidia partners to install 200,000 AI chips in Israel",
+"en": "Nvidia said four of its partners will deploy more than 200,000 of its graphics processors (GPUs) in Israel, in new AI data centres coming online in phases through 2030. One firm, SDS AI, plans to reach 100,000 GPUs by 2029; the centres will be used both to train AI models and to run them.",
+"tr": "Nvidia, dört iş ortağının İsrail’de 2030’a kadar aşamalı olarak devreye girecek yeni yapay zekâ veri merkezlerine 200.000’den fazla grafik işlemcisi (GPU) kuracağını açıkladı. Şirketlerden SDS AI, 2029’a kadar 100.000 GPU’ya ulaşmayı planlıyor; merkezler hem yapay zekâ modellerini eğitmek hem de çalıştırmak için kullanılacak.",
+"src": "Anadolu Agency"
 },
 {
-"h": "Bank of Japan points to a December rate rise",
-"en": "Bank of Japan Governor Kazuo Ueda said the bank would take “appropriate” decisions at its December meeting, strengthening expectations of an interest-rate rise. He noted that firms are increasingly raising wages and prices.",
-"tr": "Japonya Merkez Bankası Başkanı Kazuo Ueda, Aralık toplantısında “uygun” kararlar alacaklarını söyledi; bu da faiz artırımı beklentisini güçlendirdi. Şirketlerin ücret ve fiyatları giderek daha fazla artırdığına dikkat çekti.",
-"src": "Reuters"
+"h": "Neymar passes 500 career goals",
+"en": "Brazilian forward Neymar, 34, went past 500 career goals on Sunday by scoring twice in Santos’ 3–2 league win over Vitória. A free kick and a late penalty took his total to 501, and he also set up his side’s opening goal.",
+"tr": "34 yaşındaki Brezilyalı forvet Neymar, pazar günü Santos’un Vitória’yı ligde 3–2 yendiği maçta iki gol atarak kariyerinde 500 golü geçti. Bir serbest vuruş ve maçın sonlarındaki bir penaltıyla toplamını 501’e çıkardı; ayrıca takımının ilk golünün asistini de yaptı.",
+"src": "Anadolu Agency"
 }
 ]
 }

@@ -3,6 +3,86 @@
 "l": 2,
 "w": "Week of 30 November 2026",
 "d": "2026-11-30",
+"day": "2026-12-01",
+"q": "How was Ulf Kristersson able to win Sweden’s prime-ministerial vote despite more MPs voting against him than for him?",
+"o": [
+"The speaker cast a deciding vote",
+"Fewer than 175 MPs voted against him",
+"The Sweden Democrats joined his government",
+"The vote was moved to a referendum"
+],
+"a": 1,
+"en": "In Sweden a candidate is elected unless a majority (175 MPs) votes against; only 158 did, so Kristersson won with 127 votes for and 63 abstentions.",
+"tr": "İsveç’te bir aday, çoğunluk (175 milletvekili) aleyhte oy vermedikçe seçilir; yalnızca 158 kişi aleyhte oy verdiği için Kristersson 127 evet ve 63 çekimserle kazandı."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-01",
+"q": "What was the UK’s shop price inflation rate in November, according to the British Retail Consortium?",
+"o": [
+"1.6%",
+"3.3%",
+"2.2%",
+"2.9%"
+],
+"a": 2,
+"en": "Shop price inflation rose to 2.2% from 2.1% in October; 3.3% was food inflation and 1.6% non-food.",
+"tr": "Mağaza fiyatı enflasyonu ekimdeki %2,1’den %2,2’ye yükseldi; %3,3 gıda, %1,6 ise gıda dışı enflasyondu."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-01",
+"q": "What will Pedro Sánchez do until Spain’s new government is formed?",
+"o": [
+"Take up his seat in the Senate",
+"Lead the PSOE in coalition talks",
+"Serve as acting prime minister",
+"Become speaker of parliament"
+],
+"a": 2,
+"en": "Sánchez quit as Socialist leader but remains acting prime minister until a new government, expected to be led by the PP with Vox, takes office.",
+"tr": "Sánchez Sosyalist Parti liderliğini bıraktı ancak PP ve Vox’un kurması beklenen yeni hükümet göreve başlayana kadar vekâleten başbakan olarak kalacak."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-01",
+"q": "Roughly how many Nvidia GPUs will its partners deploy in Israel’s new AI data centres?",
+"o": [
+"More than 200,000",
+"About 30,000",
+"Around 2 million",
+"Exactly 100,000 in 2027"
+],
+"a": 0,
+"en": "Nvidia said four partners will deploy more than 200,000 GPUs, with data centres opening in phases through 2030.",
+"tr": "Nvidia, dört iş ortağının 2030’a kadar aşamalı açılacak veri merkezlerinde 200.000’den fazla GPU kuracağını söyledi."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-01",
+"q": "Which club was Neymar playing for when he passed 500 career goals?",
+"o": [
+"Paris Saint-Germain",
+"Vitória",
+"Barcelona",
+"Santos"
+],
+"a": 3,
+"en": "Neymar scored twice for Santos in a 3–2 win over Vitória, taking his career total to 501.",
+"tr": "Neymar, Santos formasıyla Vitória’ya karşı 3–2’lik galibiyette iki gol atarak kariyer toplamını 501’e çıkardı."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
 "day": "2026-11-30",
 "q": "Which parties together won an absolute majority in Spain’s snap election on 29 November?",
 "o": [
