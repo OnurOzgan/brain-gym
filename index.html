@@ -332,12 +332,12 @@ br:{name:"Brain Training",sub:"Memory, attention, speed",col:"#ff6fae"},
 vm:{name:"Visual Memory",sub:"Patterns, sequences, changes",col:"#2fd4d0"},
 gk:{name:"General Knowledge",sub:"History, science, the world",col:"#4ea8ff"},
 en:{name:"English",sub:"Vocabulary & grammar",col:"#ff7a59"},
-wf:{name:"Word Finder",sub:"Find the word, fast",col:"#ffd23f"},
+wf:{name:"Word Finder",sub:"Find the word, fast",col:"#ffad3b"},
 rs:{name:"Reasoning",sub:"Numbers, logic, patterns",col:"#b18cff"},
-rr:{name:"Read & Recall",sub:"Read, then answer from memory",col:"#a3e635"},
+rr:{name:"Read & Recall",sub:"Read, then answer from memory",col:"#ffd84d"},
 es:{name:"Estimation",sub:"Smart guesses, fast",col:"#e879f9"},
-ar:{name:"Arts & Culture",sub:"Art, film, books, music",col:"#fb923c"},
-nw:{name:"News",sub:"Sample: mid-Nov 2026",col:"#3ddc84"},
+ar:{name:"Arts & Culture",sub:"Art, film, books, music",col:"#8b9dff"},
+nw:{name:"News",sub:"Sample: mid-Nov 2026",col:"#3cc8e0"},
 rv:{name:"Review",sub:"Your mistakes, again",col:"#ff9f43"},
 pg:{name:"Progress",sub:"Scores & backup",col:"#9ca5b0"},
 st:{name:"Settings",sub:"Difficulty per section",col:"#c9ced6"}
@@ -815,7 +815,7 @@ const withHow=(k,go)=>{if(S.howto[k]){go();return}const h=HOW[k];if(!h){go();ret
 const playGame=(h,k)=>withHow(k,()=>{stopTimers();ROUND=true;HUBS[h].games[k].run(r=>{recScore(k,r.score);brainEnd(r,()=>playGame(h,k),null,h)})});
 function hub(h){
   stopTimers();
-  paint(head(MODS[h].name)+`<main class="wrap"><p class="note" style="margin:0 0 14px">${HUBS[h].note}</p><div class="qgrid">${Object.entries(HUBS[h].games).map(([k,g])=>qcard({c:MODS[h].col,ico:k,name:g.name,sub:g.sub,act:'play',arg:k,foot:`<em>${g.info()}</em>`})).join('')}</div></main>`);
+  paint(head(MODS[h].name)+`<main class="wrap"><p class="note" style="margin:0 0 14px">${HUBS[h].note}</p><div class="qgrid">${Object.entries(HUBS[h].games).map(([k,g])=>qcard({c:GCOL[k]||MODS[h].col,ico:k,name:g.name,sub:g.sub,act:'play',arg:k,foot:`<em>${g.info()}</em>`})).join('')}</div></main>`);
   H={play:k=>playGame(h,k)};
 }
 
@@ -962,9 +962,9 @@ function mindHub(){
   const t=today(),dd=S.mf.daily[t],cur=S.mf.cur,b=S.mf.best;
   const curToday=cur&&cur.mode==='daily'&&cur.day===t,curFree=cur&&cur.mode==='free';
   paint(head('Mindfield')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Place one 🧠 in every row, every column and every colour zone — and no two brains may touch, not even diagonally. A new daily puzzle arrives each morning.</p><div class="list">
-  <button class="card" style="--c:#c6b3f2" data-act="md"><i class="dot"></i><span><b>Today’s puzzle</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 7×7 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
-  ${curFree?`<button class="card" style="--c:#c6b3f2" data-act="mc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
-  </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#c6b3f2" data-act="mn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${MFN[k]}×${MFN[k]} grid · ${MFN[k]} brains</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
+  <button class="card" style="--c:#ff8f6b" data-act="md"><i class="dot"></i><span><b>Today’s puzzle</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 7×7 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
+  ${curFree?`<button class="card" style="--c:#ff8f6b" data-act="mc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
+  </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#ff8f6b" data-act="mn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${MFN[k]}×${MFN[k]} grid · ${MFN[k]} brains</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
   <p class="note">${S.mf.solved} puzzle${S.mf.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);UP=puzzlesHub;
   H={md:()=>{if(dd){overlay('Today’s puzzle is done',`You solved it in ${mmss(dd.t)}. Try a new Easy, Medium or Hard puzzle — a fresh daily one arrives tomorrow.`,[['OK',()=>{}]]);return}withHow('mindfield',()=>playMind(curToday?cur:newMind('daily','m')))},
     mc:()=>playMind(cur),
@@ -1040,9 +1040,9 @@ function nonoHub(){
   const curToday=cur&&cur.mode==='daily'&&cur.day===t,curFree=cur&&cur.mode==='free';
   const left=k=>{const n=NGN[k];return NGLIB[n].filter(p=>!(S.ng.done[n]||[]).includes(p[0])).length};
   paint(head('Nonogram')+`<main class="wrap"><p class="note" style="margin:0 0 14px">The numbers tell you the runs of filled squares in each row and column, in order. Fill the right squares and a hidden picture appears. A new daily picture every morning.</p><div class="list">
-  <button class="card" style="--c:#7ea7ef" data-act="gd"><i class="dot"></i><span><b>Today’s picture</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 8×8 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
-  ${curFree?`<button class="card" style="--c:#7ea7ef" data-act="gc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
-  </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#7ea7ef" data-act="gn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${NGN[k]}×${NGN[k]} · ${left(k)?`${left(k)} new picture${left(k)>1?'s':''}`:'random patterns'}</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
+  <button class="card" style="--c:#f5cf4a" data-act="gd"><i class="dot"></i><span><b>Today’s picture</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 8×8 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
+  ${curFree?`<button class="card" style="--c:#f5cf4a" data-act="gc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
+  </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#f5cf4a" data-act="gn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${NGN[k]}×${NGN[k]} · ${left(k)?`${left(k)} new picture${left(k)>1?'s':''}`:'random patterns'}</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
   <p class="note">${S.ng.solved} puzzle${S.ng.solved===1?'':'s'} solved. Best times count only puzzles solved without hints.</p></main>`);UP=puzzlesHub;
   H={gd:()=>{if(dd){overlay('Today’s picture is done',`You solved it in ${mmss(dd.t)}. Try a new Easy, Medium or Hard puzzle — a fresh daily one arrives tomorrow.`,[['OK',()=>{}]]);return}withHow('nonogram',()=>playNono(curToday?cur:newNono('daily','m')))},
     gc:()=>playNono(cur),
@@ -1167,6 +1167,7 @@ const ILL_RUN='<svg viewBox="0 0 96 96" width="84" height="84" aria-hidden="true
 const sRing=(p,c)=>{const R=9,C=2*Math.PI*R;return `<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="${R}" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle cx="12" cy="12" r="${R}" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-Math.max(0,Math.min(1,p)))}" transform="rotate(-90 12 12)"/></svg>`};
 const qcard=({c,ico,name,sub='',foot='',act,arg='',badge=''})=>`<button class="qc" style="--c:${c}" data-act="${act}" data-arg="${arg}"><span class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" width="74" height="74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[ico]}</svg></span>${badge?`<span class="newb">${badge}</span>`:''}${ic(ico)}<b>${name}</b>${sub?`<small class="qsub">${sub}</small>`:''}<span class="qf">${foot}</span></button>`;
 const seenOf=k=>k==='rr'?[RR.filter(p=>S.seen[p.id]).length,RR.length]:[BANK[k].filter(q=>S.seen[q.id]).length,BANK[k].length];
+const GCOL={stroop:'#ff6fae',digits:'#e863d6',math:'#ff8a7a',grid:'#2fd4d0',seq:'#3cc0f0',next:'#3ddc9a',rot:'#6aa8ff',spot:'#8be8c0',sud:'#ffb35c',mind:'#ff8f6b',nono:'#f5cf4a'};
 const QG=[['kn','Knowledge','History, science, culture and this week’s news',['gk','ar','nw'],'gk'],['la','Language','Vocabulary, grammar and reading',['en','wf','rr'],'en'],['th','Thinking','Logic, numbers and smart guesses',['rs','es'],'rs']];
 function quizGroup(id){
   const g=QG.find(x=>x[0]===id);stopTimers();
@@ -1186,7 +1187,7 @@ function quickWorkout(){
 }
 function puzzlesHub(){
   stopTimers();const t=today();
-  const P=[['sud','Mini Sudoku','Fill every row, column and box with 1–6',S.sud,'#ffb35c'],['mind','Mindfield','Place the brains — one per row, column and zone',S.mf,'#bcb0d9'],['nono','Nonogram','Use the number clues to reveal a hidden picture',S.ng,'#7ea7ef']];
+  const P=[['sud','Mini Sudoku','Fill every row, column and box with 1–6',S.sud,GCOL.sud],['mind','Mindfield','Place the brains — one per row, column and zone',S.mf,GCOL.mind],['nono','Nonogram','Use the number clues to reveal a hidden picture',S.ng,GCOL.nono]];
   paint(head('Puzzles')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Pure logic, no guessing. A new daily puzzle of each kind arrives every morning.</p><div class="qgrid">${P.map(([k,n,d,st,c])=>qcard({c,ico:k,name:n,sub:d,act:k,foot:`<em>${st.cur?'Continue':st.daily[t]?'Daily done ✓':'Daily ready'}</em>`})).join('')}</div></main>`);
   H={sud:sudokuHub,mind:mindHub,nono:nonoHub};
 }
