@@ -245,7 +245,7 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 .plan.pop .ring{animation:rpop .7s cubic-bezier(.2,1.4,.4,1) .15s both}@keyframes rpop{0%{transform:scale(.6);opacity:.3}100%{transform:scale(1);opacity:1}}
 .rvA .chev{margin-left:auto;font-style:normal;color:var(--mut);font-size:22px}
 @media(prefers-reduced-motion:reduce){.gtoast{transition:none}.plan.pop .ring{animation:none}}
-#brief{transition:height .35s ease;overflow:hidden}#brief>*{transition:opacity .15s ease}#brief.fade>*{opacity:0}
+#brief{transition:height .35s ease;overflow:hidden}#brief>*:not(.bh){transition:opacity .2s ease,transform .26s cubic-bezier(.2,.8,.3,1)}#brief .bh>div:first-of-type small{transition:opacity .2s}#brief.out-l>*:not(.bh){opacity:0;transform:translateX(-24px)}#brief.out-r>*:not(.bh){opacity:0;transform:translateX(24px)}#brief.pre-l>*:not(.bh),#brief.pre-r>*:not(.bh){transition:none;opacity:0}#brief.pre-l>*:not(.bh){transform:translateX(-24px)}#brief.pre-r>*:not(.bh){transform:translateX(24px)}#brief{transition:height .35s ease,background .3s,border-color .3s}
 #brief .bh{position:relative}
 .seg{margin-left:auto;display:flex;flex:none;align-self:center;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:12px;padding:3px;gap:2px}
 .seg button{border:0;background:transparent;color:var(--mut);font-weight:700;font-size:13px;padding:7px 12px;min-height:34px;border-radius:9px;transition:background .2s,color .2s}
@@ -1210,7 +1210,7 @@ function todayTab(){
   ${icard('#f5cf4a','rd','Fact of the day','',exp(f[0],f[1]),' data-k="fc"')}
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
-  H={bside:(v)=>{const uk=v==='uk';if((S.bside==='uk')===uk)return;S.bside=uk?'uk':'w';save();const b=document.getElementById('brief'),h0=b.offsetHeight;b.style.height=h0+'px';b.classList.add('fade');setTimeout(()=>{b.innerHTML=bFace(uk);b.classList.toggle('uk',uk);b.style.height='auto';const h1=b.offsetHeight;b.style.height=h0+'px';b.offsetHeight;b.style.height=h1+'px';b.classList.remove('fade');setTimeout(()=>{b.style.height=''},400)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:150)},
+  H={bside:(v)=>{const uk=v==='uk';if((S.bside==='uk')===uk)return;S.bside=uk?'uk':'w';save();const b=document.getElementById('brief'),h0=b.offsetHeight;b.style.height=h0+'px';const L=uk?'l':'r',R=uk?'r':'l';b.classList.add('out-'+L);setTimeout(()=>{b.innerHTML=bFace(uk);b.classList.toggle('uk',uk);b.classList.remove('out-'+L);b.classList.add('pre-'+R);b.style.height='auto';const h1=b.offsetHeight;b.style.height=h0+'px';b.offsetHeight;b.classList.remove('pre-'+R);b.style.height=h1+'px';setTimeout(()=>{b.style.height=''},420)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:160)},
     daily:chooseDaily,review:runReview,wkp:()=>goTab('progress'),
     wkq:()=>quiz(shuffle(wkq).slice(0,12),'This week’s news',null,null)};
   if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Each day, do the Daily Session — or any two activities you like. Tap <b>?</b> under any explanation to see it in Turkish. Your progress stays on this phone.<span class="tr2">Her gün Daily Session’ı ya da istediğin herhangi iki etkinliği yap. Türkçe açıklama için <b>?</b> butonuna dokun. İlerlemen bu telefonda saklanır.</span>',[['Let’s go',()=>{}]])}
