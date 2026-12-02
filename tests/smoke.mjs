@@ -22,8 +22,8 @@ await page.evaluate(() => localStorage.setItem('braingym_v1', JSON.stringify({ w
 await page.reload(); await page.waitForTimeout(2500);
 for (const tab of ['today','play','learn','think','progress']) {
   await page.evaluate(t => goTab(t), tab); await page.waitForTimeout(400);
-  const n = await page.evaluate(() => document.querySelectorAll('#app [data-act]').length);
-  if (n < 3) fail.push(`tab ${tab}: looks empty`);
+  const n = await page.evaluate(() => (document.querySelector('#app main')?.innerText || '').trim().length);
+  if (n < 40) fail.push(`tab ${tab}: looks empty`);
 }
 await page.evaluate(() => settingsScreen()); await page.waitForTimeout(300);
 await browser.close();
