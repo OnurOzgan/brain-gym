@@ -1,35 +1,40 @@
 {
-"date": "2026-12-01",
+"date": "2026-12-02",
 "items": [
 {
-"h": "Sweden re-elects Kristersson as prime minister",
-"en": "Sweden’s parliament elected Ulf Kristersson to a second term as prime minister on Monday, ending a deadlock of almost three months after September’s election. The vote was 127 for, 158 against and 63 abstentions; he passed because fewer than 175 MPs voted against him. He will lead a centre-right minority government of four parties after the Centre Party agreed to back him.",
-"tr": "İsveç parlamentosu pazartesi günü Ulf Kristersson’u ikinci kez başbakan seçti; böylece eylüldeki seçimin ardından yaklaşık üç ay süren tıkanıklık sona erdi. Oylamada 127 evet, 158 hayır ve 63 çekimser oy çıktı; Kristersson, 175’ten az milletvekili aleyhte oy verdiği için seçildi. Merkez Parti’nin desteğini açıklamasının ardından dört partili merkez sağ bir azınlık hükümetine liderlik edecek.",
-"src": "Euronews"
+"h": "Eisenkot strikes coalition deals in bid to replace Netanyahu",
+"en": "Gadi Eisenkot, the former Israeli army chief who leads the Yashar party, has signed coalition agreements with Naftali Bennett’s B’Yachad party and three other opposition parties. He was asked by President Isaac Herzog to form a government but is still short of a parliamentary majority, and says he will move quickly to present his cabinet to the Knesset for approval.",
+"tr": "Yashar partisinin lideri ve İsrail ordusunun eski komutanı Gadi Eisenkot, Naftali Bennett’in B’Yachad partisi ve üç muhalefet partisiyle daha koalisyon anlaşmaları imzaladı. Cumhurbaşkanı Isaac Herzog tarafından hükümeti kurmakla görevlendirilen Eisenkot henüz meclis çoğunluğuna sahip değil; kabinesini onay için hızla Knesset’e sunacağını söylüyor.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
 },
 {
-"h": "UK shop prices rise at fastest pace in two years",
-"en": "UK shop price inflation rose to 2.2% in November from 2.1% in October, the highest since February 2024, according to the British Retail Consortium. Food inflation climbed to 3.3%, driven by dearer fruit and vegetables after weaker harvests, while non-food inflation eased to 1.6% thanks to pre-Black Friday discounts.",
-"tr": "İngiliz Perakende Konsorsiyumu’na (BRC) göre İngiltere’de mağaza fiyatlarındaki enflasyon ekimdeki %2,1’den kasımda %2,2’ye çıkarak Şubat 2024’ten bu yana en yüksek düzeye ulaştı. Zayıf hasat nedeniyle pahalanan meyve ve sebzeler gıda enflasyonunu %3,3’e taşırken, Black Friday öncesi indirimler sayesinde gıda dışı enflasyon %1,6’ya geriledi.",
-"src": "PA / British Retail Consortium"
+"h": "Sir Michael Caine dies at 93",
+"en": "The south London-born actor Sir Michael Caine has died at home aged 93, his family said on Tuesday. He won two Oscars, for Hannah and Her Sisters and The Cider House Rules, and starred in films from Zulu, Alfie and The Italian Job to Christopher Nolan’s Batman trilogy. Culture Secretary Lisa Nandy called him a titan of British cinema.",
+"tr": "Güney Londra doğumlu aktör Sir Michael Caine’in 93 yaşında evinde hayatını kaybettiğini ailesi salı günü duyurdu. Hannah and Her Sisters ve The Cider House Rules filmleriyle iki Oscar kazanan Caine; Zulu, Alfie ve The Italian Job’dan Christopher Nolan’ın Batman üçlemesine kadar pek çok filmde rol aldı. Kültür Bakanı Lisa Nandy onu İngiliz sinemasının bir devi olarak nitelendirdi.",
+"src": "BBC (via Yahoo)",
+"url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/tributes-paid-titan-british-cinema-193220457.html"
 },
 {
-"h": "Sánchez quits as leader of Spain’s Socialists",
-"en": "Pedro Sánchez announced on Monday that he is stepping down as leader of Spain’s Socialist Party (PSOE) after its defeat by the People’s Party in Sunday’s election. He will stay on as acting prime minister until a new government is formed; the PP, led by Alberto Núñez Feijóo, is expected to govern with Vox.",
-"tr": "Pedro Sánchez, pazar günkü seçimde Halk Partisi’ne (PP) yenilmesinin ardından İspanya Sosyalist Partisi (PSOE) liderliğinden çekildiğini pazartesi günü açıkladı. Yeni hükümet kurulana kadar vekâleten başbakanlık görevini sürdürecek; Alberto Núñez Feijóo liderliğindeki PP’nin Vox ile birlikte hükümet kurması bekleniyor.",
-"src": "Al Jazeera / Reuters"
+"h": "Warren Buffett, the ‘Oracle of Omaha’, dies at 96",
+"en": "Warren Buffett, who turned Berkshire Hathaway from a struggling textile maker into one of the world’s largest companies, has died aged 96, the firm announced on Tuesday. He took control of Berkshire in 1965, handed the chief executive role to Greg Abel at the end of 2025, and had pledged to give 99% of his fortune to charity.",
+"tr": "Berkshire Hathaway’i zor durumdaki bir tekstil üreticisinden dünyanın en büyük şirketlerinden birine dönüştüren Warren Buffett’ın 96 yaşında öldüğünü şirket salı günü duyurdu. Buffett, Berkshire’ın kontrolünü 1965’te ele geçirmiş, CEO’luk görevini 2025 sonunda Greg Abel’e devretmiş ve servetinin %99’unu hayır işlerine bağışlama sözü vermişti.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
 },
 {
-"h": "Nvidia partners to install 200,000 AI chips in Israel",
-"en": "Nvidia said four of its partners will deploy more than 200,000 of its graphics processors (GPUs) in Israel, in new AI data centres coming online in phases through 2030. One firm, SDS AI, plans to reach 100,000 GPUs by 2029; the centres will be used both to train AI models and to run them.",
-"tr": "Nvidia, dört iş ortağının İsrail’de 2030’a kadar aşamalı olarak devreye girecek yeni yapay zekâ veri merkezlerine 200.000’den fazla grafik işlemcisi (GPU) kuracağını açıkladı. Şirketlerden SDS AI, 2029’a kadar 100.000 GPU’ya ulaşmayı planlıyor; merkezler hem yapay zekâ modellerini eğitmek hem de çalıştırmak için kullanılacak.",
-"src": "Anadolu Agency"
+"h": "Amazon releases its first open-weight AI model, Ergo",
+"en": "Amazon has unveiled Ergo, its first in-house open-weight AI model, at its AWS re:Invent conference. The 1.1-trillion-parameter model is aimed at coding and AI agents, can be run on companies’ own infrastructure, and is pitched as a faster, cheaper alternative to proprietary models.",
+"tr": "Amazon, AWS re:Invent konferansında şirket içinde geliştirdiği ilk açık ağırlıklı yapay zekâ modeli Ergo’yu tanıttı. 1,1 trilyon parametreli model kodlama ve yapay zekâ ajanlarına yönelik; şirketlerin kendi altyapılarında çalıştırılabiliyor ve kapalı modellere göre daha hızlı ve ucuz bir seçenek olarak sunuluyor.",
+"src": "TechCrunch",
+"url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
 },
 {
-"h": "Neymar passes 500 career goals",
-"en": "Brazilian forward Neymar, 34, went past 500 career goals on Sunday by scoring twice in Santos’ 3–2 league win over Vitória. A free kick and a late penalty took his total to 501, and he also set up his side’s opening goal.",
-"tr": "34 yaşındaki Brezilyalı forvet Neymar, pazar günü Santos’un Vitória’yı ligde 3–2 yendiği maçta iki gol atarak kariyerinde 500 golü geçti. Bir serbest vuruş ve maçın sonlarındaki bir penaltıyla toplamını 501’e çıkardı; ayrıca takımının ilk golünün asistini de yaptı.",
-"src": "Anadolu Agency"
+"h": "Willem Dafoe to lead the Berlin Film Festival jury",
+"en": "Actor Willem Dafoe will be president of the international jury at the 77th Berlinale, which runs from 10 to 21 February 2027 and awards the Golden Bear. Dafoe first came to the festival in 1986, sat on its jury in 2007 and received an honorary Golden Bear in 2018.",
+"tr": "Aktör Willem Dafoe, 10-21 Şubat 2027 tarihleri arasında düzenlenecek ve Altın Ayı ödülünü verecek 77. Berlin Film Festivali’nde uluslararası jürinin başkanı olacak. Dafoe festivale ilk kez 1986’da gelmiş, 2007’de jüride yer almış ve 2018’de onur Altın Ayı ödülünü almıştı.",
+"src": "Berlinale",
+"url": "https://www.berlinale.de/en/press/press-releases/detail_279106.html"
 }
 ]
 }

@@ -3,6 +3,86 @@
 "l": 2,
 "w": "Week of 30 November 2026",
 "d": "2026-11-30",
+"day": "2026-12-02",
+"q": "Which party, led by former prime minister Naftali Bennett, signed a coalition deal with Gadi Eisenkot?",
+"o": [
+"Likud",
+"B’Yachad",
+"Yesh Atid",
+"Shas"
+],
+"a": 1,
+"en": "Eisenkot’s Yashar party reached a coalition agreement with Bennett’s B’Yachad and three other parties, though he still lacks a majority.",
+"tr": "Eisenkot’in Yashar partisi, Bennett’in B’Yachad partisi ve üç partiyle daha koalisyon anlaşmasına vardı; ancak hâlâ çoğunluğu yok."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "For which film did Sir Michael Caine win one of his two Oscars?",
+"o": [
+"The Italian Job",
+"Zulu",
+"The Cider House Rules",
+"Alfie"
+],
+"a": 2,
+"en": "Caine won Oscars for Hannah and Her Sisters and The Cider House Rules; Zulu, Alfie and The Italian Job were famous roles but not Oscar wins.",
+"tr": "Caine, Hannah and Her Sisters ve The Cider House Rules ile Oscar kazandı; Zulu, Alfie ve The Italian Job ünlü rolleriydi ama Oscar getirmedi."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "What was Berkshire Hathaway when Warren Buffett took control of it in 1965?",
+"o": [
+"A railway company",
+"An insurance firm",
+"A textile maker",
+"A soft-drinks bottler"
+],
+"a": 2,
+"en": "Berkshire Hathaway was a struggling textile maker that Buffett turned into a vast conglomerate.",
+"tr": "Berkshire Hathaway, Buffett’ın dev bir holdinge dönüştürdüğü zor durumdaki bir tekstil üreticisiydi."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "What is special about Amazon’s new AI model Ergo?",
+"o": [
+"It is Amazon’s first in-house open-weight model",
+"It only runs on smartphones",
+"It was built jointly with OpenAI",
+"It is designed for image generation"
+],
+"a": 0,
+"en": "Ergo is Amazon’s first internally developed open-weight model, with 1.1 trillion parameters, aimed at coding and AI agents.",
+"tr": "Ergo, Amazon’un şirket içinde geliştirdiği ilk açık ağırlıklı model; 1,1 trilyon parametreye sahip ve kodlama ile yapay zekâ ajanlarına yönelik."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "What role will Willem Dafoe have at the 2027 Berlin Film Festival?",
+"o": [
+"Festival director",
+"Host of the closing ceremony",
+"President of the international jury",
+"Winner of an honorary Golden Bear"
+],
+"a": 2,
+"en": "Dafoe will head the international jury that awards the Golden Bear; he already received an honorary Golden Bear in 2018.",
+"tr": "Dafoe, Altın Ayı’yı verecek uluslararası jüriye başkanlık edecek; onur Altın Ayı’sını zaten 2018’de almıştı."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
 "day": "2026-12-01",
 "q": "How was Ulf Kristersson able to win Sweden’s prime-ministerial vote despite more MPs voting against him than for him?",
 "o": [
