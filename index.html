@@ -248,7 +248,7 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
 .icard[data-k=fc]{padding-top:12px;padding-bottom:12px}.icard[data-k=fc] .ich{margin-bottom:6px}
 .ich{display:flex;align-items:center;gap:12px;margin-bottom:10px}.ich b{display:block;font-size:17px}.ich small{color:var(--mut);font-size:13px}
-.icard .recs>div,.icard .ptab .pr{background:transparent;border-top:1px solid rgba(255,255,255,.06);border-radius:0;padding:10px 2px}.icard .ptab .ph{padding:4px 2px}.icard .recs{margin-top:4px}.icard .prow{margin:8px 0}.icard .tricky{margin-top:4px}.icard .exp p{margin:0}
+.icard .recs>div,.icard .ptab .pr{background:transparent;border-top:1px solid rgba(255,255,255,.06);border-radius:0;padding:10px 2px}.icard .ptab .ph{padding:4px 2px}.icard .recs{margin-top:4px}.icard .prow{margin:7px 0}.icard .prow.z{opacity:.45}.agl{margin:12px 0 2px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}.icard .agl:first-of-type{margin-top:2px}.icard .tricky{margin-top:4px}.icard .exp p{margin:0}
 .wkh{margin:6px 0 14px;padding:16px;border-radius:22px;border:1px solid color-mix(in srgb,#6aa8ff 30%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,#6aa8ff 30%,var(--sf)) 0%,color-mix(in srgb,#c6b3f2 22%,var(--sf)) 55%,color-mix(in srgb,#3ddc9a 26%,var(--sf)) 100%)}
 .wkh .tag{margin:0 0 8px;color:#fff;opacity:.85}.wkg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wkg b{display:block;font-size:30px;font-weight:800;color:#fff;line-height:1.1}.wkg span{display:block;color:#fff;opacity:.8;font-size:13px}.wkg small{font-size:12px;font-weight:700}.wkg .up{color:#7df0bd}.wkg .dn{color:#ffb3a3}
 .wkx{margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.14)}.wkx p{font-size:14px;margin:0}
@@ -1457,7 +1457,8 @@ function progressTab(){
   const trend=`<div class="trend">${wks.map((w,i)=>`<div class="tcol"><span class="tv">${w.n?w.acc+'%':''}</span><i class="${w.n?'':'z'}" style="height:${w.n?Math.max(6,w.acc):3}%"></i><small>${i===7?'This':i===6?'Last':`−${7-i}`}</small></div>`).join('')}</div><p class="note">Accuracy per week, oldest on the left. Weeks with no practice are blank.</p>`;
   const tricky=Object.keys(S.review).filter(id=>ALL[id]&&!S.flags[id]).sort((a,b)=>rv(a).b-rv(b).b||rv(a).due.localeCompare(rv(b).due)).slice(0,5);
   const a=week(0),b=week(7),[wen,wtr]=weekText(),dlt=(x,y,u='')=>b.n&&x!==y?`<small class="${x>y?'up':'dn'}">${x>y?'▲':'▼'} ${Math.abs(x-y)}${u}</small>`:'';
-  const used=mods.filter(m=>{const s=S.stats[m];return s&&s.r+s.w}),urows=used.length?mods.filter(m=>used.includes(m)).map(m=>{const s=S.stats[m],n=s.r+s.w,p=Math.round(s.r/n*100);return `<div class="prow"><span>${MODS[m].name}</span><div class="meter"><i style="width:${p}%;background:${MODS[m].col}"></i></div><b>${p}%</b></div>`}).join(''):'<p class="note">Answer a few questions and your sections will show up here.</p>';
+  const grp=[['Knowledge',['gk','ar','nw']],['Language',['en','wf','rr']],['Logic',['rs','es','sb']],['Games',['br','vm']]];
+  const urows=grp.map(([g,ms])=>`<p class="agl">${g}</p>`+ms.map(m=>{const s=S.stats[m]||{r:0,w:0},n=s.r+s.w,p=n?Math.round(s.r/n*100):0;return `<div class="prow${n?'':' z'}"><span>${MODS[m].name}</span><div class="meter"><i style="width:${p}%;background:${MODS[m].col}"></i></div><b>${n?p+'%':'—'}</b></div>`}).join('')).join('');
   const gh=gameHist();
   H={};
   paint(tabHead('Progress','How you’re doing')+`<main class="wrap tabbed">
