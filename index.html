@@ -253,6 +253,8 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 .seg button.on{background:#8fb3ff;color:#14213a}.seg button.on.uk{background:#ff9db6;color:#3a1624}
 .fact.gg.uk{background:linear-gradient(150deg,#3a2430 0%,#1b161c 75%);border-color:color-mix(in srgb,#ff8aa8 30%,var(--line))}.fact.gg.uk summary::before{color:#ff9db6}
 @media(prefers-reduced-motion:reduce){#brief{transition:none}}
+.plan.g2{position:relative;z-index:1}.drawer{margin:-14px 10px 14px;padding:16px 14px 4px;border:1px solid color-mix(in srgb,var(--acc) 22%,var(--line));border-top:0;border-radius:0 0 18px 18px;background:#17191d}
+.drawer .rvA{margin:0;padding:11px 4px;border:0;border-top:1px solid rgba(255,255,255,.06);border-radius:0;background:transparent}.drawer .rvA:first-child{border-top:0}.drawer .rvA .ic{width:34px;height:34px;border-radius:10px}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
 .icard[data-k=fc]{padding-top:12px;padding-bottom:12px}.icard[data-k=fc] .ich{margin-bottom:6px}
 .ich{display:flex;align-items:center;gap:12px;margin-bottom:10px}.ich b{display:block;font-size:17px}.ich small{color:var(--mut);font-size:13px}
@@ -1203,10 +1205,8 @@ function todayTab(){
   ${navigator.onLine===false?'<p class="note offline">You’re offline — showing the questions saved on this phone.</p>':''}
   <button class="daily${S.daily[t]?' done':''}" data-act="daily"><span><b>Daily Session</b><small>${S.daily[t]?'Done today — go again?':'Quick, standard or deep — you choose'}</small></span><span class="go">Start</span></button>
   ${plan}
-  ${rvc}
+  ${(()=>{const rows=[rvc,wkq.length>=3?`<button class="rvA" data-act="wkq" style="--c:${MODS.nw.col}">${ic('nw')}<span><b>This week’s news quiz</b><small>The last seven days of news</small></span><span class="n">${wkq.length}</span></button>`:'',new Date().getDay()===0&&week(0).n?`<button class="rvA" data-act="wkp" style="--c:#6aa8ff">${ic('chart')}<span><b>Your week in review</b><small>${week(0).days}/7 days active · see Progress</small></span><em class="chev">›</em></button>`:''].filter(Boolean).join('');return rows?`<div class="drawer">${rows}</div>`:''})()}
   ${brief}
-  ${wkq.length>=3?`<button class="rvA" data-act="wkq" style="--c:${MODS.nw.col}">${ic('nw')}<span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><span class="n">${wkq.length}</span></button>`:''}
-  ${new Date().getDay()===0&&week(0).n?`<button class="rvA" data-act="wkp" style="--c:#6aa8ff">${ic('chart')}<span><b>Your week in review</b><small>${week(0).days}/7 days active · see Progress</small></span><em class="chev">›</em></button>`:''}
   ${icard('#f5cf4a','rd','Fact of the day','',exp(f[0],f[1]),' data-k="fc"')}
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
