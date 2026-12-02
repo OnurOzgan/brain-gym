@@ -295,6 +295,7 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 [data-theme=light] .btn:not(.ghost),[data-theme=light] .daily .go{background:#1b1e23;color:#fff}[data-theme=light] .btn.ghost{background:#fff;border:1px solid #e4e7ec;box-shadow:0 1px 2px rgba(16,24,40,.05)}
 [data-theme=light] .seg{background:#e9ebef;border-color:transparent}[data-theme=light] .seg button{color:#4b5260}
 [data-theme=light] .seg button.sel{background:#fff;color:#16181c;box-shadow:0 1px 2px rgba(16,24,40,.12),0 2px 6px -2px rgba(16,24,40,.12)}
+.ntoast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 86px);transform:translate(-50%,30px);opacity:0;z-index:60;max-width:calc(100% - 40px);width:max-content;padding:11px 16px;border-radius:14px;background:var(--sf2);color:var(--ink);border:1px solid var(--line);font-size:14px;box-shadow:0 10px 26px -10px rgba(0,0,0,.5);transition:transform .3s,opacity .3s}.ntoast.in{transform:translate(-50%,0);opacity:1}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
 .icard[data-k=fc]{padding-top:12px;padding-bottom:12px}.icard[data-k=fc] .ich{margin-bottom:6px}
 .ich{display:flex;align-items:center;gap:12px;margin-bottom:10px}.ich b{display:block;font-size:17px}.ich small{color:var(--mut);font-size:13.5px}
@@ -530,7 +531,13 @@ app.addEventListener('click',e=>{
 });
 
 /* ---------- QUIZ ENGINE ---------- */
-const say=w=>{try{const u=new SpeechSynthesisUtterance(w);u.lang='en-GB';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+const toast=t=>{document.querySelectorAll('.ntoast').forEach(e=>e.remove());const o=document.createElement('div');o.className='ntoast';o.setAttribute('role','status');o.textContent=t;o.onclick=()=>o.remove();document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('in'));setTimeout(()=>{o.classList.remove('in');setTimeout(()=>o.remove(),400)},4500)};
+let SAYU=null;const sayVoice=()=>{try{const v=speechSynthesis.getVoices();return v.find(x=>/en[-_]GB/i.test(x.lang)&&/daniel|kate|serena|arthur|martha/i.test(x.name))||v.find(x=>/en[-_]GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}catch(e){return null}};
+try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
+const say=w=>{if(!('speechSynthesis' in window)){toast('Your browser can’t play audio here.');return}
+  try{const go=()=>{const u=new SpeechSynthesisUtterance(w),v=sayVoice();if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=.9;u.volume=1;SAYU=u;speechSynthesis.speak(u)};
+    if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();setTimeout(go,150)}else go();
+    if(!S.saytip){S.saytip=1;save();setTimeout(()=>toast('No sound? Check that your iPhone isn’t on silent — the side switch mutes spoken words.'),1200)}}catch(e){}};
 const spoken=q=>{if(q.mod==='wf')return q.o[q.a];if(q.mod==='en'){const m=q.q.match(/“([^”]+)”/);if(m&&/^Choose the closest/.test(q.q))return m[1].replace(/^to /,'')}return ''};
 const lev=(a,b)=>{const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]};
 const SPK='<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 8h3l4-3v10l-4-3H3z" fill="currentColor"/><path d="M13 7a4 4 0 0 1 0 6M15.5 4.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>';
