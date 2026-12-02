@@ -836,8 +836,8 @@ function weekText(){
   const a=week(0),b=week(7),dl=(x,y,u='')=>b.n?`<small class="${x>=y?'up':'dn'}">${x>=y?'▲':'▼'} ${Math.abs(x-y)}${u}</small>`:'';
   const ranked=Object.entries(a.per).filter(([,p])=>p.r+p.w>=5).map(([m,p])=>[m,Math.round(p.r/(p.r+p.w)*100)]).sort((x,y)=>y[1]-x[1]);
   const best=ranked.length>1?ranked[0]:null,worst=ranked.length>1?ranked[ranked.length-1]:null,nm=m=>MODS[m]?MODS[m].name:m;
-  const en=a.n?`You trained on ${a.days} of the last 7 days and answered ${a.n} questions at ${a.acc}% accuracy.${best?` Strongest: ${nm(best[0])} (${best[1]}%).`:''}${worst?` Most room to grow: ${nm(worst[0])} (${worst[1]}%).`:''}${b.n?(a.n>=b.n?' More practice than the week before — keep it up.':' A bit less practice than the week before.'):''}`:'No practice in the last 7 days yet. A short Daily Session is a good restart.';
-  const tr=a.n?`Son 7 günün ${a.days} gününde çalıştın ve ${a.n} soruyu %${a.acc} doğrulukla cevapladın.${best?` En güçlü bölümün: ${nm(best[0])} (%${best[1]}).`:''}${worst?` En çok gelişme alanı: ${nm(worst[0])} (%${worst[1]}).`:''}${b.n?(a.n>=b.n?' Önceki haftadan daha fazla çalıştın, böyle devam.':' Önceki haftaya göre biraz daha az çalıştın.'):''}`:'Son 7 günde henüz çalışma yok. Kısa bir Daily Session iyi bir yeniden başlangıç olur.';
+  const en=a.n?`You trained on ${a.days} of the last 7 days and answered ${a.n} questions at ${a.acc}% accuracy.${best?` Strongest: ${nm(best[0])} (${best[1]}%).`:''}${worst?` Most room to grow: ${nm(worst[0])} (${worst[1]}%).`:''}${b.n?(a.n>=b.n?' More practice than the week before — keep it up.':' A bit less practice than the week before.'):''}`:a.days?`You were active on ${a.days} of the last 7 days. Answer some quiz questions and your accuracy will show up here.`:'No practice in the last 7 days yet. A short Daily Session is a good restart.';
+  const tr=a.n?`Son 7 günün ${a.days} gününde çalıştın ve ${a.n} soruyu %${a.acc} doğrulukla cevapladın.${best?` En güçlü bölümün: ${nm(best[0])} (%${best[1]}).`:''}${worst?` En çok gelişme alanı: ${nm(worst[0])} (%${worst[1]}).`:''}${b.n?(a.n>=b.n?' Önceki haftadan daha fazla çalıştın, böyle devam.':' Önceki haftaya göre biraz daha az çalıştın.'):''}`:a.days?`Son 7 günün ${a.days} gününde aktiftin. Biraz quiz sorusu cevaplarsan doğruluk oranın burada görünecek.`:'Son 7 günde henüz çalışma yok. Kısa bir Daily Session iyi bir yeniden başlangıç olur.';
   return [en,tr]}
 function weeklyHTML(){const a=week(0),b=week(7),dl=(x,y,u='')=>b.n?`<small class="${x>=y?'up':'dn'}">${x>=y?'▲':'▼'} ${Math.abs(x-y)}${u}</small>`:'',[en,tr]=weekText();
   return `<div class="stats wk"><div class="st"><b>${a.days}/7</b><span>days active</span>${dl(a.days,b.days)}</div><div class="st"><b>${a.n}</b><span>answers</span>${dl(a.n,b.n)}</div><div class="st"><b>${a.n?a.acc+'%':'—'}</b><span>accuracy</span>${dl(a.acc,b.acc,' pts')}</div></div>${exp(en,tr)}`;
@@ -1200,8 +1200,8 @@ function todayTab(){
   ${plan}
   ${rvc}
   ${brief}
-  ${wkq.length>=3?`<div class="list" style="margin-top:14px"><button class="card" style="--c:${MODS.nw.col}" data-act="wkq"><i class="dot"></i><span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><em>${wkq.length} questions</em></button></div>`:''}
-  ${new Date().getDay()===0&&week(0).n?`<section class="fact"><p class="tag">Your week</p>${weeklyHTML()}</section>`:''}
+  ${wkq.length>=3?`<button class="rvA" data-act="wkq" style="--c:${MODS.nw.col}">${ic('nw')}<span><b>This week’s news quiz</b><small>Everything from the last seven days</small></span><span class="n">${wkq.length}</span></button>`:''}
+  ${new Date().getDay()===0&&week(0).n?icard('#6aa8ff','chart','Your week','Sunday recap',weeklyHTML()):''}
   ${icard('#f5cf4a','rd','Fact of the day','',exp(f[0],f[1]),' data-k="fc"')}
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
