@@ -543,7 +543,7 @@ const askLeave=()=>{pauseGame();overlay(LEAVE?LEAVE[0]:'Leave this round?',LEAVE
 const WSEL={hl:'tr',cty:'uk'};function wsel(k,v){WSEL[k]=v}
 const CTY={uk:'🇬🇧 United Kingdom','':'🌍 World news only'};
 function setOpt(k,v){if(k==='hl'){if(!HLN[v])return;S.opt.hl=v;save();loadHL(v).then(()=>{const y=app.scrollTop;settingsScreen();app.scrollTop=y})}else if(k==='cty'){if(!(v in CTY))return;S.opt.cty=v;if(!v)S.bside='w';save()}}
-const HLN={tr:['Türkçe','Turkish'],fr:['Français','French'],de:['Deutsch','German'],it:['Italiano','Italian'],es:['Español','Spanish']};
+const HLN={de:['Deutsch','German'],es:['Español','Spanish'],fr:['Français','French'],it:['Italiano','Italian'],tr:['Türkçe','Turkish']};
 let TRX={},TRXL='tr';
 const hl=()=>(typeof S!=='undefined'&&S.opt&&HLN[S.opt.hl])?S.opt.hl:'tr';
 const unesc=x=>String(x).replace(/&(amp|lt|gt|quot|#39);/g,(m,c)=>({amp:'&',lt:'<',gt:'>',quot:'"','#39':"'"}[c]));
