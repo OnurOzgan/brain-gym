@@ -544,7 +544,7 @@ app.addEventListener('click',e=>{
 
 /* ---------- QUIZ ENGINE ---------- */
 const toast=t=>{document.querySelectorAll('.ntoast').forEach(e=>e.remove());const o=document.createElement('div');o.className='ntoast';o.setAttribute('role','status');o.textContent=t;o.onclick=()=>o.remove();document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('in'));setTimeout(()=>{o.classList.remove('in');setTimeout(()=>o.remove(),400)},4500)};
-let SAYU=null;const sayVoice=()=>{try{const v=speechSynthesis.getVoices();return v.find(x=>/en[-_]GB/i.test(x.lang)&&/daniel|kate|serena|arthur|martha/i.test(x.name))||v.find(x=>/en[-_]GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}catch(e){return null}};
+let SAYU=null;const sayVoice=()=>{try{const v=speechSynthesis.getVoices();const q=x=>/premium/i.test(x.name)?3:/enhanced/i.test(x.name)?2:/siri|neural|natural/i.test(x.name)?2:/daniel|kate|serena|arthur|martha|jamie|stephanie/i.test(x.name)?1:0,gb=v.filter(x=>/en[-_]GB/i.test(x.lang)).sort((a,b)=>q(b)-q(a)),en=v.filter(x=>/^en/i.test(x.lang)).sort((a,b)=>q(b)-q(a));return (gb[0]&&q(gb[0])>=2?gb[0]:en[0]&&q(en[0])>=2?en[0]:gb[0]||en[0])||null}catch(e){return null}};
 try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
 const say=w=>{if(!('speechSynthesis' in window)){toast('Your browser can’t play audio here.');return}
   try{const go=()=>{const u=new SpeechSynthesisUtterance(w),v=sayVoice();if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=.9;u.volume=1;SAYU=u;speechSynthesis.speak(u)};
