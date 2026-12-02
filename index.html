@@ -65,6 +65,7 @@ h1{margin:2px 0 0;font-size:34px;line-height:1.05;font-weight:800;letter-spacing
 .exp{animation:pop .25s ease}
 .exph{display:flex;gap:10px;align-items:flex-start}
 .exph p{flex:1;margin:0}
+.mbox .qm.qmo{display:block;margin:4px -8px -4px auto}.tr2[hidden]{display:none}
 .qm{flex:none;width:44px;height:44px;margin:-9px -10px 0 0;display:grid;place-items:center}
 .qm::before{content:"?";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--mut);color:var(--mut);font-weight:800;font-size:15px}
 .qm[aria-expanded=true]::before{background:var(--acc);border-color:var(--acc);color:#1d0c07}
@@ -1014,7 +1015,8 @@ const HOW={
  rot:['You’ll see two shapes. Decide whether the right one is the same shape turned around, or its mirror image.','İki şekil göreceksin. Sağdakinin soldakinin döndürülmüş hâli mi, yoksa ayna görüntüsü mü olduğuna karar ver.']};
 const gameKey=g=>Object.entries({...GAMES,...VGAMES}).find(([k,v])=>v===g)[0];
 const recScore=(k,v)=>{if(v==null||v==='—')return;const a=(S.hist[k]=S.hist[k]||[]);a.push({d:today(),v:+v||0});if(a.length>12)a.shift();save()};
-const withHow=(k,go)=>{if(S.howto[k]){go();return}const h=HOW[k];if(!h){go();return}const name=h[2]||({...GAMES,...VGAMES})[k].name;overlay(name,`${h[0]}${(t=>t?`<span class="tr2">${t}</span>`:'')(HT(h[0],h[1]))}`,[['Start',()=>{S.howto[k]=1;save();go()}],['Not now',()=>{}]])};
+const howTxt=(en,tr)=>{const t=HT(en,tr),on=S.opt.tr;return `${en}${t?`<button class="qm qmo" aria-label="Show in ${HLN[hl()][1]}" aria-expanded="${on}" onclick="const s=this.nextElementSibling;s.hidden=!s.hidden;this.setAttribute('aria-expanded',String(!s.hidden))"></button><span class="tr2"${on?'':' hidden'}>${t}</span>`:''}`};
+const withHow=(k,go)=>{if(S.howto[k]){go();return}const h=HOW[k];if(!h){go();return}const name=h[2]||({...GAMES,...VGAMES})[k].name;overlay(name,howTxt(h[0],h[1]),[['Start',()=>{S.howto[k]=1;save();go()}],['Not now',()=>{}]])};
 const playGame=(h,k)=>withHow(k,()=>{stopTimers();ROUND=true;HUBS[h].games[k].run(r=>{recScore(k,r.score);brainEnd(r,()=>playGame(h,k),null,h)})});
 function hub(h){
   stopTimers();
@@ -1343,7 +1345,7 @@ function playEureka(st){
     emode:v=>{if(pend!==null)verify(pend);S.opt.eutap=v==='1';save();draw()},
     undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
     clear:()=>{if(st.m.every((v,i)=>v===st.giv[i]))return;overlay('Clear the board?','Everything you placed will be removed. Your time keeps running.',[['Clear',()=>{undo.push(st.m.slice());st.m=st.giv.slice();persist();draw()}],['Cancel',()=>{}]])},
-    rules:()=>overlay('Eureka rules',`${HOW.eureka[0]}${(t=>t?`<span class="tr2">${t}</span>`:'')(HT(HOW.eureka[0],HOW.eureka[1]))}`,[['Got it',()=>{}]]),
+    rules:()=>overlay('Eureka rules',howTxt(HOW.eureka[0],HOW.eureka[1]),[['Got it',()=>{}]]),
     hint:()=>overlay('Use a hint?','It fills one square correctly. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
     hint2:()=>{const e=st.m.map((v,i)=>v!==st.sol[i]?i:-1).filter(i=>i>=0);if(!e.length)return;const pick=e[Math.random()*e.length|0];
       undo.push(st.m.slice());st.m[pick]=st.sol[pick];st.hints++;persist();draw();check()}
