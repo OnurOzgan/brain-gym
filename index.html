@@ -308,6 +308,7 @@ button.wrong,.sc.wrong,.mc.wrong,.ng.wrong{background:#e5484d!important;box-shad
 .bbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 4px}.bbar .blate{margin:0}
 .blisten{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;color:var(--ink);background:rgba(var(--hi),.08);border:1px solid rgba(var(--hi),.1);flex:none}.blisten svg{width:15px;height:15px}.blisten.on{background:#8fb3ff;color:#14213a}.fact.gg.uk .blisten.on{background:#ff9db6;color:#3a1624}
 [data-theme=light] .blisten.on{background:#3b6fd8;color:#fff}[data-theme=light] .fact.gg.uk .blisten.on{background:#c03a62;color:#fff}
+.vlist{display:grid;gap:6px;margin-bottom:6px}.vrow{display:flex;align-items:center;gap:10px;text-align:left;padding:10px 14px;border-radius:14px;background:var(--sf);border:1px solid var(--line);color:var(--ink)}.vrow span{flex:1;min-width:0}.vrow b{display:block;font-size:15px}.vrow small{display:block;color:var(--mut);font-size:12.5px}.vrow i{font-style:normal;color:var(--acc);font-weight:800}.vrow.on{border-color:var(--acc)}[data-theme=light] .vrow i{color:var(--acct)}[data-theme=light] .vrow.on{border-color:#1b1e23}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
 .icard[data-k=fc]{padding-top:12px;padding-bottom:12px}.icard[data-k=fc] .ich{margin-bottom:6px}
 .ich{display:flex;align-items:center;gap:12px;margin-bottom:10px}.ich b{display:block;font-size:17px}.ich small{color:var(--mut);font-size:13.5px}
@@ -544,7 +545,7 @@ app.addEventListener('click',e=>{
 
 /* ---------- QUIZ ENGINE ---------- */
 const toast=t=>{document.querySelectorAll('.ntoast').forEach(e=>e.remove());const o=document.createElement('div');o.className='ntoast';o.setAttribute('role','status');o.textContent=t;o.onclick=()=>o.remove();document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('in'));setTimeout(()=>{o.classList.remove('in');setTimeout(()=>o.remove(),400)},4500)};
-let SAYU=null;const sayVoice=()=>{try{const v=speechSynthesis.getVoices();const q=x=>/premium/i.test(x.name)?3:/enhanced/i.test(x.name)?2:/siri|neural|natural/i.test(x.name)?2:/daniel|kate|serena|arthur|martha|jamie|stephanie/i.test(x.name)?1:0,gb=v.filter(x=>/en[-_]GB/i.test(x.lang)).sort((a,b)=>q(b)-q(a)),en=v.filter(x=>/^en/i.test(x.lang)).sort((a,b)=>q(b)-q(a));return (gb[0]&&q(gb[0])>=2?gb[0]:en[0]&&q(en[0])>=2?en[0]:gb[0]||en[0])||null}catch(e){return null}};
+let SAYU=null;const sayVoice=()=>{try{const v=speechSynthesis.getVoices();if(S.opt.voice){const p=v.find(x=>x.voiceURI===S.opt.voice||x.name===S.opt.voice);if(p)return p}const q=x=>/premium/i.test(x.name)?3:/enhanced/i.test(x.name)?2:/siri|neural|natural/i.test(x.name)?2:/daniel|kate|serena|arthur|martha|jamie|stephanie/i.test(x.name)?1:0,gb=v.filter(x=>/en[-_]GB/i.test(x.lang)).sort((a,b)=>q(b)-q(a)),en=v.filter(x=>/^en/i.test(x.lang)).sort((a,b)=>q(b)-q(a));return (gb[0]&&q(gb[0])>=2?gb[0]:en[0]&&q(en[0])>=2?en[0]:gb[0]||en[0])||null}catch(e){return null}};
 try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
 const say=w=>{if(!('speechSynthesis' in window)){toast('Your browser can’t play audio here.');return}
   try{const go=()=>{const u=new SpeechSynthesisUtterance(w),v=sayVoice();if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=.9;u.volume=1;SAYU=u;speechSynthesis.speak(u)};
@@ -1592,6 +1593,12 @@ function progressTab(){
 </main>`+tabbar());
 
 }
+const fillVoices=()=>{const el=document.getElementById('vlist');if(!el)return;let v=[];try{v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang))}catch(e){}
+  if(!v.length){el.innerHTML='<p class="note">No English voices found on this device yet.</p>';return}
+  const q=x=>/premium/i.test(x.name)?0:/enhanced/i.test(x.name)?1:2,cur=sayVoice();v.sort((a,b)=>q(a)-q(b)||(/GB/i.test(b.lang)-/GB/i.test(a.lang))||a.name.localeCompare(b.name));
+  const reg=l=>({'en-GB':'UK','en-US':'US','en-AU':'Australia','en-IE':'Ireland','en-ZA':'South Africa','en-IN':'India','en-NZ':'New Zealand'})[l.replace('_','-')]||l;
+  el.innerHTML=`<button class="vrow${!S.opt.voice?' on':''}" data-act="vpick" data-arg=""><span><b>Automatic</b><small>Best available British voice${!S.opt.voice&&cur?` · now ${esc(cur.name)}`:''}</small></span><i>${!S.opt.voice?'✓':''}</i></button>`+v.slice(0,14).map(x=>{const on=S.opt.voice&&cur&&cur.voiceURI===x.voiceURI;return `<button class="vrow${on?' on':''}" data-act="vpick" data-arg="${esc(x.voiceURI)}"><span><b>${esc(x.name)}</b><small>${reg(x.lang)}${q(x)<2?' · high quality':''}</small></span><i>${on?'✓':''}</i></button>`}).join('')};
+try{speechSynthesis.addEventListener('voiceschanged',()=>fillVoices())}catch(e){}
 function settingsScreen(){
   stopTimers();ROUND=false;TIMED=false;
   const flagged=Object.entries(S.flags);
@@ -1599,6 +1606,7 @@ function settingsScreen(){
   const dopts=[['auto','Auto'],['1','Easy'],['2','Medium'],['3','Hard']];
   paint(head('Settings')+`<main class="wrap">
   <section class="sec"><h3>Appearance</h3>${seg('th',S.opt.theme||'dark',[['dark','Dark'],['light','Light'],['auto','Auto']])}<p class="note">Auto follows your iPhone’s light or dark setting.</p></section>
+  <section class="sec"><h3>Voice</h3><div id="vlist" class="vlist"><p class="note">Loading voices…</p></div><p class="note">Used for Hear, Listen and My words. Downloaded Enhanced or Premium voices sound much more natural — get them in iPhone Settings › Accessibility › Read & Speak › Voices › English.</p></section>
   <section class="sec"><h3>Text size</h3>${seg('fs',S.opt.fs,[['s','Small'],['m','Medium'],['l','Large']])}</section>
   <section class="sec"><h3>Colour-blind friendly colours</h3>${seg('cb',S.opt.cb?'1':'0',[['0','Off'],['1','On']])}<p class="note">Uses a palette that stays distinguishable for most types of colour blindness.</p></section>
   <section class="sec"><h3>Turkish explanations</h3>${seg('trk',S.opt.tr?'1':'0',[['0','On tap (?)'],['1','Always show']])}</section>
@@ -1613,10 +1621,12 @@ function settingsScreen(){
   const msg=s=>{$('#bmsg').textContent=s};
   const copyTxt=(txt,ok)=>{$('#bk').value=txt;try{navigator.clipboard.writeText(txt).then(()=>msg(ok),()=>{$('#bk').select();msg('Select the text above and copy it.')})}catch(e){$('#bk').select();msg('Select the text above and copy it.')}};
   const keep=()=>{const y=app.scrollTop;settingsScreen();app.scrollTop=y};
+  setTimeout(fillVoices,0);
   H={
     copy:()=>copyTxt(JSON.stringify(S),'Backup copied.'),
     restore:()=>{try{const o=JSON.parse($('#bk').value);if(!o||typeof o!=='object'||!o.stats)throw 0;S=load(o);save();applyOpts();settingsScreen();msg('Backup restored.')}catch(e){msg('That doesn’t look like a valid backup.')}},
     reset:(_,b)=>{if(b.dataset.armed){S=blank();save();applyOpts();settingsScreen()}else{b.dataset.armed='1';b.textContent='Tap again to erase everything'}},
+    vpick:v=>{S.opt.voice=v||'';save();fillVoices();const x=sayVoice();if(x){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Hello! This is how I will read your briefing.');u.voice=x;u.lang=x.lang;speechSynthesis.speak(u)}catch(e){}}},
     th:v=>{S.opt.theme=v;save();applyOpts();keep()},
     ml:v=>{S.opt.mlim=v==='1';save();keep()},
     fs:v=>{S.opt.fs=v;save();applyOpts();keep()},
