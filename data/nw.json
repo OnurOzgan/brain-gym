@@ -4,6 +4,86 @@
 "w": "Week of 30 November 2026",
 "d": "2026-11-30",
 "day": "2026-12-02",
+"q": "Which town was at the centre of the Met Office's amber rain warning in South Wales?",
+"o": [
+"Swansea",
+"Merthyr Tydfil",
+"Wrexham",
+"Aberystwyth"
+],
+"a": 1,
+"en": "The amber warning covered part of the South Wales valleys centred on Merthyr Tydfil, until midday on Wednesday.",
+"tr": "Turuncu uyarı, Merthyr Tydfil merkezli Güney Galler vadilerinin bir bölümünü çarşamba öğlene kadar kapsıyordu."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "Who decided to pause Channel 4's Huw Edwards documentary shortly before it aired?",
+"o": [
+"The culture secretary",
+"Ofcom",
+"Channel 4's chief executive, Priya Dogra",
+"The BBC director general"
+],
+"a": 2,
+"en": "Channel 4's chief executive Priya Dogra paused the broadcast about two hours before it was due, after a strong backlash.",
+"tr": "Channel 4 CEO'su Priya Dogra, güçlü tepkiler üzerine yayını planlanan saatten yaklaşık iki saat önce durdurdu."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "According to Common Wealth, how much did the UK spend on defence in 2025?",
+"o": [
+"£45.2bn",
+"£60.6bn",
+"£70.5bn",
+"£125.8bn"
+],
+"a": 2,
+"en": "The think tank put 2025 spending at £70.5bn, above the inflation-adjusted 1984 peak of £60.6bn; £125.8bn is its projection for 2035.",
+"tr": "Düşünce kuruluşu 2025 harcamasını 70,5 milyar sterlin olarak hesapladı; bu, enflasyona göre düzeltilmiş 1984 zirvesi olan 60,6 milyarın üzerinde. 125,8 milyar ise 2035 için yaptığı tahmin."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "What new name is Your Party asking its members to approve?",
+"o": [
+"The Alternative",
+"Left Unity",
+"The People's Party",
+"Forward Britain"
+],
+"a": 0,
+"en": "Members are voting on renaming the party The Alternative as part of a wider relaunch.",
+"tr": "Üyeler, daha kapsamlı bir yeniden yapılanmanın parçası olarak partinin adını The Alternative olarak değiştirmeyi oyluyor."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
+"q": "What was special about Brandon Thomas-Asante's two goals against Ipswich?",
+"o": [
+"They were his last goals before retiring",
+"They were his first Premier League goals",
+"They were both penalties",
+"They were scored for Ipswich"
+],
+"a": 1,
+"en": "The Coventry striker, who rose from non-league football, scored his first two Premier League goals in the 2-0 win.",
+"tr": "Lig dışı futboldan yükselen Coventry forveti, 2-0'lık galibiyette Premier League'deki ilk iki golünü attı."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-02",
 "q": "Which party, led by former prime minister Naftali Bennett, signed a coalition deal with Gadi Eisenkot?",
 "o": [
 "Likud",
