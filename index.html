@@ -196,7 +196,7 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .pcard{position:relative}.pcard.hero{min-height:150px;border-color:color-mix(in srgb,var(--g2) 55%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--g1) 28%,var(--sf)) 0%,color-mix(in srgb,var(--g2) 22%,var(--sf)) 55%,color-mix(in srgb,var(--g3) 28%,var(--sf)) 100%)}
 .pcard.hero em{color:#fff}
 .pcard.hero .pill svg circle{opacity:.18}
-.dlo{display:block}.dlo .dltr,.tle .dltr{display:block;font-weight:500;font-size:13px;color:var(--mut);margin-top:3px}
+.hx[hidden]{display:none!important}.dlo{display:block}.dlo .dltr,.tle .dltr{display:block;font-weight:500;font-size:13px;color:var(--mut);margin-top:3px}
 .opt.dlo.pick{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--sf))}
 .pcard.dlh{display:block;text-align:left;width:100%;box-sizing:border-box}
 .cmp{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:14px;border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 16%,var(--sf)),var(--sf) 80%);margin:14px 0}
@@ -310,9 +310,6 @@ button.wrong,.sc.wrong,.mc.wrong,.ng.wrong{background:#e5484d!important;box-shad
 .wcard{text-align:center;padding:28px 18px;border-radius:20px;background:var(--sf);border:1px solid var(--line);margin:8px 0 16px}.ww{display:block;font-size:34px;margin:6px 0 12px}.wm{text-align:left;margin-top:16px}
 .wlist{display:grid;gap:8px}.wrow{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sf);border:1px solid var(--line)}.wrow span{flex:1;min-width:0}.wrow b{display:block}.wrow small{display:block;color:var(--mut);font-size:13px}.wrow .tool{margin:0}.wdel{width:34px;height:34px;border-radius:10px;color:var(--mut);font-size:20px;background:rgba(var(--hi),.06)}
 .bbar:empty{display:none}.bbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 4px}.bbar .blate{margin:0}
-.blisten{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;color:var(--ink);background:rgba(var(--hi),.08);border:1px solid rgba(var(--hi),.1);flex:none}.blisten svg{width:15px;height:15px}.blisten.on{background:#8fb3ff;color:#14213a}.fact.gg.uk .blisten.on{background:#ff9db6;color:#3a1624}
-[data-theme=light] .blisten.on{background:#3b6fd8;color:#fff}[data-theme=light] .fact.gg.uk .blisten.on{background:#c03a62;color:#fff}
-.vlist{display:flex;gap:8px;align-items:center;margin-bottom:6px}.vlist .tool{margin:0;flex:none}.vsel{flex:1;min-width:0}.vsel select{width:100%;min-height:46px;padding:0 12px;border-radius:12px;background:var(--sf);color:var(--ink);border:1px solid var(--line);font:inherit;font-size:15px;appearance:auto}.vrow{display:flex;align-items:center;gap:10px;text-align:left;padding:10px 14px;border-radius:14px;background:var(--sf);border:1px solid var(--line);color:var(--ink)}.vrow span{flex:1;min-width:0}.vrow b{display:block;font-size:15px}.vrow small{display:block;color:var(--mut);font-size:12.5px}.vrow i{font-style:normal;color:var(--acc);font-weight:800}.vrow.on{border-color:var(--acc)}[data-theme=light] .vrow i{color:var(--acct)}[data-theme=light] .vrow.on{border-color:#1b1e23}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
 .icard[data-k=fc]{padding-top:12px;padding-bottom:12px}.icard[data-k=fc] .ich{margin-bottom:6px}
 .ich{display:flex;align-items:center;gap:12px;margin-bottom:10px}.ich b{display:block;font-size:17px}.ich small{color:var(--mut);font-size:13.5px}
@@ -551,7 +548,7 @@ app.addEventListener('click',e=>{
   if(Date.now()<NOCLICK)return;
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act;
-  if(a==='tr'){const t=b.closest('.exp').querySelector('.tr');t.hidden=!t.hidden;b.setAttribute('aria-expanded',String(!t.hidden));return}
+  if(a==='tr'){const t=b.closest('.exp').querySelector('.tr');t.hidden=!t.hidden;app.querySelectorAll('.hx').forEach(e=>e.hidden=t.hidden);b.setAttribute('aria-expanded',String(!t.hidden));return}
   if(a==='home'){goBack();return}
   if(a==='pause'){pauseGame();overlay('Paused','Take your time — the clock is stopped.',[['Resume',resumeGame],['Leave round',()=>{resumeGame();goTab(TAB)}]]);return}
   if(a==='gear'){settingsScreen();return}
@@ -561,13 +558,6 @@ app.addEventListener('click',e=>{
 
 /* ---------- QUIZ ENGINE ---------- */
 const toast=t=>{document.querySelectorAll('.ntoast').forEach(e=>e.remove());const o=document.createElement('div');o.className='ntoast';o.setAttribute('role','status');o.textContent=t;o.onclick=()=>o.remove();document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('in'));setTimeout(()=>{o.classList.remove('in');setTimeout(()=>o.remove(),400)},4500)};
-let SAYU=null;const vq=x=>{const t=(x.name+' '+(x.voiceURI||'')).toLowerCase();return /premium/.test(t)?3:/enhanced/.test(t)?2:/siri|neural|natural/.test(t)?2:0};
-const sayVoice=()=>{try{let v=speechSynthesis.getVoices();if(S.opt.voice){const p=v.find(x=>x.voiceURI===S.opt.voice||x.name===S.opt.voice);if(p)return p}const q=x=>vq(x)||(/daniel|kate|serena|arthur|martha|jamie|stephanie/i.test(x.name)?1:0);v=v.filter(x=>!NOVELTY.test(x.name));const gb=v.filter(x=>/en[-_]GB/i.test(x.lang)).sort((a,b)=>q(b)-q(a)),en=v.filter(x=>/^en/i.test(x.lang)).sort((a,b)=>q(b)-q(a));return (gb[0]&&q(gb[0])>=2?gb[0]:en[0]&&q(en[0])>=2?en[0]:gb[0]||en[0])||null}catch(e){return null}};
-try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
-const say=w=>{if(!('speechSynthesis' in window)){toast('Your browser can’t play audio here.');return}
-  try{const go=()=>{const u=new SpeechSynthesisUtterance(w),v=sayVoice();if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=.9;u.volume=1;SAYU=u;speechSynthesis.speak(u)};
-    if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();setTimeout(go,150)}else go();
-    if(!S.saytip){S.saytip=1;save();setTimeout(()=>toast('No sound? Check that your iPhone isn’t on silent — the side switch mutes spoken words.'),1200)}}catch(e){}};
 const WIV=[1,3,7,14,30];
 const WS=()=>S.words||(S.words={});
 const wordInfo=q=>{const w=spoken(q);if(!w)return null;const cut=(t,stop)=>{t=(t||'').split('=').slice(1).join('=').trim();const k=t.search(stop);return (k>0?t.slice(0,k):t).trim().replace(/[.;]$/,'')};
@@ -601,7 +591,6 @@ function quiz(items,title,done,again){
       draw();
     };
     H={pick:k=>{if(picked!==null)return;stopTimers();picked=+k;answer()},next:()=>{i++;step()},
-      say:w=>say(w),
       wsave:(_,b)=>{const x=wordInfo(q);if(!x)return;WS()[x.w]={en:x.en,tr:x.tr,d:dayOff(today(),1),i:0,a:today()};save();b.outerHTML='<span class="tool done">★ Saved to My words</span>'},
       flag:(_,b)=>{S.flags[q.id]={q:q.q,m:q.mod,d:today()};delete S.review[q.id];save();b.outerHTML='<span class="tool done">Reported — it won’t be shown again</span>'},
       chk:()=>{if(picked!==null)return;const v=($('#ti')||{}).value||'';typed=v.trim();if(!typed)return;stopTimers();const ans=q.o[q.a].toLowerCase(),t=typed.toLowerCase();
@@ -993,13 +982,13 @@ function wordCards(list,title='My words'){
     const [w,x]=L[i];
     paint(head(title,`${i+1} / ${L.length}`)+`<main class="wrap"><div class="wcard"><p class="tag">Do you know this word?</p><b class="ww">${esc(w)}</b>${shown?`<div class="wm">${exp(esc(x.en),esc(x.tr))}</div>`:''}</div>
     ${shown?`<div class="row"><button class="btn ghost" data-act="no">Not yet</button><button class="btn" data-act="yes">Knew it</button></div>`:`<button class="btn" data-act="show">Show meaning</button>`}</main>`);
-    H={say:v=>say(v),show:()=>{shown=true;draw()},yes:()=>{x.i=Math.min(x.i+1,WIV.length-1);x.d=dayOff(today(),WIV[x.i]);knew++;save();i++;shown=false;draw()},no:()=>{x.i=0;x.d=dayOff(today(),1);save();i++;shown=false;draw()}}};
+    H={show:()=>{shown=true;draw()},yes:()=>{x.i=Math.min(x.i+1,WIV.length-1);x.d=dayOff(today(),WIV[x.i]);knew++;save();i++;shown=false;draw()},no:()=>{x.i=0;x.d=dayOff(today(),1);save();i++;shown=false;draw()}}};
   draw()}
 function wordsList(){
   stopTimers();const E=Object.entries(WS()).sort((a,b)=>a[0].localeCompare(b[0]));
   paint(head('My words')+`<main class="wrap"><div class="hubx">${exp('Save words from Vocabulary and Word Finder answers with ☆. They come back in Review with growing gaps — 1, 3, 7, 14 and 30 days.','Vocabulary ve Word Finder cevaplarındaki kelimeleri ☆ ile kaydet. Review’da giderek açılan aralıklarla geri gelirler: 1, 3, 7, 14 ve 30 gün.')}</div>
   ${E.length?`<button class="btn" data-act="pr" style="margin:0 0 14px">Practise all ${E.length}</button><div class="wlist">${E.map(([w,x])=>`<div class="wrow"><span><b>${esc(w)}</b><small>${esc(x.en)}</small></span><button class="wdel" data-act="del" data-arg="${esc(w)}" aria-label="Remove ${esc(w)}">×</button></div>`).join('')}</div>`:'<p class="note">No saved words yet.</p>'}</main>`);
-  H={say:v=>say(v),pr:()=>wordCards(shuffle(E),'Practise'),del:v=>{delete WS()[v];save();wordsList()}}}
+  H={pr:()=>wordCards(shuffle(E),'Practise'),del:v=>{delete WS()[v];save();wordsList()}}}
 function runReview(){
   const d=dueIds();
   if(!d.length&&wdue().length)return wordCards(shuffle(wdue()),'Review · words');
@@ -1328,13 +1317,8 @@ function todayTab(){
   ${icard('#f5cf4a','rd','Fact of the day','',exp(f[0],f[1]),' data-k="fc"')}
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
-  const lsn=()=>{const b=document.querySelector('.blisten');try{if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();if(b){b.classList.remove('on');b.querySelector('span').textContent='Listen'}return}}catch(e){toast('Your browser can’t play audio here.');return}
-    const xs=S.bside==='uk'&&BRIEF.uk&&BRIEF.uk.length?BRIEF.uk:BRIEF.items,v=sayVoice();const parts=[(S.bside==='uk'?'Your UK briefing.':'Your briefing.'),...xs.map(it=>`${it.h}. ${it.en}`)];
-    parts.forEach((x,k)=>{const u=new SpeechSynthesisUtterance(x);if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=.95;if(k===parts.length-1)u.onend=()=>{const bb=document.querySelector('.blisten');if(bb){bb.classList.remove('on');bb.querySelector('span').textContent='Listen'}};speechSynthesis.speak(u)});
-    if(b){b.classList.add('on');b.querySelector('span').textContent='Stop'}
-    if(!S.saytip){S.saytip=1;save();setTimeout(()=>toast('No sound? Check that your iPhone isn’t on silent — the side switch mutes spoken words.'),1200)}};
-  H={bksave:()=>saveBackup(()=>goTab('today')),blisten:lsn,sug:k=>{S.sug=t;save();runMod(k)},mrev:()=>{const M=monthInfo(),st=(v,l)=>`<span class="mrc"><b>${v}</b><span>${l}</span></span>`;overlay(`Your ${M.name}`,`<span class="mrv">${st(`${M.act}/${M.nd}`,'active days')}${st(M.goal,'goals reached')}${st(M.best,'longest streak')}${st(M.n?M.acc+'%':'—','accuracy')}</span>${M.n?`<span class="mrl">${M.n} questions answered${M.top?` · strongest: ${M.top[0]} (${M.top[1]}%)`:''}.</span>`:''}<span class="mrl">${M.goal>=M.nd*.6?'A great month — keep the rhythm going.':M.goal>=M.nd*.3?'A solid month. A few more goal days next month?':'Every day counts — a short Daily Session is all it takes.'}</span>`,[['Nice',()=>{}]])},
-    bside:(v)=>{try{speechSynthesis.cancel()}catch(e){}const uk=v==='uk';if((S.bside==='uk')===uk)return;S.bside=uk?'uk':'w';save();const b=document.getElementById('brief'),h0=b.offsetHeight;b.style.height=h0+'px';const L=uk?'l':'r',R=uk?'r':'l';b.classList.add('out-'+L);setTimeout(()=>{b.innerHTML=bFace(uk);b.classList.toggle('uk',uk);b.classList.remove('out-'+L);b.classList.add('pre-'+R);b.style.height='auto';const h1=b.offsetHeight;b.style.height=h0+'px';b.offsetHeight;b.classList.remove('pre-'+R);b.style.height=h1+'px';setTimeout(()=>{b.style.height=''},420)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:160)},
+  H={bksave:()=>saveBackup(()=>goTab('today')),sug:k=>{S.sug=t;save();runMod(k)},mrev:()=>{const M=monthInfo(),st=(v,l)=>`<span class="mrc"><b>${v}</b><span>${l}</span></span>`;overlay(`Your ${M.name}`,`<span class="mrv">${st(`${M.act}/${M.nd}`,'active days')}${st(M.goal,'goals reached')}${st(M.best,'longest streak')}${st(M.n?M.acc+'%':'—','accuracy')}</span>${M.n?`<span class="mrl">${M.n} questions answered${M.top?` · strongest: ${M.top[0]} (${M.top[1]}%)`:''}.</span>`:''}<span class="mrl">${M.goal>=M.nd*.6?'A great month — keep the rhythm going.':M.goal>=M.nd*.3?'A solid month. A few more goal days next month?':'Every day counts — a short Daily Session is all it takes.'}</span>`,[['Nice',()=>{}]])},
+    bside:(v)=>{const uk=v==='uk';if((S.bside==='uk')===uk)return;S.bside=uk?'uk':'w';save();const b=document.getElementById('brief'),h0=b.offsetHeight;b.style.height=h0+'px';const L=uk?'l':'r',R=uk?'r':'l';b.classList.add('out-'+L);setTimeout(()=>{b.innerHTML=bFace(uk);b.classList.toggle('uk',uk);b.classList.remove('out-'+L);b.classList.add('pre-'+R);b.style.height='auto';const h1=b.offsetHeight;b.style.height=h0+'px';b.offsetHeight;b.classList.remove('pre-'+R);b.style.height=h1+'px';setTimeout(()=>{b.style.height=''},420)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:160)},
     daily:chooseDaily,review:runReview,wkp:()=>goTab('progress'),
     wkq:()=>quiz(shuffle(wkq).slice(0,20),'This week’s news',null,null)};
   if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Each day, do the Daily Session — or any two activities you like. Your progress stays on this phone.<span class="tr2" style="color:inherit">The app is in English. Explanations have a <b>?</b> button that shows them in another language. Choose yours — you can change it later in Settings.</span>',Object.entries(HLN).map(([v,[l]])=>[l,()=>{S.opt.hl=v;save();loadHL(v).then(()=>goTab(TAB))}]),-1);const r=document.querySelector('.modal:last-of-type .row');if(r)r.classList.add('hlrow')}
@@ -1413,7 +1397,7 @@ function finishDT(){const t=today();if(!S.dt[t]){S.dt[t]=1;save();didAct()}think
 function dilemmaView(id,flow){
   const d=DL.find(x=>x.id===id);if(!d)return thinkTab();stopTimers();
   const a=S.dl.ans[id],done=a!=null,isToday=todayDL()&&todayDL().id===id;
-  const opts=d.o.map((o,i)=>`<button class="opt dlo${done?(i===a?' pick':' dim'):''}" data-act="pick" data-arg="${i}"${done?' disabled':''}>${esc(o.t)}${(t=>t?`<small class="dltr">${esc(t)}</small>`:'')(HT(o.t,o.tr))}</button>`).join('');
+  const opts=d.o.map((o,i)=>`<button class="opt dlo${done?(i===a?' pick':' dim'):''}" data-act="pick" data-arg="${i}"${done?' disabled':''}>${esc(o.t)}${(t=>t?`<small class="dltr hx"${S.opt.tr?'':' hidden'}>${esc(t)}</small>`:'')(HT(o.t,o.tr))}</button>`).join('');
   const nextBtn=flow?`<button class="btn" data-act="tord">Next: riddle ›</button>`:`<button class="btn" data-act="nextd">${DL.some(x=>S.dl.ans[x.id]==null&&x.id!==id)?'Next dilemma':'All dilemmas'}</button>`;
   const after=done?`<section class="fact"><p class="tag">What others choose</p>${d.poll?exp(esc(d.poll.en),esc(d.poll.tr)):exp('There’s no right answer here — thoughtful people disagree. Here are the main ways of looking at it.','Burada doğru bir cevap yok; düşünceli insanlar farklı sonuçlara varıyor. İşte bakmanın başlıca yolları.')}</section>
     <h3 class="gh">Perspectives</h3>${d.p.map(p=>`<section class="fact pers"><p class="tag">${esc(p[0])}</p>${exp(esc(p[2]),esc(p[3]))}</section>`).join('')}
@@ -1472,7 +1456,7 @@ function playTimeline(){
       app.innerHTML=head('Timeline',`${k+1} / ${N}`)+`<main class="wrap"><p class="tag" style="--tc:${MODS.tl.col}">Timeline · ${LVN[L]}</p><h2 class="q">Tap the events in order — earliest first.</h2>
       ${!checked?`<div class="opts">${set.map((e,i)=>{const o=order.indexOf(i);return `<button class="opt tle${o>=0?' on':''}" data-act="t" data-arg="${i}"><span class="tln">${o>=0?o+1:''}</span><span>${esc(e.e)}</span></button>`}).join('')}</div>
       <button class="btn" data-act="chk"${order.length<4?' disabled':''}>Check</button><button class="tool" data-act="clr"${order.length?'':' disabled'}>Clear</button>`:
-      `<div class="opts">${right.map((e,i)=>{const ok=set.indexOf(e)===order[i];return `<div class="opt tle res ${ok?'ok':'bad'}"><span class="tln">${yr(e.y)}</span><span>${esc(e.e)}<small class="dltr">${esc(HT(e.e,e.tr))}</small></span></div>`}).join('')}</div>
+      `<div class="opts">${right.map((e,i)=>{const ok=set.indexOf(e)===order[i];return `<div class="opt tle res ${ok?'ok':'bad'}"><span class="tln">${yr(e.y)}</span><span>${esc(e.e)}<small class="dltr hx"${S.opt.tr?'':' hidden'}>${esc(HT(e.e,e.tr))}</small></span></div>`}).join('')}</div>
       ${exp(order.every((o,i)=>set[o]===right[i])?'Perfect order!':'Green rows were in the right place. The correct order is shown with the year of each event.',order.every((o,i)=>set[o]===right[i])?'Sıralama kusursuz!':'Yeşil satırlar doğru yerdeydi. Doğru sıra, her olayın yılıyla birlikte gösteriliyor.')}
       <button class="btn" data-act="nx">${k+1<N?'Next':'See results'}</button>`}</main>`};
     paint('');showNav(false);draw();
@@ -1516,7 +1500,7 @@ function playWG(pz,mode,rs){
     ROUND=false;LEAVE=null;const t=today();S.wg.cur=null;S.wg.done[pz.id]={m:miss,ok};if(mode==='daily')S.wg.daily[t]={m:miss,ok};S.days[t]=(S.days[t]||0)+1;save();didAct();
     paint(head('Word Groups')+`<main class="wrap"><h2 class="big">${ok?(miss?'Solved!':'Perfect — no mistakes!'):'Out of mistakes'}</h2><div class="wgs">${G.map(g=>`<div class="wgb" style="background:${WGC[g.i]}"><b>${esc(g.n)}</b><small>${g.w.join(', ')}</small></div>`).join('')}</div>
     ${exp('The groups run from most obvious (yellow) to trickiest (purple). The hardest ones often hide a word pattern — like a word that comes before or after each one.','Gruplar en belirgin olandan (sarı) en zor olana (mor) doğru sıralanır. En zor gruplar çoğu zaman bir kelime kalıbı saklar; örneğin her kelimenin önüne ya da arkasına gelen ortak bir kelime.')}
-    <section class="fact"><p class="tag">Groups in ${HLN[hl()][1]}</p>${G.map(g=>`<p class="note" style="margin:2px 0"><b style="color:${WGC[g.i]}">${esc(g.n)}</b>${(t=>t?' — '+esc(t):'')(HT(g.n,g.tr))}</p>`).join('')}</section>
+    <section class="fact"><p class="tag">The groups</p>${G.map(g=>`<p class="note" style="margin:2px 0"><b style="color:${WGC[g.i]}">${esc(g.n)}</b>${(t=>t?`<span class="hx"${S.opt.tr?'':' hidden'}> — ${esc(t)}</span>`:'')(HT(g.n,g.tr))}</p>`).join('')}</section>
     <div class="row"><button class="btn" data-act="again">Practice puzzle</button><button class="btn ghost" data-act="hub">All puzzles</button></div></main>`);
     H={again:()=>{const left=WG.filter(w=>!S.wg.done[w.id]),pool=left.length?left:WG;playWG(pool[Math.random()*pool.length|0],'free')},hub:wgHub};
   };
@@ -1611,15 +1595,6 @@ function progressTab(){
 </main>`+tabbar());
 
 }
-const NOVELTY=/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley|deranged|hysterical|pipe|princess/i;
-const vlabel=x=>{const n=x.name.replace(/\s*\((enhanced|premium)\)/i,''),q=vq(x);return n+(q===3?' (Premium)':q===2?' (Enhanced)':'')};
-const goodVoices=()=>{let v=[];try{v=speechSynthesis.getVoices().filter(x=>/^en[-_](GB|US|AU|IE)/i.test(x.lang)&&!NOVELTY.test(x.name))}catch(e){}const seen=new Set();v=v.sort((a,b)=>vq(b)-vq(a)||(/GB/i.test(b.lang)-/GB/i.test(a.lang))||a.name.localeCompare(b.name)).filter(x=>{const k=vlabel(x)+'|'+x.lang.replace('_','-');if(seen.has(k))return false;seen.add(k);return true});return v.slice(0,8)};
-const fillVoices=()=>{const el=document.getElementById('vlist');if(!el)return;const v=goodVoices(),cur=sayVoice();
-  if(!v.length){el.innerHTML='<p class="note">No English voices found on this device yet.</p>';return}
-  const reg=l=>({'en-GB':'UK','en-US':'US','en-AU':'Australia','en-IE':'Ireland'})[l.replace('_','-')]||l;
-  el.innerHTML=`<label class="vsel"><select id="vsel" aria-label="Voice"><option value="">Automatic${!S.opt.voice&&cur?` (${esc(vlabel(cur))})`:''}</option>${v.map(x=>`<option value="${esc(x.voiceURI)}"${S.opt.voice===x.voiceURI?' selected':''}>${esc(vlabel(x))} · ${reg(x.lang)}</option>`).join('')}</select></label><button class="tool" data-act="vtest">${SPK} Test</button>`;
-  document.getElementById('vsel').onchange=e=>{S.opt.voice=e.target.value;save();H.vtest()}};
-try{speechSynthesis.addEventListener('voiceschanged',()=>fillVoices())}catch(e){}
 const BKN=()=>'brain-gym-backup-'+today()+'.json';
 const bkDays=()=>S.bk?Math.round((new Date(today()+'T12:00:00')-new Date(S.bk+'T12:00:00'))/864e5):null;
 const bkAgo=()=>{const n=bkDays();return n==null?'Never':n===0?'Today':n===1?'Yesterday':n+' days ago'};
@@ -1659,7 +1634,6 @@ function settingsScreen(){
     copy:()=>copyTxt(JSON.stringify(S),'Backup copied.'),
     restore:()=>{try{const o=JSON.parse($('#bk').value);if(!o||typeof o!=='object'||!o.stats)throw 0;S=load(o);save();applyOpts();settingsScreen();msg('Backup restored.')}catch(e){msg('That doesn’t look like a valid backup.')}},
     reset:(_,b)=>{if(b.dataset.armed){S=blank();save();applyOpts();settingsScreen()}else{b.dataset.armed='1';b.textContent='Tap again to erase everything'}},
-    vtest:()=>{const x=sayVoice();try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Hello! This is how I will read your briefing.');if(x){u.voice=x;u.lang=x.lang}speechSynthesis.speak(u)}catch(e){}},
     th:v=>{S.opt.theme=v;save();applyOpts();keep()},
     ml:v=>{S.opt.mlim=v==='1';save();keep()},
     fs:v=>{S.opt.fs=v;save();applyOpts();keep()},
