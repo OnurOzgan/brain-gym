@@ -525,7 +525,7 @@ const IV=[1,3,7,14,30];
 const rv=id=>{const v=S.review[id];return v==null?null:typeof v==='string'?{due:v,b:0}:v};
 const markReview=(id,ok)=>{const t=today(),v=rv(id);if(!ok){S.review[id]={due:dayOff(t,1),b:0};return}if(!v||v.due>t)return;const b=v.b+1;if(b>=IV.length)delete S.review[id];else S.review[id]={due:dayOff(t,IV[b]),b}};
 const dueIds=()=>{const t=today();return Object.keys(S.review).filter(id=>ALL[id]&&!S.flags[id]&&rv(id).due<=t)};
-const pickItems=(m,n)=>{const L=LEVELED.includes(m)?curLv(m):0,k=q=>(S.seen[q.id]||0)*1.5+(L?Math.abs(q.l-L):0);return shuffle(BANK[m].filter(q=>!S.flags[q.id])).sort((a,b)=>k(a)-k(b)).slice(0,n)};
+const pickItems=(m,n)=>{const L=LEVELED.includes(m)?curLv(m):0,k=q=>(S.seen[q.id]||0)*10+(L?Math.abs(q.l-L):0);return shuffle(BANK[m].filter(q=>!S.flags[q.id])).sort((a,b)=>k(a)-k(b)).slice(0,n)};
 
 /* ---------- UI PLUMBING ---------- */
 let H={},timers=[];
@@ -918,7 +918,7 @@ function rotGame(fin){
 /* ---------- READ & RECALL ---------- */
 function readRecall(){
   stopTimers();
-  const L=curLv('rr'),p=shuffle(RR).sort((a,b)=>(S.seen[a.id]||0)*1.5+Math.abs(a.l-L)-((S.seen[b.id]||0)*1.5+Math.abs(b.l-L)))[0];
+  const L=curLv('rr'),p=shuffle(RR).sort((a,b)=>(S.seen[a.id]||0)*10+Math.abs(a.l-L)-((S.seen[b.id]||0)*10+Math.abs(b.l-L)))[0];
   ROUND=false;const words=p.text.split(/\s+/).length,t0=Date.now();
   paint(head('Read & Recall')+`<main class="wrap"><p class="tag" style="--tc:${MODS.rr.col}">${LVN[p.l]} · ${words} words</p><h2 class="q">${p.title}</h2><div class="passage">${p.text}</div><div class="hubx">${exp(`Read it carefully. When you continue, the text disappears and you’ll answer ${p.qs.length} questions from memory.`,`Dikkatlice oku. Devam ettiğinde metin kaybolacak ve ${p.qs.length} soruyu hafızandan cevaplayacaksın.`)}</div><button class="btn" data-act="go">I’ve read it</button></main>`);
   H={go:()=>{
