@@ -6,7 +6,8 @@ version stored next to the English text. Other help languages live in
 data/i18n/<lang>.json as {"<exact English text>": "<translation>"}.
 
   python3 tools/i18n.py            # rebuild data/i18n/source.json and report coverage
-  python3 tools/i18n.py missing fr # write the untranslated strings for one language to stdout (JSON {en: tr})
+  python3 tools/i18n.py missing fr [N]   # print up to N untranslated strings for one language (JSON {en: tr})
+  python3 tools/i18n.py merge fr batch.json # add translations from batch.json ({en: translation}) to data/i18n/fr.json
   python3 tools/i18n.py prune      # drop keys that no longer exist in source.json from every language file
 
 source.json maps each English string to its Turkish version, which translators can use as a second reference.
@@ -234,7 +235,25 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'report'
     if cmd == 'missing':
         d = load(sys.argv[2])
-        json.dump({k: v for k, v in src.items() if not d.get(k)}, sys.stdout, ensure_ascii=False, indent=1)
+        lim = int(sys.argv[3]) if len(sys.argv) > 3 else None
+        miss = [k for k in src if not d.get(k)][:lim]
+        json.dump({k: src[k] for k in miss}, sys.stdout, ensure_ascii=False, indent=1)
+        return
+    if cmd == 'merge':
+        lang, f = sys.argv[2], sys.argv[3]
+        d = load(lang)
+        new = json.load(open(f, encoding='utf-8'))
+        ok = bad = 0
+        for k, v in new.items():
+            if k in src and isinstance(v, str) and v.strip():
+                d[k] = v.strip()
+                ok += 1
+            else:
+                bad += 1
+        with open(os.path.join(ROOT, 'data', 'i18n', lang + '.json'), 'w', encoding='utf-8') as fh:
+            json.dump(d, fh, ensure_ascii=False, indent=1, sort_keys=True)
+            fh.write('\n')
+        print(f'{lang}: merged {ok}, skipped {bad} (unknown key or empty)')
         return
     with open(os.path.join(ROOT, 'data', 'i18n', 'source.json'), 'w', encoding='utf-8') as f:
         json.dump(src, f, ensure_ascii=False, indent=1, sort_keys=True)
