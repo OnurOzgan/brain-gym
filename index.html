@@ -345,6 +345,7 @@ button.wrong,.sc.wrong,.mc.wrong,.ng.wrong,.ec.wrong{background:#e5484d!importan
 .ec.gv{background:#2d323b;border-color:transparent}.ec.gv .eui{opacity:.92}.ec .eui{width:76%;height:76%}
 .ec.bad{box-shadow:inset 0 0 0 2px #e5484d}
 .egrid.solved{width:min(100%,280px)!important;gap:2px}.egrid.solved .ec{border-radius:5px}
+.emode{grid-template-columns:1fr 1fr;width:min(100%,420px);margin:4px auto 8px;padding:3px}.emode button{min-height:36px;font-size:13px}
 .etools{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(100%,420px);margin:4px auto 6px}
 .etools button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:14px;border:1px solid var(--line);background:var(--sf);color:var(--mut);font-weight:700;font-size:15px}
 .etools button .eui{width:28px;height:28px}.etools button.on{border-color:var(--ink);color:var(--ink);background:var(--sf2);box-shadow:inset 0 0 0 1px var(--ink)}
@@ -1310,6 +1311,7 @@ function playEureka(st){
       return `<button class="ec${gv?' gv':''}${bd.has(i)?' bad':''}" data-act="cell" data-arg="${i}"${gv?' disabled':''} aria-label="Row ${y+1} column ${x+1}${v===1?', brain':v===2?', bulb':', empty'}${gv?', fixed':''}">${v?EUI[v]:''}</button>`}).join('');
     const left=st.m.filter(v=>!v).length;
     app.innerHTML=head(`Eureka · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="egrid" style="--n:${n}">${cells}</div>
+    <div class="emode seg" role="group" aria-label="Controls">${[['0','Pick symbol'],['1','Tap to cycle']].map(([v,l])=>`<button class="${(S.opt.eutap?'1':'0')===v?'sel':''}" data-act="emode" data-arg="${v}" aria-pressed="${(S.opt.eutap?'1':'0')===v}">${l}</button>`).join('')}</div>
     ${S.opt.eutap?'':`<div class="etools" role="group" aria-label="Symbol to place">${[1,2].map(v=>`<button class="${(st.tool||1)===v?'on':''}" data-act="tool" data-arg="${v}" aria-pressed="${(st.tool||1)===v}">${EUI[v]}<span>${v===1?'Brain':'Bulb'}</span></button>`).join('')}</div>`}
     <p class="live" style="text-align:center">${left?`${left} square${left>1?'s':''} to fill`:'All filled'}</p>
     <div class="stools"><button data-act="undo">Undo</button><button data-act="clear">Clear</button><button data-act="rules">Rules</button><button data-act="hint">Hint</button></div>
@@ -1338,6 +1340,7 @@ function playEureka(st){
       if(MLIM()&&tl!==st.sol[i]){st.mis++;persist();draw();flashWrong(i,EUI[tl]);if(st.mis>=3)fail();return}
       undo.push(st.m.slice());st.m[i]=tl;persist();draw();check()},
     tool:v=>{st.tool=+v;persist();draw()},
+    emode:v=>{if(pend!==null)verify(pend);S.opt.eutap=v==='1';save();draw()},
     undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
     clear:()=>{if(st.m.every((v,i)=>v===st.giv[i]))return;overlay('Clear the board?','Everything you placed will be removed. Your time keeps running.',[['Clear',()=>{undo.push(st.m.slice());st.m=st.giv.slice();persist();draw()}],['Cancel',()=>{}]])},
     rules:()=>overlay('Eureka rules',`${HOW.eureka[0]}${(t=>t?`<span class="tr2">${t}</span>`:'')(HT(HOW.eureka[0],HOW.eureka[1]))}`,[['Got it',()=>{}]]),
@@ -1780,7 +1783,6 @@ function settingsScreen(){
   <section class="sec"><h3>Colour-blind friendly colours</h3>${seg('cb',S.opt.cb?'1':'0',[['0','Off'],['1','On']])}<p class="note">Uses a palette that stays distinguishable for most types of colour blindness.</p></section>
   <section class="sec"><h3>Help language</h3><p class="note" style="margin-top:0">The app stays in English. Tap <b>?</b> under an explanation to see it in this language.</p><div class="seg hlseg">${Object.entries(HLN).map(([v,[l]])=>`<button class="${hl()===v?'sel':''}" data-act="hlang" data-arg="${v}" aria-pressed="${hl()===v}" lang="${v}">${l}</button>`).join('')}</div><p class="lbl" style="margin-top:12px">Show it</p>${seg('trk',S.opt.tr?'1':'0',[['0','On tap (?)'],['1','Always']])}</section>
   <section class="sec"><h3>Puzzle mistakes</h3>${seg('ml',S.opt.mlim===false?'0':'1',[['1','3 lives'],['0','Off']])}<p class="note">In Mini Sudoku, Mindfield and Nonogram, a wrong number, brain or filled square costs a life. Lose three and the puzzle ends.</p></section>
-  <section class="sec"><h3>Eureka controls</h3>${seg('eui',S.opt.eutap?'1':'0',[['0','Pick symbol'],['1','Tap to cycle']])}<p class="note">Tap to cycle: tap once for a brain, twice for a bulb. A square is checked 2 seconds after your last tap, or as soon as you move to another square.</p></section>
   <section class="sec"><h3>Word Finder answers</h3>${seg('ty',S.opt.type?'1':'0',[['0','Choose'],['1','Type']])}<p class="note">Typing the word from memory is harder — and makes it stick far better. You get 30 seconds.</p></section>
   <section class="sec"><h3>Difficulty</h3><p class="note" style="margin-top:0">Auto moves a section up when about 8 of your last 10 answers are right, and down when half or more are wrong.</p>${LEVELED.map(m=>`<p class="lbl">${MODS[m].name} <span class="note">· now ${lvName(m,curLv(m))}</span></p>${seg('d',S.diff[m],dopts).replace(/data-arg="/g,`data-arg="${m}:`)}`).join('')}</section>
   <section class="sec"><h3>Reported questions</h3>${flagged.length?`<p class="note">${flagged.length} question${flagged.length>1?'s':''} hidden. Send them to GitHub and they’ll be checked and fixed on Sunday.</p><div class="row"><button class="btn" data-act="repgh">Send to GitHub</button><button class="btn ghost" data-act="repcopy">Copy list</button><button class="btn ghost" data-act="repclear">Show them again</button></div>`:'<p class="note">None. Use “Report a problem” under any answer if something looks wrong.</p>'}</section>
@@ -1801,7 +1803,6 @@ function settingsScreen(){
     reset:(_,b)=>{if(b.dataset.armed){S=blank();save();applyOpts();settingsScreen()}else{b.dataset.armed='1';b.textContent='Tap again to erase everything'}},
     th:v=>{S.opt.theme=v;save();applyOpts();keep()},
     ml:v=>{S.opt.mlim=v==='1';save();keep()},
-    eui:v=>{S.opt.eutap=v==='1';save();keep()},
     fs:v=>{S.opt.fs=v;save();applyOpts();keep()},
     cb:v=>{S.opt.cb=v==='1';save();applyOpts();keep()},
     ty:v=>{S.opt.type=v==='1';save();keep()},
