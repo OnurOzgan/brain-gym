@@ -300,6 +300,7 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 [data-theme] .daily.done .go{background:transparent!important;color:var(--ink)!important;border:1.5px solid color-mix(in srgb,var(--g) 60%,var(--line))}
 .daily.done b::before{content:"✓ ";color:var(--g)}
 [data-theme] .daily.done{box-shadow:none}[data-theme] .daily.done small{color:var(--mut)!important}
+.hubx{margin:0 0 14px}.hubx .exp p{color:var(--mut);font-size:13.5px}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
 .icard[data-k=fc]{padding-top:12px;padding-bottom:12px}.icard[data-k=fc] .ich{margin-bottom:6px}
 .ich{display:flex;align-items:center;gap:12px;margin-bottom:10px}.ich b{display:block;font-size:17px}.ich small{color:var(--mut);font-size:13.5px}
@@ -877,7 +878,7 @@ function readRecall(){
   stopTimers();
   const L=curLv('rr'),p=shuffle(RR).sort((a,b)=>(S.seen[a.id]||0)*1.5+Math.abs(a.l-L)-((S.seen[b.id]||0)*1.5+Math.abs(b.l-L)))[0];
   ROUND=false;const words=p.text.split(/\s+/).length,t0=Date.now();
-  paint(head('Read & Recall')+`<main class="wrap"><p class="tag" style="--tc:${MODS.rr.col}">${LVN[p.l]} · ${words} words</p><h2 class="q">${p.title}</h2><div class="passage">${p.text}</div><p class="note">Read it carefully. When you continue, the text disappears and you’ll answer ${p.qs.length} questions from memory.</p><button class="btn" data-act="go">I’ve read it</button></main>`);
+  paint(head('Read & Recall')+`<main class="wrap"><p class="tag" style="--tc:${MODS.rr.col}">${LVN[p.l]} · ${words} words</p><h2 class="q">${p.title}</h2><div class="passage">${p.text}</div><div class="hubx">${exp(`Read it carefully. When you continue, the text disappears and you’ll answer ${p.qs.length} questions from memory.`,`Dikkatlice oku. Devam ettiğinde metin kaybolacak ve ${p.qs.length} soruyu hafızandan cevaplayacaksın.`)}</div><button class="btn" data-act="go">I’ve read it</button></main>`);
   H={go:()=>{
     const wpm=Math.round(words/Math.max(.1,(Date.now()-t0)/60000));S.seen[p.id]=(S.seen[p.id]||0)+1;save();
     quiz(p.qs.map(x=>({mod:'rr',gen:true,id:'gen',l:p.l,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr})),'Read & Recall',(r,n)=>{S.rrd[today()]=1;save();
@@ -948,7 +949,7 @@ function newsHub(){
   stopTimers();
   const wk=weeksOf(BANK.nw),col=MODS.nw.col;
   const card=(w,i,src)=>`<button class="card" style="--c:${col}" data-act="wk" data-arg="${src}:${i}"><i class="dot"></i><span><b>${w.w}</b><small>${i===0&&src==='c'?'Latest week':'Earlier week'}</small></span><em>${w.items.length} questions</em></button>`;
-  paint(head('News')+`<main class="wrap"><p class="note" style="margin:0 0 14px">A new week arrives every Monday. The last four weeks stay here; older weeks move to History.</p><div class="list">${wk.map((w,i)=>card(w,i,'c')).join('')}</div>
+  paint(head('News')+`<main class="wrap"><div class="hubx">${exp(`A new week arrives every Monday. The last four weeks stay here; older weeks move to History.`,`Her pazartesi yeni bir hafta gelir. Son dört hafta burada kalır; daha eski haftalar History’ye taşınır.`)}</div><div class="list">${wk.map((w,i)=>card(w,i,'c')).join('')}</div>
   <section class="sec"><h3>History</h3><div id="arch"><p class="note">Loading…</p></div></section></main>`);
   const showArch=()=>{const el=$('#arch');if(!el)return;const aw=weeksOf(ARCH||[]);el.innerHTML=aw.length?`<div class="list">${aw.map((w,i)=>`<button class="card" style="--c:var(--mut)" data-act="wk" data-arg="a:${i}"><i class="dot"></i><span><b>${w.w}</b><small>Archived</small></span><em>${w.items.length} questions</em></button>`).join('')}</div>`:'<p class="note">Nothing archived yet. Weeks older than a month will appear here.</p>'};
   H={wk:a=>{const [src,i]=a.split(':'),list=src==='c'?wk:weeksOf(ARCH||[]),w=list[+i];if(w)quiz(shuffle(w.items),w.w,null,newsHub)}};
@@ -998,7 +999,7 @@ function sudokuHub(){
   stopTimers();ROUND=false;TIMED=false;LEAVE=null;
   const t=today(),dd=S.sud.daily[t],cur=S.sud.cur,b=S.sud.best;
   const curToday=cur&&cur.mode==='daily'&&cur.day===t,curFree=cur&&cur.mode==='free';
-  paint(head('Mini Sudoku')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Fill every row, column and 2×3 box with 1–6. A new daily puzzle arrives each morning.</p><div class="list">
+  paint(head('Mini Sudoku')+`<main class="wrap"><div class="hubx">${exp(`Fill every row, column and 2×3 box with 1–6. A new daily puzzle arrives each morning.`,`Her satırı, sütunu ve 2×3 kutuyu 1–6 rakamlarıyla doldur. Her sabah yeni bir günlük bulmaca gelir.`)}</div><div class="list">
   <button class="card" style="--c:var(--acc)" data-act="sd"><i class="dot"></i><span><b>Today’s puzzle</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
   ${curFree?`<button class="card" style="--c:var(--acc)" data-act="sc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
   </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:var(--acc)" data-act="sn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${{e:'About 20 numbers given',m:'About 15 numbers given',h:'About 11 numbers given'}[k]}</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
@@ -1082,7 +1083,7 @@ function mindHub(){
   stopTimers();ROUND=false;TIMED=false;LEAVE=null;
   const t=today(),dd=S.mf.daily[t],cur=S.mf.cur,b=S.mf.best;
   const curToday=cur&&cur.mode==='daily'&&cur.day===t,curFree=cur&&cur.mode==='free';
-  paint(head('Mindfield')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Place one 🧠 in every row, every column and every colour zone — and no two brains may touch, not even diagonally. A new daily puzzle arrives each morning.</p><div class="list">
+  paint(head('Mindfield')+`<main class="wrap"><div class="hubx">${exp(`Place one 🧠 in every row, every column and every colour zone — and no two brains may touch, not even diagonally. A new daily puzzle arrives each morning.`,`Her satıra, her sütuna ve her renk bölgesine bir 🧠 yerleştir; iki beyin birbirine değemez, çapraz bile. Her sabah yeni bir günlük bulmaca gelir.`)}</div><div class="list">
   <button class="card" style="--c:#ff8f6b" data-act="md"><i class="dot"></i><span><b>Today’s puzzle</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 7×7 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
   ${curFree?`<button class="card" style="--c:#ff8f6b" data-act="mc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
   </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#ff8f6b" data-act="mn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${MFN[k]}×${MFN[k]} grid · ${MFN[k]} brains</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
@@ -1160,7 +1161,7 @@ function nonoHub(){
   const t=today(),dd=S.ng.daily[t],cur=S.ng.cur,b=S.ng.best;
   const curToday=cur&&cur.mode==='daily'&&cur.day===t,curFree=cur&&cur.mode==='free';
   const left=k=>{const n=NGN[k];return NGLIB[n].filter(p=>!(S.ng.done[n]||[]).includes(p[0])).length};
-  paint(head('Nonogram')+`<main class="wrap"><p class="note" style="margin:0 0 14px">The numbers tell you the runs of filled squares in each row and column, in order. Fill the right squares and a hidden picture appears. A new daily picture every morning.</p><div class="list">
+  paint(head('Nonogram')+`<main class="wrap"><div class="hubx">${exp(`The numbers tell you the runs of filled squares in each row and column, in order. Fill the right squares and a hidden picture appears. A new daily picture every morning.`,`Sayılar, her satır ve sütundaki dolu kare gruplarını sırasıyla gösterir. Doğru kareleri doldurunca gizli bir resim ortaya çıkar. Her sabah yeni bir günlük resim.`)}</div><div class="list">
   <button class="card" style="--c:#f5cf4a" data-act="gd"><i class="dot"></i><span><b>Today’s picture</b><small>${dd?`Solved in ${mmss(dd.t)}${dd.h?` · ${dd.h} hint${dd.h>1?'s':''}`:''}`:'Medium · 8×8 · same puzzle all day'}</small></span><em>${dd?'Done':curToday?'Continue':'Play'}</em></button>
   ${curFree?`<button class="card" style="--c:#f5cf4a" data-act="gc"><i class="dot"></i><span><b>Continue puzzle</b><small>${SDN[cur.diff]} · ${mmss(cur.el/1000)} so far</small></span><em>Resume</em></button>`:''}
   </div><section class="sec"><h3>New puzzle</h3><div class="list">${['e','m','h'].map(k=>`<button class="card" style="--c:#f5cf4a" data-act="gn" data-arg="${k}"><i class="dot"></i><span><b>${SDN[k]}</b><small>${NGN[k]}×${NGN[k]} · ${left(k)?`${left(k)} new picture${left(k)>1?'s':''}`:'random patterns'}</small></span><em>${b[k]?'Best '+mmss(b[k]):'Play'}</em></button>`).join('')}</div></section>
@@ -1427,7 +1428,7 @@ const WGC=['#f5cf4a','#3ddc9a','#6aa8ff','#c6b3f2'];
 function wgHub(){
   stopTimers();ROUND=false;TIMED=false;LEAVE=null;
   const t=today(),di=WG.length?dayIdx()%WG.length:0,dw=WG[di],dd=S.wg.daily[t],done=Object.keys(S.wg.done).length,cur=S.wg.cur&&WG.find(w=>w.id===S.wg.cur.id)&&!(S.wg.cur.mode==='daily'&&S.wg.cur.day!==t)?S.wg.cur:null;
-  paint(head('Word Groups')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Find four groups of four words that share a hidden link. Watch out — some words seem to fit more than one group. You have four mistakes.</p><div class="list">
+  paint(head('Word Groups')+`<main class="wrap"><div class="hubx">${exp(`Find four groups of four words that share a hidden link. Watch out — some words seem to fit more than one group. You have four mistakes.`,`Gizli bir bağla birleşen dörder kelimelik dört grubu bul. Dikkat: bazı kelimeler birden fazla gruba uyuyormuş gibi görünür. Dört hata hakkın var.`)}</div><div class="list">
   <button class="card" style="--c:${GCOL.wg}" data-act="d">${ic('wg')}<span><b>Today’s puzzle</b><small>${dd?(dd.ok?`Solved with ${dd.m} mistake${dd.m===1?'':'s'}`:'Not solved today — try again tomorrow'):'A new puzzle every day'}</small></span><em>${dd?'Done':cur&&cur.mode==='daily'?'Continue':'Play'}</em></button>
   ${cur&&cur.mode==='free'?`<button class="card" style="--c:${GCOL.wg}" data-act="c">${ic('wg')}<span><b>Continue practice puzzle</b><small>${cur.found.length}/4 groups found · ${4-cur.miss} mistakes left</small></span><em>Resume</em></button>`:''}
   <button class="card" style="--c:${GCOL.wg}" data-act="p">${ic('wg')}<span><b>Practice puzzle</b><small>${done} of ${WG.length} puzzles played</small></span><em>Play</em></button></div></main>`);
@@ -1488,7 +1489,7 @@ function playHL(){
 /* ---------- BEHIND THE NEWS ---------- */
 function bnList(){
   stopTimers();
-  paint(head('Behind the news')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Each week, one story from the news — and the big idea behind it. Read it, then check your understanding.</p><div class="qgrid">${BN.map(b=>{const r=S.bn[b.id];return qcard({c:GCOL.bn,ico:'bn',name:esc(b.title),sub:esc(b.w),act:'o',arg:b.id,foot:`<em>${r&&r.done?`${r.s}/${b.qs.length} ✓`:'Read'}</em>`})}).join('')}</div></main>`);
+  paint(head('Behind the news')+`<main class="wrap"><div class="hubx">${exp(`Each week, one story from the news — and the big idea behind it. Read it, then check your understanding.`,`Her hafta haberlerden bir hikâye ve onun arkasındaki büyük fikir. Oku, sonra ne kadar anladığını kontrol et.`)}</div><div class="qgrid">${BN.map(b=>{const r=S.bn[b.id];return qcard({c:GCOL.bn,ico:'bn',name:esc(b.title),sub:esc(b.w),act:'o',arg:b.id,foot:`<em>${r&&r.done?`${r.s}/${b.qs.length} ✓`:'Read'}</em>`})}).join('')}</div></main>`);
   UP=thinkTab;H={o:bnView};
 }
 function bnView(id){
@@ -1510,7 +1511,7 @@ function bnView(id){
 function puzzlesHub(){
   stopTimers();const t=today();
   const P=[['sud','Mini Sudoku','Fill every row, column and box with 1–6',S.sud,GCOL.sud],['mind','Mindfield','Place the brains — one per row, column and zone',S.mf,GCOL.mind],['nono','Nonogram','Use the number clues to reveal a hidden picture',S.ng,GCOL.nono],['wg','Word Groups','Sort 16 words into four hidden groups',S.wg,GCOL.wg]];
-  paint(head('Puzzles')+`<main class="wrap"><p class="note" style="margin:0 0 14px">Pure logic, no guessing. A new daily puzzle of each kind arrives every morning.</p><div class="qgrid">${P.map(([k,n,d,st,c])=>qcard({c,ico:k,name:n,sub:d,act:k,foot:`<em>${st.cur?'Continue':st.daily[t]?'Daily done ✓':'Daily ready'}</em>`})).join('')}</div></main>`);
+  paint(head('Puzzles')+`<main class="wrap"><div class="hubx">${exp(`Pure logic, no guessing. A new daily puzzle of each kind arrives every morning.`,`Tahmin yok, sadece mantık. Her türden yeni bir günlük bulmaca her sabah gelir.`)}</div><div class="qgrid">${P.map(([k,n,d,st,c])=>qcard({c,ico:k,name:n,sub:d,act:k,foot:`<em>${st.cur?'Continue':st.daily[t]?'Daily done ✓':'Daily ready'}</em>`})).join('')}</div></main>`);
   H={sud:sudokuHub,mind:mindHub,nono:nonoHub,wg:wgHub};
 }
 function learnTab(){
