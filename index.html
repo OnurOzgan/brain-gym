@@ -301,6 +301,8 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 .daily.done b::before{content:"✓ ";color:var(--g)}
 [data-theme] .daily.done{box-shadow:none}[data-theme] .daily.done small{color:var(--mut)!important}
 .hubx{margin:0 0 14px}.hubx .exp p{color:var(--mut);font-size:13.5px}
+.lives{display:inline-flex;gap:2px;margin-right:8px;font-size:15px;vertical-align:middle}.lives i{font-style:normal;color:rgba(var(--hi),.18);transition:color .3s}.lives i.on{color:#ff5c6c}
+button.wrong,.sc.wrong,.mc.wrong,.ng.wrong{background:#e5484d!important;box-shadow:inset 0 0 0 2px #ff8a8f!important;color:#fff!important}.wrong .wv{color:#fff;font-weight:800}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
 .icard[data-k=fc]{padding-top:12px;padding-bottom:12px}.icard[data-k=fc] .ich{margin-bottom:6px}
 .ich{display:flex;align-items:center;gap:12px;margin-bottom:10px}.ich b{display:block;font-size:17px}.ich small{color:var(--mut);font-size:13.5px}
@@ -1008,9 +1010,16 @@ function sudokuHub(){
     sc:()=>playSudoku(cur),
     sn:k=>{const go=()=>withHow('sudoku',()=>playSudoku(newSudoku('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
 }
+const MLIM=()=>S.opt.mlim!==false;
+const livesHTML=st=>MLIM()?`<span class="lives" aria-label="${3-(st.mis||0)} of 3 lives left">${[0,1,2].map(k=>`<i class="${k<3-(st.mis||0)?'on':''}">♥</i>`).join('')}</span>`:'';
+const flashWrong=(i,html)=>{const c=app.querySelector(`[data-act=cell][data-arg="${i}"]`);if(!c)return;const old=c.innerHTML;c.classList.add('wrong');if(html)c.innerHTML=`<span class="wv">${html}</span>`;setTimeout(()=>{c.classList.remove('wrong');if(html&&c.isConnected)c.innerHTML=old},650);try{navigator.vibrate&&navigator.vibrate(60)}catch(e){}};
+function puzzleFail(name,st,board,{retry,hub,cur}){stopTimers();TIMED=false;ROUND=false;LEAVE=null;cur();const td=today();S.days[td]=(S.days[td]||0)+1;save();
+  paint(head(name)+`<main class="wrap"><h2 class="big">Out of lives</h2>${board}${exp(`Three mistakes — this one got away. The solution is shown above. Try the same puzzle again: you’ll often spot the key step faster the second time.${st.mode==='daily'?' Today’s puzzle still counts if you solve it.':''}`,`Üç hata yaptın, bu sefer olmadı. Çözüm yukarıda görünüyor. Aynı bulmacayı tekrar dene; ikinci seferde kilit adımı genellikle daha hızlı fark edersin.${st.mode==='daily'?' Bugünün bulmacasını çözersen yine sayılır.':''}`)}
+  <div class="row"><button class="btn" data-act="again">Try again</button><button class="btn ghost" data-act="hub">All puzzles</button></div><p class="note" style="text-align:center">You can switch mistake limits off in Settings.</p></main>`);
+  H={again:retry,hub}}
 function playSudoku(st){
   stopTimers();pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
-  S.sud.cur=st;save();
+  st.mis=st.mis||0;S.sud.cur=st;save();
   let sel=st.val.findIndex((v,i)=>!v),notesOn=false;const undo=[],t0=now(),base=st.el;
   const total=()=>base+(now()-t0);
   const conflicts=()=>{const bad=new Set();st.val.forEach((v,i)=>{if(v&&sPeers(i).some(p=>st.val[p]===v))bad.add(i)});return bad};
@@ -1020,7 +1029,7 @@ function playSudoku(st){
       const inner=v?v:st.notes[i].length?`<span class="nts">${[1,2,3,4,5,6].map(d=>`<i>${st.notes[i].includes(d)?d:''}</i>`).join('')}</span>`:'';
       return `<button class="${c}" data-act="cell" data-arg="${i}" aria-label="Row ${y+1} column ${x+1}${v?', '+v:''}">${inner}</button>`}).join('');
     const counts=[1,2,3,4,5,6].map(d=>st.val.filter(v=>v===d).length);
-    app.innerHTML=head(`Sudoku · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="sgrid6">${cells}</div>
+    app.innerHTML=head(`Sudoku · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="sgrid6">${cells}</div>
     <div class="spad">${[1,2,3,4,5,6].map((d,k)=>`<button class="sk${counts[k]>=6?' full':''}" data-act="num" data-arg="${d}">${d}</button>`).join('')}</div>
     <div class="stools"><button data-act="undo">Undo</button><button data-act="erase">Erase</button><button data-act="notes" class="${notesOn?'on':''}" aria-pressed="${notesOn}">Notes ${notesOn?'on':'off'}</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}Tap a square, then a number.</p></main>`;
@@ -1042,7 +1051,8 @@ function playSudoku(st){
     cell:a=>{sel=+a;draw()},
     num:a=>{const d=+a;if(sel<0||st.puz[sel])return;push(sel);
       if(notesOn){const n=st.notes[sel];if(st.val[sel])return;const k=n.indexOf(d);if(k>=0)n.splice(k,1);else n.push(d)}
-      else{st.val[sel]=st.val[sel]===d?0:d;st.notes[sel]=[];if(st.val[sel])sPeers(sel).forEach(p=>{const n=st.notes[p];const k=n.indexOf(d);if(k>=0)n.splice(k,1)})}
+      else{if(MLIM()&&st.val[sel]!==d&&d!==st.sol[sel]){st.mis++;persist();draw();flashWrong(sel,d);if(st.mis>=3)setTimeout(()=>{st.val=st.sol.slice();st.notes=st.notes.map(()=>[]);sel=-1;draw();puzzleFail('Mini Sudoku',st,snapBoard('.sgrid6'),{retry:()=>playSudoku({...st,val:st.puz.slice(),notes:st.puz.map(()=>[]),el:0,hints:0,mis:0}),hub:sudokuHub,cur:()=>{S.sud.cur=null}})},700);return}
+        st.val[sel]=st.val[sel]===d?0:d;st.notes[sel]=[];if(st.val[sel])sPeers(sel).forEach(p=>{const n=st.notes[p];const k=n.indexOf(d);if(k>=0)n.splice(k,1)})}
       persist();draw();check()},
     erase:()=>{if(sel<0||st.puz[sel])return;push(sel);st.val[sel]=0;st.notes[sel]=[];persist();draw()},
     undo:()=>{const u=undo.pop();if(!u)return;st.val[u.i]=u.v;st.notes[u.i]=u.n;sel=u.i;persist();draw()},
@@ -1094,7 +1104,7 @@ function mindHub(){
 }
 function playMind(st){
   stopTimers();pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
-  S.mf.cur=st;save();
+  st.mis=st.mis||0;S.mf.cur=st;save();
   const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
   const touch=(a,b)=>{const ay=a/n|0,ax=a%n,by=b/n|0,bx=b%n;return a!==b&&(ay===by||ax===bx||st.reg[a]===st.reg[b]||(Math.abs(ay-by)<2&&Math.abs(ax-bx)<2))};
   const bad=()=>{const B=[];st.m.forEach((v,i)=>{if(v===2)B.push(i)});const s=new Set();for(const a of B)for(const b of B)if(touch(a,b)){s.add(a);s.add(b)}return s};
@@ -1104,7 +1114,7 @@ function playMind(st){
       const D='#0f1114',sh=[T&&`inset 0 2px 0 ${D}`,Bo&&`inset 0 -2px 0 ${D}`,L&&`inset 2px 0 0 ${D}`,R&&`inset -2px 0 0 ${D}`].filter(Boolean).join(',');const sty=`background:${MFC[g]}${sh?`;box-shadow:${sh}`:''}`;
       return `<button class="mc${bd.has(i)?' bad':''}" style="${sty}" data-act="cell" data-arg="${i}" aria-label="Row ${y+1} column ${x+1}${v===2?', brain':v===1?', crossed':''}">${v===2?'<span class="mb">🧠</span>':v===1?'<span class="mx">×</span>':at.has(i)?'<span class="mx auto">×</span>':''}</button>`}).join('');
     const placed=st.m.filter(v=>v===2).length;
-    app.innerHTML=head(`Mindfield · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="mgrid" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${cells}</div>
+    app.innerHTML=head(`Mindfield · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="mgrid" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${cells}</div>
     <p class="live" style="text-align:center">${placed} / ${n} brains placed</p>
     <div class="stools"><button data-act="undo">Undo</button><button data-act="clear">Clear</button><button data-act="auto" class="${S.mf.auto?'on':''}" aria-pressed="${!!S.mf.auto}">Auto × ${S.mf.auto?'on':'off'}</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}Tap once for ×, twice for 🧠. Drag across squares to cross out several at once.</p></main>`;
@@ -1129,7 +1139,8 @@ function playMind(st){
     H={again:()=>playMind(newMind('free',st.diff)),hub:mindHub};
   };
   H={
-    cell:a=>{const i=+a;undo.push(st.m.slice());st.m[i]=(st.m[i]+1)%3;persist();draw();check()},
+    cell:a=>{const i=+a,nx=(st.m[i]+1)%3;if(nx===2&&MLIM()&&st.sol[i/n|0]!==i%n){st.mis++;st.m[i]=1;persist();draw();flashWrong(i,'🧠');if(st.mis>=3)setTimeout(()=>{st.m=st.m.map((v,j)=>st.sol[j/n|0]===j%n?2:0);draw();puzzleFail('Mindfield',st,snapBoard('.mgrid'),{retry:()=>playMind({...st,m:Array(N).fill(0),el:0,hints:0,mis:0}),hub:mindHub,cur:()=>{S.mf.cur=null}})},700);return}
+      undo.push(st.m.slice());st.m[i]=nx;persist();draw();check()},
     undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
     clear:()=>{if(!st.m.some(v=>v))return;overlay('Clear the board?','All brains and crosses will be removed. Your time keeps running.',[['Clear',()=>{undo.push(st.m.slice());st.m=Array(N).fill(0);persist();draw()}],['Cancel',()=>{}]])},
     auto:()=>{S.mf.auto=!S.mf.auto;save();draw()},
@@ -1172,7 +1183,7 @@ function nonoHub(){
 }
 function playNono(st){
   stopTimers();pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
-  S.ng.cur=st;save();
+  st.mis=st.mis||0;S.ng.cur=st;save();
   const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
   const row=(a,y)=>a.slice(y*n,y*n+n),col=(a,x)=>Array.from({length:n},(_,k)=>a[k*n+x]);
   const RC=Array.from({length:n},(_,y)=>ngClue(row(st.sol,y))),CC=Array.from({length:n},(_,x)=>ngClue(col(st.sol,x)));
@@ -1181,18 +1192,20 @@ function playNono(st){
   const draw=()=>{
     const top=CC.map((c,x)=>`<div class="ngc${same(ngClue(col(st.m,x)),c)?' ok':''}">${c.map(v=>`<b>${v}</b>`).join('')}</div>`).join('');
     const body=Array.from({length:n},(_,y)=>`<div class="ngr${same(ngClue(row(st.m,y)),RC[y])?' ok':''}">${RC[y].map(v=>`<b>${v}</b>`).join('')}</div>`+st.m.slice(y*n,y*n+n).map((v,k)=>cell(v,y*n+k)).join('')).join('');
-    app.innerHTML=head(`Nonogram · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="ngrid n${n}" style="--n:${n};grid-template-columns:max-content repeat(${n},minmax(0,1fr))"><div class="ngc"></div>${top}${body}</div>
+    app.innerHTML=head(`Nonogram · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="ngrid n${n}" style="--n:${n};grid-template-columns:max-content repeat(${n},minmax(0,1fr))"><div class="ngc"></div>${top}${body}</div>
     <div class="stools"><button data-act="tool" data-arg="1" class="${st.tool===1?'on':''}" aria-pressed="${st.tool===1}">■ Fill</button><button data-act="tool" data-arg="2" class="${st.tool===2?'on':''}" aria-pressed="${st.tool===2}">× Cross</button><button data-act="undo">Undo</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}Tap or drag to ${st.tool===1?'fill':'cross out'} squares. Tap again to clear.</p></main>`;
     const g=app.querySelector('.ngrid');let dr=null;
-    const apply=i=>{if(dr.seen.has(i))return;dr.seen.add(i);const v=st.m[i];if(dr.target?v!==0:v!==st.tool)return;st.m[i]=dr.target;const c=g.querySelector(`[data-arg="${i}"]`);if(c)c.outerHTML=cell(st.m[i],i)};
-    const end=()=>{if(dr&&dr.moved){undo.push(dr.snap);NOCLICK=Date.now()+350;persist();draw();check()}dr=null};
+    const apply=i=>{if(dr.seen.has(i)||dr.dead)return;dr.seen.add(i);const v=st.m[i];if(dr.target?v!==0:v!==st.tool)return;if(dr.target===1&&ngWrong(i)){st.mis++;st.m[i]=2;const c0=g.querySelector(`[data-arg="${i}"]`);if(c0)c0.outerHTML=cell(2,i);flashWrong(i,'');if(st.mis>=3){dr.dead=1;persist();ngFail()}return}st.m[i]=dr.target;const c=g.querySelector(`[data-arg="${i}"]`);if(c)c.outerHTML=cell(st.m[i],i)};
+    const end=()=>{if(dr&&dr.moved&&!dr.dead){undo.push(dr.snap);NOCLICK=Date.now()+350;persist();draw();check()}else if(dr&&dr.dead)NOCLICK=Date.now()+350;dr=null};
     g.addEventListener('touchstart',e=>e.stopPropagation(),{passive:true});
     g.addEventListener('pointerdown',e=>{const c=e.target.closest('.ng');if(!c)return;const i=+c.dataset.arg;dr={start:i,moved:false,target:st.m[i]===st.tool?0:st.tool,seen:new Set(),snap:st.m.slice()}});
     g.addEventListener('pointermove',e=>{if(!dr)return;const el=document.elementFromPoint(e.clientX,e.clientY),c=el&&el.closest&&el.closest('.ng');if(!c||!g.contains(c))return;const i=+c.dataset.arg;
       if(!dr.moved){if(i===dr.start)return;dr.moved=true;apply(dr.start)}apply(i)});
     g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end)};
   const persist=()=>{st.el=total();S.ng.cur=st;save()};
+  const ngWrong=i=>MLIM()&&st.sol[i]!==1;
+  const ngFail=()=>setTimeout(()=>{st.m=st.sol.map(v=>v===1?1:0);draw();puzzleFail('Nonogram',st,snapBoard('.ngrid'),{retry:()=>playNono({...st,m:Array(N).fill(0),el:0,hints:0,mis:0}),hub:nonoHub,cur:()=>{S.ng.cur=null}})},700);
   const check=()=>{if(st.sol.every((v,i)=>(st.m[i]===1)===(v===1)))finish()};
   const finish=()=>{
     const board=snapBoard('.ngrid');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.ng.cur=null;S.ng.solved++;
@@ -1206,7 +1219,7 @@ function playNono(st){
     H={again:()=>playNono(newNono('free',st.diff)),hub:nonoHub};
   };
   H={
-    cell:a=>{const i=+a;undo.push(st.m.slice());st.m[i]=st.m[i]===st.tool?0:st.tool;persist();draw();check()},
+    cell:a=>{const i=+a,nv=st.m[i]===st.tool?0:st.tool;if(nv===1&&ngWrong(i)){st.mis++;st.m[i]=2;persist();draw();flashWrong(i,'');if(st.mis>=3)ngFail();return}undo.push(st.m.slice());st.m[i]=nv;persist();draw();check()},
     tool:a=>{st.tool=+a;persist();draw()},
     undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
     hint:()=>overlay('Use a hint?','It corrects or fills in one square. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
@@ -1557,6 +1570,7 @@ function settingsScreen(){
   <section class="sec"><h3>Text size</h3>${seg('fs',S.opt.fs,[['s','Small'],['m','Medium'],['l','Large']])}</section>
   <section class="sec"><h3>Colour-blind friendly colours</h3>${seg('cb',S.opt.cb?'1':'0',[['0','Off'],['1','On']])}<p class="note">Uses a palette that stays distinguishable for most types of colour blindness.</p></section>
   <section class="sec"><h3>Turkish explanations</h3>${seg('trk',S.opt.tr?'1':'0',[['0','On tap (?)'],['1','Always show']])}</section>
+  <section class="sec"><h3>Puzzle mistakes</h3>${seg('ml',S.opt.mlim===false?'0':'1',[['1','3 lives'],['0','Off']])}<p class="note">In Mini Sudoku, Mindfield and Nonogram, a wrong number, brain or filled square costs a life. Lose three and the puzzle ends.</p></section>
   <section class="sec"><h3>Word Finder answers</h3>${seg('ty',S.opt.type?'1':'0',[['0','Choose'],['1','Type']])}<p class="note">Typing the word from memory is harder — and makes it stick far better. You get 30 seconds.</p></section>
   <section class="sec"><h3>Difficulty</h3><p class="note" style="margin-top:0">Auto moves a section up when about 8 of your last 10 answers are right, and down when half or more are wrong.</p>${LEVELED.map(m=>`<p class="lbl">${MODS[m].name} <span class="note">· now ${lvName(m,curLv(m))}</span></p>${seg('d',S.diff[m],dopts).replace(/data-arg="/g,`data-arg="${m}:`)}`).join('')}</section>
   <section class="sec"><h3>Reported questions</h3>${flagged.length?`<p class="note">${flagged.length} question${flagged.length>1?'s':''} hidden. Send them to GitHub and they’ll be checked and fixed on Sunday.</p><div class="row"><button class="btn" data-act="repgh">Send to GitHub</button><button class="btn ghost" data-act="repcopy">Copy list</button><button class="btn ghost" data-act="repclear">Show them again</button></div>`:'<p class="note">None. Use “Report a problem” under any answer if something looks wrong.</p>'}</section>
@@ -1572,6 +1586,7 @@ function settingsScreen(){
     restore:()=>{try{const o=JSON.parse($('#bk').value);if(!o||typeof o!=='object'||!o.stats)throw 0;S=load(o);save();applyOpts();settingsScreen();msg('Backup restored.')}catch(e){msg('That doesn’t look like a valid backup.')}},
     reset:(_,b)=>{if(b.dataset.armed){S=blank();save();applyOpts();settingsScreen()}else{b.dataset.armed='1';b.textContent='Tap again to erase everything'}},
     th:v=>{S.opt.theme=v;save();applyOpts();keep()},
+    ml:v=>{S.opt.mlim=v==='1';save();keep()},
     fs:v=>{S.opt.fs=v;save();applyOpts();keep()},
     cb:v=>{S.opt.cb=v==='1';save();applyOpts();keep()},
     ty:v=>{S.opt.type=v==='1';save();keep()},
