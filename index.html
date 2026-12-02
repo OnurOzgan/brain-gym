@@ -545,7 +545,8 @@ app.addEventListener('click',e=>{
 
 /* ---------- QUIZ ENGINE ---------- */
 const toast=t=>{document.querySelectorAll('.ntoast').forEach(e=>e.remove());const o=document.createElement('div');o.className='ntoast';o.setAttribute('role','status');o.textContent=t;o.onclick=()=>o.remove();document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('in'));setTimeout(()=>{o.classList.remove('in');setTimeout(()=>o.remove(),400)},4500)};
-let SAYU=null;const sayVoice=()=>{try{let v=speechSynthesis.getVoices();if(S.opt.voice){const p=v.find(x=>x.voiceURI===S.opt.voice||x.name===S.opt.voice);if(p)return p}const q=x=>/premium/i.test(x.name)?3:/enhanced/i.test(x.name)?2:/siri|neural|natural/i.test(x.name)?2:/daniel|kate|serena|arthur|martha|jamie|stephanie/i.test(x.name)?1:0;v=v.filter(x=>!NOVELTY.test(x.name));const gb=v.filter(x=>/en[-_]GB/i.test(x.lang)).sort((a,b)=>q(b)-q(a)),en=v.filter(x=>/^en/i.test(x.lang)).sort((a,b)=>q(b)-q(a));return (gb[0]&&q(gb[0])>=2?gb[0]:en[0]&&q(en[0])>=2?en[0]:gb[0]||en[0])||null}catch(e){return null}};
+let SAYU=null;const vq=x=>{const t=(x.name+' '+(x.voiceURI||'')).toLowerCase();return /premium/.test(t)?3:/enhanced/.test(t)?2:/siri|neural|natural/.test(t)?2:0};
+const sayVoice=()=>{try{let v=speechSynthesis.getVoices();if(S.opt.voice){const p=v.find(x=>x.voiceURI===S.opt.voice||x.name===S.opt.voice);if(p)return p}const q=x=>vq(x)||(/daniel|kate|serena|arthur|martha|jamie|stephanie/i.test(x.name)?1:0);v=v.filter(x=>!NOVELTY.test(x.name));const gb=v.filter(x=>/en[-_]GB/i.test(x.lang)).sort((a,b)=>q(b)-q(a)),en=v.filter(x=>/^en/i.test(x.lang)).sort((a,b)=>q(b)-q(a));return (gb[0]&&q(gb[0])>=2?gb[0]:en[0]&&q(en[0])>=2?en[0]:gb[0]||en[0])||null}catch(e){return null}};
 try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
 const say=w=>{if(!('speechSynthesis' in window)){toast('Your browser can’t play audio here.');return}
   try{const go=()=>{const u=new SpeechSynthesisUtterance(w),v=sayVoice();if(v)u.voice=v;u.lang=v?v.lang:'en-GB';u.rate=.9;u.volume=1;SAYU=u;speechSynthesis.speak(u)};
@@ -1594,11 +1595,12 @@ function progressTab(){
 
 }
 const NOVELTY=/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley|deranged|hysterical|pipe|princess/i;
-const goodVoices=()=>{let v=[];try{v=speechSynthesis.getVoices().filter(x=>/^en[-_](GB|US|AU|IE)/i.test(x.lang)&&!NOVELTY.test(x.name))}catch(e){}const q=x=>/premium/i.test(x.name)?0:/enhanced/i.test(x.name)?1:2;return v.sort((a,b)=>q(a)-q(b)||(/GB/i.test(b.lang)-/GB/i.test(a.lang))||a.name.localeCompare(b.name)).slice(0,8)};
+const vlabel=x=>{const n=x.name.replace(/\s*\((enhanced|premium)\)/i,''),q=vq(x);return n+(q===3?' (Premium)':q===2?' (Enhanced)':'')};
+const goodVoices=()=>{let v=[];try{v=speechSynthesis.getVoices().filter(x=>/^en[-_](GB|US|AU|IE)/i.test(x.lang)&&!NOVELTY.test(x.name))}catch(e){}const seen=new Set();v=v.sort((a,b)=>vq(b)-vq(a)||(/GB/i.test(b.lang)-/GB/i.test(a.lang))||a.name.localeCompare(b.name)).filter(x=>{const k=vlabel(x)+'|'+x.lang.replace('_','-');if(seen.has(k))return false;seen.add(k);return true});return v.slice(0,8)};
 const fillVoices=()=>{const el=document.getElementById('vlist');if(!el)return;const v=goodVoices(),cur=sayVoice();
   if(!v.length){el.innerHTML='<p class="note">No English voices found on this device yet.</p>';return}
   const reg=l=>({'en-GB':'UK','en-US':'US','en-AU':'Australia','en-IE':'Ireland'})[l.replace('_','-')]||l;
-  el.innerHTML=`<label class="vsel"><select id="vsel" aria-label="Voice"><option value="">Automatic${!S.opt.voice&&cur?` (${esc(cur.name)})`:''}</option>${v.map(x=>`<option value="${esc(x.voiceURI)}"${S.opt.voice===x.voiceURI?' selected':''}>${esc(x.name)} · ${reg(x.lang)}</option>`).join('')}</select></label><button class="tool" data-act="vtest">${SPK} Test</button>`;
+  el.innerHTML=`<label class="vsel"><select id="vsel" aria-label="Voice"><option value="">Automatic${!S.opt.voice&&cur?` (${esc(vlabel(cur))})`:''}</option>${v.map(x=>`<option value="${esc(x.voiceURI)}"${S.opt.voice===x.voiceURI?' selected':''}>${esc(vlabel(x))} · ${reg(x.lang)}</option>`).join('')}</select></label><button class="tool" data-act="vtest">${SPK} Test</button>`;
   document.getElementById('vsel').onchange=e=>{S.opt.voice=e.target.value;save();H.vtest()}};
 try{speechSynthesis.addEventListener('voiceschanged',()=>fillVoices())}catch(e){}
 function settingsScreen(){
