@@ -29,7 +29,7 @@
 },
 {
 "l": 1,
-"c": "After seeing several news stories about plane crashes, Ali decides to drive 800 km instead of flying, believing it’s safer.",
+"c": "After seeing several news stories about plane crashes, Alex decides to drive 800 km instead of flying, believing it’s safer.",
 "q": "Which thinking trap is this?",
 "o": [
 "Availability heuristic",
@@ -43,7 +43,7 @@
 },
 {
 "l": 1,
-"c": "Selin believes a new diet works. She reads every positive review carefully but skips the negative ones as “probably fake”.",
+"c": "Sarah believes a new diet works. She reads every positive review carefully but skips the negative ones as “probably fake”.",
 "q": "Which thinking trap is this?",
 "o": [
 "Confirmation bias",
@@ -71,7 +71,7 @@
 },
 {
 "l": 1,
-"c": "A roulette wheel lands on red six times in a row. Can is sure black is now “due”, so he bets big on black.",
+"c": "A roulette wheel lands on red six times in a row. Chris is sure black is now “due”, so he bets big on black.",
 "q": "Which thinking trap is this?",
 "o": [
 "Gambler’s fallacy",
@@ -113,7 +113,7 @@
 },
 {
 "l": 1,
-"c": "Emre estimates a work project will take two weeks. It takes six — just like his last three projects, which he also thought would take two weeks.",
+"c": "Ethan estimates a work project will take two weeks. It takes six — just like his last three projects, which he also thought would take two weeks.",
 "q": "Which thinking trap is this?",
 "o": [
 "Planning fallacy",
@@ -141,7 +141,7 @@
 },
 {
 "l": 1,
-"c": "Losing £50 upsets Deniz far more than finding £50 pleases her.",
+"c": "Losing £50 upsets Diana far more than finding £50 pleases her.",
 "q": "Which thinking trap is this?",
 "o": [
 "Loss aversion",
@@ -155,7 +155,7 @@
 },
 {
 "l": 2,
-"c": "Asked how much he’d sell his old mug for, Mert says £10. Asked how much he’d pay for the identical mug, he says £3.",
+"c": "Asked how much he’d sell his old mug for, Mark says £10. Asked how much he’d pay for the identical mug, he says £3.",
 "q": "Which thinking trap is this?",
 "o": [
 "Endowment effect",
@@ -169,7 +169,7 @@
 },
 {
 "l": 2,
-"c": "Every year Ayşe’s pension sits in the default fund, though she admits another option would suit her better. Switching just feels like a hassle.",
+"c": "Every year Anna’s pension sits in the default fund, though she admits another option would suit her better. Switching just feels like a hassle.",
 "q": "Which thinking trap is this?",
 "o": [
 "Status quo bias",
@@ -183,7 +183,7 @@
 },
 {
 "l": 2,
-"c": "When Ece’s team wins, she credits her leadership. When it loses, she blames bad luck and the other departments.",
+"c": "When Emma’s team wins, she credits her leadership. When it loses, she blames bad luck and the other departments.",
 "q": "Which thinking trap is this?",
 "o": [
 "Self-serving bias",
@@ -211,7 +211,7 @@
 },
 {
 "l": 3,
-"c": "A test for a rare disease is 95% accurate. Only 1 in 1,000 people have the disease. Kaan tests positive and assumes he’s almost certainly ill.",
+"c": "A test for a rare disease is 95% accurate. Only 1 in 1,000 people have the disease. Kyle tests positive and assumes he’s almost certainly ill.",
 "q": "Which thinking trap is this?",
 "o": [
 "Base rate neglect",
@@ -239,7 +239,7 @@
 },
 {
 "l": 2,
-"c": "Mehmet spent hours assembling a flat-pack bookcase. He now rates it far higher than an identical ready-made one.",
+"c": "Matt spent hours assembling a flat-pack bookcase. He now rates it far higher than an identical ready-made one.",
 "q": "Which thinking trap is this?",
 "o": [
 "IKEA effect",
@@ -253,7 +253,7 @@
 },
 {
 "l": 2,
-"c": "After a few easy online lessons, Burak says he speaks Spanish “basically fluently”. Native speakers disagree.",
+"c": "After a few easy online lessons, Ben says he speaks Spanish “basically fluently”. Native speakers disagree.",
 "q": "Which thinking trap is this?",
 "o": [
 "Overconfidence (Dunning–Kruger)",
@@ -295,7 +295,7 @@
 },
 {
 "l": 1,
-"c": "Zeynep: “We should have more flexible working hours.” Murat: “So you think people should just work whenever they feel like it? That’s chaos.”",
+"c": "Zoe: “We should have more flexible working hours.” Mike: “So you think people should just work whenever they feel like it? That’s chaos.”",
 "q": "Which thinking trap is this?",
 "o": [
 "Straw man",

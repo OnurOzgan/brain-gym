@@ -394,17 +394,17 @@
 },
 {
 "l": 2,
-"c": "Five people — Ali, Bea, Cem, Dan and Eda — sit in a row. Ali is in the middle. Bea is directly to Ali’s left. Cem is at the far right.",
+"c": "Five people — Amy, Bea, Cal, Dan and Eve — sit in a row. Amy is in the middle. Bea is directly to Amy’s left. Cal is at the far right.",
 "q": "Who could be sitting at the far left?",
 "o": [
 "Bea",
-"Cem",
-"Dan or Eda",
-"Ali or Bea"
+"Cal",
+"Dan or Eve",
+"Amy or Bea"
 ],
 "a": 2,
-"en": "Seats 1–5: Bea 2, Ali 3, Cem 5. That leaves seats 1 and 4 for Dan and Eda, in either order.",
-"tr": "Koltuklar 1–5: Bea 2, Ali 3, Cem 5. Geriye 1 ve 4 numaralı koltuklar Dan ve Eda için kalıyor; sıraları fark etmez."
+"en": "Seats 1–5: Bea 2, Amy 3, Cal 5. That leaves seats 1 and 4 for Dan and Eve, in either order.",
+"tr": "Koltuklar 1–5: Bea 2, Amy 3, Cal 5. Geriye 1 ve 4 numaralı koltuklar Dan ve Eve için kalıyor; sıraları fark etmez."
 },
 {
 "l": 2,
@@ -1048,16 +1048,16 @@
 },
 {
 "l": 2,
-"c": "Most of the new hires joined in January. Kemal is a new hire.",
-"q": "Statement: Kemal joined in January.",
+"c": "Most of the new hires joined in January. Kevin is a new hire.",
+"q": "Statement: Kevin joined in January.",
 "o": [
 "True",
 "False",
 "Cannot say"
 ],
 "a": 2,
-"en": "“Most” is not “all” — Kemal could be one of the exceptions.",
-"tr": "“Çoğu” “hepsi” demek değildir; Kemal istisnalardan biri olabilir."
+"en": "“Most” is not “all” — Kevin could be one of the exceptions.",
+"tr": "“Çoğu” “hepsi” demek değildir; Kevin istisnalardan biri olabilir."
 },
 {
 "l": 2,
@@ -1100,7 +1100,7 @@
 },
 {
 "l": 2,
-"q": "Five friends sit in a row. Ali is in the middle. Bea sits at the far right. Can sits next to Bea. Where is Can?",
+"q": "Five friends sit in a row. Amy is in the middle. Bea sits at the far right. Cal sits next to Bea. Where is Cal?",
 "o": [
 "Second from left",
 "Middle",
@@ -1108,8 +1108,8 @@
 "Far left"
 ],
 "a": 2,
-"en": "Positions 1–5: Ali is 3, Bea is 5, so Can (next to Bea) is 4 — fourth from left.",
-"tr": "Sıralar 1–5: Ali 3, Bea 5; Bea’nın yanındaki Can 4’tür, yani soldan dördüncü."
+"en": "Positions 1–5: Amy is 3, Bea is 5, so Cal (next to Bea) is 4 — fourth from left.",
+"tr": "Sıralar 1–5: Amy 3, Bea 5; Bea’nın yanındaki Cal 4’tür, yani soldan dördüncü."
 },
 {
 "l": 2,
