@@ -258,6 +258,8 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 .fact.gg.uk{background:linear-gradient(150deg,#3a2430 0%,#1b161c 75%);border-color:color-mix(in srgb,#ff8aa8 30%,var(--line))}.fact.gg.uk summary::before{color:#ff9db6}
 @media(prefers-reduced-motion:reduce){#brief{transition:none}}
 .plan.g2{position:relative;z-index:1}.drawer{margin:-14px 10px 14px;padding:3px 14px 3px;border:1px solid color-mix(in srgb,var(--acc) 22%,var(--line));border-top:0;border-radius:0 0 18px 18px;background:#17191d}
+.wkimg{width:min(100%,400px);margin:6px auto 4px;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px -12px rgba(0,0,0,.45)}.wkimg canvas{display:block}
+.wklink{display:block;margin:12px 0 0;padding:0;font-weight:700;font-size:14px;color:var(--mut)}
 .bklast{display:flex;align-items:center;gap:12px;margin:12px 0 4px}.bklast .ic{width:36px;height:36px;border-radius:11px;--c:#6aa8ff}.bklast span{color:var(--mut);font-size:13px}.bklast b{display:block;color:var(--ink);font-size:16px}
 .bkmore{margin-top:14px}.bkmore summary{color:var(--mut);font-size:14px;cursor:pointer;min-height:32px}
 .drawer .rvA{margin:0;padding:6px 4px;line-height:1.25;border:0;border-top:1px solid rgba(var(--hi),.06);border-radius:0;background:transparent}.drawer .rvA:first-child{border-top:0}.drawer .rvA .ic{width:32px;height:32px;border-radius:10px}.drawer .rvA small{display:block;margin-top:1px}
@@ -927,6 +929,53 @@ function week(off){
   for(let i=0;i<7;i++){const d=dayOff(t,-(i+off));if(S.days[d])days++;const L=S.log[d];if(!L)continue;for(const m in L){const e=L[m];r+=e.r;w+=e.w;const p=per[m]||(per[m]={r:0,w:0});p.r+=e.r;p.w+=e.w}}
   return{days,n:r+w,acc:r+w?Math.round(r/(r+w)*100):0,per};
 }
+/* ---------- WEEK CARD (shareable weekly summary, drawn on a canvas so it can be saved as an image) ---------- */
+const noteRec=(what,sec)=>{const a=S.recs||(S.recs=[]);a.push({d:today(),w:what,v:sec});if(a.length>30)a.shift()};
+function weekData(){
+  const t=today(),a=week(0),b=week(7),sd=d=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+  const days=[...Array(7)].map((_,i)=>{const d=dayOff(t,i-6);return{d,on:!!S.days[d],l:new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'narrow'})}});
+  const ranked=Object.entries(a.per).filter(([,p])=>p.r+p.w>=5).map(([m,p])=>[m,Math.round(p.r/(p.r+p.w)*100)]).sort((x,y)=>y[1]-x[1]);
+  const best=ranked[0]||null,worst=ranked.length>1?ranked[ranked.length-1]:null,nm=m=>MODS[m]?MODS[m].name:m;
+  const pz=days.reduce((n,x)=>n+[S.sud,S.mf,S.eu,S.ng,S.wg].filter(p=>p&&p.daily&&p.daily[x.d]).length,0);
+  const rec=(S.recs||[]).filter(r=>r.d>=days[0].d).slice(-1)[0]||null;
+  const prev=Math.max(week(7).days,week(14).days,week(21).days);
+  const line=!a.days?'A fresh week starts now — one short session is enough.':a.days>prev&&a.days>=3?'Your best week this month — keep it going.':a.days>b.days?'More practice than the week before — nice.':a.days<b.days?'A little less than last week — a short session gets you back on track.':'Steady — the same as the week before.';
+  return{range:`${sd(days[0].d)} – ${sd(t)}`,days,a,b,streak:streak(),pz,best:best&&[nm(best[0]),best[1],MODS[best[0]]?MODS[best[0]].col:'#b18cff'],worst:worst&&[nm(worst[0]),worst[1]],rec,line}}
+function drawWeek(D,light,logo){
+  const W=360,P=24,F=getComputedStyle(document.body).fontFamily,sc=3;
+  const C=light?{bg:'#ffffff',ink:'#16181c',mut:'#5b6370',dim:'#9aa1ab',box:'rgba(0,0,0,.035)',bl:'rgba(0,0,0,.07)',off:'#eceef2',on:'#e8622f',chk:'#ffffff',tile:'#ffffff',tb:'#e4e7ec',gold:'#9a6b00'}
+                :{bg:'#13161a',ink:'#eef0f3',mut:'#a9b1bb',dim:'#6b7380',box:'rgba(255,255,255,.05)',bl:'rgba(255,255,255,.08)',off:'#23272e',on:'#ff7a59',chk:'#1d0c07',tile:'#191c21',tb:'#2d323b',gold:'#f5cf4a'};
+  const Hh=D.rec?488:460,cv=document.createElement('canvas');cv.width=W*sc;cv.height=Hh*sc;const x=cv.getContext('2d');x.scale(sc,sc);
+  const rr=(X,Y,w,h,r)=>{x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()};
+  const txt=(s,X,Y,size,col,wt=500,al='left')=>{x.font=`${wt} ${size}px ${F}`;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y)};
+  rr(0,0,W,Hh,28);x.fillStyle=C.bg;x.fill();x.save();x.clip();
+  for(const [gx,gy,col] of [[0,0,light?'rgba(255,122,89,.16)':'rgba(255,122,89,.28)'],[W,Hh*.4,light?'rgba(177,140,255,.14)':'rgba(177,140,255,.22)'],[W*.3,Hh,light?'rgba(47,212,208,.12)':'rgba(47,212,208,.18)']]){const g=x.createRadialGradient(gx,gy,0,gx,gy,W*.62);g.addColorStop(0,col);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,W,Hh)}
+  x.restore();
+  rr(P,P,42,42,13);x.fillStyle=C.tile;x.fill();x.strokeStyle=C.tb;x.lineWidth=1;x.stroke();if(logo)x.drawImage(logo,P+6,P+6,30,30);
+  txt('Brain Gym',P+54,P+19,17,C.ink,800);txt(`Your week · ${D.range}`,P+54,P+37,12,C.mut);
+  txt(`${D.a.days} day${D.a.days===1?'':'s'} of training`,P,P+92,26,C.ink,800);
+  x.font=`500 14px ${F}`;const words=D.line.split(' ');let ln='',y=P+116;for(const w of words){if(x.measureText(ln+w).width>W-2*P){txt(ln.trim(),P,y,14,C.mut);ln='';y+=19}ln+=w+' '}txt(ln.trim(),P,y,14,C.mut);
+  let Y=y+22;const sw=(W-2*P-6*10)/7;
+  D.days.forEach((d,i)=>{const X=P+i*(sw+10);rr(X,Y,sw,sw,10);x.fillStyle=d.on?C.on:C.off;x.fill();if(d.on){x.strokeStyle=C.chk;x.lineWidth=2.4;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(X+sw*.3,Y+sw*.52);x.lineTo(X+sw*.45,Y+sw*.66);x.lineTo(X+sw*.72,Y+sw*.36);x.stroke()}txt(d.l,X+sw/2,Y+sw+15,11,C.mut,600,'center')});
+  Y+=sw+30;const bw=(W-2*P-10)/2,acc=D.a.n?`${D.a.acc}%`:'—',dl=D.a.n&&D.b.n?` · ${D.a.acc>=D.b.acc?'▲':'▼'} ${Math.abs(D.a.acc-D.b.acc)} pts`:'';
+  [[`${D.streak}`,'day streak'],[`${D.a.n}`,`question${D.a.n===1?'':'s'} answered`],[acc,'accuracy'+dl],[`${D.pz}`,`daily puzzle${D.pz===1?'':'s'} solved`]].forEach(([v,l],i)=>{const X=P+(i%2)*(bw+10),YY=Y+(i>>1)*72;rr(X,YY,bw,62,14);x.fillStyle=C.box;x.fill();x.strokeStyle=C.bl;x.lineWidth=1;x.stroke();txt(v,X+12,YY+31,24,C.ink,800);txt(l,X+12,YY+50,11.5,C.mut)});
+  Y+=144;rr(P,Y,W-2*P,58,14);x.fillStyle=D.best?(D.best[2]+(light?'1f':'26')):C.box;x.fill();x.strokeStyle=D.best?D.best[2]+'55':C.bl;x.stroke();
+  if(D.best){rr(P+12,Y+16,26,26,8);x.fillStyle=D.best[2];x.fill();txt(`Strongest: ${D.best[0]} · ${D.best[1]}%`,P+50,Y+25,14,C.ink,700);txt(D.worst?`Most room to grow: ${D.worst[0]} · ${D.worst[1]}%`:'Keep going to compare your sections',P+50,Y+43,12,C.mut)}
+  else{txt('Answer a few more quiz questions',P+14,Y+25,14,C.ink,700);txt('to see your strongest section here.',P+14,Y+43,12,C.mut)}
+  Y+=58;if(D.rec)txt(`🏆  New record: ${D.rec.w} in ${mmss(D.rec.v)}`,P,Y+26,13,C.gold,700);
+  txt('brain gym',W-P,Hh-16,11,C.dim,600,'right');
+  return cv}
+function weekCard(){
+  stopTimers();const back=TAB,D=weekData(),light=document.documentElement.dataset.theme==='light';
+  const alt=`Weekly summary: ${D.a.days} of 7 days active, ${D.streak}-day streak, ${D.a.n} questions answered${D.a.n?` at ${D.a.acc}% accuracy`:''}, ${D.pz} daily puzzles solved.`;
+  paint(head('Your week')+`<main class="wrap"><div class="wkimg" role="img" aria-label="${esc(alt)}"></div><div class="row"><button class="btn" data-act="wshare">Share or save image</button></div><p class="note" style="text-align:center">In the share sheet, choose “Save Image” to keep it in Photos.</p></main>`);
+  UP=()=>goTab(back);
+  let cv=null;const show=logo=>{cv=drawWeek(D,light,logo);const box=app.querySelector('.wkimg');if(box){box.innerHTML='';cv.style.width='100%';cv.style.height='auto';box.appendChild(cv)}};
+  const img=new Image();img.onload=()=>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>show(img));img.onerror=()=>show(null);img.src=light?'logo-mark-dark.png':'logo-mark.png';
+  H={wshare:()=>{if(!cv)return;const name=`brain-gym-week-${today()}.png`;cv.toBlob(bl=>{if(!bl)return;let f=null;try{f=new File([bl],name,{type:'image/png'})}catch(e){}
+    if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'My Brain Gym week'}).catch(()=>{});return}
+    const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=name;document.body.appendChild(a);a.click();a.remove()},'image/png')}};
+}
 function weekText(){
   const a=week(0),b=week(7),dl=(x,y,u='')=>b.n?`<small class="${x>=y?'up':'dn'}">${x>=y?'▲':'▼'} ${Math.abs(x-y)}${u}</small>`:'';
   const ranked=Object.entries(a.per).filter(([,p])=>p.r+p.w>=5).map(([m,p])=>[m,Math.round(p.r/(p.r+p.w)*100)]).sort((x,y)=>y[1]-x[1]);
@@ -1082,7 +1131,7 @@ function playSudoku(st){
   const check=()=>{if(st.val.every((v,i)=>v===st.sol[i]))finish()};
   const finish=()=>{
     const board=snapBoard('.sgrid6');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.sud.cur=null;S.sud.solved++;
-    let best=false;if(!st.hints&&st.mode!=='daily'||!st.hints&&st.mode==='daily'){const k=st.diff;if(!S.sud.best[k]||sec<S.sud.best[k]){S.sud.best[k]=sec;best=true}}
+    let best=false;if(!st.hints&&st.mode!=='daily'||!st.hints&&st.mode==='daily'){const k=st.diff;if(!S.sud.best[k]||sec<S.sud.best[k]){S.sud.best[k]=sec;best=true;noteRec('Mini Sudoku '+SDN[k],sec)}}
     if(st.mode==='daily')S.sud.daily[st.day]={t:sec,h:st.hints};
     const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
     paint(head('Mini Sudoku')+`<main class="wrap"><h2 class="big">Solved!</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
@@ -1173,7 +1222,7 @@ function playMind(st){
   const check=()=>{if(st.m.filter(v=>v===2).length===n&&!bad().size)finish()};
   const finish=()=>{
     const board=snapBoard('.mgrid');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.mf.cur=null;S.mf.solved++;
-    let best=false;if(!st.hints){const k=st.diff;if(!S.mf.best[k]||sec<S.mf.best[k]){S.mf.best[k]=sec;best=true}}
+    let best=false;if(!st.hints){const k=st.diff;if(!S.mf.best[k]||sec<S.mf.best[k]){S.mf.best[k]=sec;best=true;noteRec('Mindfield '+SDN[k],sec)}}
     if(st.mode==='daily')S.mf.daily[st.day]={t:sec,h:st.hints};
     const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
     paint(head('Mindfield')+`<main class="wrap"><h2 class="big">Solved!</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
@@ -1269,7 +1318,7 @@ function playEureka(st){
   const check=()=>{if(st.m.every((v,i)=>v===st.sol[i]))finish()};
   const finish=()=>{
     const board=snapBoard('.egrid');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.eu.cur=null;S.eu.solved++;
-    let best=false;if(!st.hints){const k=st.diff;if(!S.eu.best[k]||sec<S.eu.best[k]){S.eu.best[k]=sec;best=true}}
+    let best=false;if(!st.hints){const k=st.diff;if(!S.eu.best[k]||sec<S.eu.best[k]){S.eu.best[k]=sec;best=true;noteRec('Eureka '+SDN[k],sec)}}
     if(st.mode==='daily')S.eu.daily[st.day]={t:sec,h:st.hints};
     const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
     paint(head('Eureka')+`<main class="wrap"><h2 class="big">Eureka!</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
@@ -1352,7 +1401,7 @@ function playNono(st){
   const finish=()=>{
     const board=snapBoard('.ngrid');stopTimers();TIMED=false;ROUND=false;LEAVE=null;const sec=Math.round(total()/1000);S.ng.cur=null;S.ng.solved++;
     if(st.name){const d=S.ng.done[n]=S.ng.done[n]||[];if(!d.includes(st.name))d.push(st.name)}
-    let best=false;if(!st.hints){const k=st.diff;if(!S.ng.best[k]||sec<S.ng.best[k]){S.ng.best[k]=sec;best=true}}
+    let best=false;if(!st.hints){const k=st.diff;if(!S.ng.best[k]||sec<S.ng.best[k]){S.ng.best[k]=sec;best=true;noteRec('Nonogram '+SDN[k],sec)}}
     if(st.mode==='daily')S.ng.daily[st.day]={t:sec,h:st.hints};
     const td=today();S.days[td]=(S.days[td]||0)+1;save();didAct();
     paint(head('Nonogram')+`<main class="wrap"><h2 class="big">${st.name?`It’s a ${esc(st.name.toLowerCase())}!`:'Solved!'}</h2>${board}<div class="stats"><div class="st"><b>${mmss(sec)}</b><span>${best?'time · new best':'time'}</span></div><div class="st"><b>${st.hints}</b><span>hints</span></div><div class="st"><b>${SDN[st.diff]}</b><span>${st.mode==='daily'?'daily puzzle':'level'}</span></div></div>
@@ -1422,14 +1471,14 @@ function todayTab(){
   ${(()=>{const MI=+t.slice(8)<=7?monthInfo():null,mrow=MI&&MI.act?`<button class="rvA" data-act="mrev" style="--c:#f5cf4a">${ic('trophy')}<span><b>Your ${MI.name}</b><small>${MI.act} active day${MI.act>1?'s':''} · tap for your review</small></span><em class="chev">›</em></button>`:'';
   const wk=S.sug===t?null:['gk','en','wf','rs','es','ar','sb'].map(k=>{const x=S.stats[k];return x&&x.r+x.w>=10?[k,x.r/(x.r+x.w)]:null}).filter(z=>z&&z[1]<.7).sort((a,b)=>a[1]-b[1])[0],srow=wk?`<button class="rvA" data-act="sug" data-arg="${wk[0]}" style="--c:${MODS[wk[0]].col}">${ic(wk[0])}<span><b>Try a short ${MODS[wk[0]].name} round</b><small>${Math.round(wk[1]*100)}% so far · your toughest section</small></span><em class="chev">›</em></button>`:'';
   const bkrow=bkDue()?`<button class="rvA" data-act="bksave" style="--c:#6aa8ff">${ic('save')}<span><b>Back up your progress</b><small>${S.bk?'Last backup '+bkAgo().toLowerCase():'Not backed up yet'} · tap to save</small></span><em class="chev">›</em></button>`:'';
-  const rows=[bkrow,rvc,srow,mrow,wkq.length>=3?`<button class="rvA" data-act="wkq" style="--c:${MODS.nw.col}">${ic('nw')}<span><b>This week’s news quiz</b><small>The last seven days of news</small></span><span class="n">${wkq.length}</span></button>`:'',new Date().getDay()===0&&week(0).n?`<button class="rvA" data-act="wkp" style="--c:#6aa8ff">${ic('chart')}<span><b>Your week in review</b><small>${week(0).days}/7 days active · see Progress</small></span><em class="chev">›</em></button>`:''].filter(Boolean).join('');return rows?`<div class="drawer">${rows}</div>`:''})()}
+  const rows=[bkrow,rvc,srow,mrow,wkq.length>=3?`<button class="rvA" data-act="wkq" style="--c:${MODS.nw.col}">${ic('nw')}<span><b>This week’s news quiz</b><small>The last seven days of news</small></span><span class="n">${wkq.length}</span></button>`:'',new Date().getDay()===0&&week(0).n?`<button class="rvA" data-act="wkp" style="--c:#6aa8ff">${ic('chart')}<span><b>Your week in review</b><small>${week(0).days}/7 days active · tap for your card</small></span><em class="chev">›</em></button>`:''].filter(Boolean).join('');return rows?`<div class="drawer">${rows}</div>`:''})()}
   ${brief}
   ${icard('#f5cf4a','rd','Fact of the day','',exp(f[0],f[1]),' data-k="fc"')}
   </main>`+tabbar());
   document.querySelectorAll('#brief details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!S.brd[t]){S.brd[t]=1;save()}}));
   H={bksave:()=>saveBackup(()=>goTab('today')),sug:k=>{S.sug=t;save();runMod(k)},mrev:()=>{const M=monthInfo(),st=(v,l)=>`<span class="mrc"><b>${v}</b><span>${l}</span></span>`;overlay(`Your ${M.name}`,`<span class="mrv">${st(`${M.act}/${M.nd}`,'active days')}${st(M.goal,'goals reached')}${st(M.best,'longest streak')}${st(M.n?M.acc+'%':'—','accuracy')}</span>${M.n?`<span class="mrl">${M.n} questions answered${M.top?` · strongest: ${M.top[0]} (${M.top[1]}%)`:''}.</span>`:''}<span class="mrl">${M.goal>=M.nd*.6?'A great month — keep the rhythm going.':M.goal>=M.nd*.3?'A solid month. A few more goal days next month?':'Every day counts — a short Daily Session is all it takes.'}</span>`,[['Nice',()=>{}]])},
     bside:(v)=>{const uk=v==='uk';if((S.bside==='uk')===uk)return;S.bside=uk?'uk':'w';save();const b=document.getElementById('brief'),h0=b.offsetHeight;b.style.height=h0+'px';const L=uk?'l':'r',R=uk?'r':'l';b.classList.add('out-'+L);setTimeout(()=>{b.innerHTML=bFace(uk);b.classList.toggle('uk',uk);b.classList.remove('out-'+L);b.classList.add('pre-'+R);b.style.height='auto';const h1=b.offsetHeight;b.style.height=h0+'px';b.offsetHeight;b.classList.remove('pre-'+R);b.style.height=h1+'px';setTimeout(()=>{b.style.height=''},420)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:160)},
-    daily:chooseDaily,review:runReview,wkp:()=>goTab('progress'),
+    daily:chooseDaily,review:runReview,wkp:weekCard,
     wkq:()=>quiz(shuffle(wkq).slice(0,20),'This week’s news',null,null)};
   if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Each day, do the Daily Session — or any two activities you like. Your progress stays on this phone.<span class="tr2" style="color:inherit">The app is in English. Explanations have a <b>?</b> button that shows them in another language. Choose yours — you can change it later in Settings.</span>',Object.entries(HLN).map(([v,[l]])=>[l,()=>{S.opt.hl=v;save();loadHL(v).then(()=>goTab(TAB))}]),-1);const r=document.querySelector('.modal:last-of-type .row');if(r)r.classList.add('hlrow')}
 }
@@ -1691,9 +1740,9 @@ function progressTab(){
   const grp=[['Knowledge',['gk','ar','nw']],['Language',['en','wf','rr']],['Logic',['rs','es','sb']],['Games',['br','vm']]];
   const urows=grp.map(([g,ms])=>`<p class="agl">${g}</p>`+ms.map(m=>{const s=S.stats[m]||{r:0,w:0},n=s.r+s.w,p=n?Math.round(s.r/n*100):0;return `<div class="prow${n?'':' z'}"><span>${MODS[m].name}</span><div class="meter"><i style="width:${p}%;background:${MODS[m].col}"></i></div><b>${n?p+'%':'—'}</b></div>`}).join('')).join('');
   const gh=gameHist();
-  H={};
+  H={wkc:weekCard};
   paint(tabHead('Progress','How you’re doing')+`<main class="wrap tabbed">
-  <section class="wkh"><p class="tag">This week</p><div class="wkg"><div><b>${streak()}</b><span>day streak</span></div><div><b>${a.days}/7</b><span>days active</span>${dlt(a.days,b.days)}</div><div><b>${a.n?a.acc+'%':'—'}</b><span>accuracy</span>${dlt(a.acc,b.acc,' pts')}</div></div><div class="wkx">${exp(wen,wtr)}</div></section>
+  <section class="wkh"><p class="tag">This week</p><div class="wkg"><div><b>${streak()}</b><span>day streak</span></div><div><b>${a.days}/7</b><span>days active</span>${dlt(a.days,b.days)}</div><div><b>${a.n?a.acc+'%':'—'}</b><span>accuracy</span>${dlt(a.acc,b.acc,' pts')}</div></div><div class="wkx">${exp(wen,wtr)}</div><button class="wklink" data-act="wkc">Your week as a card <span aria-hidden="true">›</span></button></section>
   ${icard('#4ea8ff','chart','Accuracy',`By section · ${total} answer${total===1?'':'s'} all time`,urows)}
   ${icard('#3ddc9a','trend','Weekly trend','Accuracy per week, oldest on the left',trend.replace(/<p class="note">.*?<\/p>/,''))}
   ${icard('#ff7a59','cal','Last 14 days','Answers per day',`<div class="days">${vals.map(v=>`<i class="${v?'':'z'}" style="height:${v?Math.max(8,v/mx*100):4}%" title="${v}"></i>`).join('')}</div><div class="dl"><span>2 weeks ago</span><span>Today</span></div>`)}
