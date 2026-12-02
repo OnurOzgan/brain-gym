@@ -50,7 +50,8 @@ h1{margin:2px 0 0;font-size:34px;line-height:1.05;font-weight:800;letter-spacing
 .meta{color:var(--mut);font-size:14px;min-width:70px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .bar{height:4px;background:var(--sf2);border-radius:4px;overflow:hidden;margin-bottom:18px}
 .bar i{display:block;height:100%;background:var(--acc);transition:width .3s}
-.ctx{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:6px 0 12px;font-size:15px;color:#d6dae0}
+.ctx{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:6px 0 12px;font-size:15px;color:#d6dae0}[data-theme=light] .ctx{color:#2b3038}
+[style*="--tc"]{color:var(--tc)}
 .q{font-size:21px;line-height:1.3;margin:4px 0 16px;font-weight:700;text-wrap:pretty}
 .opts{display:grid;gap:10px}
 .opt{text-align:left;background:var(--sf);border:1.5px solid var(--line);border-radius:14px;padding:13px 16px;min-height:54px;font-weight:600;font-size:16px;line-height:1.35}
@@ -272,7 +273,7 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 [data-theme=light] .blate.on{color:#c46a00}[data-theme=light] .skl{color:#e0552f}
 .wk7 i.frz{background:repeating-linear-gradient(135deg,#8fd3ff 0 4px,#5bb8f0 4px 8px)}.fzt{font-style:normal;color:#8fd3ff;font-weight:700;font-size:12px;white-space:nowrap}[data-theme=light] .fzt{color:#1f86c7}
 .mrv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 10px}.mrv .mrc{display:block;background:var(--sf2);border-radius:12px;padding:10px;text-align:center}.mrv b{display:block;font-size:22px;color:var(--ink)}.mrv span{font-size:12.5px;color:var(--mut)}.mrl{display:block;margin-top:6px;color:var(--ink)}
-[data-theme=light]{--acct:#c2410c;--shadow:0 1px 2px rgba(16,24,40,.05),0 6px 16px -6px rgba(16,24,40,.10)}
+[data-theme=light]{--g:#1a9150;--r:#d23a3a;--acct:#c2410c;--shadow:0 1px 2px rgba(16,24,40,.05),0 6px 16px -6px rgba(16,24,40,.10)}
 [data-theme=light] .tabs button.on,[data-theme=light] .skl,[data-theme=light] .verdict.g,[data-theme=light] .srcl{color:var(--acct)}
 [data-theme=light] .blate.on{color:#9a5200}[data-theme=light] .bseg button.on.uk{background:#c03a62}
 [data-theme=light] .pcard,[data-theme=light] .icard,[data-theme=light] .plan.g2,[data-theme=light] .fact,[data-theme=light] .rvA,[data-theme=light] .qc,[data-theme=light] .card,[data-theme=light] .wkh{box-shadow:var(--shadow);border-color:#e4e7ec}
@@ -284,6 +285,9 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 [data-theme=light] .wkh{background:linear-gradient(120deg,color-mix(in srgb,#6aa8ff 16%,#fff) 0%,color-mix(in srgb,#c6b3f2 12%,#fff) 55%,color-mix(in srgb,#3ddc9a 14%,#fff) 100%)}
 [data-theme=light] .daily{box-shadow:0 8px 20px -10px rgba(255,92,141,.55)}
 [data-theme=light] .fact.gg{background:linear-gradient(150deg,#eaf1ff 0%,#fff 60%);border-color:#d6e1f7}[data-theme=light] .fact.gg.uk{background:linear-gradient(150deg,#ffedf2 0%,#fff 60%);border-color:#f4d3dd}
+[data-theme=light] .card em,[data-theme=light] .qc .qf em,[data-theme=light] .rdc .qf em,[data-theme=light] .rvA .n{color:color-mix(in srgb,var(--c) 52%,#111)}
+[data-theme=light] [style*="--tc"]{color:color-mix(in srgb,var(--tc) 50%,#111)}
+[data-theme=light] .ic{color:color-mix(in srgb,var(--c) 70%,#111)}
 [data-theme=light] .drawer{background:#f7f8fa;border-color:#e4e7ec}
 [data-theme=light] .alogo{box-shadow:var(--shadow)}
 .icard{margin:14px 0;padding:16px;border-radius:20px;border:1px solid color-mix(in srgb,var(--c) 28%,var(--line));background:linear-gradient(150deg,color-mix(in srgb,var(--c) 14%,var(--sf)) 0%,var(--sf) 70%)}
@@ -538,7 +542,7 @@ function quiz(items,title,done,again){
       const fb=picked===null?'':`<p class="verdict ${picked===q.a?'g':'r'}">${picked===q.a?'Correct':picked===-1?'Time’s up — counted as wrong':picked===-2?`Not quite — you typed “${typed.replace(/[<>&"]/g,'')}”`:picked===-3?'Here’s the answer':'Not quite'}</p>${note}${exp(q.en,q.tr)}${lvMsg}<div class="tools">${w?`<button class="tool" data-act="say" data-arg="${w.replace(/"/g,'')}">${SPK} Hear “${w}”</button>`:''}${q.gen?'':S.flags[q.id]?'<span class="tool done">Reported</span>':'<button class="tool" data-act="flag">Report a problem</button>'}</div><button class="btn" data-act="next">${i+1<items.length?'Next':'Finish'}</button>`;
       const body=typing&&picked===null?`<div class="typebox"><input id="ti" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the word" aria-label="Your answer"><button class="btn" data-act="chk">Check</button><button class="tool" data-act="giveup">Show options instead</button></div>`:`<div class="opts${q.vis?' vis':''}">${opts}</div>${picked===null?'<button class="tool dk" data-act="dk">Don’t know — show me</button>':''}`;
       const top=app.scrollTop;
-      app.innerHTML=head(title,`${i+1} / ${items.length}`)+`<main class="wrap"><div class="bar"><i style="width:${(i+(picked!==null?1:0))/items.length*100}%"></i></div><p class="tag" style="color:${m.col}">${m.name}${q.mod==='wf'?' · find the word':''}${q.cat?` · ${q.cat}`:''}${LEVELED.includes(q.mod)?` · ${LVN[q.l]}`:''}</p>${q.ctx?`<div class="ctx">${q.ctx}</div>`:''}<h2 class="q">${q.q}</h2>${q.mod==='wf'&&picked===null?'<div class="timer"><i id="tbar"></i></div>':''}${body}${fb}</main>`;
+      app.innerHTML=head(title,`${i+1} / ${items.length}`)+`<main class="wrap"><div class="bar"><i style="width:${(i+(picked!==null?1:0))/items.length*100}%"></i></div><p class="tag" style="--tc:${m.col}">${m.name}${q.mod==='wf'?' · find the word':''}${q.cat?` · ${q.cat}`:''}${LEVELED.includes(q.mod)?` · ${LVN[q.l]}`:''}</p>${q.ctx?`<div class="ctx">${q.ctx}</div>`:''}<h2 class="q">${q.q}</h2>${q.mod==='wf'&&picked===null?'<div class="timer"><i id="tbar"></i></div>':''}${body}${fb}</main>`;
       app.scrollTop=top;
       const ti=document.getElementById('ti');if(ti){ti.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();H.chk()}});setTimeout(()=>ti.focus(),50)}
     };
@@ -857,7 +861,7 @@ function readRecall(){
   stopTimers();
   const L=curLv('rr'),p=shuffle(RR).sort((a,b)=>(S.seen[a.id]||0)*1.5+Math.abs(a.l-L)-((S.seen[b.id]||0)*1.5+Math.abs(b.l-L)))[0];
   ROUND=false;const words=p.text.split(/\s+/).length,t0=Date.now();
-  paint(head('Read & Recall')+`<main class="wrap"><p class="tag" style="color:${MODS.rr.col}">${LVN[p.l]} · ${words} words</p><h2 class="q">${p.title}</h2><div class="passage">${p.text}</div><p class="note">Read it carefully. When you continue, the text disappears and you’ll answer ${p.qs.length} questions from memory.</p><button class="btn" data-act="go">I’ve read it</button></main>`);
+  paint(head('Read & Recall')+`<main class="wrap"><p class="tag" style="--tc:${MODS.rr.col}">${LVN[p.l]} · ${words} words</p><h2 class="q">${p.title}</h2><div class="passage">${p.text}</div><p class="note">Read it carefully. When you continue, the text disappears and you’ll answer ${p.qs.length} questions from memory.</p><button class="btn" data-act="go">I’ve read it</button></main>`);
   H={go:()=>{
     const wpm=Math.round(words/Math.max(.1,(Date.now()-t0)/60000));S.seen[p.id]=(S.seen[p.id]||0)+1;save();
     quiz(p.qs.map(x=>({mod:'rr',gen:true,id:'gen',l:p.l,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr})),'Read & Recall',(r,n)=>{S.rrd[today()]=1;save();
@@ -1318,8 +1322,8 @@ function triSVG(W=120){const {c,n}=dlProfile(),w=n?{o:c.o/n,p:c.p/n,c:c.c/n}:{o:
 const cmpTop=()=>{const {c,n}=dlProfile();return n>=3?Object.keys(c).sort((a,b)=>c[b]-c[a])[0]:null};
 const CMPLG=`<div class="lg"><span><i style="background:${CMPC.o}"></i>Outcomes</span><span><i style="background:${CMPC.p}"></i>Principles</span><span><i style="background:${CMPC.c}"></i>Care</span></div>`;
 function compassCard(slim){const {n}=dlProfile(),t=cmpTop(),tw=Object.values(S.dl.tw),ch=tw.filter(x=>x===1).length;
-  if(!t)return `<div class="cmp${slim?' slim':''}" style="--c:${GCOL.dl}"><div>${triSVG(slim?84:116)}</div><div><p class="tag" style="color:var(--c)">Your compass</p><b>Not revealed yet</b><small>Answer ${3-n} more dilemma${3-n>1?'s':''} to see how you tend to decide.</small>${slim?'':CMPLG}</div></div>`;
-  return `<div class="cmp${slim?' slim':''}" style="--c:${GCOL.dl}"><div>${triSVG(slim?84:116)}</div><div><p class="tag" style="color:var(--c)">Your compass</p><b>${CMPN[t][0]}</b>${slim?`<small>Based on ${n} dilemmas</small>`:exp(CMPN[t][1],CMPN[t][2])+CMPLG+(tw.length?`<small style="display:block;margin-top:6px">Twists changed your mind ${ch} of ${tw.length} time${tw.length>1?'s':''}.</small>`:'')}</div></div>`}
+  if(!t)return `<div class="cmp${slim?' slim':''}" style="--c:${GCOL.dl}"><div>${triSVG(slim?84:116)}</div><div><p class="tag" style="--tc:var(--c)">Your compass</p><b>Not revealed yet</b><small>Answer ${3-n} more dilemma${3-n>1?'s':''} to see how you tend to decide.</small>${slim?'':CMPLG}</div></div>`;
+  return `<div class="cmp${slim?' slim':''}" style="--c:${GCOL.dl}"><div>${triSVG(slim?84:116)}</div><div><p class="tag" style="--tc:var(--c)">Your compass</p><b>${CMPN[t][0]}</b>${slim?`<small>Based on ${n} dilemmas</small>`:exp(CMPN[t][1],CMPN[t][2])+CMPLG+(tw.length?`<small style="display:block;margin-top:6px">Twists changed your mind ${ch} of ${tw.length} time${tw.length>1?'s':''}.</small>`:'')}</div></div>`}
 /* Daily Think: today's dilemma, then a riddle */
 const dtRiddle=()=>{const t=today();if(S.dtr[t]==null){let i=RD.findIndex(r=>S.rd[r.id]==null);if(i<0)i=dayIdx()%Math.max(1,RD.length);S.dtr[t]=i;save()}return S.dtr[t]};
 const dtState=()=>{const t=today(),d=todayDL(),ri=dtRiddle(),r=RD[ri];return{d,r,ri,dDone:!!d&&S.dl.ans[d.id]!=null,rDone:!!r&&S.rd[r.id]!=null&&S.dtr[t]!=null&&!!S.dtd[t+'r'],done:!!S.dt[t]}};
@@ -1352,7 +1356,7 @@ function riddleView(i,flow){
   if(i==null){i=RD.findIndex(r=>S.rd[r.id]==null);if(i<0)i=0}
   const r=RD[i];let shown=0,rev=S.rd[r.id]!=null&&flow;
   const draw=()=>{const st=S.rd[r.id];
-    app.innerHTML=head(flow?'Daily Think · 2/2':'Riddles',flow?'':`${i+1} / ${RD.length}`)+`<main class="wrap"><p class="tag" style="color:${GCOL.rd}">${flow?'Today’s riddle · ':''}${['Warm-up','Tricky','Brain-bender'][r.l-1]||''}${st!=null?` · ${st?'solved ✓':'seen'}`:''}</p>${exp(esc(r.q),esc(r.qtr))}
+    app.innerHTML=head(flow?'Daily Think · 2/2':'Riddles',flow?'':`${i+1} / ${RD.length}`)+`<main class="wrap"><p class="tag" style="--tc:${GCOL.rd}">${flow?'Today’s riddle · ':''}${['Warm-up','Tricky','Brain-bender'][r.l-1]||''}${st!=null?` · ${st?'solved ✓':'seen'}`:''}</p>${exp(esc(r.q),esc(r.qtr))}
     ${r.h.slice(0,shown).map((h,k)=>`<section class="fact"><p class="tag">Hint ${k+1}</p>${exp(esc(h[0]),esc(h[1]))}</section>`).join('')}
     ${rev?`<section class="fact twist"><p class="tag">Answer</p>${exp(esc(r.a),esc(r.atr))}</section>${st==null?`<p class="note" style="text-align:center">Did you get it?</p><div class="row"><button class="btn" data-act="got" data-arg="1">Yes!</button><button class="btn ghost" data-act="got" data-arg="0">Not this time</button></div>`:flow?`<button class="btn" data-act="fin">Finish Daily Think</button>`:''}`:
     `<div class="row">${shown<r.h.length?`<button class="btn ghost" data-act="hint">Hint ${shown+1}</button>`:''}<button class="btn" data-act="rev">Show answer</button></div>`}
@@ -1384,7 +1388,7 @@ function playTimeline(){
   const L=S.tl.l||1,N=5;let k=0,perfect=0,pos=0;
   const next=()=>{const set=tlSet(L),order=[];let checked=false;
     const draw=()=>{const right=set.slice().sort((a,b)=>a.y-b.y);
-      app.innerHTML=head('Timeline',`${k+1} / ${N}`)+`<main class="wrap"><p class="tag" style="color:${MODS.tl.col}">Timeline · ${LVN[L]}</p><h2 class="q">Tap the events in order — earliest first.</h2>
+      app.innerHTML=head('Timeline',`${k+1} / ${N}`)+`<main class="wrap"><p class="tag" style="--tc:${MODS.tl.col}">Timeline · ${LVN[L]}</p><h2 class="q">Tap the events in order — earliest first.</h2>
       ${!checked?`<div class="opts">${set.map((e,i)=>{const o=order.indexOf(i);return `<button class="opt tle${o>=0?' on':''}" data-act="t" data-arg="${i}"><span class="tln">${o>=0?o+1:''}</span><span>${esc(e.e)}</span></button>`}).join('')}</div>
       <button class="btn" data-act="chk"${order.length<4?' disabled':''}>Check</button><button class="tool" data-act="clr"${order.length?'':' disabled'}>Clear</button>`:
       `<div class="opts">${right.map((e,i)=>{const ok=set.indexOf(e)===order[i];return `<div class="opt tle res ${ok?'ok':'bad'}"><span class="tln">${yr(e.y)}</span><span>${esc(e.e)}<small class="dltr">${esc(e.tr)}</small></span></div>`}).join('')}</div>
@@ -1454,7 +1458,7 @@ function playHL(){
   const step=()=>{if(!cat||run>=4||!cat.left.length){cat=pools[ci++%pools.length];if(!cat.left.length)cat.left=shuffle(cat.items.slice());run=0;A=cat.left.pop();if(!cat.left.length)cat.left=shuffle(cat.items.filter(x=>x!==A))}
     B=cat.left.pop();res=null;draw()};
   const draw=()=>{
-    app.innerHTML=head('Higher or Lower',`Streak ${score}`)+`<main class="wrap"><p class="tag" style="color:${MODS.hl.col}">Compare the ${cat.m}</p>
+    app.innerHTML=head('Higher or Lower',`Streak ${score}`)+`<main class="wrap"><p class="tag" style="--tc:${MODS.hl.col}">Compare the ${cat.m}</p>
     <div class="hlc"><span>${esc(A.n)}</span><b>${hlFmt(A.v,cat.u)}</b></div><p class="hlvs">vs</p>
     <div class="hlc ${res==null?'':res?'ok':'bad'}"><span>${esc(B.n)}</span><b>${res==null?'?':hlFmt(B.v,cat.u)}</b></div>
     ${res==null?`<p class="note" style="text-align:center">Is its ${cat.m} higher or lower?</p><div class="row"><button class="btn" data-act="g" data-arg="1">▲ Higher</button><button class="btn" data-act="g" data-arg="0">▼ Lower</button></div>`:
@@ -1475,7 +1479,7 @@ function bnView(id){
   const b=BN.find(x=>x.id===id);if(!b)return bnList();stopTimers();
   const r=S.bn[id]||(S.bn[id]={a:[],done:false,s:0});
   const draw=()=>{const y=app.scrollTop;
-    paint(head('Behind the news')+`<main class="wrap"><p class="tag" style="color:${GCOL.bn}">${esc(b.w)}</p><h2 class="big" style="margin-bottom:10px">${esc(b.title)}</h2>
+    paint(head('Behind the news')+`<main class="wrap"><p class="tag" style="--tc:${GCOL.bn}">${esc(b.w)}</p><h2 class="big" style="margin-bottom:10px">${esc(b.title)}</h2>
     <section class="fact twist"><p class="tag">In the news</p>${exp(esc(b.hook.en),esc(b.hook.tr))}</section>
     ${b.p.map(p=>`<div class="bnp">${exp(esc(p[0]),esc(p[1]))}</div>`).join('')}
     <h3 class="gh">Check your understanding</h3>
@@ -1518,7 +1522,7 @@ function progressTab(){
   ${icard('#4ea8ff','chart','Accuracy',`By section · ${total} answer${total===1?'':'s'} all time`,urows)}
   ${icard('#3ddc9a','trend','Weekly trend','Accuracy per week, oldest on the left',trend.replace(/<p class="note">.*?<\/p>/,''))}
   ${icard('#ff7a59','cal','Last 14 days','Answers per day',`<div class="days">${vals.map(v=>`<i class="${v?'':'z'}" style="height:${v?Math.max(8,v/mx*100):4}%" title="${v}"></i>`).join('')}</div><div class="dl"><span>2 weeks ago</span><span>Today</span></div>`)}
-  ${icard('#8fb3ff','tgt','Trickiest questions',`${Object.keys(S.review).length} in review`,tricky.length?`<ol class="tricky">${tricky.map(id=>`<li><span class="tg" style="color:${MODS[ALL[id].mod].col}">${MODS[ALL[id].mod].name}</span>${ALL[id].q}</li>`).join('')}</ol><p class="note">These keep coming back in Review until they stick.</p>`:'<p class="note">Nothing yet — questions you miss will show up here.</p>')}
+  ${icard('#8fb3ff','tgt','Trickiest questions',`${Object.keys(S.review).length} in review`,tricky.length?`<ol class="tricky">${tricky.map(id=>`<li><span class="tg" style="--tc:${MODS[ALL[id].mod].col}">${MODS[ALL[id].mod].name}</span>${ALL[id].q}</li>`).join('')}</ol><p class="note">These keep coming back in Review until they stick.</p>`:'<p class="note">Nothing yet — questions you miss will show up here.</p>')}
   ${gh?icard('#ff6fae','stroop','Brain games','Your last rounds',gh.replace(/<section class="sec"><h3>.*?<\/h3>/,'').replace(/<\/section>\s*$/,'')):''}
   ${icard('#ffb35c','sud','Puzzles','Solved and best times (no hints)',`<div class="ptab"><div class="ph"><span></span><b>Solved</b><b>Easy</b><b>Med</b><b>Hard</b></div>${[['Mini Sudoku',S.sud],['Mindfield',S.mf],['Nonogram',S.ng]].map(([n,x])=>`<div class="pr"><span>${n}</span><b>${x.solved}</b>${['e','m','h'].map(k=>`<em>${x.best[k]?mmss(x.best[k]):'—'}</em>`).join('')}</div>`).join('')}</div>${(()=>{const w=Object.values(S.wg.done);return `<div class="recs"><div><span>Word Groups</span><b>${w.length?`${w.filter(x=>x.ok).length}/${w.length} solved · ${w.filter(x=>x.ok&&!x.m).length} perfect`:'Not played yet'}</b></div></div>`})()}`)}
   ${icard('#c6b3f2','dl','Think','Your compass and reflections',(()=>{const t=cmpTop(),{n}=dlProfile(),rs=Object.values(S.rd),bn=Object.values(S.bn).filter(x=>x.done);return `<div class="thk"><div>${triSVG(78)}</div><div class="recs"><div><span>Compass</span><b>${t?CMPN[t][0]:`${n}/3 to reveal`}</b></div><div><span>Dilemmas</span><b>${Object.keys(S.dl.ans).length}/${DL.length}</b></div><div><span>Riddles solved</span><b>${rs.length?`${rs.filter(x=>x===1).length} of ${rs.length}`:'—'}</b></div><div><span>Behind the news</span><b>${bn.length}/${BN.length} read</b></div><div><span>Daily Think days</span><b>${Object.keys(S.dt).length}</b></div></div></div>`})())}
