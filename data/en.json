@@ -1850,13 +1850,13 @@
 "q": "She’s one of the ___ people I know.",
 "o": [
 "kindest",
-"most kind",
+"most kindest",
 "kinder",
 "kind"
 ],
 "a": 0,
-"en": "Superlative of kind: kindest.",
-"tr": "Kind’ın üstünlük derecesi: kindest."
+"en": "Superlative of kind: kindest. “Most kindest” is a double superlative — use one or the other, never both.",
+"tr": "Kind’ın üstünlük derecesi: kindest. “Most kindest” çift üstünlük hatasıdır; ikisi birlikte kullanılmaz."
 },
 {
 "l": 2,

@@ -1113,11 +1113,11 @@
 },
 {
 "l": 2,
-"q": "If you rearrange “LISTEN”, which word can you make?",
+"q": "Rearranging the letters of “LISTEN” can make which of these?",
 "o": [
-"SILENT",
-"LISTED",
-"TINSEL",
+"SILENT only",
+"LISTED only",
+"TINSEL only",
 "Both SILENT and TINSEL"
 ],
 "a": 3,

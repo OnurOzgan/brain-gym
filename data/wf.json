@@ -1226,13 +1226,13 @@
 "q": "A person who buys goods or services",
 "o": [
 "custodian",
-"consumer",
+"customs",
 "customer",
 "costume"
 ],
 "a": 2,
-"en": "Customer = a person who buys goods or services. Other options: costume = clothes worn to look like someone else; custodian = a person responsible for looking after something; consumer = a person who buys and uses goods or services.",
-"tr": "Customer = müşteri. Diğer şıklar: costume = kostüm; custodian = bekçi, muhafız; consumer = tüketici."
+"en": "Customer = a person who buys goods or services. Other options: costume = clothes worn to look like someone else; custodian = a person responsible for looking after something; customs = the place at a border where goods and bags are checked.",
+"tr": "Customer = müşteri. Diğer şıklar: costume = kostüm; custodian = bekçi, muhafız; customs = gümrük."
 },
 {
 "l": 1,

@@ -2042,16 +2042,16 @@
 },
 {
 "l": 3,
-"q": "What is the name of the effect where people work harder simply because they know they are being observed?",
+"q": "What is the name of the effect where a fake treatment makes people feel better simply because they expect it to work?",
 "o": [
 "Placebo effect",
 "Hawthorne effect",
 "Halo effect",
 "Pygmalion effect"
 ],
-"a": 1,
-"en": "Named after the Hawthorne Works studies. The Pygmalion effect is about others’ expectations raising performance.",
-"tr": "Adını Hawthorne fabrikasındaki çalışmalardan alır. Pygmalion etkisi ise başkalarının beklentilerinin performansı yükseltmesidir."
+"a": 0,
+"en": "A placebo has no active ingredient — the improvement comes from expectation. The Hawthorne effect is about people changing their behaviour because they know they’re being observed.",
+"tr": "Plasebonun etkin bir maddesi yoktur; iyileşme beklentiden kaynaklanır. Hawthorne etkisi ise insanların gözlendiklerini bildikleri için davranışlarını değiştirmesidir."
 },
 {
 "l": 3,
