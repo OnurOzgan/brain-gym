@@ -497,7 +497,7 @@ const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const hid=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
 
 const ALL={};
-const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,w:x.w||'',d:x.d||'',day:x.day||'',cat:x.cat||'',id:m+hid(x.q+(x.c||''))};ALL[q.id]=q;return q})};
+const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,w:x.w||'',d:x.d||'',day:x.day||'',cat:x.cat||'',s:x.s||'',id:m+hid(x.q+(x.c||''))};ALL[q.id]=q;return q})};
 const curLv=m=>S.diff[m]&&S.diff[m]!=='auto'?+S.diff[m]:(S.lvl[m]||2);
 const adapt=(m,ok)=>{
   if(!LEVELED.includes(m)||S.diff[m]!=='auto')return '';
@@ -1034,17 +1034,18 @@ function hub(h){
 
 /* ---------- MODULES ---------- */
 const weeksOf=arr=>{const g=new Map();arr.forEach(q=>{const k=q.w||'Earlier';if(!g.has(k))g.set(k,{w:k,d:q.d||'',items:[]});g.get(k).items.push(q)});return [...g.values()].sort((a,b)=>(b.d||'').localeCompare(a.d||''))};
-const latestNews=()=>{const w=weeksOf(BANK.nw);return w.length?w[0].items:[]};
+const nwF=q=>S.opt.cty==='uk'||q.s!=='uk',NWQ=()=>BANK.nw.filter(nwF);
+const latestNews=()=>{const w=weeksOf(NWQ());return w.length?w[0].items:[]};
 let ARCH=null;
 function newsHub(){
   stopTimers();
-  const wk=weeksOf(BANK.nw),col=MODS.nw.col;
+  const wk=weeksOf(NWQ()),col=MODS.nw.col;
   const card=(w,i,src)=>`<button class="card" style="--c:${col}" data-act="wk" data-arg="${src}:${i}"><i class="dot"></i><span><b>${w.w}</b><small>${i===0&&src==='c'?'Latest week':'Earlier week'}</small></span><em>${w.items.length} questions</em></button>`;
   paint(head('News')+`<main class="wrap"><div class="hubx">${exp(`A new week arrives every Monday. The last four weeks stay here; older weeks move to History.`,`Her pazartesi yeni bir hafta gelir. Son dört hafta burada kalır; daha eski haftalar History’ye taşınır.`)}</div><div class="list">${wk.map((w,i)=>card(w,i,'c')).join('')}</div>
   <section class="sec"><h3>History</h3><div id="arch"><p class="note">Loading…</p></div></section></main>`);
-  const showArch=()=>{const el=$('#arch');if(!el)return;const aw=weeksOf(ARCH||[]);el.innerHTML=aw.length?`<div class="list">${aw.map((w,i)=>`<button class="card" style="--c:var(--mut)" data-act="wk" data-arg="a:${i}"><i class="dot"></i><span><b>${w.w}</b><small>Archived</small></span><em>${w.items.length} questions</em></button>`).join('')}</div>`:'<p class="note">Nothing archived yet. Weeks older than a month will appear here.</p>'};
-  H={wk:a=>{const [src,i]=a.split(':'),list=src==='c'?wk:weeksOf(ARCH||[]),w=list[+i];if(w)quiz(shuffle(w.items),w.w,null,newsHub)}};
-  if(ARCH)showArch();else fetch('data/nw-archive.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(a=>{ARCH=(Array.isArray(a)?a:[]).map(x=>({mod:'nw',q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:2,w:x.w||'',d:x.d||'',id:'nw'+hid(x.q+(x.c||''))}));showArch()});
+  const showArch=()=>{const el=$('#arch');if(!el)return;const aw=weeksOf((ARCH||[]).filter(nwF));el.innerHTML=aw.length?`<div class="list">${aw.map((w,i)=>`<button class="card" style="--c:var(--mut)" data-act="wk" data-arg="a:${i}"><i class="dot"></i><span><b>${w.w}</b><small>Archived</small></span><em>${w.items.length} questions</em></button>`).join('')}</div>`:'<p class="note">Nothing archived yet. Weeks older than a month will appear here.</p>'};
+  H={wk:a=>{const [src,i]=a.split(':'),list=src==='c'?wk:weeksOf((ARCH||[]).filter(nwF)),w=list[+i];if(w)quiz(shuffle(w.items),w.w,null,newsHub)}};
+  if(ARCH)showArch();else fetch('data/nw-archive.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(a=>{ARCH=(Array.isArray(a)?a:[]).map(x=>({mod:'nw',s:x.s,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:2,w:x.w||'',d:x.d||'',id:'nw'+hid(x.q+(x.c||''))}));showArch()});
 }
 const runMod=m=>m==='nw'?newsHub():m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,3),rsNum(curLv('rs')),visItem(curLv('rs'),'rs'),visItem(curLv('rs'),'rs')]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
 function wordCards(list,title='My words'){
@@ -1076,7 +1077,7 @@ function daily(mode='m'){
   const C={s:{rv:2,gk:2,en:2,wf:1,rs:1,vis:0,num:0,es:1,nw:1,ar:1,sb:0,game:false},m:{rv:3,gk:3,en:3,wf:2,rs:1,vis:1,num:0,es:1,nw:2,ar:1,sb:1,game:true},l:{rv:5,gk:5,en:5,wf:3,rs:2,vis:1,num:1,es:2,nw:3,ar:2,sb:1,game:true}}[mode];
   const g=shuffle([...Object.values(GAMES),...Object.values(VGAMES)])[0],gk=gameKey(g);
   const seen=new Set(),mix=[];
-  const nsrc=shuffle((recallSet()||{items:latestNews()}).items),nuk=nsrc.filter(q=>q.s==='uk'),nwd=nsrc.filter(q=>q.s!=='uk'),news=[],o=Math.random()<.5?1:0;for(let i=o;news.length<C.nw&&(nuk.length||nwd.length);i++){const a=(i%2?nuk:nwd).length?(i%2?nuk:nwd):(i%2?nwd:nuk);news.push(a.shift())}
+  const nsrc=shuffle((recallSet()||{items:latestNews()}).items).sort((a,b)=>(S.seen[a.id]||0)-(S.seen[b.id]||0)),nuk=nsrc.filter(q=>q.s==='uk'),nwd=nsrc.filter(q=>q.s!=='uk'),news=[],o=Math.random()<.5?1:0;for(let i=o;news.length<C.nw&&(nuk.length||nwd.length);i++){const a=(i%2?nuk:nwd).length?(i%2?nuk:nwd):(i%2?nwd:nuk);news.push(a.shift())}
   [...dueIds().slice(0,C.rv).map(id=>ALL[id]),...pickItems('gk',C.gk),...pickItems('en',C.en),...pickItems('wf',C.wf),...pickItems('ar',C.ar),...pickItems('sb',C.sb),...pickItems('rs',C.rs),...Array.from({length:C.vis},()=>visItem(curLv('rs'),'rs')),...Array.from({length:C.num},()=>rsNum(curLv('rs'))),estItem(curLv('es')),...(C.es>1?[estItem(curLv('es'))]:[]),...news].forEach(q=>{if(q.gen){mix.push(q);return}if(!seen.has(q.id)){seen.add(q.id);mix.push(q)}});
   const finish=(right,n)=>{const gw=goalMet(today());S.daily[today()]=1;save();if(!gw)goalToast();
     const p=Math.round(right/n*100);
@@ -1454,12 +1455,12 @@ const GEAR='<button class="gear" data-act="gear" aria-label="Settings"><svg view
 const tabHead=(title,sub='')=>`<header class="hero slim"><div>${sub?`<p class="date">${sub}</p>`:''}<h1>${title}</h1></div>${GEAR}</header>`;
 function goTab(t){stopTimers();ROUND=false;TIMED=false;LEAVE=null;TAB=t;({today:todayTab,play:playTab,learn:learnTab,think:thinkTabR,progress:progressTab})[t]();showNav(true);onHome=true}
 const home=()=>goTab(TAB);
-const recallSet=()=>{const t=today(),days=[...new Set(BANK.nw.map(q=>q.day).filter(d=>d&&d<t))].sort().reverse();if(!days.length)return null;return{day:days[0],items:BANK.nw.filter(q=>q.day===days[0])}};
+const recallSet=()=>{const t=today(),days=[...new Set(NWQ().map(q=>q.day).filter(d=>d&&d<t))].sort().reverse();if(!days.length)return null;return{day:days[0],items:NWQ().filter(q=>q.day===days[0])}};
 const bankLen=k=>k==='rr'?RR.length:(BANK[k]||[]).length;
 const newCount=k=>S.bank[k]==null?0:Math.max(0,bankLen(k)-S.bank[k]);
 const cardInfo=k=>{
   if(k==='rr')return `${RR.length} passages · ${LVN[curLv('rr')]}`;
-  if(k==='nw'){const w=weeksOf(BANK.nw)[0];return w?`${BANK.nw.length} questions`:'—'}
+  if(k==='nw'){const w=weeksOf(NWQ())[0];return w?`${NWQ().length} questions`:'—'}
   const s=S.stats[k],lv=LEVELED.includes(k)?` · ${LVN[curLv(k)]}`:'';if(!s||!(s.r+s.w))return `${BANK[k].length} questions${lv}`;
   return `${Math.round(s.r/(s.r+s.w)*100)}%${lv||` · ${s.r+s.w} answered`}`;
 };
@@ -1467,7 +1468,7 @@ function todayTab(){
   const t=today(),di=Math.floor(new Date(t+'T12:00:00').getTime()/864e5),f=FACTS[di%FACTS.length];
   const due=dueIds().length+wdue().length;
   if(!S.plan[t]){S.plan={[t]:{rv:due}};save()}
-  const mon=dayOff(t,-6),wkq=new Date().getDay()===0?BANK.nw.filter(q=>q.day&&q.day>=mon):[];
+  const mon=dayOff(t,-6),wkq=new Date().getDay()===0?NWQ().filter(q=>q.day&&q.day>=mon):[];
   const hasBrief=BRIEF&&BRIEF.items&&BRIEF.items.length;
   const act=S.act[t]||0,met=goalMet(t),pct=S.daily[t]||met?1:Math.min(act,2)/2,R=40,Cc=2*Math.PI*R;
   const ring=`<svg class="ring" viewBox="0 0 92 92" width="92" height="92" aria-hidden="true"><circle cx="46" cy="46" r="${R}" fill="none" style="stroke:rgba(var(--hi),.1)" stroke-width="10"/><circle cx="46" cy="46" r="${R}" fill="none" stroke="${met?'var(--g)':'var(--acc)'}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${Cc}" stroke-dashoffset="${Cc*(1-pct)}" transform="rotate(-90 46 46)"/>${met?'<path d="m33 47 9 9 18-19" stroke="var(--g)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>':`<text x="46" y="49" text-anchor="middle" font-size="22" font-weight="800" fill="var(--ink)">${Math.min(act,2)}/2</text><text x="46" y="66" text-anchor="middle" font-size="11" fill="var(--mut)">today</text>`}</svg>`;
