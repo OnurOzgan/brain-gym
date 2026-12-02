@@ -65,10 +65,12 @@ h1{margin:2px 0 0;font-size:34px;line-height:1.05;font-weight:800;letter-spacing
 .exp{animation:pop .25s ease}
 .exph{display:flex;gap:10px;align-items:flex-start}
 .exph p{flex:1;margin:0}
-.mbox .qm.qmo{display:block;margin:4px -8px -4px auto}.tr2[hidden]{display:none}
-.qm{flex:none;width:44px;height:44px;margin:-9px -10px 0 0;display:grid;place-items:center}
-.qm::before{content:"?";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--mut);color:var(--mut);font-weight:800;font-size:15px}
-.qm[aria-expanded=true]::before{background:var(--acc);border-color:var(--acc);color:#1d0c07}
+.mbox .qm.qmo{display:grid;place-items:center;width:44px;height:44px;min-height:0;padding:0;background:none;border:0;margin:4px -8px -4px auto}.tr2[hidden]{display:none}
+.qm{flex:none;width:44px;height:44px;margin:-9px -10px 0 0;display:grid;place-items:center;position:relative;color:var(--mut)}
+.qm::before{content:"";width:30px;height:30px;border-radius:50%;border:1.5px solid var(--mut);box-sizing:border-box}
+.qm::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;background:currentColor;-webkit-mask:var(--trm) center/contain no-repeat;mask:var(--trm) center/contain no-repeat}
+:root{--trm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5h7M9 3v2c0 4.4-2.2 8-5 8M5 9c0 2.1 3 3.9 6.7 4M12 20l4-9 4 9M19.1 18h-6.2'/%3E%3C/svg%3E")}
+.qm[aria-expanded=true]::before{background:var(--acc);border-color:var(--acc)}.qm[aria-expanded=true]{color:#1d0c07}
 .tr{margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line);color:#c3c9d1}
 .btn{display:block;width:100%;margin-top:18px;background:var(--acc);color:#1d0c07;font-weight:800;border-radius:14px;min-height:52px;font-size:17px}
 .btn.ghost{background:var(--sf2);color:var(--ink)}
@@ -125,8 +127,6 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:4px}
 .seg button{min-height:44px;border-radius:10px;font-weight:700;font-size:15px;color:var(--mut)}
 .seg button.sel{background:var(--acc);color:#1d0c07}
-.hlseg{grid-template-columns:repeat(5,minmax(0,1fr))}.hlseg button{font-size:13px;padding:0 1px}
-@media (max-width:370px){.hlseg{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .sec h3 .note{font-weight:600}
 .seqrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}
 .seqrow .pan{background:#0f1114;border:1px solid var(--line);border-radius:10px;padding:5px}
@@ -167,7 +167,8 @@ textarea{width:100%;min-height:84px;background:var(--sf);color:var(--ink);border
 .typebox{display:grid;gap:10px}
 .typebox input{font:inherit;font-size:20px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--sf);color:var(--ink);width:100%}
 .typebox .btn{margin-top:0}.typebox .tool{justify-self:start}
-.pz{margin-left:8px;width:36px;height:36px;border-radius:10px;background:var(--sf);border:1px solid var(--line);display:inline-grid;place-items:center;vertical-align:middle;color:var(--ink)}
+.hq{margin-left:6px;width:32px;height:32px;border-radius:50%;background:var(--sf);border:1px solid var(--line);display:inline-grid;place-items:center;vertical-align:middle;color:var(--ink);font-weight:800;font-size:16px}
+.pz{margin-left:6px;width:32px;height:32px;border-radius:10px;background:var(--sf);border:1px solid var(--line);display:inline-grid;place-items:center;vertical-align:middle;color:var(--ink)}
 .modal{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:20px;animation:pop .2s ease}
 .mbox{background:var(--sf);border:1px solid var(--line);border-radius:20px;padding:22px;width:min(100%,380px)}
 .mbox h3{margin:0 0 6px;font-size:20px}
@@ -261,6 +262,8 @@ a.srcl{color:var(--acc);font-weight:700;text-decoration:none}
 .plan.g2{position:relative;z-index:1}.drawer{margin:-14px 10px 14px;padding:3px 14px 3px;border:1px solid color-mix(in srgb,var(--acc) 22%,var(--line));border-top:0;border-radius:0 0 18px 18px;background:#17191d}
 .wkimg{width:min(100%,400px);margin:6px auto 4px;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px -12px rgba(0,0,0,.45)}.wkimg canvas{display:block}
 .wklink{display:block;margin:12px 0 0;padding:0;font-weight:700;font-size:14px;color:var(--mut)}
+.hlsel{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--sf2);color:var(--ink);font:inherit;font-size:16px;font-weight:600;padding:0 40px 0 14px;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px}
+[data-theme=light] .hlsel{background-color:#fff;border-color:#e4e7ec}
 .bklast{display:flex;align-items:center;gap:12px;margin:12px 0 4px}.bklast .ic{width:36px;height:36px;border-radius:11px;--c:#6aa8ff}.bklast span{color:var(--mut);font-size:13px}.bklast b{display:block;color:var(--ink);font-size:16px}
 .bkmore{margin-top:14px}.bkmore summary{color:var(--mut);font-size:14px;cursor:pointer;min-height:32px}
 .drawer .rvA{margin:0;padding:6px 4px;line-height:1.25;border:0;border-top:1px solid rgba(var(--hi),.06);border-radius:0;background:transparent}.drawer .rvA:first-child{border-top:0}.drawer .rvA .ic{width:32px;height:32px;border-radius:10px}.drawer .rvA small{display:block;margin-top:1px}
@@ -481,7 +484,7 @@ const lvName=(m,l)=>m==='en'||m==='wf'?`${LVN[l]} (${['','B2','C1','C2'][l]})`:L
 const $=s=>document.querySelector(s);
 const app=$('#app');
 const KEY='braingym_v1';
-const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false,hl:'tr'},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},eu:{best:{},solved:0,daily:{},cur:null},act:{},goalFrom:null,dl:{ans:{},tw:{}},rd:{},rdx:{},dt:{},dtr:{},dtd:{},hl:{best:0,plays:0},bn:{},dtdl:{},tl:{l:1,best:0,rounds:0},wg:{daily:{},done:{}}});
+const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false,hl:'tr',cty:'uk'},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},eu:{best:{},solved:0,daily:{},cur:null},act:{},goalFrom:null,dl:{ans:{},tw:{}},rd:{},rdx:{},dt:{},dtr:{},dtd:{},hl:{best:0,plays:0},bn:{},dtdl:{},tl:{l:1,best:0,rounds:0},wg:{daily:{},done:{}}});
 const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return r};
 let S;
 try{S=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=blank()}
@@ -530,12 +533,14 @@ const later=(f,ms)=>timers.push(setTimeout(f,ms));
 let pausedAt=0,pausedTotal=0,ROUND=false,TIMED=false,TAB='today';
 const now=()=>(pausedAt||Date.now())-pausedTotal;
 const PZ='<button class="pz" data-act="pause" aria-label="Pause"><svg viewBox="0 0 20 20" width="18" height="18"><rect x="4" y="3" width="4" height="14" rx="1" fill="currentColor"/><rect x="12" y="3" width="4" height="14" rx="1" fill="currentColor"/></svg></button>';
-const head=(t,meta='')=>`<header class="top"><button class="back" data-act="home">‹ Back</button><span class="ttl">${t}</span><span class="meta">${meta}${TIMED?PZ:''}</span></header>`;
+const head=(t,meta='')=>`<header class="top"><button class="back" data-act="home">‹ Back</button><span class="ttl">${t}</span><span class="meta">${meta}${TIMED?PZ:''}${CURHOW?'<button class="hq" data-act="rulesq" aria-label="Rules">?</button>':''}</span></header>`;
 const overlay=(title,text,btns,pri=0)=>{const o=document.createElement('div');o.className='modal';o.innerHTML=`<div class="mbox" role="dialog" aria-modal="true"><h3>${title}</h3><p class="note">${text}</p><div class="row">${btns.map((b,i)=>`<button class="btn${i!==pri?' ghost':''}" data-i="${i}">${b[0]}</button>`).join('')}</div></div>`;document.body.appendChild(o);o.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;o.remove();btns[+b.dataset.i][1]()})};
 const pauseGame=()=>{if(!pausedAt)pausedAt=Date.now()};
 const resumeGame=()=>{if(pausedAt){pausedTotal+=Date.now()-pausedAt;pausedAt=0}};
 let LEAVE=null;
 const askLeave=()=>{pauseGame();overlay(LEAVE?LEAVE[0]:'Leave this round?',LEAVE?LEAVE[1]:'Answers you’ve already given are saved, but the round will end.',[['Keep going',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])};
+const CTY={uk:'United Kingdom','':'World news only'};
+function setOpt(k,v){if(k==='hl'){if(!HLN[v])return;S.opt.hl=v;save();loadHL(v).then(()=>{const y=app.scrollTop;settingsScreen();app.scrollTop=y})}else if(k==='cty'){if(!(v in CTY))return;S.opt.cty=v;if(!v)S.bside='w';save()}}
 const HLN={tr:['Türkçe','Turkish'],fr:['Français','French'],de:['Deutsch','German'],it:['Italiano','Italian'],es:['Español','Spanish']};
 let TRX={},TRXL='tr';
 const hl=()=>(typeof S!=='undefined'&&S.opt&&HLN[S.opt.hl])?S.opt.hl:'tr';
@@ -549,8 +554,8 @@ const HT=(en,tr)=>{const L=hl();if(L==='tr')return tr;if(TRXL!==L||en==null)retu
 const loadHL=L=>L==='tr'?Promise.resolve():fetch('data/i18n/'+L+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{TRX=j&&typeof j==='object'?j:{};TRXL=L});
 const exp=(en,tr)=>{const on=typeof S!=='undefined'&&S.opt&&S.opt.tr,t=HT(en,tr);if(!t)return `<div class="exp"><p>${en}</p></div>`;return `<div class="exp"><div class="exph"><p>${en}</p><button class="qm" data-act="tr" aria-label="Show in ${HLN[hl()][1]}" aria-expanded="${on?'true':'false'}"></button></div><p class="tr"${on?'':' hidden'}>${t}</p></div>`};
 let onHome=false,loadedAt=Date.now();
-let UP=null;
-const paint=html=>{UP=null;onHome=false;showNav(false);app.innerHTML=html;app.scrollTop=0};
+let UP=null,CURHOW=null;
+const paint=html=>{UP=null;CURHOW=null;onHome=false;showNav(false);app.innerHTML=html;app.scrollTop=0};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&TIMED&&!pausedAt){pauseGame();overlay('Paused','Your round is on hold.',[['Resume',resumeGame],['Leave',()=>{resumeGame();goTab(TAB)}]])}if(document.visibilityState==='visible'&&onHome&&Date.now()-loadedAt>30*60e3)location.reload()});
 
 const goBack=()=>{if(document.querySelector('.modal'))return;if(ROUND)askLeave();else{stopTimers();if(UP){const f=UP;UP=null;f()}else goTab(TAB)}};
@@ -563,6 +568,7 @@ app.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act;
   if(a==='tr'){const t=b.closest('.exp').querySelector('.tr');t.hidden=!t.hidden;app.querySelectorAll('.hx').forEach(e=>e.hidden=t.hidden);b.setAttribute('aria-expanded',String(!t.hidden));return}
+  if(a==='rulesq'){const h=CURHOW&&HOW[CURHOW];if(h)overlay(h[2]+' rules',howTxt(h[0],h[1]),[['Got it',()=>{}]]);return}
   if(a==='home'){goBack();return}
   if(a==='pause'){pauseGame();overlay('Paused','Take your time — the clock is stopped.',[['Resume',resumeGame],['Leave round',()=>{resumeGame();goTab(TAB)}]]);return}
   if(a==='gear'){settingsScreen();return}
@@ -1113,7 +1119,7 @@ function puzzleFail(name,st,board,{retry,hub,cur}){stopTimers();TIMED=false;ROUN
   <div class="row"><button class="btn" data-act="again">Try again</button><button class="btn ghost" data-act="hub">All puzzles</button></div><p class="note" style="text-align:center">You can switch mistake limits off in Settings.</p></main>`);
   H={again:retry,hub}}
 function playSudoku(st){
-  stopTimers();pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
+  stopTimers();CURHOW='sudoku';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.sud.cur=st;save();
   let sel=st.val.findIndex((v,i)=>!v),notesOn=false;const undo=[],t0=now(),base=st.el;
   const total=()=>base+(now()-t0);
@@ -1198,7 +1204,7 @@ function mindHub(){
     mn:k=>{const go=()=>withHow('mindfield',()=>playMind(newMind('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
 }
 function playMind(st){
-  stopTimers();pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
+  stopTimers();CURHOW='mindfield';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.mf.cur=st;save();
   const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
   const touch=(a,b)=>{const ay=a/n|0,ax=a%n,by=b/n|0,bx=b%n;return a!==b&&(ay===by||ax===bx||st.reg[a]===st.reg[b]||(Math.abs(ay-by)<2&&Math.abs(ax-bx)<2))};
@@ -1305,7 +1311,7 @@ function eurekaHub(){
     en:k=>{const go=()=>withHow('eureka',()=>playEureka(newEureka('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
 }
 function playEureka(st){
-  stopTimers();pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
+  stopTimers();CURHOW='eureka';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.eu.cur=st;save();
   const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
   const draw=()=>{const bd=MLIM()?new Set():euBad(st.m,n);
@@ -1316,7 +1322,7 @@ function playEureka(st){
     <div class="emode seg" role="group" aria-label="Controls">${[['0','Pick symbol'],['1','Tap to cycle']].map(([v,l])=>`<button class="${(S.opt.eutap?'1':'0')===v?'sel':''}" data-act="emode" data-arg="${v}" aria-pressed="${(S.opt.eutap?'1':'0')===v}">${l}</button>`).join('')}</div>
     ${S.opt.eutap?'':`<div class="etools" role="group" aria-label="Symbol to place">${[1,2].map(v=>`<button class="${(st.tool||1)===v?'on':''}" data-act="tool" data-arg="${v}" aria-pressed="${(st.tool||1)===v}">${EUI[v]}<span>${v===1?'Brain':'Bulb'}</span></button>`).join('')}</div>`}
     <p class="live" style="text-align:center">${left?`${left} square${left>1?'s':''} to fill`:'All filled'}</p>
-    <div class="stools"><button data-act="undo">Undo</button><button data-act="clear">Clear</button><button data-act="rules">Rules</button><button data-act="hint">Hint</button></div>
+    <div class="stools"><button data-act="undo">Undo</button><button data-act="clear">Clear</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}${S.opt.eutap?'Tap once for a brain, twice for a bulb, three times to clear.':'Pick brain or bulb, then tap squares. Tap a square again to clear it.'}</p></main>`};
   const persist=()=>{st.el=total();S.eu.cur=st;save()};
   const check=()=>{if(st.m.every((v,i)=>v===st.sol[i]))finish()};
@@ -1345,7 +1351,6 @@ function playEureka(st){
     emode:v=>{if(pend!==null)verify(pend);S.opt.eutap=v==='1';save();draw()},
     undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
     clear:()=>{if(st.m.every((v,i)=>v===st.giv[i]))return;overlay('Clear the board?','Everything you placed will be removed. Your time keeps running.',[['Clear',()=>{undo.push(st.m.slice());st.m=st.giv.slice();persist();draw()}],['Cancel',()=>{}]])},
-    rules:()=>overlay('Eureka rules',howTxt(HOW.eureka[0],HOW.eureka[1]),[['Got it',()=>{}]]),
     hint:()=>overlay('Use a hint?','It fills one square correctly. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
     hint2:()=>{const e=st.m.map((v,i)=>v!==st.sol[i]?i:-1).filter(i=>i>=0);if(!e.length)return;const pick=e[Math.random()*e.length|0];
       undo.push(st.m.slice());st.m[pick]=st.sol[pick];st.hints++;persist();draw();check()}
@@ -1383,7 +1388,7 @@ function nonoHub(){
     gn:k=>{const go=()=>withHow('nonogram',()=>playNono(newNono('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
 }
 function playNono(st){
-  stopTimers();pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
+  stopTimers();CURHOW='nonogram';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.ng.cur=st;save();
   const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
   const row=(a,y)=>a.slice(y*n,y*n+n),col=(a,x)=>Array.from({length:n},(_,k)=>a[k*n+x]);
@@ -1469,7 +1474,7 @@ function todayTab(){
   const pop=met&&S.gseen!==t;if(pop){S.gseen=t;save()}
   const plan=`<section class="plan g2${pop?' pop':''}"><div class="gd">${ring}<div><p class="tag" style="margin:0">Today’s goal</p><b class="pt">${met?'Goal reached!':act===1?'One more activity':'Session or 2 activities'}</b><small class="gsub">${met?'Anything else today is a bonus.':act===1?'…or finish a Daily Session':'A full Daily Session counts as both'}</small><span class="skl">${sk?`🔥 ${sk}-day streak`:'Start a streak today'}${[...SI.fz].some(d=>wkKey(d)===wkKey(t))?'<em class="fzt"> · ❄ freeze used</em>':''}</span><div class="wk7" aria-label="This week">${wk}</div></div></div></section>`;
   const rvc=due?`<button class="rvA" data-act="review" style="--c:#c6b3f2">${ic('rot')}<span><b>Review</b><small>${wdue().length&&dueIds().length?'Missed questions & saved words':wdue().length?'Saved words':'Missed questions'} · optional</small></span><span class="n">${due}</span></button>`:'';
-  const hasUK=hasBrief&&BRIEF.uk&&BRIEF.uk.length,side=hasUK&&S.bside==='uk'?'uk':'w',isT=BRIEF&&BRIEF.date===t;
+  const hasUK=hasBrief&&BRIEF.uk&&BRIEF.uk.length&&S.opt.cty==='uk',side=hasUK&&S.bside==='uk'?'uk':'w',isT=BRIEF&&BRIEF.date===t;
   const bItems=xs=>xs.map(it=>`<details class="bi"><summary>${esc(it.h)}</summary>${exp(esc(it.en),esc(it.tr))}${it.src?`<p class="note">Source: ${/^https:\/\//.test(it.url||'')?`<a class="srcl" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.src)} ↗</a>`:esc(it.src)}</p>`:''}</details>`).join('');
   const bFace=uk=>`<div class="bh" style="--c:${uk?'#ff9db6':'#8fb3ff'}">${ic('nw')}<div><b>${isT?'Today’s briefing':'Latest briefing'}</b><small>${uk?'Top five UK stories':'Top five stories'}</small></div>${hasUK?`<div class="bseg" role="group" aria-label="Briefing edition"><button class="${uk?'':'on'}" data-act="bside" data-arg="w" aria-pressed="${!uk}">World</button><button class="${uk?'on uk':''}" data-act="bside" data-arg="uk" aria-pressed="${uk}">UK</button></div>`:''}</div><div class="bbar">${isT?'':`<p class="blate${new Date().getHours()>=9?' on':''}">${new Date().getHours()>=9?'Today’s edition is late — showing':'From'} ${esc(fmtDay(BRIEF.date))}</p>`}</div>${bItems(uk?BRIEF.uk:BRIEF.items)}<p class="note">Questions on these stories arrive tomorrow — read them now, recall them later.</p>`;
   const brief=hasBrief?`<section class="fact brief gg${side==='uk'?' uk':''}" id="brief">${bFace(side==='uk')}</section>`:'';
@@ -1490,7 +1495,7 @@ function todayTab(){
     bside:(v)=>{const uk=v==='uk';if((S.bside==='uk')===uk)return;S.bside=uk?'uk':'w';save();const b=document.getElementById('brief'),h0=b.offsetHeight;b.style.height=h0+'px';const L=uk?'l':'r',R=uk?'r':'l';b.classList.add('out-'+L);setTimeout(()=>{b.innerHTML=bFace(uk);b.classList.toggle('uk',uk);b.classList.remove('out-'+L);b.classList.add('pre-'+R);b.style.height='auto';const h1=b.offsetHeight;b.style.height=h0+'px';b.offsetHeight;b.classList.remove('pre-'+R);b.style.height=h1+'px';setTimeout(()=>{b.style.height=''},420)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:160)},
     daily:chooseDaily,review:runReview,wkp:weekCard,
     wkq:()=>quiz(shuffle(wkq).slice(0,20),'This week’s news',null,null)};
-  if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Each day, do the Daily Session — or any two activities you like. Your progress stays on this phone.<span class="tr2" style="color:inherit">The app is in English. Explanations have a <b>?</b> button that shows them in another language. Choose yours — you can change it later in Settings.</span>',Object.entries(HLN).map(([v,[l]])=>[l,()=>{S.opt.hl=v;save();loadHL(v).then(()=>goTab(TAB))}]),-1);const r=document.querySelector('.modal:last-of-type .row');if(r)r.classList.add('hlrow')}
+  if(!S.welcomed){S.welcomed=true;save();if(!Object.keys(S.stats).length)overlay('Welcome to Brain Gym','Each day, do the Daily Session — or any two activities you like. Your progress stays on this phone.<span class="tr2" style="color:inherit">The app is in English. Explanations have a translate button that shows them in another language. Choose yours — you can change it later in Settings.</span>',Object.entries(HLN).map(([v,[l]])=>[l,()=>{S.opt.hl=v;save();loadHL(v).then(()=>{goTab(TAB);setTimeout(()=>overlay('Your news','Today’s briefing has the top world stories each morning. Add the top stories from a country too? You can change this later in Settings.',[['🇬🇧 United Kingdom',()=>{S.opt.cty='uk';save();goTab(TAB)}],['World news only',()=>{S.opt.cty='';S.bside='w';save();goTab(TAB)}]],-1),250)})}]),-1);const r=document.querySelector('.modal:last-of-type .row');if(r)r.classList.add('hlrow')}
 }
 const ICO={"gk": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3.2 3.2 3.2 14.8 0 18M12 3c-3.2 3.2-3.2 14.8 0 18\"/>", "en": "<path d=\"M4 5h16v11H10l-5 4v-4H4z\"/><path d=\"M8 9.5h8M8 12.5h5\"/>", "ar": "<path d=\"M12 3a9 9 0 1 0 0 18c1.6 0 2.2-1 2.2-2s-1.2-1.6-1.2-2.6 1-1.6 2.2-1.6h2.1A3.7 3.7 0 0 0 21 11c0-4.4-4-8-9-8z\"/><circle cx=\"7.5\" cy=\"11.5\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9.8\" cy=\"7.3\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.6\" cy=\"7.3\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/>", "wf": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6\"/><path d=\"m15 15 5.5 5.5\"/>", "rr": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2.5 2.5 0 0 0-2.5-2.5H3zM21 5h-6a3 3 0 0 0-3 3v12a2.5 2.5 0 0 1 2.5-2.5H21z\"/>", "nw": "<rect x=\"3\" y=\"5\" width=\"14\" height=\"14\" rx=\"2\"/><path d=\"M17 9h3.5v8a2 2 0 0 1-2 2H17M7 9h6M7 12.5h6M7 16h4\"/>", "rs": "<path d=\"M5 8h3a2 2 0 1 1 4 0h3v3a2 2 0 1 1 0 4v4h-4a2 2 0 1 0-4 0H5v-4a2 2 0 1 0 0-4z\"/>", "es": "<path d=\"M12 4v16M7 20h10M5 7h14\"/><path d=\"M5 7 2.5 13a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z\"/>", "stroop": "<circle cx=\"9\" cy=\"12\" r=\"5.5\"/><circle cx=\"15\" cy=\"12\" r=\"5.5\"/>", "digits": "<path d=\"M9.5 4 7.5 20M16.5 4l-2 16M4.5 9h15M3.5 15h15\"/>", "math": "<path d=\"M7 4v6M4 7h6M14 7h6M5 15l4 4M9 15l-4 4M14 15.5h6M14 18.5h6\"/>", "grid": "<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/>", "seq": "<circle cx=\"5\" cy=\"18\" r=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><circle cx=\"19\" cy=\"6\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"m6.7 16.6 3.6-3.2M13.7 10.6l3.6-3.2\"/>", "next": "<rect x=\"2.5\" y=\"9\" width=\"5\" height=\"5\" rx=\"1\"/><circle cx=\"12\" cy=\"11.5\" r=\"2.6\"/><path d=\"M17 11.5h4.5M19.5 9.5l2 2-2 2\"/>", "rot": "<path d=\"M20 12a8 8 0 1 1-2.3-5.7\"/><path d=\"M20 4v4h-4\"/>", "spot": "<path d=\"M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/>", "sud": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M9 3v18M15 3v18M3 9h18M3 15h18\"/>", "mind": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M12 3v18M3 12h18\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16.5\" cy=\"16.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/>", "nono": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"6\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"6\" y=\"14\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"14\" width=\"4\" height=\"4\" rx=\".8\" fill=\"currentColor\" stroke=\"none\"/>", "dl": "<path d=\"M12 21v-7M12 14 6.5 7.5M12 14l5.5-6.5\"/><path d=\"M4 9V5.5h3.5M20 9V5.5h-3.5\"/>", "pr": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m15.5 8.5-2 5-5 2 2-5z\"/>", "rd": "<path d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z\"/>", "wg": "<rect x=\"3\" y=\"3\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"13\" y=\"3\" width=\"8\" height=\"8\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"3\" y=\"13\" width=\"8\" height=\"8\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"13\" y=\"13\" width=\"8\" height=\"8\" rx=\"2\"/>", "tl": "<path d=\"M3 12h18\"/><circle cx=\"6\" cy=\"12\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"12\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M6 8V5M12 16v3M18 8V5\"/>", "sb": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v6\"/><circle cx=\"12\" cy=\"16.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>", "hl": "<path d=\"M7 14l5-5 5 5\"/><path d=\"M7 19l5-5 5 5\" opacity=\".45\"/><path d=\"M7 9l5-5 5 5\" opacity=\".45\"/>", "bn": "<rect x=\"3\" y=\"5\" width=\"13\" height=\"14\" rx=\"2\"/><path d=\"M6.5 9h6M6.5 12h6M6.5 15h3.5\"/><path d=\"M19.5 6.5a2.5 2.5 0 0 1 1 4.5c-.4.3-.5.6-.5 1v.5h-1.8V12c0-.4-.2-.7-.5-1a2.5 2.5 0 0 1 1.8-4.5zM18.3 15h1.4\"/>"};
 Object.assign(ICO,{eu:'<path d="M9 17h6M10 20h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V17h5.2v-1.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',save:'<path d="M7 18a4.5 4.5 0 0 1-.7-8.95A6 6 0 0 1 17.8 8.5 4.75 4.75 0 0 1 17 18"/><path d="M12 20v-8M9 15l3-3 3 3"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>',trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',tgt:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>',trend:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>'});
@@ -1655,7 +1660,7 @@ function wgHub(){
     p:()=>{const left=WG.filter((w,i)=>i!==di&&!S.wg.done[w.id]),pool=left.length?left:WG.filter((w,i)=>i!==di);withHow('wg',()=>playWG(pool[Math.random()*pool.length|0],'free'))}};
 }
 function playWG(pz,mode,rs){
-  stopTimers();ROUND=true;TIMED=false;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
+  stopTimers();CURHOW='wg';ROUND=true;TIMED=false;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   const G=pz.g.map((g,i)=>({...g,i}));let words=rs?rs.words.slice():shuffle(G.flatMap(g=>g.w)),sel=[],found=rs?rs.found.map(i=>G[i]):[],miss=rs?rs.miss:0,tried=new Set(rs?rs.tried:[]),msg='';
   const persist=()=>{S.wg.cur={id:pz.id,mode,day:today(),words,found:found.map(g=>g.i),miss,tried:[...tried]};save()};persist();
   const fs=w=>w.length>=10?'11px':w.length>=9?'12px':w.length>=8?'13px':w.length>=7?'14px':w.length>=6?'15px':'16px';
@@ -1783,7 +1788,8 @@ function settingsScreen(){
   <section class="sec"><h3>Appearance</h3>${seg('th',S.opt.theme||'dark',[['dark','Dark'],['light','Light'],['auto','Auto']])}<p class="note">Auto follows your iPhone’s light or dark setting.</p></section>
   <section class="sec"><h3>Text size</h3>${seg('fs',S.opt.fs,[['s','Small'],['m','Medium'],['l','Large']])}</section>
   <section class="sec"><h3>Colour-blind friendly colours</h3>${seg('cb',S.opt.cb?'1':'0',[['0','Off'],['1','On']])}<p class="note">Uses a palette that stays distinguishable for most types of colour blindness.</p></section>
-  <section class="sec"><h3>Help language</h3><p class="note" style="margin-top:0">The app stays in English. Tap <b>?</b> under an explanation to see it in this language.</p><div class="seg hlseg">${Object.entries(HLN).map(([v,[l]])=>`<button class="${hl()===v?'sel':''}" data-act="hlang" data-arg="${v}" aria-pressed="${hl()===v}" lang="${v}">${l}</button>`).join('')}</div><p class="lbl" style="margin-top:12px">Show it</p>${seg('trk',S.opt.tr?'1':'0',[['0','On tap (?)'],['1','Always']])}</section>
+  <section class="sec"><h3>News edition</h3><p class="note" style="margin-top:0">Today’s briefing always has world news. Pick a country to add its own top stories.</p><select class="hlsel" aria-label="News edition" onchange="setOpt('cty',this.value)">${Object.entries(CTY).map(([v,l])=>`<option value="${v}"${(S.opt.cty||'')===v?' selected':''}>${l}</option>`).join('')}</select></section>
+  <section class="sec"><h3>Help language</h3><p class="note" style="margin-top:0">The app stays in English. Tap the translate button next to an explanation to see it in this language.</p><select class="hlsel" aria-label="Help language" onchange="setOpt('hl',this.value)">${Object.entries(HLN).map(([v,[l]])=>`<option value="${v}"${hl()===v?' selected':''}>${l}</option>`).join('')}</select><p class="lbl" style="margin-top:12px">Show it</p>${seg('trk',S.opt.tr?'1':'0',[['0','On tap (?)'],['1','Always']])}</section>
   <section class="sec"><h3>Puzzle mistakes</h3>${seg('ml',S.opt.mlim===false?'0':'1',[['1','3 lives'],['0','Off']])}<p class="note">In Mini Sudoku, Mindfield and Nonogram, a wrong number, brain or filled square costs a life. Lose three and the puzzle ends.</p></section>
   <section class="sec"><h3>Word Finder answers</h3>${seg('ty',S.opt.type?'1':'0',[['0','Choose'],['1','Type']])}<p class="note">Typing the word from memory is harder — and makes it stick far better. You get 30 seconds.</p></section>
   <section class="sec"><h3>Difficulty</h3><p class="note" style="margin-top:0">Auto moves a section up when about 8 of your last 10 answers are right, and down when half or more are wrong.</p>${LEVELED.map(m=>`<p class="lbl">${MODS[m].name} <span class="note">· now ${lvName(m,curLv(m))}</span></p>${seg('d',S.diff[m],dopts).replace(/data-arg="/g,`data-arg="${m}:`)}`).join('')}</section>
@@ -1809,7 +1815,6 @@ function settingsScreen(){
     cb:v=>{S.opt.cb=v==='1';save();applyOpts();keep()},
     ty:v=>{S.opt.type=v==='1';save();keep()},
     trk:v=>{S.opt.tr=v==='1';save();keep()},
-    hlang:v=>{if(!HLN[v])return;S.opt.hl=v;save();loadHL(v).then(keep)},
     d:a=>{const [m,v]=a.split(':');S.diff[m]=v;if(v!=='auto')S.lvl[m]=+v;S.recent[m]=[];save();keep()},
     repcopy:()=>copyTxt('Brain Gym — reported questions:\n'+flagged.map(([id,f])=>`- [${f.m}] ${f.q}`).join('\n'),'List copied — paste it into a chat with Claude.'),
     repgh:()=>{const body='Questions reported in the app (fixed automatically on Sunday):\n\n'+flagged.map(([id,f])=>`- [${f.m}] ${f.q}`).join('\n');window.open('https://github.com/OnurOzgan/brain-gym/issues/new?title='+encodeURIComponent('Reported questions '+today())+'&labels=report&body='+encodeURIComponent(body.slice(0,6000)),'_blank','noopener')},
