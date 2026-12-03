@@ -11,7 +11,8 @@
 ],
 "a": 1,
 "en": "Engaged people = 90 + 48 = 138 out of 200 = 69%. Simply averaging 75% and 60% (67.5%) ignores the different team sizes.",
-"tr": "Bağlı çalışan sayısı = 90 + 48 = 138, toplam 200 → %69. %75 ile %60’ın düz ortalamasını almak (%67,5) ekip büyüklüklerindeki farkı göz ardı eder."
+"tr": "Bağlı çalışan sayısı = 90 + 48 = 138, toplam 200 → %69. %75 ile %60’ın düz ortalamasını almak (%67,5) ekip büyüklüklerindeki farkı göz ardı eder.",
+"id": "1ghpcw6"
 },
 {
 "l": 1,
@@ -24,7 +25,8 @@
 ],
 "a": 1,
 "en": "100 → 120 → 96: a net fall of 4%. The 20% fall applies to a bigger base than the 20% rise.",
-"tr": "100 → 120 → 96: net %4 düşüş. %20’lik düşüş, %20’lik artıştan daha büyük bir taban üzerinden hesaplanır."
+"tr": "100 → 120 → 96: net %4 düşüş. %20’lik düşüş, %20’lik artıştan daha büyük bir taban üzerinden hesaplanır.",
+"id": "1871jrr"
 },
 {
 "l": 1,
@@ -37,7 +39,8 @@
 ],
 "a": 2,
 "en": "780 ÷ 1,200 = 0.65 = 65%. Quick check: 10% of 1,200 is 120, so 780 is 6.5 × 120.",
-"tr": "780 ÷ 1.200 = 0,65 = %65. Hızlı kontrol: 1.200’ün %10’u 120; 780 ise 6,5 × 120."
+"tr": "780 ÷ 1.200 = 0,65 = %65. Hızlı kontrol: 1.200’ün %10’u 120; 780 ise 6,5 × 120.",
+"id": "1rx0cgn"
 },
 {
 "l": 1,
@@ -50,7 +53,8 @@
 ],
 "a": 1,
 "en": "The gaps grow by 2: +4, +6, +8, +10, so next is +12 → 42.",
-"tr": "Aradaki farklar 2’şer artıyor: +4, +6, +8, +10; sıradaki +12 → 42."
+"tr": "Aradaki farklar 2’şer artıyor: +4, +6, +8, +10; sıradaki +12 → 42.",
+"id": "1kcv5wp"
 },
 {
 "l": 2,
@@ -63,7 +67,8 @@
 ],
 "a": 1,
 "en": "Each number is doubled plus one: 47 × 2 + 1 = 95.",
-"tr": "Her sayı iki katının bir fazlası: 47 × 2 + 1 = 95."
+"tr": "Her sayı iki katının bir fazlası: 47 × 2 + 1 = 95.",
+"id": "yil2fy"
 },
 {
 "l": 2,
@@ -76,7 +81,8 @@
 ],
 "a": 2,
 "en": "The passage says everyone who completed the training got a certificate — not that only they did. Maria may have got one another way.",
-"tr": "Metin, eğitimi tamamlayan herkesin sertifika aldığını söylüyor; sadece onların aldığını değil. Maria sertifikayı başka bir yolla almış olabilir."
+"tr": "Metin, eğitimi tamamlayan herkesin sertifika aldığını söylüyor; sadece onların aldığını değil. Maria sertifikayı başka bir yolla almış olabilir.",
+"id": "hrkix7"
 },
 {
 "l": 1,
@@ -89,7 +95,8 @@
 ],
 "a": 1,
 "en": "The passage says profits fell in 2025, so they did not grow every year. Revenue and profit are different measures.",
-"tr": "Metne göre kâr 2025’te düştü; yani her yıl artmadı. Gelir ve kâr farklı ölçütlerdir."
+"tr": "Metne göre kâr 2025’te düştü; yani her yıl artmadı. Gelir ve kâr farklı ölçütlerdir.",
+"id": "1t8hx98"
 },
 {
 "l": 2,
@@ -102,7 +109,8 @@
 ],
 "a": 2,
 "en": "The passage gives opening times only; closing times are never mentioned.",
-"tr": "Metin sadece açılış saatlerini veriyor; kapanış saatlerinden hiç söz edilmiyor."
+"tr": "Metin sadece açılış saatlerini veriyor; kapanış saatlerinden hiç söz edilmiyor.",
+"id": "7srt1b"
 },
 {
 "l": 1,
@@ -115,7 +123,8 @@
 ],
 "a": 1,
 "en": "Bloops sit inside razzies, which sit inside lazzies — so every bloop is a lazzie. The reverse isn’t guaranteed.",
-"tr": "Bloop’lar razzie’lerin, razzie’ler de lazzie’lerin içinde; dolayısıyla her bloop bir lazzie’dir. Tersi garanti değildir."
+"tr": "Bloop’lar razzie’lerin, razzie’ler de lazzie’lerin içinde; dolayısıyla her bloop bir lazzie’dir. Tersi garanti değildir.",
+"id": "17cscd8"
 },
 {
 "l": 1,
@@ -128,7 +137,8 @@
 ],
 "a": 1,
 "en": "Tallest to shortest: Tom, Anna, Ben, Clara. Second shortest is Ben.",
-"tr": "Uzundan kısaya: Tom, Anna, Ben, Clara. Sondan ikinci Ben."
+"tr": "Uzundan kısaya: Tom, Anna, Ben, Clara. Sondan ikinci Ben.",
+"id": "11zqhgy"
 },
 {
 "l": 3,
@@ -141,7 +151,8 @@
 ],
 "a": 1,
 "en": "The minute hand is at 90°. The hour hand has moved a quarter of the way from 3 to 4: 90° + 7.5° = 97.5°. Difference: 7.5°.",
-"tr": "Yelkovan 90°’de. Akrep 3’ten 4’e giden yolun dörtte birini almış: 90° + 7,5° = 97,5°. Fark: 7,5°."
+"tr": "Yelkovan 90°’de. Akrep 3’ten 4’e giden yolun dörtte birini almış: 90° + 7,5° = 97,5°. Fark: 7,5°.",
+"id": "njkutj"
 },
 {
 "l": 1,
@@ -155,7 +166,8 @@
 ],
 "a": 1,
 "en": "Growth = 60 ÷ 240 = 25%. Always divide by the starting value, not the end value (60 ÷ 300 = 20% is the common trap).",
-"tr": "Büyüme = 60 ÷ 240 = %25. Her zaman başlangıç değerine böl, bitiş değerine değil (60 ÷ 300 = %20 sık düşülen tuzak)."
+"tr": "Büyüme = 60 ÷ 240 = %25. Her zaman başlangıç değerine böl, bitiş değerine değil (60 ÷ 300 = %20 sık düşülen tuzak).",
+"id": "1dkhgwu"
 },
 {
 "l": 1,
@@ -168,7 +180,8 @@
 ],
 "a": 1,
 "en": "The fall is 12 people; 12 ÷ 80 = 15%.",
-"tr": "Düşüş 12 kişi; 12 ÷ 80 = %15."
+"tr": "Düşüş 12 kişi; 12 ÷ 80 = %15.",
+"id": "nwp61x"
 },
 {
 "l": 2,
@@ -181,7 +194,8 @@
 ],
 "a": 2,
 "en": "Rate per person per hour = 90 ÷ (3 × 2) = 15. So 5 × 3 × 15 = 225.",
-"tr": "Kişi başı saatlik hız = 90 ÷ (3 × 2) = 15. Dolayısıyla 5 × 3 × 15 = 225."
+"tr": "Kişi başı saatlik hız = 90 ÷ (3 × 2) = 15. Dolayısıyla 5 × 3 × 15 = 225.",
+"id": "1mrry31"
 },
 {
 "l": 2,
@@ -195,7 +209,8 @@
 ],
 "a": 1,
 "en": "London 180 + Paris 96 + Madrid 80 = 356.",
-"tr": "Londra 180 + Paris 96 + Madrid 80 = 356."
+"tr": "Londra 180 + Paris 96 + Madrid 80 = 356.",
+"id": "1ba63nt"
 },
 {
 "l": 2,
@@ -208,7 +223,8 @@
 ],
 "a": 1,
 "en": "Year 1: £1,050. Year 2: £1,050 × 1.05 = £1,102.50. The extra £2.50 is interest earned on interest.",
-"tr": "1. yıl: 1.050 £. 2. yıl: 1.050 × 1,05 = 1.102,50 £. Fazladan 2,50 £ faizin faizidir."
+"tr": "1. yıl: 1.050 £. 2. yıl: 1.050 × 1,05 = 1.102,50 £. Fazladan 2,50 £ faizin faizidir.",
+"id": "1ws1ydn"
 },
 {
 "l": 2,
@@ -221,7 +237,8 @@
 ],
 "a": 2,
 "en": "£84 is 70% of the original: 84 ÷ 0.7 = £120. Adding 30% back to £84 (£109.20) is the trap.",
-"tr": "84 £, orijinal fiyatın %70’i: 84 ÷ 0,7 = 120 £. 84’e %30 eklemek (109,20 £) tuzaktır."
+"tr": "84 £, orijinal fiyatın %70’i: 84 ÷ 0,7 = 120 £. 84’e %30 eklemek (109,20 £) tuzaktır.",
+"id": "o3jncg"
 },
 {
 "l": 1,
@@ -234,7 +251,8 @@
 ],
 "a": 1,
 "en": "Divide euros by the rate: 230 ÷ 1.15 = £200.",
-"tr": "Euroyu kura böl: 230 ÷ 1,15 = 200 £."
+"tr": "Euroyu kura böl: 230 ÷ 1,15 = 200 £.",
+"id": "1iti0cd"
 },
 {
 "l": 3,
@@ -247,7 +265,8 @@
 ],
 "a": 0,
 "en": "The difference is 6 percentage points; relative to the starting 60, that’s a 10% increase. Mixing the two is a classic reporting error.",
-"tr": "Fark 6 yüzde puan; başlangıç değeri 60’a göre bu %10’luk bir artış. İkisini karıştırmak raporlamada klasik bir hatadır."
+"tr": "Fark 6 yüzde puan; başlangıç değeri 60’a göre bu %10’luk bir artış. İkisini karıştırmak raporlamada klasik bir hatadır.",
+"id": "15nve2k"
 },
 {
 "l": 2,
@@ -260,7 +279,8 @@
 ],
 "a": 2,
 "en": "Total must be 5 × 12 = 60. The four add up to 48, so the fifth is 12.",
-"tr": "Toplam 5 × 12 = 60 olmalı. Dördünün toplamı 48, yani beşinci sayı 12."
+"tr": "Toplam 5 × 12 = 60 olmalı. Dördünün toplamı 48, yani beşinci sayı 12.",
+"id": "139t9d2"
 },
 {
 "l": 1,
@@ -273,7 +293,8 @@
 ],
 "a": 2,
 "en": "These are square numbers: 1², 2², 3²… Next is 6² = 36.",
-"tr": "Bunlar kare sayılar: 1², 2², 3²… Sıradaki 6² = 36."
+"tr": "Bunlar kare sayılar: 1², 2², 3²… Sıradaki 6² = 36.",
+"id": "10u8oh9"
 },
 {
 "l": 2,
@@ -286,7 +307,8 @@
 ],
 "a": 2,
 "en": "Each term is the sum of the two before it: 18 + 29 = 47.",
-"tr": "Her terim kendinden önceki iki terimin toplamı: 18 + 29 = 47."
+"tr": "Her terim kendinden önceki iki terimin toplamı: 18 + 29 = 47.",
+"id": "hqllw3"
 },
 {
 "l": 2,
@@ -299,7 +321,8 @@
 ],
 "a": 2,
 "en": "These are prime numbers. 15 is 3 × 5, so the next prime is 17.",
-"tr": "Bunlar asal sayılar. 15 = 3 × 5 olduğundan sıradaki asal sayı 17."
+"tr": "Bunlar asal sayılar. 15 = 3 × 5 olduğundan sıradaki asal sayı 17.",
+"id": "jpv6vs"
 },
 {
 "l": 3,
@@ -312,7 +335,8 @@
 ],
 "a": 2,
 "en": "Multiply by 2, 3, 4, 5, then 6: 120 × 6 = 720. These are factorials (1!, 2!, 3!…).",
-"tr": "Sırayla 2, 3, 4, 5 ve 6 ile çarpılıyor: 120 × 6 = 720. Bunlar faktöriyeller (1!, 2!, 3!…)."
+"tr": "Sırayla 2, 3, 4, 5 ve 6 ile çarpılıyor: 120 × 6 = 720. Bunlar faktöriyeller (1!, 2!, 3!…).",
+"id": "lyzq01"
 },
 {
 "l": 3,
@@ -325,7 +349,8 @@
 ],
 "a": 2,
 "en": "Gaps grow by one: +2, +3, +4, +5, so next is +6. O is the 15th letter; 15 + 6 = 21 → U.",
-"tr": "Aralıklar birer artıyor: +2, +3, +4, +5; sıradaki +6. O 15. harf; 15 + 6 = 21 → U."
+"tr": "Aralıklar birer artıyor: +2, +3, +4, +5; sıradaki +6. O 15. harf; 15 + 6 = 21 → U.",
+"id": "kvf891"
 },
 {
 "l": 3,
@@ -338,7 +363,8 @@
 ],
 "a": 2,
 "en": "The passage shows attendance fell after the policy started, but not that the policy caused it. Timing alone doesn’t prove cause.",
-"tr": "Metin, politikadan sonra katılımın düştüğünü gösteriyor ama düşüşe politikanın neden olduğunu söylemiyor. Zamanlama tek başına nedensellik kanıtı değildir."
+"tr": "Metin, politikadan sonra katılımın düştüğünü gösteriyor ama düşüşe politikanın neden olduğunu söylemiyor. Zamanlama tek başına nedensellik kanıtı değildir.",
+"id": "11g9a7m"
 },
 {
 "l": 1,
@@ -351,7 +377,8 @@
 ],
 "a": 0,
 "en": "The rule applies to all managers, and Sam is a manager — so it follows directly.",
-"tr": "Kural tüm yöneticiler için geçerli ve Sam bir yönetici; dolayısıyla doğrudan sonuç çıkar."
+"tr": "Kural tüm yöneticiler için geçerli ve Sam bir yönetici; dolayısıyla doğrudan sonuç çıkar.",
+"id": "r3tgnu"
 },
 {
 "l": 1,
@@ -364,7 +391,8 @@
 ],
 "a": 1,
 "en": "Over-65s pay £10, so a 70-year-old pays £10, not £15.",
-"tr": "65 yaş üstü 10 £ ödüyor; yani 70 yaşındaki biri 15 £ değil 10 £ öder."
+"tr": "65 yaş üstü 10 £ ödüyor; yani 70 yaşındaki biri 15 £ değil 10 £ öder.",
+"id": "1hzua38"
 },
 {
 "l": 3,
@@ -377,7 +405,8 @@
 ],
 "a": 2,
 "en": "The two groups might overlap, but the passage never says they do. The training group could be entirely in the minority who didn’t prefer flexible hours.",
-"tr": "İki grup kesişiyor olabilir ama metin bunu söylemiyor. Eğitim isteyenlerin tamamı, esnek saati tercih etmeyen azınlıkta da olabilir."
+"tr": "İki grup kesişiyor olabilir ama metin bunu söylemiyor. Eğitim isteyenlerin tamamı, esnek saati tercih etmeyen azınlıkta da olabilir.",
+"id": "1qw4zwt"
 },
 {
 "l": 2,
@@ -390,7 +419,8 @@
 ],
 "a": 1,
 "en": "If rain always cancels the match, and the match wasn’t cancelled, it can’t have rained. (Logic calls this modus tollens.)",
-"tr": "Yağmur her zaman maçı iptal ettiriyorsa ve maç iptal edilmediyse, yağmur yağmamış olmalı. (Mantıkta buna modus tollens denir.)"
+"tr": "Yağmur her zaman maçı iptal ettiriyorsa ve maç iptal edilmediyse, yağmur yağmamış olmalı. (Mantıkta buna modus tollens denir.)",
+"id": "1s3knks"
 },
 {
 "l": 2,
@@ -404,7 +434,8 @@
 ],
 "a": 2,
 "en": "Seats 1–5: Bea 2, Amy 3, Cal 5. That leaves seats 1 and 4 for Dan and Eve, in either order.",
-"tr": "Koltuklar 1–5: Bea 2, Amy 3, Cal 5. Geriye 1 ve 4 numaralı koltuklar Dan ve Eve için kalıyor; sıraları fark etmez."
+"tr": "Koltuklar 1–5: Bea 2, Amy 3, Cal 5. Geriye 1 ve 4 numaralı koltuklar Dan ve Eve için kalıyor; sıraları fark etmez.",
+"id": "1xzcew3"
 },
 {
 "l": 2,
@@ -417,7 +448,8 @@
 ],
 "a": 1,
 "en": "The black cats are black things, so at least those cats absorb heat well. Nothing is said about the other cats.",
-"tr": "Siyah kediler siyah şeylerdir; dolayısıyla en azından bu kediler ısıyı iyi emer. Diğer kediler hakkında bir şey söylenmiyor."
+"tr": "Siyah kediler siyah şeylerdir; dolayısıyla en azından bu kediler ısıyı iyi emer. Diğer kediler hakkında bir şey söylenmiyor.",
+"id": "1ans2am"
 },
 {
 "l": 1,
@@ -430,7 +462,8 @@
 ],
 "a": 0,
 "en": "The rule covers every finance team member, and Leila is one.",
-"tr": "Kural finans ekibindeki herkesi kapsıyor ve Leila da bu ekipte."
+"tr": "Kural finans ekibindeki herkesi kapsıyor ve Leila da bu ekipte.",
+"id": "p7z5u4"
 },
 {
 "l": 1,
@@ -443,7 +476,8 @@
 ],
 "a": 1,
 "en": "Places are limited to 30, so not every applicant is guaranteed one.",
-"tr": "Kontenjan 30 kişiyle sınırlı; yani başvuran herkesin yer bulması garanti değil."
+"tr": "Kontenjan 30 kişiyle sınırlı; yani başvuran herkesin yer bulması garanti değil.",
+"id": "wn3wg7"
 },
 {
 "l": 1,
@@ -456,7 +490,8 @@
 ],
 "a": 0,
 "en": "Either signature is enough, so the deputy’s alone is fine.",
-"tr": "İki imzadan biri yeterli; dolayısıyla sadece yardımcısının imzası da olur."
+"tr": "İki imzadan biri yeterli; dolayısıyla sadece yardımcısının imzası da olur.",
+"id": "10rmo1g"
 },
 {
 "l": 2,
@@ -469,7 +504,8 @@
 ],
 "a": 2,
 "en": "We only know the direction of change, not actual numbers. Petrol sales could still be far higher.",
-"tr": "Sadece değişimin yönünü biliyoruz, gerçek sayıları değil. Benzinli satışlar hâlâ çok daha yüksek olabilir."
+"tr": "Sadece değişimin yönünü biliyoruz, gerçek sayıları değil. Benzinli satışlar hâlâ çok daha yüksek olabilir.",
+"id": "1xyyosw"
 },
 {
 "l": 2,
@@ -482,7 +518,8 @@
 ],
 "a": 0,
 "en": "60% − 25% = 35%.",
-"tr": "%60 − %25 = %35."
+"tr": "%60 − %25 = %35.",
+"id": "1t9s7oe"
 },
 {
 "l": 2,
@@ -495,7 +532,8 @@
 ],
 "a": 2,
 "en": "Tom might still qualify through five years’ experience — we aren’t told.",
-"tr": "Tom beş yıllık deneyimle yine de şartı karşılayabilir; bu bilgi verilmiyor."
+"tr": "Tom beş yıllık deneyimle yine de şartı karşılayabilir; bu bilgi verilmiyor.",
+"id": "1k2br2o"
 },
 {
 "l": 2,
@@ -508,7 +546,8 @@
 ],
 "a": 1,
 "en": "It closes at 4pm every day it opens.",
-"tr": "Açık olduğu her gün 16:00’da kapanıyor."
+"tr": "Açık olduğu her gün 16:00’da kapanıyor.",
+"id": "zy23io"
 },
 {
 "l": 3,
@@ -521,7 +560,8 @@
 ],
 "a": 0,
 "en": "If it had gone over budget, it couldn’t have been on time. It was on time, so it stayed within budget.",
-"tr": "Bütçeyi aşsaydı zamanında teslim edilemezdi. Zamanında teslim edildiğine göre bütçeyi aşmamış."
+"tr": "Bütçeyi aşsaydı zamanında teslim edilemezdi. Zamanında teslim edildiğine göre bütçeyi aşmamış.",
+"id": "1wfq1ka"
 },
 {
 "l": 3,
@@ -534,7 +574,8 @@
 ],
 "a": 0,
 "en": "The managers who attended are among those who received a handbook.",
-"tr": "Atölyeye katılan yöneticiler, el kitabı alanların arasında."
+"tr": "Atölyeye katılan yöneticiler, el kitabı alanların arasında.",
+"id": "65phim"
 },
 {
 "l": 3,
@@ -547,7 +588,8 @@
 ],
 "a": 2,
 "en": "Only the managers who attended are guaranteed a handbook; we know nothing about the rest.",
-"tr": "Sadece katılan yöneticilerin el kitabı aldığı kesin; diğerleri hakkında bilgi yok."
+"tr": "Sadece katılan yöneticilerin el kitabı aldığı kesin; diğerleri hakkında bilgi yok.",
+"id": "qs49kb"
 },
 {
 "l": 1,
@@ -560,7 +602,8 @@
 ],
 "a": 2,
 "en": "The quick-fading flowers might not include any roses, so nothing about roses follows.",
-"tr": "Çabuk solan çiçeklerin arasında hiç gül olmayabilir; bu yüzden güller hakkında kesin bir sonuç çıkmaz."
+"tr": "Çabuk solan çiçeklerin arasında hiç gül olmayabilir; bu yüzden güller hakkında kesin bir sonuç çıkmaz.",
+"id": "184983v"
 },
 {
 "l": 1,
@@ -573,7 +616,8 @@
 ],
 "a": 2,
 "en": "Oldest to youngest: Dev, Ann, Ben, Cara.",
-"tr": "Büyükten küçüğe: Dev, Ann, Ben, Cara."
+"tr": "Büyükten küçüğe: Dev, Ann, Ben, Cara.",
+"id": "froqm4"
 },
 {
 "l": 1,
@@ -586,7 +630,8 @@
 ],
 "a": 2,
 "en": "Carrot is a vegetable; the others are fruits.",
-"tr": "Havuç bir sebze; diğerleri meyve."
+"tr": "Havuç bir sebze; diğerleri meyve.",
+"id": "11lwhvq"
 },
 {
 "l": 1,
@@ -600,7 +645,8 @@
 ],
 "a": 1,
 "en": "Total = 200; 120 ÷ 200 = 60%.",
-"tr": "Toplam = 200; 120 ÷ 200 = %60."
+"tr": "Toplam = 200; 120 ÷ 200 = %60.",
+"id": "tmhkl"
 },
 {
 "l": 2,
@@ -613,7 +659,8 @@
 ],
 "a": 1,
 "en": "From C, you go west to reach B, then north to reach A — so A is north-west of C.",
-"tr": "C’den B’ye gitmek için batıya, oradan A’ya gitmek için kuzeye gidilir; yani A, C’nin kuzeybatısında."
+"tr": "C’den B’ye gitmek için batıya, oradan A’ya gitmek için kuzeye gidilir; yani A, C’nin kuzeybatısında.",
+"id": "iwriui"
 },
 {
 "l": 2,
@@ -626,7 +673,8 @@
 ],
 "a": 1,
 "en": "100 = 14 weeks + 2 days, so two days after Wednesday: Friday.",
-"tr": "100 = 14 hafta + 2 gün; Çarşamba’dan iki gün sonra: Cuma."
+"tr": "100 = 14 hafta + 2 gün; Çarşamba’dan iki gün sonra: Cuma.",
+"id": "12dt56y"
 },
 {
 "l": 2,
@@ -639,7 +687,8 @@
 ],
 "a": 1,
 "en": "22:45 + 3 h = 01:45, + 40 min = 02:25.",
-"tr": "22:45 + 3 saat = 01:45, + 40 dakika = 02:25."
+"tr": "22:45 + 3 saat = 01:45, + 40 dakika = 02:25.",
+"id": "21axw0"
 },
 {
 "l": 2,
@@ -652,7 +701,8 @@
 ],
 "a": 2,
 "en": "All the others are square numbers (3², 4², 5², 6²).",
-"tr": "Diğerlerinin hepsi kare sayı (3², 4², 5², 6²)."
+"tr": "Diğerlerinin hepsi kare sayı (3², 4², 5², 6²).",
+"id": "iwvqsv"
 },
 {
 "l": 2,
@@ -665,7 +715,8 @@
 ],
 "a": 1,
 "en": "A book is used for reading; a fork is used for eating.",
-"tr": "Kitap okumak için, çatal yemek için kullanılır."
+"tr": "Kitap okumak için, çatal yemek için kullanılır.",
+"id": "brtf4v"
 },
 {
 "l": 2,
@@ -678,7 +729,8 @@
 ],
 "a": 1,
 "en": "Each pair shakes once: 8 × 7 ÷ 2 = 28.",
-"tr": "Her ikili bir kez tokalaşır: 8 × 7 ÷ 2 = 28."
+"tr": "Her ikili bir kez tokalaşır: 8 × 7 ÷ 2 = 28.",
+"id": "18sbgn8"
 },
 {
 "l": 3,
@@ -691,7 +743,8 @@
 ],
 "a": 2,
 "en": "The “Mixed” box must contain only one fruit. If you draw an apple, it’s the Apples box; the box labelled Oranges can’t be oranges, so it’s Mixed, and the last one is Oranges.",
-"tr": "“Mixed” etiketli kutuda tek tür meyve olmalı. Elma çekersen o kutu Apples’tır; Oranges etiketli kutu portakal olamayacağı için Mixed’dir; sonuncusu da Oranges olur."
+"tr": "“Mixed” etiketli kutuda tek tür meyve olmalı. Elma çekersen o kutu Apples’tır; Oranges etiketli kutu portakal olamayacağı için Mixed’dir; sonuncusu da Oranges olur.",
+"id": "5qi24j"
 },
 {
 "l": 3,
@@ -704,7 +757,8 @@
 ],
 "a": 0,
 "en": "18 + 15 = 33, which is 3 more than 30 — those 3 are counted twice, so they speak both.",
-"tr": "18 + 15 = 33; bu sayı 30’dan 3 fazla. Bu 3 kişi iki kez sayılmış, yani iki dili de konuşuyorlar."
+"tr": "18 + 15 = 33; bu sayı 30’dan 3 fazla. Bu 3 kişi iki kez sayılmış, yani iki dili de konuşuyorlar.",
+"id": "1eubhhu"
 },
 {
 "l": 3,
@@ -717,7 +771,8 @@
 ],
 "a": 1,
 "en": "If the ball is 5p, the bat is £1.05 and together they make £1.10. The intuitive 10p would make the total £1.20.",
-"tr": "Top 5p ise sopa 1,05 £ olur, toplam 1,10 £ eder. Akla ilk gelen 10p’de toplam 1,20 £ olurdu."
+"tr": "Top 5p ise sopa 1,05 £ olur, toplam 1,10 £ eder. Akla ilk gelen 10p’de toplam 1,20 £ olurdu.",
+"id": "zpmq2e"
 },
 {
 "l": 3,
@@ -730,7 +785,8 @@
 ],
 "a": 1,
 "en": "Each machine makes one widget in 5 minutes, so 100 machines make 100 widgets in 5 minutes.",
-"tr": "Her makine bir parçayı 5 dakikada yapıyor; 100 makine de 100 parçayı 5 dakikada yapar."
+"tr": "Her makine bir parçayı 5 dakikada yapıyor; 100 makine de 100 parçayı 5 dakikada yapar.",
+"id": "ballyn"
 },
 {
 "l": 3,
@@ -743,7 +799,8 @@
 ],
 "a": 2,
 "en": "The Moon is a natural satellite; the others are planets.",
-"tr": "Ay bir doğal uydu; diğerleri gezegen."
+"tr": "Ay bir doğal uydu; diğerleri gezegen.",
+"id": "1bmlfiu"
 },
 {
 "l": 3,
@@ -756,7 +813,8 @@
 ],
 "a": 2,
 "en": "Add up squares of each size: 8² + 7² + … + 1² = 204.",
-"tr": "Her boyuttaki kareleri topla: 8² + 7² + … + 1² = 204."
+"tr": "Her boyuttaki kareleri topla: 8² + 7² + … + 1² = 204.",
+"id": "1s58r88"
 },
 {
 "l": 1,
@@ -769,7 +827,8 @@
 ],
 "a": 2,
 "en": "Each number doubles: 24 × 2 = 48.",
-"tr": "Her sayı iki katına çıkıyor: 24 × 2 = 48."
+"tr": "Her sayı iki katına çıkıyor: 24 × 2 = 48.",
+"id": "iyjh7b"
 },
 {
 "l": 1,
@@ -782,7 +841,8 @@
 ],
 "a": 1,
 "en": "Subtract 9 each time: 73 − 9 = 64.",
-"tr": "Her seferinde 9 çıkar: 73 − 9 = 64."
+"tr": "Her seferinde 9 çıkar: 73 − 9 = 64.",
+"id": "1wktc2g"
 },
 {
 "l": 2,
@@ -795,7 +855,8 @@
 ],
 "a": 2,
 "en": "Fibonacci: each term is the sum of the two before. 8 + 13 = 21.",
-"tr": "Fibonacci: her terim önceki ikisinin toplamı. 8 + 13 = 21."
+"tr": "Fibonacci: her terim önceki ikisinin toplamı. 8 + 13 = 21.",
+"id": "rjac17"
 },
 {
 "l": 2,
@@ -808,7 +869,8 @@
 ],
 "a": 2,
 "en": "These are n² + 1: 1+1, 4+1, 9+1, 16+1, 25+1, so next is 36 + 1 = 37.",
-"tr": "Bunlar n² + 1: sıradaki 36 + 1 = 37."
+"tr": "Bunlar n² + 1: sıradaki 36 + 1 = 37.",
+"id": "81pgil"
 },
 {
 "l": 3,
@@ -821,7 +883,8 @@
 ],
 "a": 2,
 "en": "Cubes: 1³, 2³, 3³, 4³, so next is 5³ = 125.",
-"tr": "Küpler: 1³, 2³, 3³, 4³; sıradaki 5³ = 125."
+"tr": "Küpler: 1³, 2³, 3³, 4³; sıradaki 5³ = 125.",
+"id": "gm8703"
 },
 {
 "l": 3,
@@ -834,7 +897,8 @@
 ],
 "a": 1,
 "en": "Going backwards, the gaps grow: −2, −3, −4, then −5. Q − 5 = L.",
-"tr": "Geriye doğru aralıklar büyüyor: −2, −3, −4, sonra −5. Q − 5 = L."
+"tr": "Geriye doğru aralıklar büyüyor: −2, −3, −4, sonra −5. Q − 5 = L.",
+"id": "17y9asw"
 },
 {
 "l": 1,
@@ -847,7 +911,8 @@
 ],
 "a": 3,
 "en": "A cube is three-dimensional; the others are flat (2D) shapes.",
-"tr": "Küp üç boyutludur; diğerleri düz (2B) şekillerdir."
+"tr": "Küp üç boyutludur; diğerleri düz (2B) şekillerdir.",
+"id": "p6pkx4"
 },
 {
 "l": 2,
@@ -860,7 +925,8 @@
 ],
 "a": 3,
 "en": "Barcelona is not a capital city; the others are national capitals.",
-"tr": "Barselona başkent değildir; diğerleri ülke başkentleridir."
+"tr": "Barselona başkent değildir; diğerleri ülke başkentleridir.",
+"id": "123yg3t"
 },
 {
 "l": 2,
@@ -873,7 +939,8 @@
 ],
 "a": 1,
 "en": "The relationship is person → place of work.",
-"tr": "İlişki: kişi → çalıştığı yer."
+"tr": "İlişki: kişi → çalıştığı yer.",
+"id": "bt9ffv"
 },
 {
 "l": 2,
@@ -886,7 +953,8 @@
 ],
 "a": 1,
 "en": "A group of birds is a flock; a group of fish is a school (or shoal).",
-"tr": "Kuş grubuna flock, balık grubuna school (veya shoal) denir."
+"tr": "Kuş grubuna flock, balık grubuna school (veya shoal) denir.",
+"id": "1l9vul0"
 },
 {
 "l": 1,
@@ -899,7 +967,8 @@
 ],
 "a": 2,
 "en": "14:50 + 1 h = 15:50; + 25 min = 16:15.",
-"tr": "14:50 + 1 saat = 15:50; + 25 dk = 16:15."
+"tr": "14:50 + 1 saat = 15:50; + 25 dk = 16:15.",
+"id": "156mzlf"
 },
 {
 "l": 1,
@@ -912,7 +981,8 @@
 ],
 "a": 2,
 "en": "30% of 40 = 12 answered, so 40 − 12 = 28 left.",
-"tr": "40’ın %30’u = 12 cevaplandı; 40 − 12 = 28 kaldı."
+"tr": "40’ın %30’u = 12 cevaplandı; 40 − 12 = 28 kaldı.",
+"id": "1mw455a"
 },
 {
 "l": 2,
@@ -925,7 +995,8 @@
 ],
 "a": 1,
 "en": "£40 × 0.75 = £30; £30 × 0.9 = £27. Discounts multiply — it isn’t 35% off.",
-"tr": "£40 × 0,75 = £30; £30 × 0,9 = £27. İndirimler çarpılır; %35 indirim değildir."
+"tr": "£40 × 0,75 = £30; £30 × 0,9 = £27. İndirimler çarpılır; %35 indirim değildir.",
+"id": "ystxzs"
 },
 {
 "l": 2,
@@ -938,7 +1009,8 @@
 ],
 "a": 1,
 "en": "2 h 15 min = 2.25 h. 180 ÷ 2.25 = 80 km/h.",
-"tr": "2 saat 15 dk = 2,25 saat. 180 ÷ 2,25 = 80 km/s."
+"tr": "2 saat 15 dk = 2,25 saat. 180 ÷ 2,25 = 80 km/s.",
+"id": "1o32i2v"
 },
 {
 "l": 2,
@@ -952,7 +1024,8 @@
 ],
 "a": 2,
 "en": "Total = 40, divided by 5 days = 8.",
-"tr": "Toplam = 40, 5 güne bölünce = 8."
+"tr": "Toplam = 40, 5 güne bölünce = 8.",
+"id": "1jv23uu"
 },
 {
 "l": 2,
@@ -966,7 +1039,8 @@
 ],
 "a": 1,
 "en": "C = 100 − 40 − 35 = 25%; 25% of 240 = 60.",
-"tr": "C = 100 − 40 − 35 = %25; 240’ın %25’i = 60."
+"tr": "C = 100 − 40 − 35 = %25; 240’ın %25’i = 60.",
+"id": "z7z96n"
 },
 {
 "l": 3,
@@ -979,7 +1053,8 @@
 ],
 "a": 1,
 "en": "1.1 × 1.1 = 1.21, so the total rise is 21%, not 20%.",
-"tr": "1,1 × 1,1 = 1,21; toplam artış %21’dir, %20 değil."
+"tr": "1,1 × 1,1 = 1,21; toplam artış %21’dir, %20 değil.",
+"id": "ysz4d6"
 },
 {
 "l": 3,
@@ -992,7 +1067,8 @@
 ],
 "a": 0,
 "en": "Rates: 1/6 + 1/3 = 1/6 + 2/6 = 1/2 tank per hour, so 2 hours.",
-"tr": "Hızlar: 1/6 + 1/3 = 1/2 depo/saat; yani 2 saat."
+"tr": "Hızlar: 1/6 + 1/3 = 1/2 depo/saat; yani 2 saat.",
+"id": "1fycsyv"
 },
 {
 "l": 3,
@@ -1005,7 +1081,8 @@
 ],
 "a": 2,
 "en": "09:40 → 13:40 = 240 min; minus 25 min = 215.",
-"tr": "09:40 → 13:40 = 240 dk; 25 dk çıkarınca 215."
+"tr": "09:40 → 13:40 = 240 dk; 25 dk çıkarınca 215.",
+"id": "dmkhzl"
 },
 {
 "l": 1,
@@ -1018,7 +1095,8 @@
 ],
 "a": 0,
 "en": "If everyone in the team speaks Spanish and Leo is in the team, he must speak Spanish.",
-"tr": "Takımdaki herkes İspanyolca konuşuyorsa ve Leo takımdaysa, o da konuşur."
+"tr": "Takımdaki herkes İspanyolca konuşuyorsa ve Leo takımdaysa, o da konuşur.",
+"id": "10dovco"
 },
 {
 "l": 1,
@@ -1031,7 +1109,8 @@
 ],
 "a": 1,
 "en": "The office closes on public holidays, and Monday is one.",
-"tr": "Ofis resmî tatillerde kapalıdır ve Pazartesi resmî tatildir."
+"tr": "Ofis resmî tatillerde kapalıdır ve Pazartesi resmî tatildir.",
+"id": "1hb6dxr"
 },
 {
 "l": 2,
@@ -1044,7 +1123,8 @@
 ],
 "a": 1,
 "en": "Only red-badge holders may enter, and Nadia has no red badge, so she may not.",
-"tr": "Yalnızca kırmızı kartlılar girebilir; Nadia’nın kartı yok, dolayısıyla giremez."
+"tr": "Yalnızca kırmızı kartlılar girebilir; Nadia’nın kartı yok, dolayısıyla giremez.",
+"id": "1pp2dyp"
 },
 {
 "l": 2,
@@ -1057,7 +1137,8 @@
 ],
 "a": 2,
 "en": "“Most” is not “all” — Kevin could be one of the exceptions.",
-"tr": "“Çoğu” “hepsi” demek değildir; Kevin istisnalardan biri olabilir."
+"tr": "“Çoğu” “hepsi” demek değildir; Kevin istisnalardan biri olabilir.",
+"id": "7rnr8k"
 },
 {
 "l": 2,
@@ -1070,7 +1151,8 @@
 ],
 "a": 0,
 "en": "If the total was flat, the rise and fall must have cancelled each other out.",
-"tr": "Toplam değişmediyse artış ve düşüş birbirini götürmüş olmalı."
+"tr": "Toplam değişmediyse artış ve düşüş birbirini götürmüş olmalı.",
+"id": "1th0lt"
 },
 {
 "l": 3,
@@ -1083,7 +1165,8 @@
 ],
 "a": 0,
 "en": "The designers who are contractors cannot receive the bonus, so at least some designers don’t get it.",
-"tr": "Yüklenici olan tasarımcılar ikramiye alamaz; yani en az bazı tasarımcılar almaz."
+"tr": "Yüklenici olan tasarımcılar ikramiye alamaz; yani en az bazı tasarımcılar almaz.",
+"id": "1dbu9w4"
 },
 {
 "l": 3,
@@ -1096,7 +1179,8 @@
 ],
 "a": 2,
 "en": "Board approval is required for big projects, but smaller ones could get it too.",
-"tr": "Büyük projeler için kurul onayı gerekir, ama küçük projeler de onay almış olabilir."
+"tr": "Büyük projeler için kurul onayı gerekir, ama küçük projeler de onay almış olabilir.",
+"id": "1nmtqo4"
 },
 {
 "l": 2,
@@ -1109,7 +1193,8 @@
 ],
 "a": 2,
 "en": "Positions 1–5: Amy is 3, Bea is 5, so Cal (next to Bea) is 4 — fourth from left.",
-"tr": "Sıralar 1–5: Amy 3, Bea 5; Bea’nın yanındaki Cal 4’tür, yani soldan dördüncü."
+"tr": "Sıralar 1–5: Amy 3, Bea 5; Bea’nın yanındaki Cal 4’tür, yani soldan dördüncü.",
+"id": "yhnn3s"
 },
 {
 "l": 2,
@@ -1122,7 +1207,8 @@
 ],
 "a": 3,
 "en": "LISTEN, SILENT and TINSEL use exactly the same six letters. LISTED has a D.",
-"tr": "LISTEN, SILENT ve TINSEL aynı altı harfi kullanır. LISTED’de D vardır."
+"tr": "LISTEN, SILENT ve TINSEL aynı altı harfi kullanır. LISTED’de D vardır.",
+"id": "u3xseh"
 },
 {
 "l": 3,
@@ -1135,7 +1221,8 @@
 ],
 "a": 2,
 "en": "At 9:00 the hands are a quarter-turn apart: 90°.",
-"tr": "9:00’da akrep ile yelkovan arasında çeyrek tur vardır: 90°."
+"tr": "9:00’da akrep ile yelkovan arasında çeyrek tur vardır: 90°.",
+"id": "7ttkia"
 },
 {
 "l": 3,
@@ -1148,7 +1235,8 @@
 ],
 "a": 0,
 "en": "They all share the same brother: 4 sisters + 1 brother = 5.",
-"tr": "Hepsinin erkek kardeşi aynı kişidir: 4 kız + 1 erkek = 5."
+"tr": "Hepsinin erkek kardeşi aynı kişidir: 4 kız + 1 erkek = 5.",
+"id": "rdd7bk"
 },
 {
 "l": 3,
@@ -1161,7 +1249,8 @@
 ],
 "a": 1,
 "en": "After 7 days and nights it’s at 7 m. On day 8 it climbs 3 m to reach 10 m before sliding back.",
-"tr": "7 gün ve gecenin sonunda 7 m’dedir. 8. gün 3 m tırmanarak geri kaymadan 10 m’ye ulaşır."
+"tr": "7 gün ve gecenin sonunda 7 m’dedir. 8. gün 3 m tırmanarak geri kaymadan 10 m’ye ulaşır.",
+"id": "1pu8jab"
 },
 {
 "l": 1,
@@ -1174,6 +1263,7 @@
 ],
 "a": 2,
 "en": "9 is not prime (3 × 3); the others are prime.",
-"tr": "9 asal değildir (3 × 3); diğerleri asaldır."
+"tr": "9 asal değildir (3 × 3); diğerleri asaldır.",
+"id": "f5m4l3"
 }
 ]

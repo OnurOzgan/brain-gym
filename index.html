@@ -486,7 +486,10 @@ const $=s=>document.querySelector(s);
 const app=$('#app');
 const KEY='braingym_v1';
 const blank=()=>({stats:{},seen:{},review:{},days:{},daily:{},brain:{span:5,spanBest:0,math:1,stroop:0,grid:4,gridBest:0,seq:3,seqBest:0,spot:5,spotBest:0,vp:1,rot:1,rotBest:0},diff:{gk:'auto',en:'auto',wf:'auto',rs:'auto',rr:'auto',es:'auto',ar:'auto'},lvl:{gk:2,en:2,wf:2,rs:2,rr:1,es:2,ar:2},recent:{},log:{},flags:{},recall:{},opt:{cb:false,fs:'m',type:false,tr:false,hl:'tr',cty:'uk'},plan:{},brd:{},rrd:{},hist:{},howto:{},bank:{},welcomed:false,sud:{best:{},solved:0,daily:{},cur:null},mf:{best:{},solved:0,daily:{},cur:null},ng:{best:{},solved:0,daily:{},cur:null,done:{}},eu:{best:{},solved:0,daily:{},cur:null},act:{},goalFrom:null,dl:{ans:{},tw:{}},rd:{},rdx:{},dt:{},dtr:{},dtd:{},hl:{best:0,plays:0},bn:{},dtdl:{},tl:{l:1,best:0,rounds:0},wg:{daily:{},done:{}}});
-const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return r};
+/* Questions whose text was edited before questions had stored ids: old id -> current id, so seen/review/report records carry over */
+const IDA={"gk1d5gx9x":"gk1nvylfz","rstb9012":"rs1xzcew3","rs1lve6tg":"rs7rnr8k","rs1rnlq2v":"rsyhnn3s","sb6op241":"sb1mwx6bl","sbg9a0sd":"sb1f3tjht","sbf0yu41":"sbz3fqru","sbz2nuuh":"sb1srxj9u","sbxki5tp":"sb1t839nw","sb156fijt":"sb12nz6vq","sbn70qtt":"sb1nv4nn","sbqfyw0e":"sbuxtgxb","sb1nfpby4":"sb1w3tt7k","sbejvox1":"sb11w6819","sb17qzp88":"sb1y38n12","sb80op9q":"sb1kwjohy"};
+const idMig=r=>{for(const [o,n] of Object.entries(IDA)){if(r.seen&&r.seen[o]!=null){r.seen[n]=(r.seen[n]||0)+r.seen[o];delete r.seen[o]}for(const k of ['review','flags'])if(r[k]&&r[k][o]!=null){if(r[k][n]==null)r[k][n]=r[k][o];delete r[k][o]}}return r};
+const load=o=>{const b=blank();o=o&&typeof o==='object'?o:{};const r=Object.assign(b,o);for(const k of ['brain','diff','lvl','opt'])r[k]=Object.assign(blank()[k],o[k]||{});return idMig(r)};
 let S;
 try{S=load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=blank()}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -497,7 +500,7 @@ const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const hid=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
 
 const ALL={};
-const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,w:x.w||'',d:x.d||'',day:x.day||'',cat:x.cat||'',s:x.s||'',id:m+hid(x.q+(x.c||''))};ALL[q.id]=q;return q})};
+const ingest=(m,arr)=>{BANK[m]=arr.map(x=>{const q={mod:m,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:x.l||2,w:x.w||'',d:x.d||'',day:x.day||'',cat:x.cat||'',s:x.s||'',id:m+(x.id||hid(x.q+(x.c||'')))};ALL[q.id]=q;return q})};
 const curLv=m=>S.diff[m]&&S.diff[m]!=='auto'?+S.diff[m]:(S.lvl[m]||2);
 const adapt=(m,ok)=>{
   if(!LEVELED.includes(m)||S.diff[m]!=='auto')return '';
@@ -1045,7 +1048,7 @@ function newsHub(){
   <section class="sec"><h3>History</h3><div id="arch"><p class="note">Loading…</p></div></section></main>`);
   const showArch=()=>{const el=$('#arch');if(!el)return;const aw=weeksOf((ARCH||[]).filter(nwF));el.innerHTML=aw.length?`<div class="list">${aw.map((w,i)=>`<button class="card" style="--c:var(--mut)" data-act="wk" data-arg="a:${i}"><i class="dot"></i><span><b>${w.w}</b><small>Archived</small></span><em>${w.items.length} questions</em></button>`).join('')}</div>`:'<p class="note">Nothing archived yet. Weeks older than a month will appear here.</p>'};
   H={wk:a=>{const [src,i]=a.split(':'),list=src==='c'?wk:weeksOf((ARCH||[]).filter(nwF)),w=list[+i];if(w)quiz(shuffle(w.items),w.w,null,newsHub)}};
-  if(ARCH)showArch();else fetch('data/nw-archive.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(a=>{ARCH=(Array.isArray(a)?a:[]).map(x=>({mod:'nw',s:x.s,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:2,w:x.w||'',d:x.d||'',id:'nw'+hid(x.q+(x.c||''))}));showArch()});
+  if(ARCH)showArch();else fetch('data/nw-archive.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(a=>{ARCH=(Array.isArray(a)?a:[]).map(x=>({mod:'nw',s:x.s,q:x.q,o:x.o,a:x.a,en:x.en,tr:x.tr,ctx:x.c||'',l:2,w:x.w||'',d:x.d||'',id:'nw'+(x.id||hid(x.q+(x.c||'')))}));showArch()});
 }
 const runMod=m=>m==='nw'?newsHub():m==='rr'?readRecall():quiz(m==='es'?shuffle([...pickItems('es',4),...Array.from({length:4},()=>estItem(curLv('es')))]):m==='rs'?shuffle([...pickItems(m,3),rsNum(curLv('rs')),visItem(curLv('rs'),'rs'),visItem(curLv('rs'),'rs')]):pickItems(m,N[m]),MODS[m].name,null,()=>runMod(m));
 function wordCards(list,title='My words'){
