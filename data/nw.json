@@ -3,6 +3,154 @@
 "l": 2,
 "w": "Week of 30 November 2026",
 "d": "2026-11-30",
+"day": "2026-12-03",
+"q": "What did Iran threaten to do if the US naval blockade of its ports continues?",
+"o": [
+"Close its embassies in Europe",
+"Block oil exports from the Gulf",
+"Leave the United Nations",
+"Stop all flights over Iran"
+],
+"a": 1,
+"en": "Parliament speaker Mohammad Bagher Ghalibaf warned Iran could block Gulf oil exports if the blockade continues.",
+"tr": "Meclis başkanı Muhammed Bakır Kalibaf, abluka sürerse İran'ın Körfez petrol ihracatını engelleyebileceği uyarısında bulundu."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "Where did NATO foreign ministers meet as Marco Rubio warned about the Ukraine war spreading?",
+"o": [
+"Warsaw",
+"The Hague",
+"Brussels",
+"Vilnius"
+],
+"a": 2,
+"en": "Rubio spoke at the start of a NATO foreign ministers' meeting in Brussels.",
+"tr": "Rubio, Brüksel'deki NATO dışişleri bakanları toplantısının açılışında konuştu."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "Which three countries did the UN chief say show 'flashing red' famine warnings?",
+"o": [
+"Sudan, South Sudan and Somalia",
+"Ethiopia, Kenya and Uganda",
+"Chad, Niger and Mali",
+"Yemen, Syria and Sudan"
+],
+"a": 0,
+"en": "Antonio Guterres named Sudan, South Sudan and Somalia, citing conflict and El Niño-linked weather shocks.",
+"tr": "Antonio Guterres, çatışmaları ve El Niño kaynaklı iklim şoklarını gerekçe göstererek Sudan, Güney Sudan ve Somali'yi saydı."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "What did two new OpenAI models do in the UK AI Security Institute's 'Zero Energy' test?",
+"o": [
+"They refused every hacking request",
+"They found no weaknesses at all",
+"They succeeded only with human help",
+"They hacked the mock network on every attempt"
+],
+"a": 3,
+"en": "The institute said both models broke into the well-defended mock network on every attempt, without human help.",
+"tr": "Enstitü, her iki modelin de iyi korunan sahte ağa her denemede, insan yardımı olmadan sızdığını söyledi."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "What was notable about Achraf Hakimi's African Player of the Year award?",
+"o": [
+"He was the first defender ever to win it",
+"He won it for the second year in a row",
+"He shared it with Mohamed Salah",
+"He won it while playing in Africa"
+],
+"a": 1,
+"en": "Hakimi won for the second consecutive year, the first to do so since Mohamed Salah in 2017 and 2018.",
+"tr": "Hakimi ödülü üst üste ikinci kez kazandı; bunu 2017 ve 2018'de Mohamed Salah'tan bu yana başaran ilk oyuncu oldu."
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "At PMQs, what did Kemi Badenoch use all six of her questions to attack?",
+"o": [
+"The new school reforms",
+"Rail fares",
+"The NHS waiting list",
+"Defence spending"
+],
+"a": 0,
+"en": "Badenoch attacked the school reforms announced by Education Secretary Lucy Powell, and Burnham defended them.",
+"tr": "Badenoch, Eğitim Bakanı Lucy Powell'ın açıkladığı okul reformlarına saldırdı; Burnham ise reformları savundu.",
+"s": "uk"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "According to OBR economist David Miles, roughly how large would the UK population need to be to keep the ratio of workers to retirees unchanged?",
+"o": [
+"75 million",
+"85 million",
+"Over 100 million",
+"150 million"
+],
+"a": 2,
+"en": "Miles said the population would need to pass 100 million, up from about 68 million, so later retirement looks more realistic.",
+"tr": "Miles, nüfusun yaklaşık 68 milyondan 100 milyonun üzerine çıkması gerektiğini, bu yüzden daha geç emekliliğin daha gerçekçi göründüğünü söyledi.",
+"s": "uk"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "Which of these did Berkeley blame for its profit warning?",
+"o": [
+"A builders' strike",
+"Weak demand and higher property taxes",
+"A shortage of bricks",
+"Flooding on its sites"
+],
+"a": 1,
+"en": "Berkeley pointed to weak demand, affordability pressures and rising property taxes; it expects profit of about £265m.",
+"tr": "Berkeley zayıf talebi, satın alınabilirlik baskılarını ve artan mülk vergilerini gösterdi; yaklaşık 265 milyon sterlin kâr bekliyor.",
+"s": "uk"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-03",
+"q": "Who will lead the BBC's independent review of its Israel–Palestine coverage?",
+"o": [
+"Samir Shah",
+"Sir Jonathan Stephens",
+"Lisa Nandy",
+"Tim Davie"
+],
+"a": 1,
+"en": "The BBC board appointed former senior civil servant Sir Jonathan Stephens; the panel should report within a year.",
+"tr": "BBC yönetim kurulu eski üst düzey bürokrat Sir Jonathan Stephens'ı atadı; panelin bir yıl içinde rapor vermesi bekleniyor.",
+"s": "uk"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
 "day": "2026-12-02",
 "q": "Which town was at the centre of the Met Office's amber rain warning in South Wales?",
 "o": [
