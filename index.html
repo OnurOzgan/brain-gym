@@ -1232,7 +1232,7 @@ function playMind(st){
     g.addEventListener('touchstart',e=>e.stopPropagation(),{passive:true});
     g.addEventListener('pointerdown',e=>{const c=e.target.closest('.mc');if(!c)return;dr={start:+c.dataset.arg,moved:false,mode:1,seen:new Set(),snap:st.m.slice()}});
     g.addEventListener('pointermove',e=>{if(!dr)return;const el=document.elementFromPoint(e.clientX,e.clientY),c=el&&el.closest&&el.closest('.mc');if(!c||!g.contains(c))return;const i=+c.dataset.arg;
-      if(!dr.moved){if(i===dr.start)return;dr.moved=true;dr.mode=st.m[dr.start]===1?0:1;apply(dr.start)}apply(i)});
+      if(!dr.moved){if(i===dr.start)return;dr.moved=true;try{g.setPointerCapture(e.pointerId)}catch(_){}dr.mode=st.m[dr.start]===1?0:1;apply(dr.start)}apply(i)});
     g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);};
   const persist=()=>{st.el=total();S.mf.cur=st;save()};
   const check=()=>{if(st.m.filter(v=>v===2).length===n&&!bad().size)finish()};
@@ -1414,7 +1414,7 @@ function playNono(st){
     g.addEventListener('touchstart',e=>e.stopPropagation(),{passive:true});
     g.addEventListener('pointerdown',e=>{const c=e.target.closest('.ng');if(!c)return;const i=+c.dataset.arg;dr={start:i,moved:false,target:st.m[i]===st.tool?0:st.tool,seen:new Set(),snap:st.m.slice()}});
     g.addEventListener('pointermove',e=>{if(!dr)return;const el=document.elementFromPoint(e.clientX,e.clientY),c=el&&el.closest&&el.closest('.ng');if(!c||!g.contains(c))return;const i=+c.dataset.arg;
-      if(!dr.moved){if(i===dr.start)return;dr.moved=true;apply(dr.start)}apply(i)});
+      if(!dr.moved){if(i===dr.start)return;dr.moved=true;try{g.setPointerCapture(e.pointerId)}catch(_){}apply(dr.start)}apply(i)});
     g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end)};
   const persist=()=>{st.el=total();S.ng.cur=st;save()};
   const ngWrong=i=>MLIM()&&st.sol[i]!==1;
