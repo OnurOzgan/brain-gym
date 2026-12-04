@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 30 November 2026",
 "d": "2026-11-30",
+"day": "2026-12-04",
+"q": "Which building in Kyiv was damaged in Russia's latest wave of strikes, prompting Germany to summon Russia's ambassador?",
+"o": [
+"The German embassy",
+"The Bundestag",
+"The French consulate",
+"The EU delegation office"
+],
+"a": 0,
+"en": "The German embassy in Kyiv was damaged, and Germany summoned the Russian ambassador in Berlin. The same wave of strikes killed four people at a shopping centre in Kyiv's Obolon district.",
+"tr": "Kiev'deki Alman büyükelçiliği hasar gördü ve Almanya Berlin'deki Rus büyükelçisini bakanlığa çağırdı. Aynı saldırı dalgasında Kiev'in Obolon bölgesindeki bir alışveriş merkezinde dört kişi öldü.",
+"id": "5cbu97"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "Which US agency's warning about AI and older encryption led eight tech companies to urge a switch to post-quantum encryption?",
+"o": [
+"The FBI",
+"The NSA",
+"NASA",
+"The Federal Reserve"
+],
+"a": 1,
+"en": "The National Security Agency (NSA) said recent AI discoveries pose a significant threat to older encryption, and firms such as Microsoft, Google and OpenAI then urged a fast move to post-quantum methods.",
+"tr": "Ulusal Güvenlik Ajansı (NSA), yapay zekâdaki son keşiflerin eski şifreleme için ciddi bir tehdit oluşturduğunu söyledi; ardından Microsoft, Google ve OpenAI gibi şirketler kuantum sonrası yöntemlere hızlı geçiş çağrısı yaptı.",
+"id": "1ef5d84"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "Roughly how much would a combined Tesla–SpaceX company be worth, according to reports on the merger talks?",
+"o": [
+"$350 billion",
+"$1 trillion",
+"$3.5 trillion",
+"$10 trillion"
+],
+"a": 2,
+"en": "A merged company would be worth about $3.5 trillion, the largest deal ever, but Tesla's chair Robyn Denholm said no agreement had yet been reached.",
+"tr": "Birleşik şirketin değeri yaklaşık 3,5 trilyon dolar olacak ve bu tarihin en büyük anlaşması olacak; ancak Tesla yönetim kurulu başkanı Robyn Denholm henüz anlaşmaya varılmadığını söyledi.",
+"id": "1cwp5pg"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "What does Nepal's decision to declare those missing since the August floods dead allow families to do?",
+"o": [
+"Claim compensation and get death certificates",
+"Leave the country without visas",
+"Rebuild homes tax-free for ten years",
+"Join the official search teams"
+],
+"a": 0,
+"en": "Declaring the 3,915 missing people dead lets families receive death certificates and claim compensation and death benefits.",
+"tr": "Kayıp 3.915 kişinin ölü ilan edilmesi, ailelerin ölüm belgesi almasını ve tazminat ile ölüm yardımı talep etmesini sağlıyor.",
+"id": "8eu3r0"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "Where did a former NASA contractor try to sell a stolen lunar rover wheel?",
+"o": [
+"eBay",
+"Facebook Marketplace",
+"Craigslist",
+"Amazon"
+],
+"a": 1,
+"en": "He listed the wheel from NASA's VIPER rover programme for $2,000 on Facebook Marketplace; a NASA employee spotted it, and the wheel is worth over $40,000.",
+"tr": "NASA'nın VIPER keşif aracı programına ait tekerleği Facebook Marketplace'te 2.000 dolara satışa çıkardı; ilanı bir NASA çalışanı fark etti ve tekerleğin değeri 40.000 doları aşıyor.",
+"id": "w5c836"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "How many abortions were recorded for residents of England and Wales in 2024, a record since the Abortion Act?",
+"o": [
+"About 91,000",
+"About 191,000",
+"About 291,000",
+"About 391,000"
+],
+"a": 2,
+"en": "Official figures show 291,440 abortions in 2024, 5% more than in 2023 and the highest number since the Abortion Act.",
+"tr": "Resmî rakamlar 2024'te 291.440 kürtaj yapıldığını gösteriyor; bu 2023'e göre %5 fazla ve Kürtaj Yasası'ndan bu yana en yüksek sayı.",
+"s": "uk",
+"id": "16kj1z5"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "How did the number of flu patients in English hospitals last week compare with the same week last year?",
+"o": [
+"It was roughly the same",
+"It had more than doubled",
+"It had fallen by half",
+"It was ten times higher"
+],
+"a": 1,
+"en": "There were 3,834 flu patients a day in hospital beds, against 1,717 a year earlier — more than double.",
+"tr": "Günde 3.834 grip hastası hastanede yatıyordu; bir yıl önce bu sayı 1.717'ydi — yani iki katından fazla.",
+"s": "uk",
+"id": "c4s48j"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "What was unprecedented about the City of London Corporation's decision on Andrew Mountbatten-Windsor?",
+"o": [
+"It was the first time anyone had been formally stripped of the Freedom of the City",
+"It was the first time the City had granted a royal an honour",
+"It was decided by a public referendum",
+"It was overturned by Parliament the same day"
+],
+"a": 0,
+"en": "He is the first person ever to be formally stripped of the Freedom of the City of London, using a removal process approved in September.",
+"tr": "Eylülde onaylanan geri alma süreci kullanılarak, Londra Şehri Fahri Hemşehriliği unvanı resmen elinden alınan ilk kişi oldu.",
+"s": "uk",
+"id": "14uzxp2"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "According to the British Retail Consortium, which type of location saw the biggest fall in shop footfall in November?",
+"o": [
+"High streets",
+"Retail parks",
+"Shopping centres",
+"Airports"
+],
+"a": 2,
+"en": "Shopping centres fell most, by 4.9%, compared with 3.8% for high streets and 3.6% for retail parks; overall footfall fell 4%.",
+"tr": "En büyük düşüş %4,9 ile alışveriş merkezlerinde oldu; ana caddelerde %3,8, alışveriş parklarında %3,6 düşüş yaşandı; genel ziyaretçi sayısı %4 azaldı.",
+"s": "uk",
+"id": "1t5gsci"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-04",
+"q": "What did bookmaker Betfred mainly blame for putting up to 150 head-office jobs at risk?",
+"o": [
+"Successive gambling tax rises",
+"A cyber attack",
+"Falling horse racing attendance",
+"A ban on TV betting adverts"
+],
+"a": 0,
+"en": "Betfred blamed successive gambling tax rises and other cost pressures; it is also consulting on closing more than 200 shops.",
+"tr": "Betfred, art arda gelen kumar vergisi artışlarını ve diğer maliyet baskılarını suçladı; şirket ayrıca 200'den fazla dükkânı kapatmayı değerlendiriyor.",
+"s": "uk",
+"id": "1wsw7nn"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
 "day": "2026-12-03",
 "q": "What did Iran threaten to do if the US naval blockade of its ports continues?",
 "o": [

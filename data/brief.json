@@ -1,77 +1,77 @@
 {
-"date": "2026-12-03",
+"date": "2026-12-04",
 "items": [
 {
-"h": "Iran threatens Gulf oil exports as Trump rules out a deal",
-"en": "Iran's parliament speaker and chief negotiator, Mohammad Bagher Ghalibaf, warned that Iran could block oil exports from the Gulf if the US naval blockade of Iranian ports continues. Donald Trump said he was not looking for an agreement with Iran, while Iran's Revolutionary Guards said three tankers had hit mines in the Strait of Hormuz.",
-"tr": "İran meclis başkanı ve baş müzakereci Muhammed Bakır Kalibaf, ABD'nin İran limanlarına uyguladığı deniz ablukası sürerse İran'ın Körfez'den petrol ihracatını engelleyebileceği uyarısında bulundu. Donald Trump İran'la bir anlaşma aramadığını söylerken, İran Devrim Muhafızları Hürmüz Boğazı'nda üç tankerin mayına çarptığını açıkladı.",
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+"h": "Russian strikes kill at least 25 across Ukraine as Kyiv shopping centre is hit",
+"en": "Russian drone and missile attacks killed at least 25 people across Ukraine, Ukraine's interior minister said, including four in a strike on a shopping centre in Kyiv's Obolon district. Six died when Kharkiv's main bus station was hit, and the German embassy in Kyiv was damaged, prompting Berlin to summon Russia's ambassador.",
+"tr": "Ukrayna İçişleri Bakanı'na göre Rus insansız hava aracı ve füze saldırıları Ukrayna genelinde en az 25 kişiyi öldürdü; bunların dördü Kiev'in Obolon bölgesindeki bir alışveriş merkezine yapılan saldırıda hayatını kaybetti. Harkiv'in ana otogarının vurulması sonucu altı kişi öldü; Kiev'deki Alman büyükelçiliği de hasar gördü ve Berlin Rusya'nın büyükelçisini bakanlığa çağırdı.",
+"src": "RTÉ News",
+"url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
 },
 {
-"h": "Rubio warns NATO of the dangers of a wider Ukraine war",
-"en": "At a meeting of NATO foreign ministers in Brussels, US Secretary of State Marco Rubio warned that a war spreading beyond Ukraine would bring almost unimaginable dangers. Ministers were divided over how to respond to Russian missiles straying into Poland and alleged sabotage, and most were cool on a proposal to shoot down Russian missiles over Ukraine.",
-"tr": "ABD Dışişleri Bakanı Marco Rubio, Brüksel'deki NATO dışişleri bakanları toplantısında, Ukrayna dışına yayılan bir savaşın neredeyse hayal edilemez tehlikeler getireceği uyarısında bulundu. Bakanlar, Polonya'ya giren Rus füzelerine ve iddia edilen sabotajlara nasıl karşılık verileceği konusunda bölündü; çoğu, Ukrayna üzerinde Rus füzelerini düşürme önerisine mesafeli yaklaştı.",
+"h": "Tech giants urge a fast switch to post-quantum encryption",
+"en": "Eight companies, including Amazon, Apple, Google, Microsoft, OpenAI and Anthropic, issued a joint statement urging organisations to move to post-quantum encryption, after the US National Security Agency warned that recent AI discoveries pose a significant threat to older encryption. US officials said they did not see an immediate, widespread threat, but stressed the upgrade is urgent.",
+"tr": "Amazon, Apple, Google, Microsoft, OpenAI ve Anthropic'in de aralarında bulunduğu sekiz şirket, ABD Ulusal Güvenlik Ajansı'nın (NSA) yapay zekâ alanındaki son keşiflerin eski şifreleme yöntemleri için ciddi bir tehdit oluşturduğu uyarısının ardından kurumları kuantum sonrası şifrelemeye geçmeye çağıran ortak bir açıklama yaptı. ABD'li yetkililer anlık ve yaygın bir tehdit görmediklerini söyledi, ancak geçişin acil olduğunu vurguladı.",
 "src": "Al Jazeera",
-"url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+"url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
 },
 {
-"h": "UN says famine warnings are 'flashing red' in three African countries",
-"en": "UN Secretary-General Antonio Guterres said warning signs of famine are flashing red in Sudan, South Sudan and Somalia, driven by conflict and El Niño-linked weather shocks. More than 19 million people in Sudan face acute food insecurity, and Guterres appealed for early funding to close a $2.8bn gap.",
-"tr": "BM Genel Sekreteri Antonio Guterres, çatışmalar ve El Niño kaynaklı iklim şokları nedeniyle Sudan, Güney Sudan ve Somali'de kıtlık uyarı işaretlerinin kırmızı yandığını söyledi. Sudan'da 19 milyondan fazla kişi akut gıda güvensizliğiyle karşı karşıya; Guterres 2,8 milyar dolarlık açığın kapatılması için erken finansman çağrısı yaptı.",
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says"
+"h": "Tesla and SpaceX have not yet agreed a merger, says Tesla's chair",
+"en": "At Tesla's annual shareholder meeting in Austin, chair Robyn Denholm said talks on a merger with SpaceX were making progress but no agreement had been reached and none could be guaranteed. A combined company would be worth about $3.5 trillion, which would make it the biggest deal ever; Elon Musk called the idea a good one.",
+"tr": "Tesla'nın Austin'deki yıllık hissedarlar toplantısında yönetim kurulu başkanı Robyn Denholm, SpaceX ile birleşme görüşmelerinin ilerlediğini ancak henüz anlaşmaya varılmadığını ve anlaşmanın garanti edilemeyeceğini söyledi. Birleşik şirketin değeri yaklaşık 3,5 trilyon dolar olacak ve bu da onu tarihin en büyük anlaşması yapacak; Elon Musk fikri iyi bulduğunu söyledi.",
+"src": "TimesLive (Reuters)",
+"url": "https://www.timeslive.co.za/motoring/2026-12-04-tesla-spacex-yet-to-agree-on-mega-merger/"
 },
 {
-"h": "OpenAI models pass the UK's toughest AI hacking test",
-"en": "The UK's AI Security Institute said two new OpenAI models solved its hardest cyber challenge yet, a mock company network called 'Zero Energy', on every attempt and without human help. The institute said AI progress in this area was striking, with no sign of slowing down.",
-"tr": "Birleşik Krallık Yapay Zekâ Güvenlik Enstitüsü, OpenAI'nin iki yeni modelinin şimdiye kadarki en zor siber sınavını, 'Zero Energy' adlı sahte bir şirket ağını, her denemede ve insan yardımı olmadan çözdüğünü açıkladı. Enstitü, bu alandaki yapay zekâ ilerlemesinin çarpıcı olduğunu ve yavaşlama belirtisi görünmediğini söyledi.",
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+"h": "Nepal declares thousands missing since August floods dead",
+"en": "Nepal's disaster authority has officially declared 3,915 people missing since the August floods dead, 3,292 Nepalis and 623 foreigners from 19 countries. The move lets families receive death certificates and claim compensation; rebuilding is estimated to cost about $4.77 billion.",
+"tr": "Nepal'in afet kurumu, ağustostaki sellerden bu yana kayıp olan 3.915 kişiyi resmen ölü ilan etti; bunların 3.292'si Nepalli, 623'ü ise 19 ülkeden yabancı. Bu karar ailelerin ölüm belgesi almasına ve tazminat talep etmesine olanak tanıyor; yeniden inşanın maliyetinin yaklaşık 4,77 milyar dolar olacağı tahmin ediliyor.",
+"src": "ABC News (AP)",
+"url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196"
 },
 {
-"h": "Hakimi and Chawinga named African players of the year",
-"en": "Morocco and PSG defender Achraf Hakimi won the men's African Player of the Year award for the second year running, the first to do so since Mohamed Salah. Malawi's Temwa Chawinga won the women's award at the ceremony in Lagos, where Morocco was also named men's national team of the year.",
-"tr": "Fas ve PSG'nin defans oyuncusu Achraf Hakimi, Mohamed Salah'tan bu yana bunu başaran ilk oyuncu olarak üst üste ikinci kez erkekler Afrika'da Yılın Futbolcusu ödülünü kazandı. Lagos'taki törende kadınlar ödülünü Malavili Temwa Chawinga aldı; Fas da erkeklerde yılın milli takımı seçildi.",
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards"
+"h": "Ex-NASA contractor admits trying to sell a rover wheel on Facebook",
+"en": "A 28-year-old former NASA contractor pleaded guilty in Texas to stealing a wheel from NASA's VIPER lunar rover programme and listing it for $2,000 on Facebook Marketplace. A NASA employee spotted the listing; the wheel is valued at more than $40,000, and he faces up to 10 years in prison.",
+"tr": "28 yaşındaki eski bir NASA yüklenicisi, Teksas'ta NASA'nın VIPER Ay keşif aracı programına ait bir tekerleği çalıp Facebook Marketplace'te 2.000 dolara satışa çıkardığını kabul etti. İlanı bir NASA çalışanı fark etti; tekerleğin değeri 40.000 doları aşıyor ve adam 10 yıla kadar hapis cezasıyla karşı karşıya.",
+"src": "US Department of Justice",
+"url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel"
 }
 ],
 "uk": [
 {
-"h": "Badenoch and Burnham clash over school reforms at PMQs",
-"en": "At Prime Minister's Questions, Conservative leader Kemi Badenoch used all six of her questions to attack school reforms announced by Education Secretary Lucy Powell, calling them vandalism. Andy Burnham said he was fully behind the reforms and dismissed her attack as a personal rant.",
-"tr": "Başbakana Sorular oturumunda Muhafazakâr lider Kemi Badenoch, altı sorusunun tamamını Eğitim Bakanı Lucy Powell'ın açıkladığı okul reformlarına saldırmak için kullandı ve bunları vandallık olarak nitelendirdi. Andy Burnham reformların tamamen arkasında olduğunu söyledi ve bu saldırıyı kişisel bir öfke patlaması diye geçiştirdi.",
-"src": "New Statesman",
-"url": "https://www.newstatesman.com/politics/westminster/2026/12/pmqs-school-reforms-spark-burnham-and-badenochs-biggest-bust-up-yet"
+"h": "Abortions in England and Wales reach a record high",
+"en": "Official figures show 291,440 abortions for residents of England and Wales in 2024, the highest since the Abortion Act and 5% more than in 2023. The rate among women aged 35 and over has almost doubled in a decade, and three-quarters of abortions now involve taking both medicines at home.",
+"tr": "Resmî rakamlara göre 2024'te İngiltere ve Galler'de yaşayanlar için 291.440 kürtaj yapıldı; bu, Kürtaj Yasası'ndan bu yana en yüksek sayı ve 2023'e göre %5 fazla. 35 yaş ve üzeri kadınlar arasındaki oran on yılda neredeyse iki katına çıktı ve kürtajların dörtte üçünde artık her iki ilaç da evde alınıyor.",
+"src": "GOV.UK",
+"url": "https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2024/commentary-abortion-statistics-for-england-and-wales-2024"
 },
 {
-"h": "Britons may need to work into their 70s, says OBR economist",
-"en": "David Miles, the most senior economist at the Office for Budget Responsibility, told MPs that people may have to retire later as the population ages. He said the UK population would need to pass 100 million, up from about 68 million, to keep the balance of workers to retirees unchanged, so relying on migration is not a realistic fix.",
-"tr": "Bütçe Sorumluluğu Ofisi'nin (OBR) en kıdemli ekonomisti David Miles, milletvekillerine nüfus yaşlandıkça insanların daha geç emekli olmak zorunda kalabileceğini söyledi. Çalışanların emeklilere oranını sabit tutmak için Birleşik Krallık nüfusunun yaklaşık 68 milyondan 100 milyonun üzerine çıkması gerektiğini, bu yüzden göçe güvenmenin gerçekçi bir çözüm olmadığını belirtti.",
-"src": "Sky News",
-"url": "https://news.sky.com/story/britons-may-have-to-work-into-their-70s-top-economist-warns-13619409"
+"h": "Flu patients in English hospitals more than double on last year",
+"en": "An average of 3,834 flu patients a day were in hospital beds in England last week, compared with 1,717 at the same point last year, NHS England said. Health Secretary Yvette Cooper said flu had hit earlier and harder, and NHS leaders urged everyone eligible to get vaccinated without delay.",
+"tr": "NHS England'a göre geçen hafta İngiltere'de günde ortalama 3.834 grip hastası hastane yatağındaydı; geçen yılın aynı döneminde bu sayı 1.717'ydi. Sağlık Bakanı Yvette Cooper gribin bu yıl daha erken ve daha sert vurduğunu söyledi; NHS yöneticileri de uygun olan herkesi gecikmeden aşı olmaya çağırdı.",
+"src": "ITV News",
+"url": "https://www.itv.com/news/2026-12-03/hospital-admissions-for-flu-double-compared-to-same-time-last-year"
 },
 {
-"h": "Berkeley profit warning hits housebuilder shares",
-"en": "London-focused housebuilder Berkeley said it expects profit of about £265m this financial year, down more than 40%, blaming weak demand, affordability pressures and higher property taxes. Its shares fell by up to 31% before recovering some ground, and other housebuilders' shares also dropped.",
-"tr": "Londra odaklı konut inşaat şirketi Berkeley, zayıf talep, satın alınabilirlik baskıları ve artan mülk vergilerini gerekçe göstererek bu mali yıl yaklaşık 265 milyon sterlin, yani yüzde 40'tan fazla düşük kâr beklediğini açıkladı. Hisseleri bir miktar toparlanmadan önce yüzde 31'e kadar düştü; diğer inşaat şirketlerinin hisseleri de geriledi.",
-"src": "The Irish News (PA)",
-"url": "https://www.irishnews.com/news/uk/berkeley-sends-housebuilder-shares-tumbling-as-it-warns-over-profits-XJK7UJAS6ZOYLHRTGOHM7XN2ZU/"
+"h": "Andrew Mountbatten-Windsor stripped of the Freedom of the City of London",
+"en": "The City of London Corporation has removed the Freedom of the City from Andrew Mountbatten-Windsor, the first time anyone has been formally stripped of it. After months of asking him to give it up, the Corporation approved a new removal process in September, as a legal review had found no existing way to do so.",
+"tr": "City of London Corporation, Andrew Mountbatten-Windsor'un Londra Şehri Fahri Hemşehriliği unvanını geri aldı; bu unvan ilk kez birinden resmen alınmış oldu. Aylarca kendisinden unvanı bırakmasını isteyen kurum, hukuki incelemede bunu yapacak bir yol bulunamaması üzerine eylülde yeni bir geri alma sürecini onaylamıştı.",
+"src": "City AM",
+"url": "https://www.cityam.com/andrew-mountbatten-windsor-stripped-of-freedom-of-the-city-of-london/"
 },
 {
-"h": "BBC orders independent review of its Israel–Palestine coverage",
-"en": "The BBC board has appointed former senior civil servant Sir Jonathan Stephens to lead an independent review of its coverage of Israel and Palestine from before 7 October 2023 to October 2025. The five-member panel is due to report within a year, and its findings will be published.",
-"tr": "BBC yönetim kurulu, kurumun 7 Ekim 2023 öncesinden Ekim 2025'e kadarki İsrail ve Filistin haberciliğine yönelik bağımsız bir incelemeye başkanlık etmesi için eski üst düzey bürokrat Sir Jonathan Stephens'ı atadı. Beş kişilik panelin bir yıl içinde rapor vermesi bekleniyor ve bulgular yayımlanacak.",
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine"
+"h": "Weak Black Friday leaves UK shop footfall down again",
+"en": "UK shop footfall fell 4% in November, the eighth monthly fall in a row, according to the British Retail Consortium and Sensormatic. Shopping centres saw the biggest drop at 4.9%, while Black Friday in-store sales fell as more people shopped online.",
+"tr": "İngiliz Perakende Konsorsiyumu ve Sensormatic verilerine göre İngiltere'de mağaza ziyaretçi sayısı kasımda %4 düştü; bu üst üste sekizinci aylık düşüş. En büyük düşüş %4,9 ile alışveriş merkezlerinde yaşandı; daha fazla insanın internetten alışveriş yapmasıyla Kara Cuma mağaza satışları da geriledi.",
+"src": "City AM",
+"url": "https://www.cityam.com/high-street-footfall-falls-as-black-friday-disappoints/"
 },
 {
-"h": "UK safety institute finds AI can now hack a well-defended network",
-"en": "Britain's AI Security Institute, which tests advanced AI for the government, built a mock company network over five months to be its hardest cyber challenge. Two new OpenAI models broke into it on every attempt without human help, a result that matters for how UK firms and public bodies defend themselves.",
-"tr": "Hükümet adına gelişmiş yapay zekâyı test eden İngiltere Yapay Zekâ Güvenlik Enstitüsü, en zor siber sınavı olması için beş ayda sahte bir şirket ağı kurdu. OpenAI'nin iki yeni modeli bu ağa her denemede insan yardımı olmadan sızdı; bu sonuç Birleşik Krallık'taki şirketlerin ve kamu kurumlarının kendilerini nasıl koruyacağı açısından önemli.",
-"src": "Al Jazeera",
-"url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+"h": "Betfred puts up to 150 head-office jobs at risk after tax rises",
+"en": "Bookmaker Betfred says up to 150 head-office jobs are at risk, blaming successive gambling tax rises and other cost pressures. It is also consulting on closing more than 200 betting shops and has ended its sponsorship of the five British Classic horse races.",
+"tr": "Bahis şirketi Betfred, art arda gelen kumar vergisi artışlarını ve diğer maliyet baskılarını gerekçe göstererek merkez ofisteki 150'ye kadar işin risk altında olduğunu açıkladı. Şirket ayrıca 200'den fazla bahis dükkânını kapatmayı değerlendiriyor ve beş büyük İngiliz Klasik at yarışına verdiği sponsorluğu sonlandırdı.",
+"src": "Racing Post",
+"url": "https://www.racingpost.com/news/industry/betting-industry/up-to-150-jobs-under-threat-at-betfred-as-gambling-tax-hikes-continue-to-bite-a3jzO5Q6chJX/"
 }
 ]
 }
