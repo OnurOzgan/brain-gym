@@ -19,8 +19,8 @@
 "o": [
 "Only ‘Strongly agree’",
 "‘Agree’ plus ‘Strongly agree’",
-"Everyone who did not disagree",
-"The average score above 3"
+"‘Agree’, ‘Strongly agree’ and ‘Neutral’",
+"Any score above the scale midpoint average"
 ],
 "a": 1,
 "en": "Percent favourable is usually the ‘top-two box’: Agree plus Strongly agree. Neutral answers are not counted as favourable, which is why favourable + neutral + unfavourable adds up to 100%.",
@@ -31,10 +31,10 @@
 "k": "pc",
 "q": "What is the main purpose of a minimum reporting group size (for example, no results for groups under 5)?",
 "o": [
-"To make the statistics more accurate",
+"To make the statistics more reliable",
 "To protect respondents’ confidentiality",
-"To reduce the cost of the survey",
-"To keep reports short for managers"
+"To keep the report easy for managers to read",
+"To stop small teams being compared unfairly"
 ],
 "a": 1,
 "en": "The threshold stops anyone from working out how a small group of named people answered. Small groups also give unstable scores, but the main reason is confidentiality — which is what makes people answer honestly.",
@@ -45,10 +45,10 @@
 "k": "pc",
 "q": "What is the difference between an anonymous and a confidential survey?",
 "o": [
-"There is no real difference",
-"Anonymous: no one can link answers to a person. Confidential: answers can be linked (e.g. to HR data) but are only reported in groups",
-"Confidential surveys are always shorter",
-"Anonymous surveys can only be run on paper"
+"Anonymous surveys are short and online; confidential ones are long and can be on paper",
+"Anonymous: answers can never be linked to people. Confidential: linked to HR data, reported only in groups",
+"Confidential: only HR sees the results. Anonymous: every employee can see all the results",
+"Anonymous: always run by an outside provider. Confidential: always run by the company itself"
 ],
 "a": 1,
 "en": "In a confidential survey the provider can link answers to HR data (department, tenure) so results can be cut by group, but individuals are never reported. In a truly anonymous survey nobody can make that link, which limits the analysis.",
@@ -60,9 +60,9 @@
 "q": "What does a key driver analysis try to find?",
 "o": [
 "The questions with the lowest scores",
-"The items most strongly linked to an outcome such as engagement",
-"The departments with the lowest response rates",
-"The questions people skip most often"
+"The items most strongly linked to an outcome",
+"The items that changed most since last year",
+"The items with the widest spread of answers"
 ],
 "a": 1,
 "en": "Driver analysis looks at which items move together with the outcome (often engagement or intent to stay), using correlation or regression. A low-scoring item is not always a driver — the best focus areas are both important and low scoring.",
@@ -73,10 +73,10 @@
 "k": "pc",
 "q": "In a driver analysis, two items are very highly correlated with each other. Why can this be a problem?",
 "o": [
-"It means the survey was too long",
-"Regression weights become unstable, so the ‘importance’ of each item is hard to trust",
-"It shows that people answered randomly",
-"It lowers the response rate"
+"Both items will show artificially high scores",
+"Regression weights become unstable and hard to trust",
+"The two items should be averaged into one score",
+"It shows that respondents answered carelessly"
 ],
 "a": 1,
 "en": "This is multicollinearity. When predictors overlap a lot, a regression can split the credit between them almost arbitrarily. Relative-weights methods or grouping items into themes give more stable results.",
@@ -87,10 +87,10 @@
 "k": "pc",
 "q": "What is the main difference between a census survey and a pulse survey?",
 "o": [
-"A census goes to everyone and is usually longer; a pulse is short and more frequent, sometimes to a sample",
-"A pulse goes to everyone; a census goes to a sample",
-"A census is only for exit interviews",
-"There is no difference except the provider"
+"A census goes to everyone and is fuller; a pulse is short and frequent",
+"A pulse goes to everyone; a census goes only to a random sample",
+"A census is run by a provider; a pulse is always run in-house",
+"A census measures culture; a pulse measures only wellbeing topics"
 ],
 "a": 0,
 "en": "A census (often annual) asks everyone a fuller set of questions. Pulses are short and frequent, to track a few topics or check progress on actions. Many organisations combine them with lifecycle surveys such as onboarding and exit.",
@@ -101,10 +101,10 @@
 "k": "pc",
 "q": "Which question is double-barrelled?",
 "o": [
-"“I have the tools I need to do my job.”",
+"“I have the tools and equipment I need to do my job well.”",
 "“My manager gives me useful feedback and recognises my work.”",
-"“I would recommend this company as a place to work.”",
-"“I see myself working here in two years.”"
+"“I would recommend this company to a friend as a place to work.”",
+"“I can see myself still working here in two years’ time.”"
 ],
 "a": 1,
 "en": "It asks about two things — feedback and recognition — in one item. Someone who gets good feedback but no recognition cannot answer accurately. Split it into two questions.",
@@ -115,10 +115,10 @@
 "k": "pc",
 "q": "Which is an example of a leading question?",
 "o": [
-"“How would you rate the new benefits package?”",
+"“How would you rate the new benefits package overall?”",
 "“How much do you value our generous new benefits package?”",
-"“Which benefit do you use most?”",
-"“Have you used the new benefits portal?”"
+"“Which of the new benefits have you used most so far?”",
+"“How easy was it to find information about the new benefits?”"
 ],
 "a": 1,
 "en": "‘Generous’ tells the respondent what to think, which pushes scores up. Neutral wording lets people give their real view.",
@@ -129,10 +129,10 @@
 "k": "pc",
 "q": "What is non-response bias?",
 "o": [
-"When people skip open questions",
-"When the people who did not answer differ in a meaningful way from those who did",
-"When the survey has too few questions",
-"When managers do not read the results"
+"When respondents skip open-ended questions",
+"When non-respondents differ meaningfully from respondents",
+"When questions push people toward a positive answer",
+"When people tick the same answer for every item"
 ],
 "a": 1,
 "en": "If disengaged people are less likely to respond, a 50% response rate can make results look rosier than reality. Comparing the respondents’ profile with the workforce (tenure, grade, location) helps spot it.",
@@ -157,10 +157,10 @@
 "k": "pc",
 "q": "In the Job Demands–Resources (JD-R) model, what mainly leads to burnout?",
 "o": [
-"High resources and low demands",
-"High demands that are not balanced by enough resources",
-"Too much autonomy",
-"Low pay alone"
+"High resources combined with low demands",
+"High demands not balanced by enough resources",
+"High autonomy combined with high feedback",
+"Low pay combined with high job security"
 ],
 "a": 1,
 "en": "JD-R says demands (workload, time pressure) drain energy, while resources (support, autonomy, feedback) build engagement and buffer the strain. Burnout grows when demands stay high and resources are low.",
@@ -171,10 +171,10 @@
 "k": "pc",
 "q": "In Herzberg’s two-factor theory, pay and working conditions are…",
 "o": [
-"Motivators that create satisfaction",
-"Hygiene factors: their absence causes dissatisfaction, but they don’t motivate much on their own",
-"Irrelevant to satisfaction",
-"The strongest motivators"
+"Motivators that build lasting satisfaction",
+"Hygiene factors that prevent dissatisfaction",
+"Intrinsic rewards linked to the work itself",
+"Growth factors that drive high performance"
 ],
 "a": 1,
 "en": "Herzberg split factors into hygiene (pay, conditions, policies) and motivators (achievement, recognition, the work itself). Fixing hygiene removes dissatisfaction; motivators are what build real satisfaction.",
@@ -199,10 +199,10 @@
 "k": "pc",
 "q": "Amy Edmondson defines psychological safety as…",
 "o": [
-"Feeling safe from physical harm at work",
-"A shared belief that the team is safe for interpersonal risk-taking, such as speaking up or admitting mistakes",
-"Having a permanent contract",
-"Never receiving negative feedback"
+"Feeling protected from physical harm at work",
+"A shared belief that it is safe to speak up and take risks",
+"Confidence that your job is secure for the long term",
+"An agreement that feedback is always given privately"
 ],
 "a": 1,
 "en": "Psychological safety is a team-level belief that you won’t be punished or humiliated for speaking up with ideas, questions, concerns or mistakes. Google’s Project Aristotle found it was the most important factor in effective teams.",
@@ -213,10 +213,10 @@
 "k": "pc",
 "q": "What does Cronbach’s alpha tell you about a group of survey items?",
 "o": [
-"Whether the results are statistically significant",
-"How consistently the items measure the same underlying thing (internal reliability)",
-"Whether the survey is valid",
-"What the response rate was"
+"Whether differences between groups are significant",
+"How consistently the items measure the same thing",
+"Whether the items measure what they claim to measure",
+"How representative the respondents are"
 ],
 "a": 1,
 "en": "Alpha measures internal consistency: do items in an index (say, five engagement items) move together? Around 0.7 or higher is usually seen as acceptable. High reliability does not prove the index measures the right thing — that is validity.",
@@ -227,10 +227,10 @@
 "k": "pc",
 "q": "A result is ‘statistically significant’ (p < 0.05). What does that mean?",
 "o": [
-"The difference is large and important",
-"A difference this big would be unlikely if there were truly no difference",
-"There is a 95% chance the finding is true",
-"The sample was large enough"
+"The difference is large enough to matter in practice",
+"A difference this big would be unlikely if there were none",
+"There is a 95% chance that the finding is true",
+"The sample is big enough to trust every subgroup"
 ],
 "a": 1,
 "en": "Significance only says the difference is unlikely to be pure chance. With big samples, tiny differences become significant, so always look at the size of the gap too — is 1 point worth acting on?",
@@ -255,10 +255,10 @@
 "k": "pc",
 "q": "What is organisational network analysis (ONA) used for?",
 "o": [
-"Checking the IT network’s speed",
-"Mapping who collaborates with whom, to find hubs, silos and overloaded people",
-"Counting how many people are in each department",
-"Testing internet access in offices"
+"Measuring the speed of the IT network",
+"Mapping who collaborates with whom",
+"Counting reporting lines in each department",
+"Tracking how often people use internal tools"
 ],
 "a": 1,
 "en": "ONA uses data such as surveys (‘who do you go to for advice?’) or collaboration metadata to map relationships. It shows hidden influencers, silos between teams and people at risk of collaboration overload. Privacy and transparency are essential.",
@@ -269,10 +269,10 @@
 "k": "pc",
 "q": "What is the main risk of using an AI model to summarise thousands of open comments?",
 "o": [
-"It is always slower than reading them",
-"It can overgeneralise, miss minority views or invent themes, so outputs need checking against real comments",
-"It cannot handle more than 100 comments",
-"It reveals the names of respondents"
+"It is slower than having people read the comments",
+"It can miss minority views or invent themes",
+"It cannot handle comments in several languages",
+"It always reveals who wrote each comment"
 ],
 "a": 1,
 "en": "AI theme extraction is fast and useful, but it can smooth over small but important groups and sometimes states things the comments don’t say. Spot-check themes against sample comments and keep the confidentiality rules for small groups.",
@@ -283,10 +283,10 @@
 "k": "pc",
 "q": "What is an employee value proposition (EVP)?",
 "o": [
-"The salary range for a role",
-"The full set of what employees get in return for their work — pay, growth, culture, purpose — and what makes it distinctive",
-"A performance rating scale",
-"The company’s customer promise"
+"The salary range and benefits package offered for a role",
+"The whole ‘deal’ employees get in return for their work",
+"The promise a company makes to its customers and clients",
+"The set of values printed on the company website and walls"
 ],
 "a": 1,
 "en": "The EVP is the ‘deal’: what the organisation offers (rewards, career, work environment, culture, purpose) in return for people’s skills and effort. A good EVP is true to the lived experience — survey data is a key way to test that.",
@@ -297,10 +297,10 @@
 "k": "pc",
 "q": "What does ‘closing the loop’ mean in employee listening?",
 "o": [
-"Ending the survey on time",
-"Telling people what was heard and what will change (or why not), then following through",
-"Sending a reminder email",
-"Deleting raw data after analysis"
+"Closing the survey on time and thanking everyone who took part",
+"Sharing what was heard and what will change, then delivering",
+"Sending reminders until everyone in each team has responded",
+"Deleting the raw data once the final report is ready"
 ],
 "a": 1,
 "en": "Closing the loop means sharing results, agreeing actions and showing visible change — ‘you said, we did’. When people don’t see action, response rates and trust fall, which is often called action fatigue rather than survey fatigue.",
@@ -339,10 +339,10 @@
 "k": "pc",
 "q": "An exit survey shows most leavers cite pay. Why might this overstate pay as the real reason?",
 "o": [
-"Pay questions are always first",
-"Pay is a safe, impersonal reason to give, while issues like a poor manager are harder to say on the way out",
-"Leavers are usually paid more",
-"Exit surveys never ask about managers"
+"Pay questions usually come first in exit surveys",
+"It is an easy, impersonal reason to give",
+"Leavers are usually paid more in their next job",
+"Exit surveys rarely ask about anything else"
 ],
 "a": 1,
 "en": "People often give a socially easy reason when leaving. Combining exit data with earlier survey answers of the same groups, stay interviews and manager-level patterns gives a truer picture.",
@@ -353,10 +353,10 @@
 "k": "pc",
 "q": "What is a stay interview?",
 "o": [
-"An interview to decide whether to keep a probation employee",
-"A conversation with current employees about what keeps them and what might make them leave",
-"A second job interview",
-"An interview held after someone resigns"
+"A review to decide whether to confirm someone after probation",
+"A conversation with current staff about what keeps them",
+"An interview held after someone has resigned",
+"A meeting to agree a counter-offer for a leaver"
 ],
 "a": 1,
 "en": "Stay interviews ask valued people, while they are still here, what they enjoy, what frustrates them and what would tempt them away. Unlike exit interviews, they give a chance to act before someone leaves.",
@@ -367,10 +367,10 @@
 "k": "pc",
 "q": "What is acquiescence bias in surveys?",
 "o": [
-"The tendency to agree with statements regardless of content",
+"The tendency to agree regardless of content",
 "The tendency to skip difficult questions",
-"Giving the middle answer every time",
-"Answering faster at the end of a survey"
+"The tendency to pick the middle answer every time",
+"The tendency to answer faster near the end"
 ],
 "a": 0,
 "en": "Some people tend to agree with whatever is put to them, which inflates favourable scores. Clear, specific wording and checking patterns such as ‘agree to everything’ help reduce it.",
@@ -381,10 +381,10 @@
 "k": "pc",
 "q": "What does ‘always-on’ or continuous listening mean?",
 "o": [
-"Recording all meetings",
-"Collecting feedback through many channels at any time — pulses, lifecycle surveys, open comment tools — instead of only once a year",
-"Running the annual survey every month",
-"Monitoring employees’ screens"
+"Running the annual survey every month instead",
+"Gathering feedback through many channels all year",
+"Recording meetings to track employee mood",
+"Leaving one open survey link live all year"
 ],
 "a": 1,
 "en": "Continuous listening mixes short pulses, moments-that-matter surveys (onboarding, after a promotion, exit), open feedback channels and sometimes passive data. The aim is timely insight that leads to quicker action.",
@@ -395,10 +395,10 @@
 "k": "pc",
 "q": "Which is the best description of ‘passive listening’ data?",
 "o": [
-"Survey answers given without thinking",
-"Insights drawn from existing data such as collaboration patterns, HR records or internal comms, without asking people directly",
-"Comments posted anonymously",
-"Data from people who did not respond"
+"Survey answers given without much thought",
+"Insights from existing data, without asking people",
+"Comments that employees post anonymously",
+"Answers estimated for people who did not respond"
 ],
 "a": 1,
 "en": "Passive listening analyses data that already exists — for example meeting load, after-hours email or helpdesk tickets. It can add context, but it raises privacy and trust questions, so employees should know what is used and why.",
@@ -410,9 +410,9 @@
 "q": "What is a ‘high-performing company’ benchmark in an engagement survey?",
 "o": [
 "The average of all companies in the provider’s database",
-"Scores from a set of companies with strong financial and people results, used as a stretch comparison",
-"The company’s own score from last year",
-"A target set by the CEO"
+"Scores from companies with strong financial and people results",
+"The company’s own best-ever scores from previous years",
+"The scores of the top 10% of teams inside the company itself"
 ],
 "a": 1,
 "en": "Providers usually offer a general norm (average of many companies) and a high-performance norm (companies that do well financially and on people measures). The general norm shows where you stand; the high-performance norm shows where you could aim.",
@@ -424,9 +424,9 @@
 "c": "A manager’s engagement score fell 12 points since last year. The team has 6 people and 5 of them responded.",
 "q": "What is the best first step?",
 "o": [
-"Share the result with HR leadership as a red flag",
-"Talk with the manager about what changed, before drawing conclusions",
-"Re-run the survey for that team next month",
+"Share the result with HR leadership as an early red flag",
+"Talk with the manager about what changed, before concluding",
+"Re-run the survey for that team next month to confirm it",
 "Compare the team with the company average and set a target"
 ],
 "a": 1,
@@ -440,9 +440,9 @@
 "q": "What should you do?",
 "o": [
 "Share the names privately, since the leader is senior",
-"Decline, explain the confidentiality promise, and offer to help the leader understand the themes instead",
-"Share only the department of each person",
-"Ask the survey provider to decide"
+"Decline and offer to help with the themes instead",
+"Share only the department and grade of each person",
+"Ask the survey provider to make the decision"
 ],
 "a": 1,
 "en": "Breaking confidentiality once destroys trust in every future survey. Hold the line politely, explain why, and redirect to what the leader really needs: the themes and what to do about them.",
@@ -454,10 +454,10 @@
 "c": "Response rates have dropped from 78% to 61% over three years. Comments include “nothing changes anyway”.",
 "q": "What is the most likely fix?",
 "o": [
-"Make the survey shorter",
+"Cut the survey to ten questions next time",
 "Offer a prize draw for completing it",
-"Show visible actions linked to past results before the next survey",
-"Run the survey more often"
+"Show visible actions from past results first",
+"Move to quarterly pulses instead"
 ],
 "a": 2,
 "en": "The comments point to action fatigue, not survey length. People respond when they believe it leads somewhere, so communicate ‘you said, we did’ examples — big and small — before launching again.",
@@ -469,10 +469,10 @@
 "c": "Your survey shows a new office location scores 15 points lower on ‘I have the tools I need’. The site lead says the team are just complainers.",
 "q": "What is the best response?",
 "o": [
-"Accept the site lead’s view",
-"Dig into the comments and a few short conversations to find what tools are missing",
-"Remove the question next year",
-"Report the site lead to HR"
+"Accept the site lead’s view and move on",
+"Dig into comments and talk to a few people",
+"Remove the question from next year’s survey",
+"Compare the site with the company average only"
 ],
 "a": 1,
 "en": "Treat the gap as data. Open comments and a quick follow-up (a focus group or a few chats) usually reveal concrete issues — slow laptops, missing software, poor Wi-Fi — that are easy to fix and build trust.",
@@ -484,10 +484,10 @@
 "c": "The executive committee wants one number to track culture every quarter.",
 "q": "What is the best advice?",
 "o": [
-"Use eNPS alone; it is simple",
-"Agree a small set of 3–5 measures linked to the culture you want, with one headline index",
-"Track only response rate",
-"Avoid numbers; culture can’t be measured"
+"Use eNPS alone because it is simple and familiar",
+"Agree 3–5 culture measures with one headline index",
+"Track the response rate as the main culture signal",
+"Avoid numbers and rely on leaders’ impressions"
 ],
 "a": 1,
 "en": "One number is easy to communicate but hides what is driving it. A headline index plus a few targeted items (for example speak-up, collaboration, recognition) gives focus and still tells you where to act.",
@@ -499,10 +499,10 @@
 "c": "After results go out, a manager with low scores is upset and says the survey is unfair.",
 "q": "What is the most helpful approach?",
 "o": [
-"Tell the manager the data is correct and move on",
-"Acknowledge the feelings, focus on two or three themes, and help plan one conversation with the team",
-"Escalate to the manager’s boss",
-"Offer to remove the results from the report"
+"Explain firmly that the data is correct and move on",
+"Acknowledge the feelings and plan one team conversation",
+"Escalate the results straight to the manager’s own boss",
+"Offer to remove the weakest items from their report"
 ],
 "a": 1,
 "en": "Defensive managers rarely act. Empathy first, then narrow the focus and make the next step small: a team conversation about one or two themes. Coaching managers through results is one of the highest-impact things an EX team does.",
@@ -515,9 +515,9 @@
 "q": "What is the best response?",
 "o": [
 "Agree; more data is always better",
-"Refuse all local questions",
-"Agree to a small number (for example 3–5) that are clearly linked to decisions they will take",
-"Move all their questions to the end"
+"Refuse all local questions to keep the survey short",
+"Agree to a few that are linked to real decisions",
+"Add them all, but only for that business area"
 ],
 "a": 2,
 "en": "Every extra item lowers completion and dilutes focus. Ask what decision each question will inform; keep a few that pass that test, and suggest a separate pulse for the rest if needed.",
@@ -529,10 +529,10 @@
 "c": "You have a two-week survey window. After one week the response rate is 35%, mostly from head office.",
 "q": "What should you do first?",
 "o": [
-"Extend the survey by a month",
-"Check participation by site and team, then target reminders and leader messages where it is low",
-"Send the same reminder to everyone daily",
-"Close the survey early"
+"Extend the survey window by a month",
+"Check participation by site and target the gaps",
+"Send the same reminder to everyone every day",
+"Close early and report with what you have"
 ],
 "a": 1,
 "en": "Live participation tracking lets you aim effort where it is needed. For frontline sites, practical help matters — QR codes, kiosks, time in shift to complete it, and site managers explaining why it matters.",
@@ -544,10 +544,10 @@
 "c": "Engagement is stable at 72%, but ‘I see myself here in two years’ dropped 9 points among high performers.",
 "q": "What is the best next step?",
 "o": [
-"Celebrate the stable engagement score",
-"Look deeper at this group’s drivers and comments, and talk to their leaders about retention risk",
-"Ignore it; high performers always want to move",
-"Raise everyone’s pay"
+"Celebrate the stable overall engagement score",
+"Look deeper and discuss retention risk with leaders",
+"Assume high performers always want to move on anyway",
+"Give the whole group an immediate pay rise to keep them"
 ],
 "a": 1,
 "en": "Averages can hide risk in key groups. A drop in intent to stay among high performers is an early warning; find out what is behind it (growth, pay, workload, manager) before it shows up as turnover.",
@@ -559,10 +559,10 @@
 "c": "The CEO wants to share full survey results with all employees, including weak areas.",
 "q": "Why is this usually a good idea?",
 "o": [
-"It is legally required",
-"Transparency about both strengths and weaknesses builds trust and shows the feedback was heard",
-"It reduces the work for HR",
-"It improves the next year’s scores automatically"
+"Because it is legally required in the UK",
+"Because honesty about weak spots builds trust",
+"Because it reduces the reporting work for HR",
+"Because it raises next year’s scores automatically"
 ],
 "a": 1,
 "en": "Sharing the hard parts signals honesty. People already know the weak spots; hiding them makes leadership look out of touch. Pair the results with a few clear priorities and owners.",
@@ -574,10 +574,10 @@
 "c": "A team’s scores are excellent, but one comment says “people are afraid to disagree with our manager”.",
 "q": "How should you treat this?",
 "o": [
-"Ignore it; one comment is not data",
-"Remove it from the report",
-"Note it as a possible signal and look for related evidence (speak-up items, turnover, other channels)",
-"Tell the manager who wrote it"
+"Ignore it, because one comment is not data",
+"Treat it as a signal and look for related evidence",
+"Remove it so the team’s results are not distorted",
+"Ask the manager to find out who wrote it"
 ],
 "a": 2,
 "en": "High scores can sometimes reflect fear rather than satisfaction. One comment isn’t proof, but check speak-up and psychological safety items and other signals before deciding.",
@@ -589,10 +589,10 @@
 "c": "You are asked to design listening for a new hybrid working policy.",
 "q": "Which plan is strongest?",
 "o": [
-"One question in next year’s annual survey",
-"A short baseline pulse, a follow-up after three months, and a few focus groups with different groups such as parents and new joiners",
-"Ask managers what their teams think",
-"Monitor office badge data only"
+"One new question in next year’s annual survey",
+"A baseline pulse, a follow-up and some focus groups",
+"Ask managers to report what their teams think",
+"Track office badge data before and after the change"
 ],
 "a": 1,
 "en": "Change needs a before-and-after view plus depth. A baseline, a follow-up and targeted qualitative work show both the trend and the why, including impacts on groups that might be missed in averages.",
@@ -605,9 +605,9 @@
 "q": "What is the main risk?",
 "o": [
 "Managers will ask for higher salaries",
-"Managers may pressure teams to score high, so results stop being honest",
-"The survey will take longer",
-"It is illegal in the UK"
+"Managers may push teams for high scores",
+"The survey will have to run more often",
+"Managers will stop reading the results"
 ],
 "a": 1,
 "en": "When a measure becomes a target, it stops being a good measure. Tying ratings directly to scores invites gaming. A better approach is to assess whether managers discussed results and followed through on actions.",
@@ -619,10 +619,10 @@
 "c": "Your frontline warehouse staff rarely use email and work in shifts.",
 "q": "What is the best way to reach them?",
 "o": [
-"Send the survey link by email",
-"QR codes on posters and payslips, kiosks or tablets on site, and time in shift to complete it",
-"Only survey their team leaders",
-"Skip them; office staff are representative"
+"Send the survey link by email and text",
+"QR codes, on-site kiosks and time in shift",
+"Survey only their team leaders on their behalf",
+"Leave them out; office staff are representative"
 ],
 "a": 1,
 "en": "Access is the biggest barrier for non-desk workers. Make it easy and paid: QR codes, shared devices, paper where needed, and site managers who explain why it matters.",
@@ -634,10 +634,10 @@
 "c": "Engagement fell sharply right after a restructuring was announced.",
 "q": "How should you present this to leadership?",
 "o": [
-"As proof the restructuring was wrong",
-"As an expected reaction to change, with the specific concerns raised and what would help",
-"Leave it out of the report",
-"Delay sharing until scores recover"
+"As proof that the restructuring was a mistake",
+"As an expected reaction, with specific concerns",
+"Leave it out until the change has settled",
+"Wait and share it once scores recover"
 ],
 "a": 1,
 "en": "Dips after big change are common. Leaders need context and specifics: which concerns (job security, clarity, workload), in which groups, and what communications or support would address them.",
@@ -650,9 +650,9 @@
 "q": "What scales best?",
 "o": [
 "One-to-one meetings with every manager",
-"Self-serve dashboards, a short guide and template for team conversations, plus focused support for teams with the biggest issues",
-"Email all managers the raw data",
-"Wait until next quarter"
+"Self-serve tools plus focused support where needed",
+"Email every manager the raw data file",
+"A single all-manager webinar, then no follow-up"
 ],
 "a": 1,
 "en": "You can’t coach everyone personally. Give every manager simple tools and a clear next step, and spend your own time where the need is greatest — very low scores, large drops or big teams.",
@@ -664,10 +664,10 @@
 "c": "A new EX platform vendor promises AI that ‘predicts who will resign’.",
 "q": "What is the most important question to ask first?",
 "o": [
-"How fast the dashboard loads",
-"What data it uses, how accurate it is, and how people would be told and protected",
-"Whether it has a mobile app",
-"How many colours the charts use"
+"How quickly the dashboards load",
+"What data it uses and how accurate it is",
+"Whether it integrates with Microsoft Teams",
+"How many other companies already use it"
 ],
 "a": 1,
 "en": "Predicting individual resignations raises accuracy, fairness and privacy issues, and may fall under the EU AI Act as high-risk if used in the EU. Ask about data sources, validation, bias testing and transparency before anything else.",
@@ -679,10 +679,10 @@
 "c": "Results show women in one division score 10 points lower on ‘fair promotion decisions’ than men.",
 "q": "What is the best next step?",
 "o": [
-"Assume it is just perception",
-"Check the gap’s size and group sizes, compare with actual promotion data, and share with the division’s leaders",
-"Publish it company-wide immediately",
-"Remove the question"
+"Assume it reflects perception rather than reality",
+"Check group sizes and compare with promotion data",
+"Publish the result company-wide straight away",
+"Remove the question next year to avoid tension"
 ],
 "a": 1,
 "en": "Pair perception data with hard data (promotion rates, time in grade). If both show a gap, it’s a strong case for action; if not, transparency about the process may be the fix. Watch group sizes for confidentiality.",
@@ -694,10 +694,10 @@
 "c": "Your annual survey has 85 questions and completion takes about 25 minutes.",
 "q": "What is the best way to shorten it?",
 "o": [
-"Cut questions at random",
-"Keep items that feed the index, the key drivers and planned decisions; drop the rest or move them to pulses",
-"Remove all open comments",
-"Keep only the first 20 questions"
+"Cut questions at random until it takes ten minutes",
+"Keep items that feed the index, drivers or decisions",
+"Remove all the open comment questions to save time",
+"Keep only the first 20 questions that people see"
 ],
 "a": 1,
 "en": "Review each item: does it feed the engagement index, does it drive outcomes, or will someone act on it? Items that do none of these can go. Keep trend items where possible so year-on-year comparison survives.",
@@ -709,9 +709,9 @@
 "c": "A culture champion network of 100 people has lost energy; attendance at meetings has halved.",
 "q": "What is most likely to help?",
 "o": [
-"Make attendance mandatory",
-"Give champions a clear role, real tasks linked to survey results, and visible recognition from leaders",
-"Replace all champions",
+"Make attendance at meetings mandatory",
+"Give champions a clear role and real tasks",
+"Replace the whole network with new volunteers",
 "Send meeting invites more often"
 ],
 "a": 1,
@@ -724,10 +724,10 @@
 "c": "Scores improved by 2 points this year. A director wants to announce ‘a big improvement’.",
 "q": "What should you check first?",
 "o": [
-"Whether 2 points is meaningful given the sample size and normal year-to-year movement",
-"Whether the director is senior enough",
-"Whether the font is right",
-"Nothing; any increase is good news"
+"Whether 2 points is beyond normal variation",
+"Whether the director owns the improvement",
+"Whether the benchmark also went up",
+"Whether every team improved by 2 points"
 ],
 "a": 0,
 "en": "Small changes can be noise. Check the margin of error and how much scores usually move. If it isn’t meaningful, say ‘stable’ — overclaiming hurts credibility when it reverses next year.",
@@ -739,10 +739,10 @@
 "c": "An onboarding survey shows new joiners at 3 months feel welcomed but unclear about what is expected of them.",
 "q": "Which action fits best?",
 "o": [
-"Shorten the welcome event",
-"Add clear 30-60-90 day goals and a manager check-in in the first month",
-"Remove the onboarding survey",
-"Give new joiners a gift"
+"Make the welcome event shorter and more focused",
+"Set 30-60-90 day goals and early manager check-ins",
+"Remove the 3-month onboarding survey",
+"Give new joiners a welcome gift"
 ],
 "a": 1,
 "en": "The data points to clarity, not culture. Structured early goals and regular manager check-ins address role clarity, which is strongly linked to early engagement and retention.",
@@ -754,10 +754,10 @@
 "c": "Leadership asks whether to switch the annual survey to quarterly pulses.",
 "q": "Which point is most important to raise?",
 "o": [
-"Pulses are always better",
-"More frequent surveys only help if teams can act between them; otherwise they add fatigue",
-"Quarterly pulses are cheaper",
-"Annual surveys are outdated, so switch immediately"
+"Pulses are always better than annual surveys",
+"Frequency only helps if teams can act in between",
+"Quarterly pulses are cheaper to run",
+"Annual surveys are outdated, so switch now"
 ],
 "a": 1,
 "en": "Frequency should match the organisation’s ability to act. If action cycles take months, quarterly pulses just measure the same problems. Many organisations keep an annual census plus short targeted pulses.",
@@ -769,10 +769,10 @@
 "c": "An employee writes in a survey comment that they are being harassed by a colleague, giving details.",
 "q": "What should you do?",
 "o": [
-"Treat it as normal feedback and include it in the themes",
-"Follow the agreed escalation process for serious concerns, which the survey’s privacy notice should explain",
+"Include it in the themes like any other comment",
+"Follow the agreed escalation process",
 "Contact the employee directly using HR data",
-"Delete the comment"
+"Delete the comment to protect the colleague"
 ],
 "a": 1,
 "en": "Surveys should have a clear, published process for serious disclosures (harassment, safety, self-harm). Follow it rather than improvising, and remind people of proper speak-up channels in results communications.",
@@ -784,10 +784,10 @@
 "c": "A global survey shows Japan scores far below other countries on most items.",
 "q": "What is the most likely explanation to consider first?",
 "o": [
-"Japanese employees are much less engaged",
-"Cultural response styles — some cultures avoid extreme answers — so compare with country norms",
-"The translation is wrong",
-"The data is corrupted"
+"Japanese employees are much less engaged than others",
+"Cultural response styles differ; use country norms",
+"The Japanese translation of the survey is probably wrong",
+"The Japan data file was probably corrupted in transfer"
 ],
 "a": 1,
 "en": "Response styles differ by culture: some countries rarely choose ‘strongly agree’. Country benchmarks and within-country trends are fairer than comparing raw scores across countries.",
@@ -829,10 +829,10 @@
 "c": "<table class=\"dt\"><tr><th>Year</th><th>Favourable</th><th>Responses</th></tr><tr><td>2025</td><td>64%</td><td>4,200</td></tr><tr><td>2026</td><td>66%</td><td>2,100</td></tr></table>",
 "q": "Which conclusion is most careful?",
 "o": [
-"Engagement clearly improved",
-"Scores are up slightly, but responses halved — check who stopped answering before claiming improvement",
-"Engagement fell because fewer people answered",
-"The 2026 survey was better designed"
+"Engagement clearly improved by 2 points",
+"Responses halved, so check who stopped answering",
+"Engagement fell, because fewer people answered",
+"The 2026 survey must have been better designed"
 ],
 "a": 1,
 "en": "A 2-point rise with half the respondents could simply mean less engaged people stopped responding (non-response bias). Compare respondent profiles across the two years first.",
@@ -845,8 +845,8 @@
 "q": "Which statement does the data support?",
 "o": [
 "One-to-ones cause higher engagement",
-"Regular one-to-ones and higher engagement go together; other factors such as better managers could explain both",
-"One-to-ones have no effect",
+"They go together, but other factors may explain both",
+"One-to-ones have no effect on engagement",
 "Low engagement causes managers to skip one-to-ones"
 ],
 "a": 1,
@@ -859,10 +859,10 @@
 "c": "<table class=\"dt\"><tr><th>Item</th><th>Score</th><th>Link to engagement</th></tr><tr><td>Pay is fair</td><td>48%</td><td>Low</td></tr><tr><td>Career growth</td><td>52%</td><td>High</td></tr><tr><td>Tools</td><td>81%</td><td>High</td></tr></table>",
 "q": "Which is the best priority for action?",
 "o": [
-"Pay is fair — it has the lowest score",
-"Career growth — it is both low and strongly linked to engagement",
-"Tools — it has a high link",
-"All three equally"
+"Pay — it has the lowest score of the three",
+"Career growth — low and strongly linked",
+"Tools — it has a strong link to engagement",
+"All three equally, to keep everyone happy"
 ],
 "a": 1,
 "en": "The best focus areas combine a low score with a strong link to the outcome. Pay is lowest but moves engagement less here; tools are already strong. Career growth is the clear priority.",
@@ -889,10 +889,10 @@
 "c": "<table class=\"dt\"><tr><th></th><th>Responses</th><th>Favourable</th></tr><tr><td>Team A</td><td>6</td><td>50%</td></tr><tr><td>Team B</td><td>120</td><td>70%</td></tr></table>",
 "q": "Which reading is most sensible?",
 "o": [
-"Team A has a serious problem",
-"Team A’s result rests on 6 people, so one person changing their answer moves it about 17 points — treat it with care",
-"Team B is less engaged",
-"The two teams are the same"
+"Team A has a serious engagement problem",
+"Six responses swing a lot; treat it with care",
+"Team B is less engaged than Team A",
+"The two results cannot be compared at all"
 ],
 "a": 1,
 "en": "With 6 responses, each person is about 17% of the score. Small-group results swing a lot from year to year; use them for conversation, not firm conclusions.",
@@ -904,10 +904,10 @@
 "c": "Last year, the 10 lowest-scoring teams got extra support. This year all 10 improved by 8 points on average.",
 "q": "Why should you be careful before crediting the support?",
 "o": [
-"Because 8 points is too small",
-"Because very low scores tend to move back toward the average anyway (regression to the mean)",
-"Because support never works",
-"Because the survey changed"
+"Because an 8-point change is too small to matter",
+"Because extreme scores tend to drift back anyway",
+"Because extra support rarely changes anything",
+"Because the questions changed between years"
 ],
 "a": 1,
 "en": "Groups picked for extreme scores often look better next time even without help, partly because some of the low score was bad luck. Compare with similar low-scoring teams that got no support.",
@@ -919,10 +919,10 @@
 "c": "<table class=\"dt\"><tr><th>Group</th><th>2025</th><th>2026</th></tr><tr><td>Managers</td><td>78%</td><td>79%</td></tr><tr><td>Non-managers</td><td>62%</td><td>63%</td></tr><tr><td>All</td><td>66%</td><td>65%</td></tr></table>",
 "q": "Both groups went up but the total went down. What explains it?",
 "o": [
-"A calculation error",
-"The mix changed: the share of non-managers (who score lower) grew",
-"Managers answered twice",
-"Rounding"
+"A calculation error in the overall figure",
+"The share of lower-scoring non-managers grew",
+"Managers were counted twice in the total",
+"Rounding in each group’s percentages"
 ],
 "a": 1,
 "en": "This is Simpson’s paradox. If the workforce shifted toward the lower-scoring group, the overall average can fall even when every group improves. Always check composition changes.",
@@ -934,10 +934,10 @@
 "c": "A survey of 400 people out of 5,000 shows 60% favourable. The margin of error is about ±5 points.",
 "q": "Last year it was 57%. What can you say?",
 "o": [
-"Engagement rose by 3 points",
-"The change is within the margin of error, so it may not be a real change",
-"Engagement definitely fell",
-"The survey is invalid"
+"Engagement rose by 3 points this year",
+"The change is within the margin of error",
+"Engagement definitely fell compared with last year",
+"The sample is far too small to report anything"
 ],
 "a": 1,
 "en": "A 3-point change with about ±5 points of uncertainty could just be sampling noise. Report it as ‘broadly stable’ unless other evidence points the same way.",
@@ -949,10 +949,10 @@
 "c": "Exit survey: 70% of leavers rated their manager ‘good’ or ‘very good’.",
 "q": "What is the main limitation of this figure?",
 "o": [
-"70% is too high to be real",
-"Only leavers are asked, and people leaving may be polite; it says little about why others stay",
-"Exit surveys are illegal",
-"It should be 100%"
+"70% is too high to be believable",
+"It covers only leavers, who may be polite",
+"Exit surveys don’t count towards engagement",
+"It should be compared with 100%"
 ],
 "a": 1,
 "en": "Exit data is a biased slice: leavers may soften criticism, and it lacks comparison with stayers. Look at the same item for current employees and in stay interviews.",
@@ -979,10 +979,10 @@
 "c": "Engagement in a division is 71%. The company is 68% and the external benchmark is 74%.",
 "q": "How would you best summarise the division?",
 "o": [
-"Excellent — above company",
-"Poor — below benchmark",
-"Above the company average but 3 points below the external benchmark",
-"Exactly average"
+"Excellent — clearly ahead of the company",
+"Above the company but below the benchmark",
+"Poor — clearly behind the benchmark",
+"Exactly in line with the company"
 ],
 "a": 2,
 "en": "Give both comparisons so leaders see the full picture: ahead internally, with room to grow against the market. Choosing only one comparison can make the story too rosy or too harsh.",
@@ -994,10 +994,10 @@
 "c": "Response rate is 82% at head office and 31% in stores. Overall it is 58%.",
 "q": "What is the biggest risk in the overall results?",
 "o": [
-"Head office views dominate, so store issues may be underrepresented",
-"The overall number is wrong",
-"Stores are more engaged",
-"Head office answered twice"
+"Head office views dominate the total",
+"The overall number is calculated wrongly",
+"Stores are probably more engaged",
+"Head office staff answered twice"
 ],
 "a": 0,
 "en": "When one group responds far more, the overall picture leans toward its views. Report results by segment, and consider weighting or targeted follow-up in stores.",
@@ -1009,10 +1009,10 @@
 "c": "Open comments: 300 mention workload, 40 mention pay. 1,500 people responded.",
 "q": "What can you say about workload?",
 "o": [
-"80% of employees think workload is too high",
-"Workload is the most common theme, mentioned in 20% of responses",
-"Workload is not an issue",
-"Pay matters more than workload"
+"80% of employees think their workload is too high",
+"It is the top theme, raised by 20% of respondents",
+"Workload is not an issue for most of the workforce",
+"Pay clearly matters more than workload to employees"
 ],
 "a": 1,
 "en": "300 ÷ 1,500 = 20% of respondents mentioned it. Comment counts show what is top of mind, not the share of everyone who agrees — check the rated workload item too.",
@@ -1024,10 +1024,10 @@
 "c": "<table class=\"dt\"><tr><th>Tenure</th><th>Intent to stay</th></tr><tr><td>&lt; 1 year</td><td>74%</td></tr><tr><td>1–3 years</td><td>58%</td></tr><tr><td>3+ years</td><td>77%</td></tr></table>",
 "q": "Where is the clearest retention risk?",
 "o": [
-"New joiners under 1 year",
+"New joiners with less than a year",
 "People with 1–3 years’ tenure",
-"People with 3+ years",
-"No risk"
+"People with 3 or more years",
+"No group shows a clear risk"
 ],
 "a": 1,
 "en": "The dip at 1–3 years is a common pattern: the honeymoon is over and growth questions start. Look at career and development items for this group.",
@@ -1039,10 +1039,10 @@
 "c": "A pulse survey of 300 randomly chosen employees (out of 6,000) shows 55% favourable on ‘change is well managed’.",
 "q": "Is a sample of 300 enough to estimate company-wide opinion?",
 "o": [
-"No, you need at least half the workforce",
-"Yes — a random sample of 300 gives a margin of error of roughly ±6 points, fine for a company-wide view",
-"Only if all 300 are managers",
-"No sample can ever be trusted"
+"No — you need at least half the workforce",
+"Yes — roughly ±6 points for a company view",
+"Only if the 300 are spread equally by team",
+"No — samples can’t be trusted for this"
 ],
 "a": 1,
 "en": "For a company-wide estimate, sample size matters more than the share of the workforce. Around 300 random responses give roughly ±6 points. It is not enough for team-level results, though.",
@@ -1054,9 +1054,9 @@
 "c": "Scores by grade: Directors 81%, Managers 72%, Analysts 63%. The report headline says ‘Engagement is 66%’.",
 "q": "What is the most useful thing to add?",
 "o": [
-"Nothing; the headline is enough",
-"The grade breakdown, since the gap between senior and junior staff is the real story",
-"Last year’s font choices",
+"Nothing — the headline is enough",
+"The breakdown by grade",
+"Last year’s overall score only",
 "Only the directors’ score"
 ],
 "a": 1,
@@ -1069,10 +1069,10 @@
 "c": "Engagement rose from 60% to 68% in a year. In the same year, 20% of the least engaged team members left.",
 "q": "What should you consider?",
 "o": [
-"The improvement is entirely due to new initiatives",
-"Part of the rise may come from who left, not from people feeling better",
-"Leavers don’t affect scores",
-"The survey was too easy"
+"The rise is entirely due to the new initiatives",
+"Part of the rise may come from who left",
+"Leavers don’t affect year-on-year scores",
+"The questions must have become easier"
 ],
 "a": 1,
 "en": "This is a survivorship effect. If disengaged people left, the average of those remaining rises even if nobody’s experience changed. Track the same people over time, if your data allows it, to separate the effects.",
@@ -1084,10 +1084,10 @@
 "c": "<table class=\"dt\"><tr><th>Item</th><th>You</th><th>Benchmark</th></tr><tr><td>Wellbeing support</td><td>70%</td><td>64%</td></tr><tr><td>Workload is manageable</td><td>55%</td><td>63%</td></tr></table>",
 "q": "Which story fits best?",
 "o": [
-"Wellbeing is fine; no action needed",
-"Support is above market but workload is well below — support may be treating the symptom, not the cause",
-"Both are below benchmark",
-"Workload is above benchmark"
+"Wellbeing is fine, so no action is needed",
+"Support is strong but may not fix workload",
+"Both items are below the benchmark",
+"Workload is better than the benchmark"
 ],
 "a": 1,
 "en": "Good wellbeing programmes can’t fully offset unmanageable workload. The contrast suggests looking at demands — resourcing, priorities, meeting load — not just adding more support.",
@@ -1126,10 +1126,10 @@
 "k": "pl",
 "q": "From 6 April 2026, what changed for Statutory Sick Pay (SSP)?",
 "o": [
-"It was abolished",
-"It is paid from the first day of sickness and the lower earnings limit was removed",
-"It doubled in value",
-"It only applies after four weeks"
+"It was abolished and replaced by employer schemes",
+"It is paid from day one, with no lower earnings limit",
+"It doubled in value for all employees",
+"It now starts only after four weeks of sickness"
 ],
 "a": 1,
 "en": "The three ‘waiting days’ were removed, so SSP is payable from day one, and the lower earnings limit was removed so low earners qualify too.",
@@ -1154,10 +1154,10 @@
 "k": "pl",
 "q": "From 30 October 2026, what must employers do to prevent sexual harassment at work?",
 "o": [
-"Nothing new",
-"Take ‘all reasonable steps’ to prevent it, including not permitting harassment by third parties such as clients",
-"Only respond when a complaint is made",
-"Appoint an external investigator for every complaint"
+"Respond only once a formal complaint is made",
+"Take ‘all reasonable steps’, including on third parties",
+"Appoint an external investigator for every complaint",
+"Run harassment training once every three years"
 ],
 "a": 1,
 "en": "The 2024 duty to take ‘reasonable steps’ was strengthened to ‘all reasonable steps’, and employers must not permit third-party harassment (for example by customers). Risk assessments, training and clear reporting routes matter.",
@@ -1182,10 +1182,10 @@
 "k": "pl",
 "q": "What does the Employment Rights Act 2025 say about non-disclosure agreements (NDAs)?",
 "o": [
-"All NDAs are banned",
-"Terms that stop workers speaking out about harassment or discrimination become void",
-"NDAs must be approved by a tribunal",
-"Nothing changes"
+"All NDAs in employment contracts are banned outright",
+"Clauses that silence harassment or discrimination are void",
+"Every new NDA must be approved by an employment tribunal",
+"NDAs can now last for a maximum of two years only"
 ],
 "a": 1,
 "en": "Clauses that try to prevent workers from disclosing harassment or discrimination become void (expected by January 2027). Ordinary confidentiality, such as trade secrets, is not affected.",
@@ -1210,10 +1210,10 @@
 "k": "pl",
 "q": "What changed for the maximum protective award in collective redundancy from April 2026?",
 "o": [
-"It was abolished",
-"It doubled from 90 to 180 days’ pay",
-"It fell to 30 days",
-"It became unlimited"
+"It was abolished completely",
+"It doubled to 180 days’ pay",
+"It was cut to 30 days’ pay",
+"It became unlimited in amount"
 ],
 "a": 1,
 "en": "If an employer fails to consult properly on collective redundancies, a tribunal can now award up to 180 days’ pay per employee, up from 90.",
@@ -1224,10 +1224,10 @@
 "k": "pl",
 "q": "What is the Fair Work Agency, set up in April 2026?",
 "o": [
-"A trade union",
-"A single enforcement body for employment rights such as minimum wage, holiday pay and SSP",
-"A new tribunal for discrimination cases",
-"A recruitment agency for the public sector"
+"A new trade union that represents low-paid workers",
+"A single body enforcing rights like holiday pay and SSP",
+"A new tribunal that hears only discrimination cases",
+"An agency that checks right-to-work and visa documents"
 ],
 "a": 1,
 "en": "The Fair Work Agency brings existing enforcement bodies together and takes on enforcement of rights such as holiday pay and statutory sick pay.",
@@ -1294,10 +1294,10 @@
 "k": "pl",
 "q": "Which use of AI at work is prohibited under the EU AI Act (since February 2025)?",
 "o": [
-"Chatbots for HR questions",
-"Emotion recognition in the workplace, except for medical or safety reasons",
-"Scheduling shifts",
-"Translating documents"
+"HR chatbots that answer employees’ policy questions",
+"Emotion recognition, except for medical or safety uses",
+"Automated shift scheduling based on past demand",
+"Translating HR documents and policies with AI"
 ],
 "a": 1,
 "en": "Inferring employees’ emotions from biometric data (for example facial expressions or voice) is banned in workplaces, apart from medical or safety uses. This matters for some ‘sentiment’ tools that analyse video or voice.",
@@ -1308,10 +1308,10 @@
 "k": "pl",
 "q": "Under GDPR, why is consent usually a weak legal basis for processing employee data?",
 "o": [
-"Employees can’t give consent",
-"The power imbalance means consent may not be freely given",
-"Consent forms are too long",
-"Consent only applies to customers"
+"Employees can’t legally give consent to anything",
+"The power imbalance means it may not be free",
+"Consent forms are usually too long to be valid",
+"Consent applies only to customer data, not staff"
 ],
 "a": 1,
 "en": "Because employees may feel they can’t say no to their employer, regulators see consent as rarely ‘freely given’ at work. Employers usually rely on legitimate interests or legal obligation instead, with a clear privacy notice.",
@@ -1322,10 +1322,10 @@
 "k": "pl",
 "q": "Is pseudonymised survey data (names replaced by an ID that can be linked back) still personal data under GDPR?",
 "o": [
-"No, it is anonymous",
-"Yes, because it can still be linked to individuals",
-"Only if it includes salaries",
-"Only in the EU, not the UK"
+"No — it counts as anonymous data",
+"Yes — it can still be linked to people",
+"Only if it also includes salary data",
+"Only in the EU, not in the UK"
 ],
 "a": 1,
 "en": "Pseudonymised data is still personal data because re-identification is possible. Only truly anonymised data, where people can no longer be identified, falls outside data protection law.",
@@ -1336,10 +1336,10 @@
 "k": "pl",
 "q": "Which of these is ‘special category’ data under UK and EU GDPR?",
 "o": [
-"Job title",
-"Salary",
+"Job title and grade",
+"Salary and bonus",
 "Trade union membership",
-"Office location"
+"Performance rating"
 ],
 "a": 2,
 "en": "Special category data includes racial or ethnic origin, religious beliefs, health, sex life or sexual orientation, trade union membership, political opinions, genetic and biometric data. Diversity questions in surveys need extra safeguards.",
@@ -1350,10 +1350,10 @@
 "k": "pl",
 "q": "When should an organisation run a Data Protection Impact Assessment (DPIA)?",
 "o": [
-"Only after a data breach",
-"Before processing that is likely to result in high risk to people, such as new employee monitoring",
-"Once every ten years",
-"Only for customer data"
+"Only after a data breach has already happened",
+"Before high-risk processing, such as new monitoring",
+"Once every year for every HR system in use",
+"Only when the processing involves customer data"
 ],
 "a": 1,
 "en": "A DPIA is required before high-risk processing — for example new monitoring tools, large-scale special category data or innovative technology like AI analytics on employees.",
@@ -1364,10 +1364,10 @@
 "k": "pl",
 "q": "Under the EU Pay Transparency Directive, what triggers a joint pay assessment?",
 "o": [
-"Any pay gap at all",
-"A gender pay gap of at least 5% in a worker category that the employer can’t justify and doesn’t fix within six months",
-"A gap of 20% or more",
-"A complaint from a union"
+"Any gender pay gap at all, however small, in any category",
+"An unjustified gap of 5% or more not fixed within six months",
+"A gap of 20% or more across the whole company’s workforce",
+"A formal complaint about pay from a recognised trade union"
 ],
 "a": 1,
 "en": "If reporting shows an unexplained gap of 5% or more in any category of workers, and it isn’t remedied within six months, the employer must carry out a joint pay assessment with worker representatives.",
@@ -1392,10 +1392,10 @@
 "k": "pl",
 "q": "What is Carer’s Leave in Great Britain (since April 2024)?",
 "o": [
-"Two weeks’ paid leave",
-"Up to one week of unpaid leave a year to care for a dependant with a long-term care need, from day one",
-"Unlimited unpaid leave",
-"Leave only for parents of newborns"
+"Two weeks of paid leave per year",
+"Up to one week of unpaid leave a year, from day one",
+"Unlimited unpaid leave after one year’s service",
+"Paid leave only for parents of newborns"
 ],
 "a": 1,
 "en": "Employees can take up to one week of unpaid leave in any 12 months to provide or arrange care for a dependant with a long-term care need, in days or half-days.",
@@ -1406,10 +1406,10 @@
 "k": "pl",
 "q": "When do the Employment Rights Act’s new restrictions on ‘fire and rehire’ take effect?",
 "o": [
-"April 2026",
-"March 2027 (after being pushed back)",
-"They took effect at Royal Assent",
-"2030"
+"April 2026, with the first wave",
+"March 2027, after being pushed back",
+"At Royal Assent in December 2025",
+"Not before 2030, after a consultation"
 ],
 "a": 1,
 "en": "Originally expected in October 2026, the fire-and-rehire protections were moved back and are now scheduled for March 2027 in the government’s timeline.",
@@ -1880,10 +1880,10 @@
 "k": "pa",
 "q": "How is the absence (sickness) rate usually calculated?",
 "o": [
-"Days lost to absence ÷ total working days available × 100",
-"Number of people absent ÷ headcount",
-"Sick days ÷ 365",
-"Absent days ÷ number of managers"
+"Days lost ÷ working days available × 100",
+"People off sick ÷ total headcount × 100",
+"Sick days in the year ÷ 365 days × 100",
+"Absence spells ÷ total headcount × 100"
 ],
 "a": 0,
 "en": "Absence rate = working days lost ÷ working days available in the period × 100. Many teams also use the Bradford Factor (S² × D), which weights frequent short absences more heavily than one long absence.",
@@ -1909,10 +1909,10 @@
 "k": "pa",
 "q": "What does ‘time to fill’ measure in recruitment?",
 "o": [
-"Days from a job being approved or opened to an offer being accepted",
-"Days from offer acceptance to the start date",
-"Hours an interviewer spends per candidate",
-"Days until a new hire passes probation"
+"From a job opening to an offer being accepted",
+"From offer acceptance to the start date",
+"From first interview to the final interview",
+"From start date to passing probation"
 ],
 "a": 0,
 "en": "Time to fill runs from requisition approval (or posting) to offer acceptance. ‘Time to hire’ is often defined from when the candidate entered the process to acceptance, so define terms clearly before comparing companies.",
@@ -1924,9 +1924,9 @@
 "q": "Which is the best description of ‘quality of hire’?",
 "o": [
 "How quickly a role was filled",
-"How much value new hires add, often measured by early performance, retention and hiring-manager ratings",
-"The number of applicants per role",
-"The cost per hire"
+"The value new hires add in their first year",
+"The number of qualified applicants per role",
+"The total cost of filling a role"
 ],
 "a": 1,
 "en": "There is no single standard. Common ingredients are first-year performance ratings, 12-month retention, time to productivity and hiring-manager satisfaction. It is harder to measure than speed or cost, but more meaningful.",
@@ -1966,10 +1966,10 @@
 "k": "pa",
 "q": "What is the internal mobility (or internal fill) rate?",
 "o": [
-"The share of open roles filled by existing employees",
+"The share of roles filled by existing employees",
 "The share of employees working remotely",
-"How often people change desks",
-"The share of leavers who return"
+"The share of staff who change team each year",
+"The share of leavers who later return"
 ],
 "a": 0,
 "en": "Internal fill rate = roles filled internally ÷ all roles filled. A higher rate usually signals real career paths, and it links to retention and engagement with growth items in surveys.",
@@ -1980,10 +1980,10 @@
 "k": "pa",
 "q": "An attrition model predicts who will leave. Only 5% of employees actually leave each year. A model that says ‘nobody leaves’ is 95% accurate. What does this show?",
 "o": [
-"The model is excellent",
-"Accuracy is misleading when classes are imbalanced; look at precision and recall for leavers",
-"Attrition can’t be modelled",
-"You need more employees"
+"The model is excellent and ready to use",
+"Accuracy misleads when outcomes are rare",
+"Attrition can’t be modelled at all",
+"The data set needs more employees"
 ],
 "a": 1,
 "en": "With rare outcomes, a useless model can still have high accuracy. Recall (how many real leavers it catches) and precision (how many flagged people really leave) tell you whether it’s useful.",
@@ -2023,10 +2023,10 @@
 "k": "pa",
 "q": "What is the difference between an unadjusted and an adjusted gender pay gap?",
 "o": [
-"There is none",
-"Unadjusted compares all men and women overall; adjusted compares like with like, controlling for factors such as role, grade and location",
-"Adjusted includes bonuses; unadjusted doesn’t",
-"Unadjusted is only for the public sector"
+"There is no real difference between the two measures",
+"Raw overall gap vs gap for similar roles and grades",
+"Adjusted includes bonuses, while unadjusted doesn’t",
+"Unadjusted is only used for public-sector reporting"
 ],
 "a": 1,
 "en": "The unadjusted (‘raw’) gap reflects differences in who holds which jobs. The adjusted gap shows what remains for similar work. Both matter: the raw gap points to representation issues, the adjusted gap to possible unequal pay.",
@@ -2039,9 +2039,9 @@
 "q": "Which statement is true?",
 "o": [
 "Women earn more on both mean and median",
-"Women’s mean is higher, but men’s median is higher",
+"Women’s mean is higher; men’s median is higher",
 "Men earn more on both mean and median",
-"Both groups are equal"
+"Men’s mean is higher; women’s median is higher"
 ],
 "a": 1,
 "en": "Women’s mean is £45k (one high earner pulls it up) and their median is £35k. Men’s mean is £36k and median £36k. This is why UK gender pay gap reports show both mean and median.",
@@ -2052,10 +2052,10 @@
 "k": "pa",
 "q": "What is a ‘compa-ratio’?",
 "o": [
-"An employee’s pay divided by the midpoint of their pay range",
+"Pay divided by the pay range midpoint",
 "The ratio of men to women in a team",
 "Bonus divided by base salary",
-"The CEO’s pay divided by median pay"
+"CEO pay divided by median pay"
 ],
 "a": 0,
 "en": "Compa-ratio = salary ÷ range midpoint. 1.00 means paid at the midpoint; 0.90 means 10% below. Comparing average compa-ratios across groups is a quick first check in pay equity work.",
@@ -2066,10 +2066,10 @@
 "k": "pa",
 "q": "What is the purpose of a control group when testing an HR initiative, such as a new manager training?",
 "o": [
-"To make the study cheaper",
-"To show what would have happened without the initiative, so its effect can be separated from other changes",
-"To include only top performers",
-"To avoid collecting data"
+"To make the study cheaper to run",
+"To show what would have happened anyway",
+"To focus the study on top performers",
+"To keep the results confidential"
 ],
 "a": 1,
 "en": "Without a comparison group, any change might be due to other factors (a reorganisation, a pay rise, the economy). Comparing trained and similar untrained teams gives a much fairer estimate of the effect.",
@@ -2095,10 +2095,10 @@
 "k": "pa",
 "q": "Why is random assignment the gold standard for testing an intervention?",
 "o": [
-"It is the cheapest method",
-"It makes the groups similar on average in every way, so differences in results can be attributed to the intervention",
-"It guarantees a big effect",
-"It removes the need for data"
+"It is the cheapest and fastest method",
+"It balances the groups in every way on average",
+"It guarantees the intervention will work",
+"It removes the need to collect baseline data"
 ],
 "a": 1,
 "en": "Randomisation balances both known and unknown factors between groups. In HR, full randomisation isn’t always possible or fair, so staggered roll-outs or matched comparison groups are common alternatives.",
@@ -2109,10 +2109,10 @@
 "k": "pa",
 "q": "In strategic workforce planning, what is a ‘skills gap’ analysis?",
 "o": [
-"Counting how many people have degrees",
-"Comparing the skills the organisation will need in the future with the skills it has now, to plan hiring, training or redeployment",
-"Measuring the gap between pay grades",
-"Listing who hasn’t done mandatory training"
+"Counting how many employees hold university degrees",
+"Comparing future skill needs with current skills",
+"Measuring the pay gap between neighbouring grades",
+"Listing who hasn’t completed mandatory training"
 ],
 "a": 1,
 "en": "Workforce planning looks at future demand (from strategy) versus current supply (headcount, skills, retirements, attrition), then plans to build, buy, borrow or redeploy talent to close the gap.",
@@ -2138,10 +2138,10 @@
 "k": "pa",
 "q": "What is the main purpose of a people data governance framework?",
 "o": [
-"To slow down analysis",
-"To set clear rules on who can access which people data, for what purpose, with what safeguards",
-"To store all data forever",
-"To replace the HRIS"
+"To slow down analysis until it is approved",
+"To set rules on access, purpose and safeguards",
+"To keep all people data for as long as possible",
+"To replace the HR information system"
 ],
 "a": 1,
 "en": "Governance covers data ownership, access rights, data quality standards, retention and ethical review. It builds the trust that people analytics depends on, and supports GDPR compliance.",
@@ -2152,10 +2152,10 @@
 "k": "pa",
 "q": "A people analytics team wants to use employees’ email metadata to measure collaboration. Which step is most important before starting?",
 "o": [
-"Buy faster servers",
-"Assess the purpose, privacy impact and transparency (for example a DPIA), and decide how results will be aggregated",
-"Collect the data quietly to avoid influencing behaviour",
-"Only analyse senior leaders"
+"Buy faster servers to handle the data volume",
+"Assess purpose and privacy impact, e.g. a DPIA",
+"Collect the data quietly so behaviour isn’t biased",
+"Start with senior leaders’ email data only"
 ],
 "a": 1,
 "en": "Using digital exhaust raises privacy and trust risks. A clear purpose, a DPIA, aggregation to team level, and telling employees what is used and why are essential.",
@@ -2194,10 +2194,10 @@
 "k": "pa",
 "q": "A dashboard shows engagement on a bar chart whose y-axis starts at 60% instead of 0%. What is the risk?",
 "o": [
-"None",
-"Small differences look much bigger than they are",
-"The data becomes inaccurate",
-"It hides the benchmark"
+"There is no real risk",
+"Small differences look much bigger",
+"The underlying data becomes inaccurate",
+"The benchmark line is hidden"
 ],
 "a": 1,
 "en": "Bar lengths imply size from zero, so a truncated axis exaggerates gaps. For bars, start at zero; if you need to zoom in on small changes, a dot or line chart is more honest.",
@@ -2208,10 +2208,10 @@
 "k": "pa",
 "q": "What is the most common reason people analytics projects fail to have impact?",
 "o": [
-"The statistics are too simple",
-"They answer questions the business didn’t ask or can’t act on",
-"They use too few charts",
-"They take place in HR"
+"The statistics used are too simple to impress",
+"They don’t answer a real business question",
+"They use too few charts and visuals in reports",
+"They are run inside HR rather than in finance"
 ],
 "a": 1,
 "en": "Impact starts with a business question and a decision owner. Analysis that begins with ‘interesting data’ rather than a real problem often ends as a report nobody acts on.",
@@ -2223,9 +2223,9 @@
 "q": "A model finds that commute distance strongly predicts attrition. What is the most responsible use of this insight?",
 "o": [
 "Avoid hiring people who live far away",
-"Use it to shape policies such as hybrid working or travel support, not to screen individuals",
-"Share each person’s risk score with their manager",
-"Ignore it"
+"Use it to shape policy, not to screen people",
+"Share each person’s risk score with managers",
+"Ignore it, as commuting can’t be changed"
 ],
 "a": 1,
 "en": "Using a predictor to screen candidates could be unfair and may indirectly discriminate (for example by area or income). Using it to improve policies for everyone is both ethical and effective.",
@@ -2278,7 +2278,7 @@
 "k": "pt",
 "q": "Gallup estimates low engagement cost the world economy how much in lost productivity in 2025?",
 "o": [
-"About $10 trillion (around 9% of global GDP)",
+"About $10 trillion",
 "About $1 trillion",
 "About $100 billion",
 "About $50 trillion"
@@ -2292,9 +2292,9 @@
 "k": "pt",
 "q": "In Gallup’s 2026 report, how engaged were managers in ‘best-practice’ organisations compared with the global average of 22%?",
 "o": [
-"About 79% — nearly four times higher",
+"About 79%",
 "About 30%",
-"About 22% — the same",
+"About 22%",
 "About 50%"
 ],
 "a": 0,
@@ -2306,10 +2306,10 @@
 "k": "pt",
 "q": "Gallup reports about 20% of employees engaged worldwide, while the Perceptyx benchmark reports engagement around 81%. What best explains the gap?",
 "o": [
-"One of them must be wrong",
-"They measure different things in different populations: Gallup’s strict ‘engaged’ category in a random global sample vs percent favourable in organisations that run surveys",
-"Perceptyx only surveys managers",
-"Gallup only surveys unemployed people"
+"One of the two sources must simply be wrong",
+"Different definitions and different populations",
+"Perceptyx only surveys managers and executives",
+"Gallup only surveys people who are out of work"
 ],
 "a": 1,
 "en": "Always check definitions and samples before comparing benchmarks. Gallup classifies people as engaged, not engaged or actively disengaged from a world poll; vendor benchmarks usually report percent favourable across their client organisations, which tend to invest in listening.",
@@ -2320,10 +2320,10 @@
 "k": "pt",
 "q": "Perceptyx’s 2026 State of Employee Listening research describes a persistent ‘action gap’. Which pattern did it find?",
 "o": [
-"71% say results are shared, 59% say action plans are made, 51% say improvements followed",
-"90% see improvements after every survey",
-"Only 10% say results are shared",
-"Results sharing and improvement are both about 80%"
+"71% shared, 59% action plans, 51% improvement",
+"90% shared, 85% action plans, 80% improvement",
+"40% shared, 30% action plans, 20% improvement",
+"51% shared, 59% action plans, 71% improvement"
 ],
 "a": 0,
 "en": "About 20 points are lost between sharing results and visible change, and Perceptyx says this gap has held steady for five years. Source: Perceptyx, State of Employee Listening 2026.",
@@ -2362,10 +2362,10 @@
 "k": "pt",
 "q": "SurveyMonkey Trends 2027 looked at what organisations survey employees about. Which shift did it find?",
 "o": [
-"Engagement surveys fell 14% year on year, while surveys on skills training rose 151% and on AI tool access 78%",
-"Engagement surveys doubled",
-"All employee surveys stopped",
-"Only DEI surveys grew"
+"Engagement surveys down 14%; skills training surveys up 151%",
+"Engagement surveys up 151%; skills training surveys down 14%",
+"Engagement surveys doubled; AI surveys stayed flat",
+"All employee survey types fell by about 50%"
 ],
 "a": 0,
 "en": "HR is moving survey time from broad sentiment and culture toward workforce readiness: skills, training and AI. Supervisor-effectiveness surveys fell 54%. Source: SurveyMonkey Trends 2027 (October 2026).",
@@ -2376,10 +2376,10 @@
 "k": "pt",
 "q": "SurveyMonkey’s State of Surveys research tracked survey length over time. What did it find?",
 "o": [
-"Surveys got shorter: from about 13.2 questions on average in 2017 to 11 in 2023",
-"Surveys got twice as long",
-"Length stayed exactly the same",
-"Surveys grew from 11 to 20 questions"
+"Shorter: about 13 questions in 2017 to 11 in 2023",
+"Longer: about 11 questions in 2017 to 13 in 2023",
+"Shorter: about 30 questions in 2017 to 20 in 2023",
+"Unchanged at about 12 questions"
 ],
 "a": 0,
 "en": "The average number of questions fell by around 15% over six years. Shorter, more frequent and more focused surveys are the broad direction across the industry. Source: SurveyMonkey, State of Surveys.",
@@ -2390,10 +2390,10 @@
 "k": "pt",
 "q": "According to the Qualtrics 2026 Employee Experience Trends report, how did engagement differ at employers that increased listening in 2025?",
 "o": [
-"It was nearly twice as high as at employers that listened less",
-"It was lower, because of survey fatigue",
-"There was no difference",
-"It was 10% lower"
+"Nearly twice as high",
+"About 10% lower",
+"About the same",
+"About 5 points higher"
 ],
 "a": 0,
 "en": "Qualtrics found engagement nearly twice as high where employers increased listening, with intent to stay, inclusion and wellbeing also higher. This is a correlation: organisations that listen more may also differ in other ways. Source: Qualtrics, 2026 EX Trends.",
@@ -2404,10 +2404,10 @@
 "k": "pt",
 "q": "The Qualtrics 2026 EX Trends report compared types of organisational change. Which pattern did it find?",
 "o": [
-"Introducing new technology such as AI was linked to about +10 points of engagement; layoffs to about −7 points",
-"All change lowers engagement equally",
-"Layoffs raised engagement",
-"Change has no link to engagement"
+"New tech: about +10 points; layoffs: about −7",
+"New tech: about −7 points; layoffs: about +10",
+"Both linked to about −10 points",
+"Neither had any link to engagement"
 ],
 "a": 0,
 "en": "Changes that signal investment (new tools, updated policies, strategic shifts) went with higher engagement, while disruptive cuts went with lower engagement. Source: Qualtrics, 2026 Employee Experience Trends (33,831 employees, 24 countries).",
@@ -2418,10 +2418,10 @@
 "k": "pt",
 "q": "What did the Qualtrics 2026 EX Trends report find about new joiners?",
 "o": [
-"New hires reported their lowest engagement since 2021 — the ‘honeymoon period’ has turned sour",
-"New hires were the most engaged group ever recorded",
-"New hires were not surveyed",
-"New hires had the highest intent to stay"
+"Lowest engagement since 2021",
+"Highest engagement since 2021",
+"Highest intent to stay of any group",
+"Unchanged from the year before"
 ],
 "a": 0,
 "en": "New joiners’ engagement was the lowest since 2021, and their belief that they can challenge the status quo fell from 64% to 50%. It is a strong argument for investing in onboarding and early manager support. Source: Qualtrics, 2026 EX Trends.",
@@ -2432,10 +2432,10 @@
 "k": "pt",
 "q": "What did the Qualtrics 2026 EX Trends report find about employees’ use of AI at work?",
 "o": [
-"About half use AI frequently, but only 20% use only company-provided tools",
-"Almost nobody uses AI at work",
-"Everyone uses only approved tools",
-"AI use fell compared with 2024"
+"Half use it often; only 20% stick to company tools",
+"Few use it; most of those stick to company tools",
+"Most use it often, almost always via approved tools",
+"Use fell compared with the year before, to about 20%"
 ],
 "a": 0,
 "en": "Most frequent users also use tools their employer doesn’t provide — ‘shadow AI’ — often under productivity pressure. The advice is to give people secure, approved tools and training rather than simply banning AI. Source: Qualtrics, 2026 EX Trends.",
@@ -2474,10 +2474,10 @@
 "k": "pt",
 "q": "The CIPD Good Work Index 2025 asked UK workers whether they have a supportive manager when problems arise. What was the trend?",
 "o": [
-"It rose from 74% in 2023 to 79% in 2025",
-"It fell from 79% to 74%",
-"It stayed at 50%",
-"It rose from 40% to 90%"
+"Rose from 74% to 79%",
+"Fell from 79% to 74%",
+"Stayed at about 50%",
+"Rose from 40% to 90%"
 ],
 "a": 0,
 "en": "Manager support improved, yet about a quarter of workers said their job harms their mental (25%) or physical (24%) health, with excessive workload and pressure among the strongest factors. Source: CIPD Good Work Index 2025.",
@@ -2488,10 +2488,10 @@
 "k": "pt",
 "q": "Perceptyx’s 2026 research asked HR leaders about their top talent priority. Which rose most?",
 "o": [
-"Employee performance and productivity: 37% in 2026, up from 23% in 2024",
-"Office redesign",
-"Reducing the number of surveys",
-"Diversity reporting"
+"Performance and productivity: 23% → 37%",
+"Wellbeing and mental health: 37% → 23%",
+"Diversity and inclusion: 23% → 37%",
+"Hybrid and flexible working: 37% → 23%"
 ],
 "a": 0,
 "en": "Performance pressure is rising, which shifts listening toward productivity, change and enablement topics. Being able to link EX data to performance is becoming a key skill. Source: Perceptyx, State of Employee Listening 2026.",
