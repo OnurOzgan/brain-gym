@@ -978,8 +978,8 @@ const noteRec=(what,sec)=>{const a=S.recs||(S.recs=[]);a.push({d:today(),w:what,
 function weekData(){
   const t=today(),a=week(0),b=week(7),sd=d=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});
   const days=[...Array(7)].map((_,i)=>{const d=dayOff(t,i-6);return{d,on:!!S.days[d],l:new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'narrow'})}});
-  const ranked=Object.entries(a.per).filter(([,p])=>p.r+p.w>=5).map(([m,p])=>[m,Math.round(p.r/(p.r+p.w)*100)]).sort((x,y)=>y[1]-x[1]);
-  const best=ranked[0]||null,worst=ranked.length>1?ranked[ranked.length-1]:null,nm=m=>MODS[m]?MODS[m].name:m;
+  const ranked=Object.entries(a.per).filter(([m,p])=>p.r+p.w>=5&&pkOk(m)).map(([m,p])=>[m,Math.round(p.r/(p.r+p.w)*100)]).sort((x,y)=>y[1]-x[1]);
+  const best=ranked[0]||null,worst=ranked.length>1?ranked[ranked.length-1]:null,nm=m=>MODS[m]?(PK.includes(m)?'People & Work: ':'')+MODS[m].name:m;
   const pz=days.reduce((n,x)=>n+[S.sud,S.mf,S.eu,S.ng,S.wg].filter(p=>p&&p.daily&&p.daily[x.d]).length,0);
   const rec=(S.recs||[]).filter(r=>r.d>=days[0].d).slice(-1)[0]||null;
   const prev=Math.max(week(7).days,week(14).days,week(21).days);
@@ -1022,8 +1022,8 @@ function weekCard(){
 }
 function weekText(){
   const a=week(0),b=week(7),dl=(x,y,u='')=>b.n?`<small class="${x>=y?'up':'dn'}">${x>=y?'▲':'▼'} ${Math.abs(x-y)}${u}</small>`:'';
-  const ranked=Object.entries(a.per).filter(([,p])=>p.r+p.w>=5).map(([m,p])=>[m,Math.round(p.r/(p.r+p.w)*100)]).sort((x,y)=>y[1]-x[1]);
-  const best=ranked.length>1?ranked[0]:null,worst=ranked.length>1?ranked[ranked.length-1]:null,nm=m=>MODS[m]?MODS[m].name:m;
+  const ranked=Object.entries(a.per).filter(([m,p])=>p.r+p.w>=5&&pkOk(m)).map(([m,p])=>[m,Math.round(p.r/(p.r+p.w)*100)]).sort((x,y)=>y[1]-x[1]);
+  const best=ranked.length>1?ranked[0]:null,worst=ranked.length>1?ranked[ranked.length-1]:null,nm=m=>MODS[m]?(PK.includes(m)?'People & Work: ':'')+MODS[m].name:m;
   const en=a.n?`You trained on ${a.days} of the last 7 days and answered ${a.n} questions at ${a.acc}% accuracy.${best?` Strongest: ${nm(best[0])} (${best[1]}%).`:''}${worst?` Most room to grow: ${nm(worst[0])} (${worst[1]}%).`:''}${b.n?(a.n>=b.n?' More practice than the week before — keep it up.':' A bit less practice than the week before.'):''}`:a.days?`You were active on ${a.days} of the last 7 days. Answer some quiz questions and your accuracy will show up here.`:'No practice in the last 7 days yet. A short Daily Session is a good restart.';
   const tr=a.n?`Son 7 günün ${a.days} gününde çalıştın ve ${a.n} soruyu %${a.acc} doğrulukla cevapladın.${best?` En güçlü bölümün: ${nm(best[0])} (%${best[1]}).`:''}${worst?` En çok gelişme alanı: ${nm(worst[0])} (%${worst[1]}).`:''}${b.n?(a.n>=b.n?' Önceki haftadan daha fazla çalıştın, böyle devam.':' Önceki haftaya göre biraz daha az çalıştın.'):''}`:a.days?`Son 7 günün ${a.days} gününde aktiftin. Biraz quiz sorusu cevaplarsan doğruluk oranın burada görünecek.`:'Son 7 günde henüz çalışma yok. Kısa bir Daily Session iyi bir yeniden başlangıç olur.';
   return [en,tr]}
@@ -1859,8 +1859,8 @@ function settingsScreen(){
     pk:v=>{S.opt.pk=v;save();keep()},
     trk:v=>{S.opt.tr=v==='1';save();keep()},
     d:a=>{const [m,v]=a.split(':');S.diff[m]=v;if(v!=='auto')S.lvl[m]=+v;S.recent[m]=[];save();keep()},
-    repcopy:()=>copyTxt('Brain Gym — reported questions:\n'+flagged.map(([id,f])=>`- [${f.m}] ${f.q}`).join('\n'),'List copied — paste it into a chat with Claude.'),
-    repgh:()=>{const body='Questions reported in the app (fixed automatically on Sunday):\n\n'+flagged.map(([id,f])=>`- [${f.m}] ${f.q}`).join('\n');window.open('https://github.com/OnurOzgan/brain-gym/issues/new?title='+encodeURIComponent('Reported questions '+today())+'&labels=report&body='+encodeURIComponent(body.slice(0,6000)),'_blank','noopener')},
+    repcopy:()=>copyTxt('Brain Gym — reported questions:\n'+flagged.map(([id,f])=>`- [${f.m}] ${f.q}${id.startsWith(f.m)&&id.length>f.m.length?` (id ${id.slice(f.m.length)})`:''}`).join('\n'),'List copied — paste it into a chat with Claude.'),
+    repgh:()=>{const body='Questions reported in the app (fixed automatically on Sunday):\n\n'+flagged.map(([id,f])=>`- [${f.m}] ${f.q}${id.startsWith(f.m)&&id.length>f.m.length?` (id ${id.slice(f.m.length)})`:''}`).join('\n');window.open('https://github.com/OnurOzgan/brain-gym/issues/new?title='+encodeURIComponent('Reported questions '+today())+'&labels=report&body='+encodeURIComponent(body.slice(0,6000)),'_blank','noopener')},
     repclear:()=>{S.flags={};save();keep()}
   };
 }
