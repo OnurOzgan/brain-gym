@@ -351,7 +351,8 @@ button.wrong,.sc.wrong,.mc.wrong,.ng.wrong,.ec.wrong{background:#e5484d!importan
 .ec{aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:var(--sf);padding:0;position:relative}
 .ec.gv{background:#2d323b;border-color:transparent}.ec.gv .eui{opacity:.92}.ec .eui{width:76%;height:76%}
 .ec.bad{box-shadow:inset 0 0 0 2px #e5484d}
-.ec.hp{box-shadow:inset 0 0 0 2px rgba(255,179,92,.75)}.ec.hn{box-shadow:inset 0 0 0 3px #ffb35c}[data-theme=light] .ec.hp{box-shadow:inset 0 0 0 2px rgba(178,106,0,.6)}[data-theme=light] .ec.hn{box-shadow:inset 0 0 0 3px #b26a00}.ehint{margin:2px 0 8px}.ehint .exp p{font-size:14px;line-height:1.45}.ehint .exp{padding-bottom:10px}
+.ec.hp{box-shadow:inset 0 0 0 2px rgba(255,179,92,.75)}.ec.hn{box-shadow:inset 0 0 0 3px #ffb35c}[data-theme=light] .ec.hp{box-shadow:inset 0 0 0 2px rgba(178,106,0,.6)}[data-theme=light] .ec.hn{box-shadow:inset 0 0 0 3px #b26a00}
+.sc.hp,.ng.hp{box-shadow:inset 0 0 0 2px rgba(255,179,92,.7)}.sc.hn,.ng.hn{box-shadow:inset 0 0 0 3px #ffb35c}[data-theme=light] .sc.hp,[data-theme=light] .ng.hp{box-shadow:inset 0 0 0 2px rgba(178,106,0,.55)}[data-theme=light] .sc.hn,[data-theme=light] .ng.hn{box-shadow:inset 0 0 0 3px #b26a00}.mc.hp{outline:2px dashed var(--ink);outline-offset:-3px}.mc.hn{outline:3px solid var(--ink);outline-offset:-3px;z-index:1}.ehint{margin:2px 0 8px}.ehint .exp p{font-size:14px;line-height:1.45}.ehint .exp{padding-bottom:10px}
 
 .egrid.solved{width:min(100%,280px)!important;gap:2px}.egrid.solved .ec{border-radius:5px}
 .emode{grid-template-columns:1fr 1fr;width:min(100%,420px);margin:4px auto 8px;padding:3px}.emode button{min-height:36px;font-size:13px}
@@ -1157,19 +1158,82 @@ function puzzleFail(name,st,board,{retry,hub,cur}){stopTimers();TIMED=false;ROUN
   paint(head(name)+`<main class="wrap"><h2 class="big">Out of lives</h2>${board}${exp(`Three mistakes — this one got away. The solution is shown above. Try the same puzzle again: you’ll often spot the key step faster the second time.${st.mode==='daily'?' Today’s puzzle still counts if you solve it.':''}`,`Üç hata yaptın, bu sefer olmadı. Çözüm yukarıda görünüyor. Aynı bulmacayı tekrar dene; ikinci seferde kilit adımı genellikle daha hızlı fark edersin.${st.mode==='daily'?' Bugünün bulmacasını çözersen yine sayılır.':''}`)}
   <div class="row"><button class="btn" data-act="again">Try again</button><button class="btn ghost" data-act="hub">All puzzles</button></div><p class="note" style="text-align:center">You can switch mistake limits off in Settings.</p></main>`);
   H={again:retry,hub}}
+/* Reasoned hints for Mini Sudoku, Mindfield and Nonogram: one step that follows from the board, and why */
+const hintBox=hx=>hx&&hx.why?`<div class="ehint">${exp(hx.why[0],hx.why[1])}</div>`:'';
+function sdHint(val,sol,sel){
+  const wrong=val.findIndex((v,i)=>v&&v!==sol[i]);
+  if(wrong>=0)return{i:wrong,hl:[],why:['This square had the wrong number, so it has been corrected.','Bu karede yanlış sayı vardı, düzeltildi.']};
+  const cand=i=>{if(val[i])return[];const p=sPeers(i).map(j=>val[j]);return[1,2,3,4,5,6].filter(d=>!p.includes(d))};
+  const naked=i=>{const c=cand(i);if(c.length!==1)return null;const d=c[0];
+    return{i,hl:sPeers(i).filter(j=>val[j]),why:[`Its row, column and box already contain every other number, so only ${d} can go in this square.`,`Bu karenin satırında, sütununda ve kutusunda diğer bütün sayılar zaten var; bu yüzden buraya sadece ${d} gelebilir.`]}};
+  const units=[];for(let k=0;k<6;k++){units.push(['r',k+1,Array.from({length:6},(_,x)=>k*6+x)]);units.push(['c',k+1,Array.from({length:6},(_,y)=>y*6+k)])}
+  for(let by=0;by<3;by++)for(let bx=0;bx<2;bx++){const u=[];for(let a=0;a<2;a++)for(let b=0;b<3;b++)u.push((by*2+a)*6+bx*3+b);units.push(['b',0,u])}
+  const hidden=only=>{for(const[t,k,u]of units)for(let d=1;d<=6;d++){if(u.some(i=>val[i]===d))continue;const spots=u.filter(i=>cand(i).includes(d));
+    if(spots.length===1&&(only<0||spots[0]===only)){const i=spots[0],src=[];u.forEach(j=>{if(!val[j]&&j!==i)sPeers(j).forEach(p=>{if(val[p]===d)src.push(p)})});
+      return{i,hl:[...u.filter(j=>j!==i),...src],why:t==='r'?[`Row ${k} needs a ${d}, and this is the only empty square in the row where it fits — the others already see a ${d} in their column or box.`,`${k}. satırda bir ${d} eksik ve sığabileceği tek boş kare bu; diğerlerinin sütununda ya da kutusunda zaten ${d} var.`]:t==='c'?[`Column ${k} needs a ${d}, and this is the only empty square in the column where it fits — the others already see a ${d} in their row or box.`,`${k}. sütunda bir ${d} eksik ve sığabileceği tek boş kare bu; diğerlerinin satırında ya da kutusunda zaten ${d} var.`]:[`This box needs a ${d}, and this is the only empty square in the box where it fits — the others already see a ${d} in their row or column.`,`Bu kutuda bir ${d} eksik ve sığabileceği tek boş kare bu; diğerlerinin satırında ya da sütununda zaten ${d} var.`]}}}return null};
+  if(sel>=0&&!val[sel]){const r=naked(sel)||hidden(sel);if(r)return r}
+  for(let i=0;i<36;i++){const r=naked(i);if(r)return r}
+  const h=hidden(-1);if(h)return h;
+  const e=sel>=0&&!val[sel]?sel:val.findIndex(v=>!v);if(e<0)return null;
+  return{i:e,hl:[],why:['No single step decides a square right now, so this hint simply fills one in.','Şu an tek adımda kesinleşen bir kare yok; bu ipucu sadece bir kareyi dolduruyor.']}}
+function mfHint(m,sol,reg,n){
+  const N=n*n,yx=i=>[i/n|0,i%n],touch=(a,b)=>{const[ay,ax]=yx(a),[by,bx]=yx(b);return a!==b&&(ay===by||ax===bx||reg[a]===reg[b]||(Math.abs(ay-by)<2&&Math.abs(ax-bx)<2))};
+  const wrong=m.findIndex((v,i)=>v===2&&sol[i/n|0]!==i%n);
+  if(wrong>=0)return{i:wrong,remove:true,hl:[],why:['That brain was in the wrong square, so it has been taken away.','O beyin yanlış karedeydi, kaldırıldı.']};
+  const B=[];for(let i=0;i<N;i++)if(m[i]===2)B.push(i);
+  const units=[];for(let k=0;k<n;k++){units.push(['r',k+1,Array.from({length:n},(_,x)=>k*n+x)]);units.push(['c',k+1,Array.from({length:n},(_,y)=>y*n+k)])}
+  [...new Set(reg)].forEach(g=>units.push(['z',0,Array.from({length:N},(_,i)=>i).filter(i=>reg[i]===g)]));
+  const open=units.filter(([,,u])=>!u.some(i=>m[i]===2));
+  let cand=new Set();for(let i=0;i<N;i++)if(m[i]!==2&&!B.some(b=>touch(b,i)))cand.add(i);
+  const why=(t,k,adv)=>{const tail=adv?[' The others are ruled out because they share a row, column or zone with a brain, touch one, or would leave another row, column or zone with no room for its brain.',' Diğerleri elendi: bir beyinle aynı satırı, sütunu ya da bölgeyi paylaşıyor, ona değiyor ya da başka bir satır, sütun veya bölgede beyne yer bırakmıyor.']:[' Every other square shares a row, column or zone with a brain, or touches one.',' Diğer bütün kareler bir beyinle aynı satırı, sütunu ya da bölgeyi paylaşıyor ya da ona değiyor.'];
+    const head=t==='r'?[`Row ${k} has only one square left where a brain can go.`,`${k}. satırda beyin konabilecek tek bir kare kaldı.`]:t==='c'?[`Column ${k} has only one square left where a brain can go.`,`${k}. sütunda beyin konabilecek tek bir kare kaldı.`]:['This zone has only one square left where a brain can go.','Bu bölgede beyin konabilecek tek bir kare kaldı.'];
+    return[head[0]+tail[0],head[1]+tail[1]]};
+  for(let pass=0;pass<12;pass++){
+    for(const[t,k,u]of open){const c=u.filter(i=>cand.has(i));if(c.length===1)return{i:c[0],hl:u.filter(i=>i!==c[0]),why:why(t,k,pass>0)}}
+    let ch=false;for(const c of[...cand]){const left=new Set([...cand].filter(j=>j!==c&&!touch(c,j)));
+      if(open.some(([,,u])=>!u.includes(c)&&!u.some(j=>left.has(j)))){cand.delete(c);ch=true}}
+    /* k zones that fit inside k rows (or columns) use those lines up, and the other way round */
+    const Z=open.filter(x=>x[0]==='z');
+    for(const t of['r','c']){const Ls=open.filter(x=>x[0]===t);
+      for(const[A,Bs]of[[Z,Ls],[Ls,Z]]){const cov=u=>{const s2=new Set();u.forEach(i=>{if(cand.has(i)){const h2=Bs.findIndex(x=>x[2].includes(i));if(h2>=0)s2.add(h2)}});return s2};
+        const sets=A.map(x=>cov(x[2]));const sub=(k,st0,pick)=>{if(pick.length===k){const U=new Set();pick.forEach(q=>sets[q].forEach(v=>U.add(v)));if(U.size!==k)return;
+            const mine=new Set();pick.forEach(q=>A[q][2].forEach(i=>mine.add(i)));U.forEach(h2=>Bs[h2][2].forEach(i=>{if(cand.has(i)&&!mine.has(i)){cand.delete(i);ch=true}}));return}
+          for(let q=st0;q<A.length;q++)if(sets[q].size&&sets[q].size<=k)sub(k,q+1,[...pick,q])};
+        for(let k=1;k<=3;k++)sub(k,0,[])}}
+    if(!ch)break}
+  const y=sol.findIndex((x,yy)=>m[yy*n+x]!==2);if(y<0)return null;
+  return{i:y*n+sol[y],hl:[],why:['No simple step is left here, so this hint just shows where one brain goes.','Burada basit bir adım kalmadı; bu ipucu sadece bir beynin nereye gittiğini gösteriyor.']}}
+function ngLineForce(clue,known){/* known: 1 filled, 0 empty, -1 unknown → for each cell 1/0 if forced, else -1 */
+  const n=known.length,bl=clue[0]===0?[]:clue,can1=Array(n).fill(false),can0=Array(n).fill(false);let any=false;
+  const rec=(b,pos,line)=>{if(b===bl.length){for(let i=pos;i<n;i++){if(known[i]===1)return;line[i]=0}any=true;line.forEach((v,i)=>{if(v)can1[i]=true;else can0[i]=true});return}
+    const rest=bl.slice(b+1).reduce((a,x)=>a+x+1,0);
+    for(let s=pos;s+bl[b]+rest<=n;s++){if(known[s-1]===1&&s>pos)break;let ok=true;for(let i=pos;i<s;i++)if(known[i]===1){ok=false;break}if(!ok)break;
+      for(let i=s;i<s+bl[b];i++)if(known[i]===0){ok=false;break}if(!ok)continue;if(s+bl[b]<n&&known[s+bl[b]]===1)continue;
+      const l=line.slice();for(let i=pos;i<s;i++)l[i]=0;for(let i=s;i<s+bl[b];i++)l[i]=1;if(s+bl[b]<n)l[s+bl[b]]=0;rec(b+1,Math.min(n,s+bl[b]+1),l)}};
+  rec(0,0,Array(n).fill(0));if(!any)return null;return known.map((k,i)=>k>=0?-1:can1[i]&&!can0[i]?1:can0[i]&&!can1[i]?0:-1)}
+function ngHint(m,sol,n,RC,CC){
+  const wrong=m.findIndex((v,i)=>v===1&&sol[i]!==1);
+  if(wrong>=0)return{i:wrong,to:2,hl:[],why:['This square shouldn’t be filled, so it has been crossed out instead.','Bu kare dolu olmamalıydı, onun yerine çarpı konuldu.']};
+  const kn=m.map((v,i)=>v===1?1:v===2&&sol[i]===0?0:-1);let empty=null;
+  const mk=(i,want,isR,k,idx)=>({i,to:want?1:2,hl:idx.filter(x=>x!==i),why:want?(isR?[`Row ${k+1}: in every way its blocks can fit with the squares already marked, this square is filled.`,`${k+1}. satır: blokların zaten işaretli karelerle uyumlu her yerleşiminde bu kare dolu.`]:[`Column ${k+1}: in every way its blocks can fit with the squares already marked, this square is filled.`,`${k+1}. sütun: blokların zaten işaretli karelerle uyumlu her yerleşiminde bu kare dolu.`]):(isR?[`Row ${k+1}: in every way its blocks can fit with the squares already marked, this square stays empty — so it gets a cross.`,`${k+1}. satır: blokların zaten işaretli karelerle uyumlu her yerleşiminde bu kare boş kalıyor; bu yüzden çarpı konuldu.`]:[`Column ${k+1}: in every way its blocks can fit with the squares already marked, this square stays empty — so it gets a cross.`,`${k+1}. sütun: blokların zaten işaretli karelerle uyumlu her yerleşiminde bu kare boş kalıyor; bu yüzden çarpı konuldu.`])});
+  for(let li=0;li<2*n;li++){const isR=li<n,k=li%n,idx=Array.from({length:n},(_,j)=>isR?k*n+j:j*n+k),f=ngLineForce(isR?RC[k]:CC[k],idx.map(i=>kn[i]));if(!f)continue;
+    const j1=f.indexOf(1);if(j1>=0)return mk(idx[j1],1,isR,k,idx);const j0=f.indexOf(0);if(j0>=0&&!empty)empty=mk(idx[j0],0,isR,k,idx)}
+  if(empty)return empty;
+  const i=sol.findIndex((v,k)=>v===1&&m[k]!==1);if(i<0)return null;
+  return{i,to:1,hl:[],why:['No single row or column decides a square right now, so this hint just fills in one correct square.','Şu an tek bir satır ya da sütunun kesinleştirdiği bir kare yok; bu ipucu sadece doğru bir kareyi dolduruyor.']}}
 function playSudoku(st){
   stopTimers();CURHOW='sudoku';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.sud.cur=st;save();
-  let sel=st.val.findIndex((v,i)=>!v),notesOn=false;const undo=[],t0=now(),base=st.el;
+  let sel=st.val.findIndex((v,i)=>!v),notesOn=false,hx=null;const undo=[],t0=now(),base=st.el;
   const total=()=>base+(now()-t0);
   const conflicts=()=>{const bad=new Set();st.val.forEach((v,i)=>{if(v&&sPeers(i).some(p=>st.val[p]===v))bad.add(i)});return bad};
   const draw=()=>{
     const bad=conflicts(),pe=sel>=0?new Set(sPeers(sel)):new Set(),sv=sel>=0?st.val[sel]:0;
-    const cells=st.val.map((v,i)=>{const y=i/6|0,x=i%6;let c='sc';if(st.puz[i])c+=' gv';if(i===sel)c+=' sel';else if(pe.has(i))c+=' peer';if(sv&&v===sv&&i!==sel)c+=' same';if(bad.has(i))c+=' bad';if(x===2)c+=' br';if(y===1||y===3)c+=' bb';
+    const cells=st.val.map((v,i)=>{const y=i/6|0,x=i%6;let c='sc';if(st.puz[i])c+=' gv';if(i===sel)c+=' sel';else if(pe.has(i))c+=' peer';if(sv&&v===sv&&i!==sel)c+=' same';if(bad.has(i))c+=' bad';if(hx&&hx.i===i)c+=' hn';else if(hx&&hx.hl.includes(i))c+=' hp';if(x===2)c+=' br';if(y===1||y===3)c+=' bb';
       const inner=v?v:st.notes[i].length?`<span class="nts">${[1,2,3,4,5,6].map(d=>`<i>${st.notes[i].includes(d)?d:''}</i>`).join('')}</span>`:'';
       return `<button class="${c}" data-act="cell" data-arg="${i}" aria-label="Row ${y+1} column ${x+1}${v?', '+v:''}">${inner}</button>`}).join('');
     const counts=[1,2,3,4,5,6].map(d=>st.val.filter(v=>v===d).length);
-    app.innerHTML=head(`Sudoku · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="sgrid6">${cells}</div>
+    app.innerHTML=head(`Sudoku · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="sgrid6">${cells}</div>${hintBox(hx)}
     <div class="spad">${[1,2,3,4,5,6].map((d,k)=>`<button class="sk${counts[k]>=6?' full':''}" data-act="num" data-arg="${d}">${d}</button>`).join('')}</div>
     <div class="stools"><button data-act="undo">Undo</button><button data-act="erase">Erase</button><button data-act="notes" class="${notesOn?'on':''}" aria-pressed="${notesOn}">Notes ${notesOn?'on':'off'}</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}Tap a square, then a number.</p></main>`;
@@ -1188,17 +1252,17 @@ function playSudoku(st){
     H={again:()=>playSudoku(newSudoku('free',st.diff)),hub:sudokuHub};
   };
   H={
-    cell:a=>{sel=+a;draw()},
-    num:a=>{const d=+a;if(sel<0||st.puz[sel])return;push(sel);
+    cell:a=>{sel=+a;hx=null;draw()},
+    num:a=>{const d=+a;if(sel<0||st.puz[sel])return;hx=null;push(sel);
       if(notesOn){const n=st.notes[sel];if(st.val[sel])return;const k=n.indexOf(d);if(k>=0)n.splice(k,1);else n.push(d)}
       else{if(MLIM()&&st.val[sel]!==d&&d!==st.sol[sel]){st.mis++;persist();draw();flashWrong(sel,d);if(st.mis>=3)setTimeout(()=>{st.val=st.sol.slice();st.notes=st.notes.map(()=>[]);sel=-1;draw();puzzleFail('Mini Sudoku',st,snapBoard('.sgrid6'),{retry:()=>playSudoku({...st,val:st.puz.slice(),notes:st.puz.map(()=>[]),el:0,hints:0,mis:0}),hub:sudokuHub,cur:()=>{S.sud.cur=null}})},700);return}
         st.val[sel]=st.val[sel]===d?0:d;st.notes[sel]=[];if(st.val[sel])sPeers(sel).forEach(p=>{const n=st.notes[p];const k=n.indexOf(d);if(k>=0)n.splice(k,1)})}
       persist();draw();check()},
-    erase:()=>{if(sel<0||st.puz[sel])return;push(sel);st.val[sel]=0;st.notes[sel]=[];persist();draw()},
-    undo:()=>{const u=undo.pop();if(!u)return;st.val[u.i]=u.v;st.notes[u.i]=u.n;sel=u.i;persist();draw()},
+    erase:()=>{if(sel<0||st.puz[sel])return;hx=null;push(sel);st.val[sel]=0;st.notes[sel]=[];persist();draw()},
+    undo:()=>{const u=undo.pop();if(!u)return;hx=null;st.val[u.i]=u.v;st.notes[u.i]=u.n;sel=u.i;persist();draw()},
     notes:()=>{notesOn=!notesOn;draw()},
-    hint:()=>overlay('Use a hint?','It fills in one square for you. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
-    hint2:()=>{let i=sel>=0&&!st.puz[sel]&&st.val[sel]!==st.sol[sel]?sel:st.val.findIndex((v,k)=>v!==st.sol[k]);if(i<0)return;push(i);st.val[i]=st.sol[i];st.notes[i]=[];st.hints++;sel=i;persist();draw();check()}
+    hint:()=>overlay('Use a hint?','It fills in one square and shows why that number must go there. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
+    hint2:()=>{const r=sdHint(st.val,st.sol,sel>=0&&!st.puz[sel]?sel:-1);if(!r)return;const i=r.i;push(i);st.val[i]=st.sol[i];st.notes[i]=[];st.hints++;sel=i;hx=r;persist();draw();check()}
   };
   draw();
   let tick=0;timers.push(setInterval(()=>{const e=$('#tm');if(e)e.textContent=mmss(total()/1000);if(++tick%10===0)persist()},500));
@@ -1245,17 +1309,17 @@ function mindHub(){
 function playMind(st){
   stopTimers();CURHOW='mindfield';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.mf.cur=st;save();
-  const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
+  const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);let hx=null;
   const touch=(a,b)=>{const ay=a/n|0,ax=a%n,by=b/n|0,bx=b%n;return a!==b&&(ay===by||ax===bx||st.reg[a]===st.reg[b]||(Math.abs(ay-by)<2&&Math.abs(ax-bx)<2))};
   const bad=()=>{const B=[];st.m.forEach((v,i)=>{if(v===2)B.push(i)});const s=new Set();for(const a of B)for(const b of B)if(touch(a,b)){s.add(a);s.add(b)}return s};
   const attacked=()=>{const a=new Set();if(!S.mf.auto)return a;st.m.forEach((v,i)=>{if(v===2)for(let j=0;j<N;j++)if(touch(i,j))a.add(j)});return a};
   const draw=()=>{const bd=bad(),at=attacked();
     const cells=st.m.map((v,i)=>{const y=i/n|0,x=i%n,g=st.reg[i],T=y&&st.reg[i-n]!==g,L=x&&st.reg[i-1]!==g,R=x<n-1&&st.reg[i+1]!==g,Bo=y<n-1&&st.reg[i+n]!==g;
       const D='#0f1114',sh=[T&&`inset 0 2px 0 ${D}`,Bo&&`inset 0 -2px 0 ${D}`,L&&`inset 2px 0 0 ${D}`,R&&`inset -2px 0 0 ${D}`].filter(Boolean).join(',');const sty=`background:${MFC[g]}${sh?`;box-shadow:${sh}`:''}`;
-      return `<button class="mc${bd.has(i)?' bad':''}" style="${sty}" data-act="cell" data-arg="${i}" aria-label="Row ${y+1} column ${x+1}${v===2?', brain':v===1?', crossed':''}">${v===2?'<span class="mb">🧠</span>':v===1?'<span class="mx">×</span>':at.has(i)?'<span class="mx auto">×</span>':''}</button>`}).join('');
+      return `<button class="mc${bd.has(i)?' bad':''}${hx&&hx.i===i?' hn':hx&&hx.hl.includes(i)?' hp':''}" style="${sty}" data-act="cell" data-arg="${i}" aria-label="Row ${y+1} column ${x+1}${v===2?', brain':v===1?', crossed':''}">${v===2?'<span class="mb">🧠</span>':v===1?'<span class="mx">×</span>':at.has(i)?'<span class="mx auto">×</span>':''}</button>`}).join('');
     const placed=st.m.filter(v=>v===2).length;
     app.innerHTML=head(`Mindfield · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="mgrid" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${cells}</div>
-    <p class="live" style="text-align:center">${placed} / ${n} brains placed</p>
+    <p class="live" style="text-align:center">${placed} / ${n} brains placed</p>${hintBox(hx)}
     <div class="stools"><button data-act="undo">Undo</button><button data-act="clear">Clear</button><button data-act="auto" class="${S.mf.auto?'on':''}" aria-pressed="${!!S.mf.auto}">Auto × ${S.mf.auto?'on':'off'}</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}Tap once for ×, twice for 🧠. Drag across squares to cross out several at once.</p></main>`;
     const g=app.querySelector('.mgrid');let dr=null;
@@ -1279,14 +1343,14 @@ function playMind(st){
     H={again:()=>playMind(newMind('free',st.diff)),hub:mindHub};
   };
   H={
-    cell:a=>{const i=+a,nx=(st.m[i]+1)%3;if(nx===2&&MLIM()&&st.sol[i/n|0]!==i%n){st.mis++;st.m[i]=1;persist();draw();flashWrong(i,'🧠');if(st.mis>=3)setTimeout(()=>{st.m=st.m.map((v,j)=>st.sol[j/n|0]===j%n?2:0);draw();puzzleFail('Mindfield',st,snapBoard('.mgrid'),{retry:()=>playMind({...st,m:Array(N).fill(0),el:0,hints:0,mis:0}),hub:mindHub,cur:()=>{S.mf.cur=null}})},700);return}
+    cell:a=>{const i=+a,nx=(st.m[i]+1)%3;hx=null;if(nx===2&&MLIM()&&st.sol[i/n|0]!==i%n){st.mis++;st.m[i]=1;persist();draw();flashWrong(i,'🧠');if(st.mis>=3)setTimeout(()=>{st.m=st.m.map((v,j)=>st.sol[j/n|0]===j%n?2:0);draw();puzzleFail('Mindfield',st,snapBoard('.mgrid'),{retry:()=>playMind({...st,m:Array(N).fill(0),el:0,hints:0,mis:0}),hub:mindHub,cur:()=>{S.mf.cur=null}})},700);return}
       undo.push(st.m.slice());st.m[i]=nx;persist();draw();check()},
-    undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
+    undo:()=>{const u=undo.pop();if(!u)return;hx=null;st.m=u;persist();draw()},
     clear:()=>{if(!st.m.some(v=>v))return;overlay('Clear the board?','All brains and crosses will be removed. Your time keeps running.',[['Clear',()=>{undo.push(st.m.slice());st.m=Array(N).fill(0);persist();draw()}],['Cancel',()=>{}]])},
     auto:()=>{S.mf.auto=!S.mf.auto;save();draw()},
-    hint:()=>overlay('Use a hint?','It places one brain in the right square. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
-    hint2:()=>{const y=st.sol.findIndex((x,yy)=>st.m[yy*n+x]!==2);if(y<0)return;undo.push(st.m.slice());const i=y*n+st.sol[y];
-      st.m.forEach((v,j)=>{if(v===2&&touch(i,j))st.m[j]=0});st.m[i]=2;st.hints++;persist();draw();check()}
+    hint:()=>overlay('Use a hint?','It places one brain and shows why it must go there. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
+    hint2:()=>{const r=mfHint(st.m,st.sol,st.reg,n);if(!r)return;undo.push(st.m.slice());const i=r.i;
+      if(r.remove)st.m[i]=0;else{st.m.forEach((v,j)=>{if(v===2&&touch(i,j))st.m[j]=0});st.m[i]=2}st.hints++;hx=r;persist();draw();check()}
   };
   draw();
   let tick=0;timers.push(setInterval(()=>{const e=$('#tm');if(e)e.textContent=mmss(total()/1000);if(++tick%10===0)persist()},500));
@@ -1450,22 +1514,22 @@ function nonoHub(){
 function playNono(st){
   stopTimers();CURHOW='nonogram';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.ng.cur=st;save();
-  const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
+  const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);let hx=null;
   const row=(a,y)=>a.slice(y*n,y*n+n),col=(a,x)=>Array.from({length:n},(_,k)=>a[k*n+x]);
   const RC=Array.from({length:n},(_,y)=>ngClue(row(st.sol,y))),CC=Array.from({length:n},(_,x)=>ngClue(col(st.sol,x)));
   const same=(a,b)=>a.length===b.length&&a.every((v,i)=>v===b[i]);
-  const cell=(v,i)=>{const y=i/n|0,x=i%n;let c='ng';if(v===1)c+=' f';if(n===10&&x===4)c+=' vr';if(n===10&&y===4)c+=' hb';return `<button class="${c}" data-act="cell" data-arg="${i}" aria-label="Row ${y+1} column ${x+1}${v===1?', filled':v===2?', crossed':''}">${v===2?'<span class="mx">×</span>':''}</button>`};
+  const cell=(v,i)=>{const y=i/n|0,x=i%n;let c='ng';if(v===1)c+=' f';if(hx&&hx.i===i)c+=' hn';else if(hx&&hx.hl.includes(i))c+=' hp';if(n===10&&x===4)c+=' vr';if(n===10&&y===4)c+=' hb';return `<button class="${c}" data-act="cell" data-arg="${i}" aria-label="Row ${y+1} column ${x+1}${v===1?', filled':v===2?', crossed':''}">${v===2?'<span class="mx">×</span>':''}</button>`};
   const draw=()=>{
     const top=CC.map((c,x)=>`<div class="ngc${same(ngClue(col(st.m,x)),c)?' ok':''}">${c.map(v=>`<b>${v}</b>`).join('')}</div>`).join('');
     const body=Array.from({length:n},(_,y)=>`<div class="ngr${same(ngClue(row(st.m,y)),RC[y])?' ok':''}">${RC[y].map(v=>`<b>${v}</b>`).join('')}</div>`+st.m.slice(y*n,y*n+n).map((v,k)=>cell(v,y*n+k)).join('')).join('');
     app.innerHTML=head(`Nonogram · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="ngrid n${n}" style="--n:${n};grid-template-columns:max-content repeat(${n},minmax(0,1fr))"><div class="ngc"></div>${top}${body}</div>
-    <div class="stools"><button data-act="tool" data-arg="1" class="${st.tool===1?'on':''}" aria-pressed="${st.tool===1}">■ Fill</button><button data-act="tool" data-arg="2" class="${st.tool===2?'on':''}" aria-pressed="${st.tool===2}">× Cross</button><button data-act="undo">Undo</button><button data-act="hint">Hint</button></div>
+    ${hintBox(hx)}<div class="stools"><button data-act="tool" data-arg="1" class="${st.tool===1?'on':''}" aria-pressed="${st.tool===1}">■ Fill</button><button data-act="tool" data-arg="2" class="${st.tool===2?'on':''}" aria-pressed="${st.tool===2}">× Cross</button><button data-act="undo">Undo</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}Tap or drag to ${st.tool===1?'fill':'cross out'} squares. Tap again to clear.</p></main>`;
     const g=app.querySelector('.ngrid');let dr=null;
     const apply=i=>{if(dr.seen.has(i)||dr.dead)return;dr.seen.add(i);const v=st.m[i];if(dr.target?v!==0:v!==st.tool)return;if(dr.target===1&&ngWrong(i)){st.mis++;st.m[i]=2;const c0=g.querySelector(`[data-arg="${i}"]`);if(c0)c0.outerHTML=cell(2,i);flashWrong(i,'');if(st.mis>=3){dr.dead=1;persist();ngFail()}return}st.m[i]=dr.target;const c=g.querySelector(`[data-arg="${i}"]`);if(c)c.outerHTML=cell(st.m[i],i)};
     const end=()=>{if(dr&&dr.moved&&!dr.dead){undo.push(dr.snap);NOCLICK=Date.now()+350;persist();draw();check()}else if(dr&&dr.dead)NOCLICK=Date.now()+350;dr=null};
     g.addEventListener('touchstart',e=>e.stopPropagation(),{passive:true});
-    g.addEventListener('pointerdown',e=>{const c=e.target.closest('.ng');if(!c)return;const i=+c.dataset.arg;dr={start:i,moved:false,target:st.m[i]===st.tool?0:st.tool,seen:new Set(),snap:st.m.slice()}});
+    g.addEventListener('pointerdown',e=>{const c=e.target.closest('.ng');if(!c)return;const i=+c.dataset.arg;if(hx){hx=null;g.querySelectorAll('.hp,.hn').forEach(x=>x.classList.remove('hp','hn'));const hb=app.querySelector('.ehint');if(hb)hb.remove()}dr={start:i,moved:false,target:st.m[i]===st.tool?0:st.tool,seen:new Set(),snap:st.m.slice()}});
     g.addEventListener('pointermove',e=>{if(!dr)return;const el=document.elementFromPoint(e.clientX,e.clientY),c=el&&el.closest&&el.closest('.ng');if(!c||!g.contains(c))return;const i=+c.dataset.arg;
       if(!dr.moved){if(i===dr.start)return;dr.moved=true;try{g.setPointerCapture(e.pointerId)}catch(_){}apply(dr.start)}apply(i)});
     g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end)};
@@ -1485,11 +1549,11 @@ function playNono(st){
     H={again:()=>playNono(newNono('free',st.diff)),hub:nonoHub};
   };
   H={
-    cell:a=>{const i=+a,nv=st.m[i]===st.tool?0:st.tool;if(nv===1&&ngWrong(i)){st.mis++;st.m[i]=2;persist();draw();flashWrong(i,'');if(st.mis>=3)ngFail();return}undo.push(st.m.slice());st.m[i]=nv;persist();draw();check()},
+    cell:a=>{const i=+a,nv=st.m[i]===st.tool?0:st.tool;hx=null;if(nv===1&&ngWrong(i)){st.mis++;st.m[i]=2;persist();draw();flashWrong(i,'');if(st.mis>=3)ngFail();return}undo.push(st.m.slice());st.m[i]=nv;persist();draw();check()},
     tool:a=>{st.tool=+a;persist();draw()},
-    undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
-    hint:()=>overlay('Use a hint?','It corrects or fills in one square. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
-    hint2:()=>{let i=st.sol.findIndex((v,k)=>v===1&&st.m[k]!==1);let to=1;if(i<0){i=st.sol.findIndex((v,k)=>v===0&&st.m[k]===1);to=2}if(i<0)return;undo.push(st.m.slice());st.m[i]=to;st.hints++;persist();draw();check()}
+    undo:()=>{const u=undo.pop();if(!u)return;hx=null;st.m=u;persist();draw()},
+    hint:()=>overlay('Use a hint?','It fills in, crosses out or corrects one square and shows why. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
+    hint2:()=>{const r=ngHint(st.m,st.sol,n,RC,CC);if(!r)return;undo.push(st.m.slice());st.m[r.i]=r.to;st.hints++;hx=r;persist();draw();check()}
   };
   draw();
   let tick=0;timers.push(setInterval(()=>{const e=$('#tm');if(e)e.textContent=mmss(total()/1000);if(++tick%10===0)persist()},500));
