@@ -1875,5 +1875,361 @@
 }
 ],
 "id": "74bvqr"
+},
+{
+"k": "pa",
+"q": "How is the absence (sickness) rate usually calculated?",
+"o": [
+"Days lost to absence ÷ total working days available × 100",
+"Number of people absent ÷ headcount",
+"Sick days ÷ 365",
+"Absent days ÷ number of managers"
+],
+"a": 0,
+"en": "Absence rate = working days lost ÷ working days available in the period × 100. Many teams also use the Bradford Factor (S² × D), which weights frequent short absences more heavily than one long absence.",
+"tr": "Devamsızlık oranı = kaybedilen iş günü ÷ dönemdeki toplam çalışılabilir gün × 100. Birçok ekip ayrıca Bradford Faktörü’nü (S² × D) kullanır; bu, sık ve kısa devamsızlıklara tek bir uzun devamsızlıktan daha fazla ağırlık verir.",
+"id": "p59758"
+},
+{
+"k": "pa",
+"c": "Employee A: 1 absence spell of 10 days. Employee B: 5 spells of 2 days each.",
+"q": "What are their Bradford Factor scores (S² × D)?",
+"o": [
+"A = 10, B = 250",
+"A = 100, B = 50",
+"A = 10, B = 10",
+"A = 100, B = 250"
+],
+"a": 0,
+"en": "A: 1² × 10 = 10. B: 5² × 10 = 250. Both lost 10 days, but the formula flags B’s frequent short absences, which are usually more disruptive. Use it as a prompt for a conversation, not as an automatic trigger.",
+"tr": "A: 1² × 10 = 10. B: 5² × 10 = 250. İkisi de 10 gün kaybetti ama formül, genelde daha fazla aksaklık yaratan B’nin sık ve kısa devamsızlıklarını öne çıkarır. Bunu otomatik bir tetikleyici değil, sohbet başlatıcı olarak kullan.",
+"id": "14qp1v1"
+},
+{
+"k": "pa",
+"q": "What does ‘time to fill’ measure in recruitment?",
+"o": [
+"Days from a job being approved or opened to an offer being accepted",
+"Days from offer acceptance to the start date",
+"Hours an interviewer spends per candidate",
+"Days until a new hire passes probation"
+],
+"a": 0,
+"en": "Time to fill runs from requisition approval (or posting) to offer acceptance. ‘Time to hire’ is often defined from when the candidate entered the process to acceptance, so define terms clearly before comparing companies.",
+"tr": "Time to fill, kadro onayından (veya ilandan) teklifin kabulüne kadar geçen süredir. ‘Time to hire’ ise genelde adayın sürece girdiği andan kabule kadar ölçülür; şirketleri karşılaştırmadan önce tanımları netleştir.",
+"id": "a7rwyb"
+},
+{
+"k": "pa",
+"q": "Which is the best description of ‘quality of hire’?",
+"o": [
+"How quickly a role was filled",
+"How much value new hires add, often measured by early performance, retention and hiring-manager ratings",
+"The number of applicants per role",
+"The cost per hire"
+],
+"a": 1,
+"en": "There is no single standard. Common ingredients are first-year performance ratings, 12-month retention, time to productivity and hiring-manager satisfaction. It is harder to measure than speed or cost, but more meaningful.",
+"tr": "Tek bir standart yok. Yaygın bileşenler: ilk yıl performans puanları, 12 aylık elde tutma, verimliliğe ulaşma süresi ve işe alan yöneticinin memnuniyeti. Hız veya maliyetten daha zor ölçülür ama daha anlamlıdır.",
+"id": "yfxd3p"
+},
+{
+"k": "pa",
+"c": "<table class=\"dt\"><tr><th></th><th>Count</th></tr><tr><td>Hires in 2025</td><td>200</td></tr><tr><td>Of those, left within 12 months</td><td>30</td></tr></table>",
+"q": "What is the first-year attrition rate for this hiring cohort?",
+"o": [
+"15%",
+"30%",
+"85%",
+"6.7%"
+],
+"a": 0,
+"en": "30 ÷ 200 = 15% of the 2025 hires left within a year, so 85% were retained. Early attrition often points to onboarding, role clarity or hiring-fit problems.",
+"tr": "30 ÷ 200 = 2025’te işe alınanların %15’i bir yıl içinde ayrıldı, yani %85’i kaldı. Erken ayrılmalar genelde işe alıştırma, rol netliği ya da işe alım uyumu sorunlarına işaret eder.",
+"id": "hszlm7"
+},
+{
+"k": "pa",
+"q": "What is ‘span of control’?",
+"o": [
+"The number of direct reports a manager has",
+"The budget a manager controls",
+"The number of countries a team covers",
+"How many layers there are above a manager"
+],
+"a": 0,
+"en": "Span of control is the number of direct reports per manager. Very narrow spans can mean too many layers and cost; very wide spans can leave little time for coaching. Analysts often look at spans together with the number of layers.",
+"tr": "Span of control, bir yöneticinin doğrudan bağlı çalışan sayısıdır. Çok dar olması fazla katman ve maliyet anlamına gelebilir; çok geniş olması koçluğa az zaman bırakabilir. Analistler genelde bunu katman sayısıyla birlikte inceler.",
+"id": "1jofyky"
+},
+{
+"k": "pa",
+"q": "What is the internal mobility (or internal fill) rate?",
+"o": [
+"The share of open roles filled by existing employees",
+"The share of employees working remotely",
+"How often people change desks",
+"The share of leavers who return"
+],
+"a": 0,
+"en": "Internal fill rate = roles filled internally ÷ all roles filled. A higher rate usually signals real career paths, and it links to retention and engagement with growth items in surveys.",
+"tr": "İç doldurma oranı = içeriden doldurulan pozisyonlar ÷ doldurulan tüm pozisyonlar. Yüksek oran genelde gerçek kariyer yolları olduğuna işaret eder; elde tutmayla ve anketlerdeki gelişim maddeleriyle ilişkilidir.",
+"id": "wtqqa"
+},
+{
+"k": "pa",
+"q": "An attrition model predicts who will leave. Only 5% of employees actually leave each year. A model that says ‘nobody leaves’ is 95% accurate. What does this show?",
+"o": [
+"The model is excellent",
+"Accuracy is misleading when classes are imbalanced; look at precision and recall for leavers",
+"Attrition can’t be modelled",
+"You need more employees"
+],
+"a": 1,
+"en": "With rare outcomes, a useless model can still have high accuracy. Recall (how many real leavers it catches) and precision (how many flagged people really leave) tell you whether it’s useful.",
+"tr": "Nadir sonuçlarda işe yaramaz bir model bile yüksek doğruluk gösterebilir. Recall (gerçek ayrılanların ne kadarını yakaladığı) ve precision (işaretlenenlerin ne kadarının gerçekten ayrıldığı) modelin faydalı olup olmadığını gösterir.",
+"id": "owy0ji"
+},
+{
+"k": "pa",
+"c": "An attrition model flags 100 people as high risk. 40 of them leave within the year. In total, 80 people left that year.",
+"q": "What are the model’s precision and recall?",
+"o": [
+"Precision 40%, recall 50%",
+"Precision 50%, recall 40%",
+"Precision 40%, recall 40%",
+"Precision 80%, recall 40%"
+],
+"a": 0,
+"en": "Precision = correct flags ÷ all flags = 40 ÷ 100 = 40%. Recall = leavers caught ÷ all leavers = 40 ÷ 80 = 50%. So it catches half the leavers, but 6 in 10 flagged people stay.",
+"tr": "Precision = doğru işaretler ÷ tüm işaretler = 40 ÷ 100 = %40. Recall = yakalanan ayrılanlar ÷ tüm ayrılanlar = 40 ÷ 80 = %50. Yani ayrılanların yarısını yakalıyor ama işaretlenen her 10 kişiden 6’sı kalıyor.",
+"id": "1q46tx"
+},
+{
+"k": "pa",
+"q": "Which model is commonly used to predict a yes/no outcome such as ‘will this person leave in the next year?’",
+"o": [
+"Linear regression",
+"Logistic regression",
+"A simple average",
+"A pie chart"
+],
+"a": 1,
+"en": "Logistic regression predicts the probability of a binary outcome and its coefficients are fairly easy to explain. Tree-based models (random forests, gradient boosting) are also common but harder to interpret.",
+"tr": "Lojistik regresyon, iki sonuçlu (evet/hayır) bir olayın olasılığını tahmin eder ve katsayıları görece kolay açıklanır. Ağaç tabanlı modeller (random forest, gradient boosting) de yaygındır ama yorumlamaları daha zordur.",
+"id": "19nhsnc"
+},
+{
+"k": "pa",
+"q": "What is the difference between an unadjusted and an adjusted gender pay gap?",
+"o": [
+"There is none",
+"Unadjusted compares all men and women overall; adjusted compares like with like, controlling for factors such as role, grade and location",
+"Adjusted includes bonuses; unadjusted doesn’t",
+"Unadjusted is only for the public sector"
+],
+"a": 1,
+"en": "The unadjusted (‘raw’) gap reflects differences in who holds which jobs. The adjusted gap shows what remains for similar work. Both matter: the raw gap points to representation issues, the adjusted gap to possible unequal pay.",
+"tr": "Düzeltilmemiş (ham) fark, kimin hangi işte olduğundaki farkları yansıtır. Düzeltilmiş fark, benzer işler için kalan farkı gösterir. İkisi de önemli: ham fark temsil sorunlarına, düzeltilmiş fark olası eşit olmayan ücrete işaret eder.",
+"id": "1xtp9mo"
+},
+{
+"k": "pa",
+"c": "Six women earn £30k, £32k, £34k, £36k, £38k, £100k. Six men earn £31k, £33k, £35k, £37k, £39k, £41k.",
+"q": "Which statement is true?",
+"o": [
+"Women earn more on both mean and median",
+"Women’s mean is higher, but men’s median is higher",
+"Men earn more on both mean and median",
+"Both groups are equal"
+],
+"a": 1,
+"en": "Women’s mean is £45k (one high earner pulls it up) and their median is £35k. Men’s mean is £36k and median £36k. This is why UK gender pay gap reports show both mean and median.",
+"tr": "Kadınların ortalaması 45 bin £ (tek bir yüksek kazanç ortalamayı yukarı çekiyor), medyanı 35 bin £. Erkeklerin ortalaması 36 bin £, medyanı 36 bin £. Bu yüzden Birleşik Krallık’taki raporlar hem ortalamayı hem medyanı gösterir.",
+"id": "l4pi6o"
+},
+{
+"k": "pa",
+"q": "What is a ‘compa-ratio’?",
+"o": [
+"An employee’s pay divided by the midpoint of their pay range",
+"The ratio of men to women in a team",
+"Bonus divided by base salary",
+"The CEO’s pay divided by median pay"
+],
+"a": 0,
+"en": "Compa-ratio = salary ÷ range midpoint. 1.00 means paid at the midpoint; 0.90 means 10% below. Comparing average compa-ratios across groups is a quick first check in pay equity work.",
+"tr": "Compa-ratio = maaş ÷ ücret aralığının orta noktası. 1,00 orta noktada ödendiği, 0,90 ise %10 altında olduğu anlamına gelir. Gruplar arasında ortalama compa-ratio’yu karşılaştırmak, ücret eşitliği çalışmasında hızlı bir ilk kontroldür.",
+"id": "jb30xj"
+},
+{
+"k": "pa",
+"q": "What is the purpose of a control group when testing an HR initiative, such as a new manager training?",
+"o": [
+"To make the study cheaper",
+"To show what would have happened without the initiative, so its effect can be separated from other changes",
+"To include only top performers",
+"To avoid collecting data"
+],
+"a": 1,
+"en": "Without a comparison group, any change might be due to other factors (a reorganisation, a pay rise, the economy). Comparing trained and similar untrained teams gives a much fairer estimate of the effect.",
+"tr": "Karşılaştırma grubu olmadan herhangi bir değişim başka etkenlerden (yeniden yapılanma, zam, ekonomi) kaynaklanıyor olabilir. Eğitim alan ekipleri benzer ama eğitim almamış ekiplerle karşılaştırmak etkiyi çok daha adil tahmin eder.",
+"id": "4tsqva"
+},
+{
+"k": "pa",
+"c": "Engagement in teams that got a new coaching programme rose from 60% to 70%. In similar teams without it, engagement rose from 61% to 65% over the same period.",
+"q": "Using difference-in-differences, what is the estimated effect of the programme?",
+"o": [
+"+10 points",
+"+6 points",
+"+4 points",
+"+14 points"
+],
+"a": 1,
+"en": "Programme teams changed by +10, comparison teams by +4. The difference, +6 points, is the estimated effect; the other 4 points would probably have happened anyway.",
+"tr": "Programdaki ekipler +10, karşılaştırma ekipleri +4 değişti. Aradaki fark olan +6 puan tahmini etkidir; diğer 4 puan büyük ihtimalle zaten olacaktı.",
+"id": "1rgz10w"
+},
+{
+"k": "pa",
+"q": "Why is random assignment the gold standard for testing an intervention?",
+"o": [
+"It is the cheapest method",
+"It makes the groups similar on average in every way, so differences in results can be attributed to the intervention",
+"It guarantees a big effect",
+"It removes the need for data"
+],
+"a": 1,
+"en": "Randomisation balances both known and unknown factors between groups. In HR, full randomisation isn’t always possible or fair, so staggered roll-outs or matched comparison groups are common alternatives.",
+"tr": "Rastgele atama, bilinen ve bilinmeyen tüm faktörleri gruplar arasında dengeler. İK’da tam rastgele atama her zaman mümkün ya da adil olmadığından, aşamalı yaygınlaştırma veya eşleştirilmiş karşılaştırma grupları yaygın alternatiflerdir.",
+"id": "uwgtvm"
+},
+{
+"k": "pa",
+"q": "In strategic workforce planning, what is a ‘skills gap’ analysis?",
+"o": [
+"Counting how many people have degrees",
+"Comparing the skills the organisation will need in the future with the skills it has now, to plan hiring, training or redeployment",
+"Measuring the gap between pay grades",
+"Listing who hasn’t done mandatory training"
+],
+"a": 1,
+"en": "Workforce planning looks at future demand (from strategy) versus current supply (headcount, skills, retirements, attrition), then plans to build, buy, borrow or redeploy talent to close the gap.",
+"tr": "İş gücü planlaması, gelecekteki talebi (stratejiden gelen) mevcut arzla (çalışan sayısı, beceriler, emeklilik, ayrılmalar) karşılaştırır; sonra açığı kapatmak için yetiştirme, işe alma, dışarıdan destek veya yeniden konumlandırma planlar.",
+"id": "ivibcn"
+},
+{
+"k": "pa",
+"c": "A team of 50 has 12% annual voluntary turnover and the business wants the team to grow to 60 by year end.",
+"q": "Roughly how many hires are needed this year?",
+"o": [
+"About 10",
+"About 16",
+"About 6",
+"About 22"
+],
+"a": 1,
+"en": "Growth needs 10 extra people. Turnover will remove about 12% of an average headcount of about 55, around 6–7 people. So roughly 16–17 hires are needed to end at 60.",
+"tr": "Büyüme için 10 ek kişi gerekiyor. Turnover, yaklaşık 55 kişilik ortalama kadronun %12’sini, yani 6–7 kişiyi götürecek. Yıl sonunda 60’a ulaşmak için yaklaşık 16–17 işe alım gerekir.",
+"id": "1kp6ir2"
+},
+{
+"k": "pa",
+"q": "What is the main purpose of a people data governance framework?",
+"o": [
+"To slow down analysis",
+"To set clear rules on who can access which people data, for what purpose, with what safeguards",
+"To store all data forever",
+"To replace the HRIS"
+],
+"a": 1,
+"en": "Governance covers data ownership, access rights, data quality standards, retention and ethical review. It builds the trust that people analytics depends on, and supports GDPR compliance.",
+"tr": "Yönetişim; veri sahipliğini, erişim yetkilerini, veri kalitesi standartlarını, saklama sürelerini ve etik incelemeyi kapsar. People analytics’in dayandığı güveni oluşturur ve GDPR uyumunu destekler.",
+"id": "1ylh382"
+},
+{
+"k": "pa",
+"q": "A people analytics team wants to use employees’ email metadata to measure collaboration. Which step is most important before starting?",
+"o": [
+"Buy faster servers",
+"Assess the purpose, privacy impact and transparency (for example a DPIA), and decide how results will be aggregated",
+"Collect the data quietly to avoid influencing behaviour",
+"Only analyse senior leaders"
+],
+"a": 1,
+"en": "Using digital exhaust raises privacy and trust risks. A clear purpose, a DPIA, aggregation to team level, and telling employees what is used and why are essential.",
+"tr": "Dijital iz verilerini kullanmak gizlilik ve güven riskleri doğurur. Net bir amaç, DPIA, ekip düzeyinde toplulaştırma ve çalışanlara neyin neden kullanıldığını anlatmak şarttır.",
+"id": "l8s13t"
+},
+{
+"k": "pa",
+"q": "In Bersin’s people analytics maturity model, which level is the most advanced?",
+"o": [
+"Operational reporting",
+"Advanced reporting",
+"Strategic analytics",
+"Predictive analytics"
+],
+"a": 3,
+"en": "The classic model goes from operational reporting, to advanced reporting (benchmarks, dashboards), to strategic analytics (segmentation, statistical analysis), to predictive analytics. Most organisations sit in the first two levels.",
+"tr": "Klasik model operasyonel raporlamadan, gelişmiş raporlamaya (benchmark, dashboard), stratejik analitiğe (segmentasyon, istatistiksel analiz) ve tahmine dayalı analitiğe ilerler. Çoğu kurum ilk iki seviyededir.",
+"id": "1ut94en"
+},
+{
+"k": "pa",
+"q": "Which chart is usually best for showing how engagement changed across 8 quarters?",
+"o": [
+"Pie chart",
+"Line chart",
+"3D bar chart",
+"Word cloud"
+],
+"a": 1,
+"en": "Trends over time read best as a line. Pie charts are for parts of a whole at one moment, and 3D effects distort values. Keep the axis honest and label the latest value.",
+"tr": "Zaman içindeki trendler en iyi çizgi grafikle okunur. Pasta grafikler tek bir andaki parçalar içindir, 3D efektler ise değerleri bozar. Ekseni dürüst tut ve son değeri etiketle.",
+"id": "186lxq8"
+},
+{
+"k": "pa",
+"q": "A dashboard shows engagement on a bar chart whose y-axis starts at 60% instead of 0%. What is the risk?",
+"o": [
+"None",
+"Small differences look much bigger than they are",
+"The data becomes inaccurate",
+"It hides the benchmark"
+],
+"a": 1,
+"en": "Bar lengths imply size from zero, so a truncated axis exaggerates gaps. For bars, start at zero; if you need to zoom in on small changes, a dot or line chart is more honest.",
+"tr": "Çubuk uzunlukları sıfırdan itibaren büyüklük ima eder; kesilmiş eksen farkları abartır. Çubuk grafiklerde sıfırdan başla; küçük değişimlere yakından bakman gerekiyorsa nokta veya çizgi grafik daha dürüsttür.",
+"id": "oubbls"
+},
+{
+"k": "pa",
+"q": "What is the most common reason people analytics projects fail to have impact?",
+"o": [
+"The statistics are too simple",
+"They answer questions the business didn’t ask or can’t act on",
+"They use too few charts",
+"They take place in HR"
+],
+"a": 1,
+"en": "Impact starts with a business question and a decision owner. Analysis that begins with ‘interesting data’ rather than a real problem often ends as a report nobody acts on.",
+"tr": "Etki, bir iş sorusu ve karar sahibiyle başlar. Gerçek bir sorun yerine ‘ilginç veri’ ile başlayan analizler genelde kimsenin harekete geçmediği bir raporla biter.",
+"id": "bf56yi"
+},
+{
+"k": "pa",
+"q": "A model finds that commute distance strongly predicts attrition. What is the most responsible use of this insight?",
+"o": [
+"Avoid hiring people who live far away",
+"Use it to shape policies such as hybrid working or travel support, not to screen individuals",
+"Share each person’s risk score with their manager",
+"Ignore it"
+],
+"a": 1,
+"en": "Using a predictor to screen candidates could be unfair and may indirectly discriminate (for example by area or income). Using it to improve policies for everyone is both ethical and effective.",
+"tr": "Bir tahminciyi adayları elemek için kullanmak adaletsiz olabilir ve dolaylı ayrımcılığa yol açabilir (örneğin bölge veya gelir üzerinden). Onu herkes için politikaları iyileştirmekte kullanmak hem etik hem etkilidir.",
+"id": "dxqh1n"
 }
 ]

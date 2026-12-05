@@ -18,6 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ['fr', 'de', 'it', 'es']
 # Data files with Turkish help only (no other help languages): the People & Work pack
 SKIP = {'pw.json'}
+PACK_MODS = {'pw', 'pc', 'ps', 'pd', 'pa', 'pl', 'pv'}
 TRC = set('ğışçöüĞİŞÇÖÜı')
 SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z“‘"(0-9])')
 
@@ -210,8 +211,10 @@ def code_strings(out):
                 if sentence_like(piece) and re.search('[A-Za-z]{3}', piece):
                     add(out, piece, '')
     # Texts built at runtime from names. Digits are matched as '#', so one key covers every number.
-    names = re.findall(r'^\s*\w+:\{name:"([^"]+)"', js[js.index('const MODS='):js.index('};', js.index('const MODS='))], re.M)
-    for nm in names:
+    names = re.findall(r'^\s*(\w+):\{name:"([^"]+)"', js[js.index('const MODS='):js.index('};', js.index('const MODS='))], re.M)
+    for key, nm in names:
+        if key in PACK_MODS:
+            continue
         add(out, f'Strongest: {nm} (#%).', '')
         add(out, f'Most room to grow: {nm} (#%).', '')
     for s in EXTRA:
