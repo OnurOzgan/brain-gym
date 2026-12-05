@@ -351,6 +351,8 @@ button.wrong,.sc.wrong,.mc.wrong,.ng.wrong,.ec.wrong{background:#e5484d!importan
 .ec{aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:var(--sf);padding:0;position:relative}
 .ec.gv{background:#2d323b;border-color:transparent}.ec.gv .eui{opacity:.92}.ec .eui{width:76%;height:76%}
 .ec.bad{box-shadow:inset 0 0 0 2px #e5484d}
+.ec.hp{box-shadow:inset 0 0 0 2px rgba(255,179,92,.75)}.ec.hn{box-shadow:inset 0 0 0 3px #ffb35c}[data-theme=light] .ec.hp{box-shadow:inset 0 0 0 2px rgba(178,106,0,.6)}[data-theme=light] .ec.hn{box-shadow:inset 0 0 0 3px #b26a00}.ehint{margin:2px 0 8px}.ehint .exp p{font-size:14px;line-height:1.45}.ehint .exp{padding-bottom:10px}
+
 .egrid.solved{width:min(100%,280px)!important;gap:2px}.egrid.solved .ec{border-radius:5px}
 .emode{grid-template-columns:1fr 1fr;width:min(100%,420px);margin:4px auto 8px;padding:3px}.emode button{min-height:36px;font-size:13px}
 .etools{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(100%,420px);margin:4px auto 6px}
@@ -1347,18 +1349,39 @@ function eurekaHub(){
     ec:()=>playEureka(cur),
     en:k=>{const go=()=>withHow('eureka',()=>playEureka(newEureka('free',k)));if(curFree)overlay('Start a new puzzle?','Your unfinished puzzle will be replaced.',[['Start new',go],['Cancel',()=>{}]]);else go()}};
 }
+/* Hint with a reason: find one square that follows from the rules on the current board, and say why */
+function euHint(m,sol,n){
+  const wrong=m.findIndex((v,i)=>v&&v!==sol[i]);
+  if(wrong>=0)return{i:wrong,hl:[],why:['This square didn’t fit the solution, so it has been corrected. The squares around it may need another look.','Bu kare çözüme uymuyordu, düzeltildi. Çevresindeki karelere bir daha bakmak gerekebilir.']};
+  const L=euLines(n),h=n/2,b=m.slice();
+  const nm=li=>[li%2?'Column':'Row',(li>>1)+1];
+  for(let li=0;li<L.length;li++){const ln=L[li],v=ln.map(i=>b[i]),[t,k]=nm(li);
+    for(let x=0;x+1<n;x++)if(v[x]&&v[x]===v[x+1])for(const y of[x-1,x+2])if(y>=0&&y<n&&!v[y])
+      return{i:ln[y],hl:[ln[x],ln[x+1]],why:t==='Row'?[`Row ${k} has two of the same symbol side by side, so the square next to them must be the other symbol — three in a row isn’t allowed.`,`${k}. satırda yan yana iki aynı sembol var; bu yüzden yanlarındaki kare diğer sembol olmalı. Üç tane yan yana olamaz.`]:[`Column ${k} has two of the same symbol one above the other, so the square next to them must be the other symbol — three in a line isn’t allowed.`,`${k}. sütunda üst üste iki aynı sembol var; bu yüzden yanlarındaki kare diğer sembol olmalı. Üç tane üst üste olamaz.`]}}
+  for(let li=0;li<L.length;li++){const ln=L[li],v=ln.map(i=>b[i]),[t,k]=nm(li);
+    for(let x=0;x+2<n;x++)if(v[x]&&v[x]===v[x+2]&&!v[x+1])
+      return{i:ln[x+1],hl:[ln[x],ln[x+2]],why:t==='Row'?[`Row ${k} has the same symbol on both sides of an empty square, so that square must be the other symbol — otherwise there would be three in a row.`,`${k}. satırda boş bir karenin iki yanında aynı sembol var; bu yüzden o kare diğer sembol olmalı, yoksa üç tane yan yana olur.`]:[`Column ${k} has the same symbol above and below an empty square, so that square must be the other symbol — otherwise there would be three in a line.`,`${k}. sütunda boş bir karenin altında ve üstünde aynı sembol var; bu yüzden o kare diğer sembol olmalı, yoksa üç tane üst üste olur.`]}}
+  for(let li=0;li<L.length;li++){const ln=L[li],v=ln.map(i=>b[i]),[t,k]=nm(li);
+    for(const s2 of[1,2])if(v.filter(x=>x===s2).length===h){const e=ln.find(i=>!b[i]);if(e!==undefined)
+      return{i:e,hl:ln.filter(i=>b[i]===s2),why:t==='Row'?[`Row ${k} already has ${h} of one symbol — half of its ${n} squares — so its empty squares must all be the other symbol.`,`${k}. satırda bir sembolden zaten ${h} tane var, yani ${n} karenin yarısı; bu yüzden boş kareler diğer sembol olmalı.`]:[`Column ${k} already has ${h} of one symbol — half of its ${n} squares — so its empty squares must all be the other symbol.`,`${k}. sütunda bir sembolden zaten ${h} tane var, yani ${n} karenin yarısı; bu yüzden boş kareler diğer sembol olmalı.`]}}}
+  for(let li=0;li<L.length;li++){const ln=L[li],e=ln.filter(i=>!b[i]);if(e.length!==2)continue;const[t,k]=nm(li);
+    for(let lj=li%2;lj<L.length;lj+=2){if(lj===li)continue;const o=L[lj];if(!o.every(i=>b[i]))continue;
+      if(ln.every((i,q)=>!b[i]||b[i]===b[o[q]])){const k2=(lj>>1)+1;
+        return{i:e[0],hl:o,why:t==='Row'?[`Row ${k} has two empty squares. Filling them like row ${k2} would make the two rows identical, which isn’t allowed — so they must be filled the other way round.`,`${k}. satırda iki boş kare var. Bunları ${k2}. satırdaki gibi doldurmak iki satırı aynı yapar, buna izin yok; bu yüzden tersi şekilde doldurulmalılar.`]:[`Column ${k} has two empty squares. Filling them like column ${k2} would make the two columns identical, which isn’t allowed — so they must be filled the other way round.`,`${k}. sütunda iki boş kare var. Bunları ${k2}. sütundaki gibi doldurmak iki sütunu aynı yapar, buna izin yok; bu yüzden tersi şekilde doldurulmalılar.`]}}}}
+  const e=m.map((v,i)=>v?-1:i).filter(i=>i>=0);if(!e.length)return null;
+  return{i:e[Math.random()*e.length|0],hl:[],why:null}}
 function playEureka(st){
   stopTimers();CURHOW='eureka';pausedAt=0;pausedTotal=0;TIMED=true;ROUND=true;LEAVE=['Leave the puzzle?','Your progress is saved — you can continue it later.'];
   st.mis=st.mis||0;S.eu.cur=st;save();
-  const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);
-  const draw=()=>{const bd=MLIM()?new Set():euBad(st.m,n);
+  const n=st.n,N=n*n,undo=[],t0=now(),base=st.el;const total=()=>base+(now()-t0);let hx=null;
+  const draw=()=>{const bd=MLIM()?new Set():euBad(st.m,n),hs=new Set(hx?hx.hl:[]);
     const cells=st.m.map((v,i)=>{const y=i/n|0,x=i%n,gv=!!st.giv[i];
-      return `<button class="ec${gv?' gv':''}${bd.has(i)?' bad':''}" data-act="cell" data-arg="${i}"${gv?' disabled':''} aria-label="Row ${y+1} column ${x+1}${v===1?', brain':v===2?', bulb':', empty'}${gv?', fixed':''}">${v?EUI[v]:''}</button>`}).join('');
+      return `<button class="ec${gv?' gv':''}${bd.has(i)?' bad':''}${hx&&hx.i===i?' hn':hs.has(i)?' hp':''}" data-act="cell" data-arg="${i}"${gv?' disabled':''} aria-label="Row ${y+1} column ${x+1}${v===1?', brain':v===2?', bulb':', empty'}${gv?', fixed':''}">${v?EUI[v]:''}</button>`}).join('');
     const left=st.m.filter(v=>!v).length;
     app.innerHTML=head(`Eureka · ${st.mode==='daily'?'Daily':SDN[st.diff]}`,`${livesHTML(st)}<span id="tm">${mmss(total()/1000)}</span>`)+`<main class="wrap"><div class="egrid" style="--n:${n}">${cells}</div>
     <div class="emode seg" role="group" aria-label="Controls">${[['0','Pick symbol'],['1','Tap to cycle']].map(([v,l])=>`<button class="${(S.opt.eutap?'1':'0')===v?'sel':''}" data-act="emode" data-arg="${v}" aria-pressed="${(S.opt.eutap?'1':'0')===v}">${l}</button>`).join('')}</div>
     ${S.opt.eutap?'':`<div class="etools" role="group" aria-label="Symbol to place">${[1,2].map(v=>`<button class="${(st.tool||1)===v?'on':''}" data-act="tool" data-arg="${v}" aria-pressed="${(st.tool||1)===v}">${EUI[v]}<span>${v===1?'Brain':'Bulb'}</span></button>`).join('')}</div>`}
-    <p class="live" style="text-align:center">${left?`${left} square${left>1?'s':''} to fill`:'All filled'}</p>
+    <p class="live" style="text-align:center">${left?`${left} square${left>1?'s':''} to fill`:'All filled'}</p>${hx&&hx.why?`<div class="ehint">${exp(hx.why[0],hx.why[1])}</div>`:''}
     <div class="stools"><button data-act="undo">Undo</button><button data-act="clear">Clear</button><button data-act="hint">Hint</button></div>
     <p class="note" style="text-align:center">${st.hints?`${st.hints} hint${st.hints>1?'s':''} used · `:''}${S.opt.eutap?'Tap once for a brain, twice for a bulb, three times to clear.':'Pick brain or bulb, then tap squares. Tap a square again to clear it.'}</p></main>`};
   const persist=()=>{st.el=total();S.eu.cur=st;save()};
@@ -1377,7 +1400,7 @@ function playEureka(st){
   const verify=i=>{if(pend===i){clearTimeout(ptm);pend=null}if(!MLIM()||!st.m[i]||st.m[i]===st.sol[i])return;const w=st.m[i];st.mis++;st.m[i]=0;persist();draw();flashWrong(i,EUI[w]);if(st.mis>=3)fail()};
   const fail=()=>setTimeout(()=>{st.m=st.sol.slice();draw();puzzleFail('Eureka',st,snapBoard('.egrid'),{retry:()=>playEureka({...st,m:st.giv.slice(),el:0,hints:0,mis:0}),hub:eurekaHub,cur:()=>{S.eu.cur=null}})},700);
   H={
-    cell:a=>{const i=+a;if(st.giv[i])return;
+    cell:a=>{const i=+a;if(st.giv[i])return;hx=null;
       if(S.opt.eutap){if(pend!==null&&pend!==i)verify(pend);undo.push(st.m.slice());st.m[i]=(st.m[i]+1)%3;persist();draw();check();
         if(!S.eu.cur)return;clearTimeout(ptm);pend=i;ptm=setTimeout(()=>verify(i),2000);timers.push(ptm);return}
       const tl=st.tool||1;
@@ -1386,11 +1409,11 @@ function playEureka(st){
       undo.push(st.m.slice());st.m[i]=tl;persist();draw();check()},
     tool:v=>{st.tool=+v;persist();draw()},
     emode:v=>{if(pend!==null)verify(pend);S.opt.eutap=v==='1';save();draw()},
-    undo:()=>{const u=undo.pop();if(!u)return;st.m=u;persist();draw()},
+    undo:()=>{const u=undo.pop();if(!u)return;hx=null;st.m=u;persist();draw()},
     clear:()=>{if(st.m.every((v,i)=>v===st.giv[i]))return;overlay('Clear the board?','Everything you placed will be removed. Your time keeps running.',[['Clear',()=>{undo.push(st.m.slice());st.m=st.giv.slice();persist();draw()}],['Cancel',()=>{}]])},
-    hint:()=>overlay('Use a hint?','It fills one square correctly. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
-    hint2:()=>{const e=st.m.map((v,i)=>v!==st.sol[i]?i:-1).filter(i=>i>=0);if(!e.length)return;const pick=e[Math.random()*e.length|0];
-      undo.push(st.m.slice());st.m[pick]=st.sol[pick];st.hints++;persist();draw();check()}
+    hint:()=>overlay('Use a hint?','It fills one square and shows why it must be that symbol. Best times only count puzzles solved without hints.',[['Use hint',()=>H.hint2()],['Cancel',()=>{}]]),
+    hint2:()=>{const r=euHint(st.m,st.sol,n);if(!r)return;const pick=r.i;
+      undo.push(st.m.slice());st.m[pick]=st.sol[pick];st.hints++;hx=r;persist();draw();check()}
   };
   draw();
   let tick=0;timers.push(setInterval(()=>{const e=$('#tm');if(e)e.textContent=mmss(total()/1000);if(++tick%10===0)persist()},500));
