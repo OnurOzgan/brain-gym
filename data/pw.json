@@ -2231,5 +2231,285 @@
 "en": "Using a predictor to screen candidates could be unfair and may indirectly discriminate (for example by area or income). Using it to improve policies for everyone is both ethical and effective.",
 "tr": "Bir tahminciyi adayları elemek için kullanmak adaletsiz olabilir ve dolaylı ayrımcılığa yol açabilir (örneğin bölge veya gelir üzerinden). Onu herkes için politikaları iyileştirmekte kullanmak hem etik hem etkilidir.",
 "id": "dxqh1n"
+},
+{
+"k": "pt",
+"q": "According to Gallup’s State of the Global Workplace 2026 report, what share of employees worldwide were engaged in 2025?",
+"o": [
+"About 20%",
+"About 35%",
+"About 50%",
+"About 10%"
+],
+"a": 0,
+"en": "Global engagement fell to 20% in 2025, the lowest since 2020 and the first time Gallup recorded two yearly drops in a row; the peak was 23% in 2022. Source: Gallup, State of the Global Workplace 2026.",
+"tr": "Küresel bağlılık 2025’te %20’ye düştü; 2020’den beri en düşük seviye ve Gallup’ın üst üste iki yıl düşüş kaydettiği ilk dönem. Zirve 2022’de %23’tü. Kaynak: Gallup, State of the Global Workplace 2026.",
+"id": "2l9rjz"
+},
+{
+"k": "pt",
+"q": "Gallup says the recent fall in global engagement is driven mostly by one group. Which?",
+"o": [
+"Managers",
+"Gen Z employees",
+"Remote workers",
+"Senior executives"
+],
+"a": 0,
+"en": "Manager engagement dropped from 31% in 2022 to 22% in 2025, while non-managers stayed roughly flat. Managers used to enjoy an ‘engagement premium’ but are now only about as engaged as their teams. Source: Gallup, State of the Global Workplace 2026.",
+"tr": "Yönetici bağlılığı 2022’deki %31’den 2025’te %22’ye düştü; yönetici olmayanlarda ise kabaca değişmedi. Yöneticiler eskiden bir ‘bağlılık primine’ sahipti, artık ekipleri kadar bağlılar. Kaynak: Gallup, State of the Global Workplace 2026.",
+"id": "3nw993"
+},
+{
+"k": "pt",
+"q": "In Gallup’s 2026 report, what share of UK employees were engaged at work?",
+"o": [
+"10%",
+"20%",
+"31%",
+"45%"
+],
+"a": 0,
+"en": "Only 10% of UK employees were engaged, below the European average (12%) and the global average (20%). UK employees also reported more daily stress (46%) than the global average (40%). Source: Gallup, State of the Global Workplace 2026, UK data.",
+"tr": "Birleşik Krallık’ta çalışanların sadece %10’u bağlı; Avrupa ortalamasının (%12) ve küresel ortalamanın (%20) altında. Birleşik Krallık’taki çalışanlar ayrıca küresel ortalamadan (%40) daha fazla günlük stres bildirdi (%46). Kaynak: Gallup, State of the Global Workplace 2026, UK verisi.",
+"id": "l5gm1g"
+},
+{
+"k": "pt",
+"q": "Gallup estimates low engagement cost the world economy how much in lost productivity in 2025?",
+"o": [
+"About $10 trillion (around 9% of global GDP)",
+"About $1 trillion",
+"About $100 billion",
+"About $50 trillion"
+],
+"a": 0,
+"en": "Gallup puts the cost at roughly $10 trillion, about 9% of global GDP. Numbers like this are useful in business cases, but explain that they are modelled estimates, not measured losses. Source: Gallup, State of the Global Workplace 2026.",
+"tr": "Gallup maliyeti yaklaşık 10 trilyon dolar, yani küresel GSYH’nin yaklaşık %9’u olarak tahmin ediyor. Bu tür rakamlar iş gerekçelerinde faydalıdır ama ölçülmüş kayıp değil, modellenmiş tahmin olduklarını belirtmek gerekir. Kaynak: Gallup, State of the Global Workplace 2026.",
+"id": "zy46x6"
+},
+{
+"k": "pt",
+"q": "In Gallup’s 2026 report, how engaged were managers in ‘best-practice’ organisations compared with the global average of 22%?",
+"o": [
+"About 79% — nearly four times higher",
+"About 30%",
+"About 22% — the same",
+"About 50%"
+],
+"a": 0,
+"en": "In best-practice organisations, 79% of managers were engaged in 2025, nearly four times the global rate. It shows the decline is not inevitable: manager selection, development and support make a big difference. Source: Gallup, State of the Global Workplace 2026.",
+"tr": "En iyi uygulama örneği kurumlarda yöneticilerin %79’u 2025’te bağlıydı; küresel oranın neredeyse dört katı. Bu, düşüşün kaçınılmaz olmadığını gösteriyor: yönetici seçimi, gelişimi ve desteği büyük fark yaratıyor. Kaynak: Gallup, State of the Global Workplace 2026.",
+"id": "7ergko"
+},
+{
+"k": "pt",
+"q": "Gallup reports about 20% of employees engaged worldwide, while the Perceptyx benchmark reports engagement around 81%. What best explains the gap?",
+"o": [
+"One of them must be wrong",
+"They measure different things in different populations: Gallup’s strict ‘engaged’ category in a random global sample vs percent favourable in organisations that run surveys",
+"Perceptyx only surveys managers",
+"Gallup only surveys unemployed people"
+],
+"a": 1,
+"en": "Always check definitions and samples before comparing benchmarks. Gallup classifies people as engaged, not engaged or actively disengaged from a world poll; vendor benchmarks usually report percent favourable across their client organisations, which tend to invest in listening.",
+"tr": "Benchmark’ları karşılaştırmadan önce her zaman tanımlara ve örneklemlere bak. Gallup, dünya anketinden insanları bağlı, bağlı değil veya aktif olarak bağlılıktan uzak diye sınıflar; sağlayıcı benchmark’ları ise genelde dinlemeye yatırım yapan müşteri kurumlarındaki olumlu yüzdesini raporlar.",
+"id": "aewbk0"
+},
+{
+"k": "pt",
+"q": "Perceptyx’s 2026 State of Employee Listening research describes a persistent ‘action gap’. Which pattern did it find?",
+"o": [
+"71% say results are shared, 59% say action plans are made, 51% say improvements followed",
+"90% see improvements after every survey",
+"Only 10% say results are shared",
+"Results sharing and improvement are both about 80%"
+],
+"a": 0,
+"en": "About 20 points are lost between sharing results and visible change, and Perceptyx says this gap has held steady for five years. Source: Perceptyx, State of Employee Listening 2026.",
+"tr": "Sonuçların paylaşılmasıyla görünür değişim arasında yaklaşık 20 puan kayboluyor ve Perceptyx bu farkın beş yıldır sabit kaldığını söylüyor. Kaynak: Perceptyx, State of Employee Listening 2026.",
+"id": "1dkofrk"
+},
+{
+"k": "pt",
+"q": "According to Perceptyx research, how often does engagement improve when managers are equipped to create and track action plans, compared with no structured approach?",
+"o": [
+"59% of cases vs 28%",
+"28% vs 59%",
+"90% vs 10%",
+"About the same either way"
+],
+"a": 0,
+"en": "Without a structured approach to action planning, engagement improved in 28% of cases; with managers creating and tracking plans, 59%; and when employees saw visible behaviour change, 69% of organisations saw higher engagement. Source: Perceptyx.",
+"tr": "Yapılandırılmış aksiyon planlaması olmadan bağlılık vakaların %28’inde arttı; yöneticiler plan oluşturup takip ettiğinde %59’unda; çalışanlar görünür davranış değişikliği gördüğünde ise kurumların %69’unda bağlılık arttı. Kaynak: Perceptyx.",
+"id": "1fgh7rw"
+},
+{
+"k": "pt",
+"q": "Perceptyx found that employees who did NOT see change after a listening event were how much more likely to question whether leaders act in line with company values?",
+"o": [
+"2.5 times",
+"Equally likely",
+"Half as likely",
+"10 times"
+],
+"a": 0,
+"en": "When feedback leads nowhere, it damages trust in leadership, not just in the survey. That is why closing the loop matters as much as the survey itself. Source: Perceptyx, State of Employee Listening 2026.",
+"tr": "Geri bildirim bir sonuca varmadığında yalnızca ankete değil, liderliğe olan güvene de zarar verir. Bu yüzden döngüyü kapatmak anketin kendisi kadar önemlidir. Kaynak: Perceptyx, State of Employee Listening 2026.",
+"id": "1vltv8z"
+},
+{
+"k": "pt",
+"q": "SurveyMonkey Trends 2027 looked at what organisations survey employees about. Which shift did it find?",
+"o": [
+"Engagement surveys fell 14% year on year, while surveys on skills training rose 151% and on AI tool access 78%",
+"Engagement surveys doubled",
+"All employee surveys stopped",
+"Only DEI surveys grew"
+],
+"a": 0,
+"en": "HR is moving survey time from broad sentiment and culture toward workforce readiness: skills, training and AI. Supervisor-effectiveness surveys fell 54%. Source: SurveyMonkey Trends 2027 (October 2026).",
+"tr": "İK, anket zamanını genel duygu ve kültürden iş gücü hazırlığına kaydırıyor: beceriler, eğitim ve yapay zekâ. Yönetici etkinliği anketleri %54 düştü. Kaynak: SurveyMonkey Trends 2027 (Ekim 2026).",
+"id": "vc6izn"
+},
+{
+"k": "pt",
+"q": "SurveyMonkey’s State of Surveys research tracked survey length over time. What did it find?",
+"o": [
+"Surveys got shorter: from about 13.2 questions on average in 2017 to 11 in 2023",
+"Surveys got twice as long",
+"Length stayed exactly the same",
+"Surveys grew from 11 to 20 questions"
+],
+"a": 0,
+"en": "The average number of questions fell by around 15% over six years. Shorter, more frequent and more focused surveys are the broad direction across the industry. Source: SurveyMonkey, State of Surveys.",
+"tr": "Ortalama soru sayısı altı yılda yaklaşık %15 azaldı. Daha kısa, daha sık ve daha odaklı anketler sektördeki genel yöndür. Kaynak: SurveyMonkey, State of Surveys.",
+"id": "15rb0ay"
+},
+{
+"k": "pt",
+"q": "According to the Qualtrics 2026 Employee Experience Trends report, how did engagement differ at employers that increased listening in 2025?",
+"o": [
+"It was nearly twice as high as at employers that listened less",
+"It was lower, because of survey fatigue",
+"There was no difference",
+"It was 10% lower"
+],
+"a": 0,
+"en": "Qualtrics found engagement nearly twice as high where employers increased listening, with intent to stay, inclusion and wellbeing also higher. This is a correlation: organisations that listen more may also differ in other ways. Source: Qualtrics, 2026 EX Trends.",
+"tr": "Qualtrics, dinlemeyi artıran işverenlerde bağlılığın neredeyse iki kat yüksek olduğunu buldu; kalma niyeti, kapsayıcılık ve esenlik de daha yüksekti. Bu bir korelasyon: daha çok dinleyen kurumlar başka açılardan da farklı olabilir. Kaynak: Qualtrics, 2026 EX Trends.",
+"id": "yktrr6"
+},
+{
+"k": "pt",
+"q": "The Qualtrics 2026 EX Trends report compared types of organisational change. Which pattern did it find?",
+"o": [
+"Introducing new technology such as AI was linked to about +10 points of engagement; layoffs to about −7 points",
+"All change lowers engagement equally",
+"Layoffs raised engagement",
+"Change has no link to engagement"
+],
+"a": 0,
+"en": "Changes that signal investment (new tools, updated policies, strategic shifts) went with higher engagement, while disruptive cuts went with lower engagement. Source: Qualtrics, 2026 Employee Experience Trends (33,831 employees, 24 countries).",
+"tr": "Yatırım sinyali veren değişimler (yeni araçlar, güncellenmiş politikalar, stratejik yönelimler) daha yüksek bağlılıkla, yıkıcı kesintiler ise daha düşük bağlılıkla birlikte görüldü. Kaynak: Qualtrics, 2026 Employee Experience Trends (24 ülkeden 33.831 çalışan).",
+"id": "1b8u50t"
+},
+{
+"k": "pt",
+"q": "What did the Qualtrics 2026 EX Trends report find about new joiners?",
+"o": [
+"New hires reported their lowest engagement since 2021 — the ‘honeymoon period’ has turned sour",
+"New hires were the most engaged group ever recorded",
+"New hires were not surveyed",
+"New hires had the highest intent to stay"
+],
+"a": 0,
+"en": "New joiners’ engagement was the lowest since 2021, and their belief that they can challenge the status quo fell from 64% to 50%. It is a strong argument for investing in onboarding and early manager support. Source: Qualtrics, 2026 EX Trends.",
+"tr": "Yeni katılanların bağlılığı 2021’den beri en düşük seviyedeydi ve mevcut durumu sorgulayabileceklerine olan inançları %64’ten %50’ye düştü. Bu, işe alıştırmaya ve ilk dönem yönetici desteğine yatırım için güçlü bir argüman. Kaynak: Qualtrics, 2026 EX Trends.",
+"id": "fal20c"
+},
+{
+"k": "pt",
+"q": "What did the Qualtrics 2026 EX Trends report find about employees’ use of AI at work?",
+"o": [
+"About half use AI frequently, but only 20% use only company-provided tools",
+"Almost nobody uses AI at work",
+"Everyone uses only approved tools",
+"AI use fell compared with 2024"
+],
+"a": 0,
+"en": "Most frequent users also use tools their employer doesn’t provide — ‘shadow AI’ — often under productivity pressure. The advice is to give people secure, approved tools and training rather than simply banning AI. Source: Qualtrics, 2026 EX Trends.",
+"tr": "Sık kullananların çoğu işverenin sağlamadığı araçları da kullanıyor (‘gölge yapay zekâ’); bunu genelde verimlilik baskısı altında yapıyorlar. Öneri, yapay zekâyı yasaklamak yerine güvenli, onaylı araçlar ve eğitim sunmak. Kaynak: Qualtrics, 2026 EX Trends.",
+"id": "byg8ks"
+},
+{
+"k": "pt",
+"q": "According to the CIPD’s Health and wellbeing at work 2025 report, how many days of sickness absence did UK employees take on average per year?",
+"o": [
+"9.4 days",
+"5.8 days",
+"3.1 days",
+"15 days"
+],
+"a": 0,
+"en": "Absence hit 9.4 days per employee, the highest in more than 15 years, up from 7.8 days in 2023 and 5.8 days before the pandemic. Source: CIPD and Simplyhealth, Health and wellbeing at work 2025.",
+"tr": "Devamsızlık çalışan başına 9,4 güne ulaştı; 15 yılı aşkın sürenin en yüksek seviyesi. 2023’te 7,8 gün, pandemi öncesinde 5,8 gündü. Kaynak: CIPD ve Simplyhealth, Health and wellbeing at work 2025.",
+"id": "8caje4"
+},
+{
+"k": "pt",
+"q": "In the CIPD’s 2025 health and wellbeing research, what was the leading cause of long-term absence?",
+"o": [
+"Mental ill health",
+"Minor illnesses such as colds",
+"Musculoskeletal injuries",
+"Caring responsibilities"
+],
+"a": 0,
+"en": "Mental ill health is the top cause of long-term absence (41% of organisations put it in their top three) and the second most common cause of short-term absence; minor illness remains the top short-term cause. Source: CIPD, Health and wellbeing at work 2025.",
+"tr": "Ruh sağlığı sorunları uzun süreli devamsızlığın başlıca nedeni (kurumların %41’i ilk üçe koyuyor) ve kısa süreli devamsızlığın ikinci en yaygın nedeni; kısa süreli devamsızlıkta ilk sırada hâlâ hafif hastalıklar var. Kaynak: CIPD, Health and wellbeing at work 2025.",
+"id": "1oyi749"
+},
+{
+"k": "pt",
+"q": "The CIPD Good Work Index 2025 asked UK workers whether they have a supportive manager when problems arise. What was the trend?",
+"o": [
+"It rose from 74% in 2023 to 79% in 2025",
+"It fell from 79% to 74%",
+"It stayed at 50%",
+"It rose from 40% to 90%"
+],
+"a": 0,
+"en": "Manager support improved, yet about a quarter of workers said their job harms their mental (25%) or physical (24%) health, with excessive workload and pressure among the strongest factors. Source: CIPD Good Work Index 2025.",
+"tr": "Yönetici desteği arttı; ancak çalışanların yaklaşık dörtte biri işlerinin ruh (%25) veya beden (%24) sağlıklarına zarar verdiğini söyledi. En güçlü etkenler arasında aşırı iş yükü ve baskı var. Kaynak: CIPD Good Work Index 2025.",
+"id": "8tgfxr"
+},
+{
+"k": "pt",
+"q": "Perceptyx’s 2026 research asked HR leaders about their top talent priority. Which rose most?",
+"o": [
+"Employee performance and productivity: 37% in 2026, up from 23% in 2024",
+"Office redesign",
+"Reducing the number of surveys",
+"Diversity reporting"
+],
+"a": 0,
+"en": "Performance pressure is rising, which shifts listening toward productivity, change and enablement topics. Being able to link EX data to performance is becoming a key skill. Source: Perceptyx, State of Employee Listening 2026.",
+"tr": "Performans baskısı artıyor; bu da dinlemeyi verimlilik, değişim ve çalışanı güçlendirme konularına kaydırıyor. EX verisini performansa bağlayabilmek önemli bir beceri hâline geliyor. Kaynak: Perceptyx, State of Employee Listening 2026.",
+"id": "57rmij"
+},
+{
+"k": "pt",
+"q": "Gallup’s 2026 report breaks the global workforce into three groups. Roughly what share were ‘actively disengaged’?",
+"o": [
+"About 16%",
+"About 2%",
+"About 50%",
+"About 64%"
+],
+"a": 0,
+"en": "In 2025, about 20% were engaged, 64% not engaged and 16% actively disengaged. ‘Not engaged’ is the largest group — people doing what is required but without strong attachment. Source: Gallup, State of the Global Workplace 2026.",
+"tr": "2025’te yaklaşık %20 bağlı, %64 bağlı değil ve %16 aktif olarak bağlılıktan uzaktı. En büyük grup ‘bağlı değil’: gerekeni yapan ama güçlü bir bağ hissetmeyen kişiler. Kaynak: Gallup, State of the Global Workplace 2026.",
+"id": "1dyxs8d"
 }
 ]

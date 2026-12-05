@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ['fr', 'de', 'it', 'es']
 # Data files with Turkish help only (no other help languages): the People & Work pack
 SKIP = {'pw.json'}
-PACK_MODS = {'pw', 'pc', 'ps', 'pd', 'pa', 'pl', 'pv'}
+PACK_MODS = {'pw', 'pc', 'ps', 'pd', 'pa', 'pt', 'pl', 'pv'}
 TRC = set('ğışçöüĞİŞÇÖÜı')
 SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z“‘"(0-9])')
 
