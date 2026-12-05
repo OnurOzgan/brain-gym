@@ -16,6 +16,8 @@ import glob, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ['fr', 'de', 'it', 'es']
+# Data files with Turkish help only (no other help languages): the People & Work pack
+SKIP = {'pw.json'}
 TRC = set('ğışçöüĞİŞÇÖÜı')
 SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z“‘"(0-9])')
 
@@ -219,6 +221,8 @@ def code_strings(out):
 def build():
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'data', '*.json'))):
+        if os.path.basename(f) in SKIP:
+            continue
         walk(json.load(open(f, encoding='utf-8')), out)
     code_strings(out)
     return out

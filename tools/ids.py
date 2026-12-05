@@ -12,7 +12,7 @@ changes an existing one. The id equals the app's old text hash, so progress is k
 import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FILES = ['gk', 'en', 'wf', 'rs', 'es', 'ar', 'sb', 'nw', 'nw-archive']
+FILES = ['gk', 'en', 'wf', 'rs', 'es', 'ar', 'sb', 'nw', 'nw-archive', 'pw']
 
 
 def hid(s):

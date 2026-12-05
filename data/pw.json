@@ -1,0 +1,1879 @@
+[
+{
+"k": "pc",
+"q": "How is eNPS (employee Net Promoter Score) calculated?",
+"o": [
+"% scoring 9–10 minus % scoring 0–6",
+"% scoring 7–10 minus % scoring 0–3",
+"Average score on a 0–10 scale, times ten",
+"% scoring 9–10 divided by % scoring 0–6"
+],
+"a": 0,
+"en": "On the 0–10 ‘would you recommend…’ question, 9–10 are promoters and 0–6 are detractors. eNPS is % promoters minus % detractors, so it runs from −100 to +100. People who answer 7–8 (passives) count in the total but not in either group.",
+"tr": "0–10 arası ‘tavsiye eder misin’ sorusunda 9–10 verenler destekçi (promoter), 0–6 verenler eleştirmendir (detractor). eNPS = destekçi yüzdesi eksi eleştirmen yüzdesi; −100 ile +100 arasında değişir. 7–8 verenler (pasifler) toplamda sayılır ama iki gruba da girmez.",
+"id": "jk4o4r"
+},
+{
+"k": "pc",
+"q": "A survey says 62% favourable on an item. What does ‘favourable’ usually mean on a 5-point agree scale?",
+"o": [
+"Only ‘Strongly agree’",
+"‘Agree’ plus ‘Strongly agree’",
+"Everyone who did not disagree",
+"The average score above 3"
+],
+"a": 1,
+"en": "Percent favourable is usually the ‘top-two box’: Agree plus Strongly agree. Neutral answers are not counted as favourable, which is why favourable + neutral + unfavourable adds up to 100%.",
+"tr": "Olumlu yüzdesi (percent favourable) genelde ‘ilk iki kutu’dur: Katılıyorum + Kesinlikle katılıyorum. Kararsızlar olumlu sayılmaz; bu yüzden olumlu + nötr + olumsuz toplamı %100 eder.",
+"id": "mavy0y"
+},
+{
+"k": "pc",
+"q": "What is the main purpose of a minimum reporting group size (for example, no results for groups under 5)?",
+"o": [
+"To make the statistics more accurate",
+"To protect respondents’ confidentiality",
+"To reduce the cost of the survey",
+"To keep reports short for managers"
+],
+"a": 1,
+"en": "The threshold stops anyone from working out how a small group of named people answered. Small groups also give unstable scores, but the main reason is confidentiality — which is what makes people answer honestly.",
+"tr": "Eşik, küçük bir grupta kimin nasıl cevap verdiğinin tahmin edilmesini engeller. Küçük grupların skorları da oynaktır ama asıl amaç gizliliktir; insanların dürüst cevap vermesini sağlayan da budur.",
+"id": "q0vdl2"
+},
+{
+"k": "pc",
+"q": "What is the difference between an anonymous and a confidential survey?",
+"o": [
+"There is no real difference",
+"Anonymous: no one can link answers to a person. Confidential: answers can be linked (e.g. to HR data) but are only reported in groups",
+"Confidential surveys are always shorter",
+"Anonymous surveys can only be run on paper"
+],
+"a": 1,
+"en": "In a confidential survey the provider can link answers to HR data (department, tenure) so results can be cut by group, but individuals are never reported. In a truly anonymous survey nobody can make that link, which limits the analysis.",
+"tr": "Gizli (confidential) ankette sağlayıcı cevapları İK verisine (departman, kıdem) bağlayabilir, böylece gruplara göre analiz yapılır; ama kişi bazında asla raporlanmaz. Gerçek anonim ankette bu bağlantıyı kimse kuramaz, bu da analizi sınırlar.",
+"id": "k2j4i1"
+},
+{
+"k": "pc",
+"q": "What does a key driver analysis try to find?",
+"o": [
+"The questions with the lowest scores",
+"The items most strongly linked to an outcome such as engagement",
+"The departments with the lowest response rates",
+"The questions people skip most often"
+],
+"a": 1,
+"en": "Driver analysis looks at which items move together with the outcome (often engagement or intent to stay), using correlation or regression. A low-scoring item is not always a driver — the best focus areas are both important and low scoring.",
+"tr": "Driver analizi, korelasyon ya da regresyonla hangi maddelerin sonuçla (genelde bağlılık veya kalma niyeti) birlikte hareket ettiğine bakar. Düşük skorlu her madde driver değildir; en iyi odak alanları hem önemli hem de düşük skorlu olanlardır.",
+"id": "ft2l99"
+},
+{
+"k": "pc",
+"q": "In a driver analysis, two items are very highly correlated with each other. Why can this be a problem?",
+"o": [
+"It means the survey was too long",
+"Regression weights become unstable, so the ‘importance’ of each item is hard to trust",
+"It shows that people answered randomly",
+"It lowers the response rate"
+],
+"a": 1,
+"en": "This is multicollinearity. When predictors overlap a lot, a regression can split the credit between them almost arbitrarily. Relative-weights methods or grouping items into themes give more stable results.",
+"tr": "Buna çoklu doğrusal bağlantı (multicollinearity) denir. Tahminciler çok örtüşünce regresyon etkiyi aralarında neredeyse rastgele paylaştırır. Göreli ağırlık (relative weights) yöntemleri ya da maddeleri temalar altında toplamak daha istikrarlı sonuç verir.",
+"id": "tnri1"
+},
+{
+"k": "pc",
+"q": "What is the main difference between a census survey and a pulse survey?",
+"o": [
+"A census goes to everyone and is usually longer; a pulse is short and more frequent, sometimes to a sample",
+"A pulse goes to everyone; a census goes to a sample",
+"A census is only for exit interviews",
+"There is no difference except the provider"
+],
+"a": 0,
+"en": "A census (often annual) asks everyone a fuller set of questions. Pulses are short and frequent, to track a few topics or check progress on actions. Many organisations combine them with lifecycle surveys such as onboarding and exit.",
+"tr": "Census (genelde yıllık) herkese daha kapsamlı bir soru seti sorar. Pulse’lar kısa ve sıktır; birkaç konuyu izlemek ya da aksiyonların ilerlemesini kontrol etmek için kullanılır. Birçok kurum bunları işe giriş ve çıkış gibi yaşam döngüsü anketleriyle birleştirir.",
+"id": "kaxo1b"
+},
+{
+"k": "pc",
+"q": "Which question is double-barrelled?",
+"o": [
+"“I have the tools I need to do my job.”",
+"“My manager gives me useful feedback and recognises my work.”",
+"“I would recommend this company as a place to work.”",
+"“I see myself working here in two years.”"
+],
+"a": 1,
+"en": "It asks about two things — feedback and recognition — in one item. Someone who gets good feedback but no recognition cannot answer accurately. Split it into two questions.",
+"tr": "Bu madde tek soruda iki şey soruyor: geri bildirim ve takdir. İyi geri bildirim alıp takdir görmeyen biri doğru cevap veremez. İki ayrı soruya bölmek gerekir.",
+"id": "2z1il3"
+},
+{
+"k": "pc",
+"q": "Which is an example of a leading question?",
+"o": [
+"“How would you rate the new benefits package?”",
+"“How much do you value our generous new benefits package?”",
+"“Which benefit do you use most?”",
+"“Have you used the new benefits portal?”"
+],
+"a": 1,
+"en": "‘Generous’ tells the respondent what to think, which pushes scores up. Neutral wording lets people give their real view.",
+"tr": "‘Cömert’ kelimesi cevaplayana ne düşünmesi gerektiğini söylüyor ve skorları yukarı iter. Nötr ifade, insanların gerçek görüşünü vermesini sağlar.",
+"id": "i1n8el"
+},
+{
+"k": "pc",
+"q": "What is non-response bias?",
+"o": [
+"When people skip open questions",
+"When the people who did not answer differ in a meaningful way from those who did",
+"When the survey has too few questions",
+"When managers do not read the results"
+],
+"a": 1,
+"en": "If disengaged people are less likely to respond, a 50% response rate can make results look rosier than reality. Comparing the respondents’ profile with the workforce (tenure, grade, location) helps spot it.",
+"tr": "Bağlılığı düşük kişilerin cevap verme ihtimali daha azsa, %50 katılım sonuçları gerçekte olduğundan daha iyi gösterebilir. Katılanların profilini (kıdem, unvan, lokasyon) tüm çalışanlarla karşılaştırmak bunu fark etmeye yardımcı olur.",
+"id": "1768w1"
+},
+{
+"k": "pc",
+"q": "Gallup has reported that one factor explains at least 70% of the variance in team engagement. Which one?",
+"o": [
+"Pay",
+"The manager",
+"Office location",
+"Company size"
+],
+"a": 1,
+"en": "Gallup’s research found that the manager accounts for at least 70% of the variance in team engagement scores. That is why manager-level reporting and manager action planning matter so much.",
+"tr": "Gallup’ın araştırmasına göre ekip bağlılık skorlarındaki farkın en az %70’ini yönetici açıklıyor. Bu yüzden yönetici bazında raporlama ve yönetici aksiyon planları bu kadar önemli.",
+"id": "1ld01mi"
+},
+{
+"k": "pc",
+"q": "In the Job Demands–Resources (JD-R) model, what mainly leads to burnout?",
+"o": [
+"High resources and low demands",
+"High demands that are not balanced by enough resources",
+"Too much autonomy",
+"Low pay alone"
+],
+"a": 1,
+"en": "JD-R says demands (workload, time pressure) drain energy, while resources (support, autonomy, feedback) build engagement and buffer the strain. Burnout grows when demands stay high and resources are low.",
+"tr": "JD-R modeline göre talepler (iş yükü, zaman baskısı) enerjiyi tüketir; kaynaklar (destek, özerklik, geri bildirim) ise bağlılığı artırır ve yükü dengeler. Talepler yüksek, kaynaklar düşük kaldığında tükenmişlik artar.",
+"id": "19a3tfw"
+},
+{
+"k": "pc",
+"q": "In Herzberg’s two-factor theory, pay and working conditions are…",
+"o": [
+"Motivators that create satisfaction",
+"Hygiene factors: their absence causes dissatisfaction, but they don’t motivate much on their own",
+"Irrelevant to satisfaction",
+"The strongest motivators"
+],
+"a": 1,
+"en": "Herzberg split factors into hygiene (pay, conditions, policies) and motivators (achievement, recognition, the work itself). Fixing hygiene removes dissatisfaction; motivators are what build real satisfaction.",
+"tr": "Herzberg faktörleri hijyen (ücret, koşullar, politikalar) ve motive ediciler (başarı, takdir, işin kendisi) olarak ayırır. Hijyen faktörlerini düzeltmek memnuniyetsizliği giderir; asıl memnuniyeti motive ediciler yaratır.",
+"id": "1o66ywf"
+},
+{
+"k": "pc",
+"q": "Self-determination theory names three basic needs behind motivation. Which set is correct?",
+"o": [
+"Pay, status, security",
+"Autonomy, competence, relatedness",
+"Purpose, mastery, money",
+"Recognition, promotion, flexibility"
+],
+"a": 1,
+"en": "Self-determination theory (Deci and Ryan) says people are most motivated when they feel in control of their work (autonomy), able to do it well (competence) and connected to others (relatedness).",
+"tr": "Öz-belirleme kuramı (Deci ve Ryan), insanların işleri üzerinde kontrol hissettiklerinde (özerklik), işi iyi yapabildiklerinde (yetkinlik) ve başkalarıyla bağ kurduklarında (ilişkisellik) en çok motive olduklarını söyler.",
+"id": "p044h4"
+},
+{
+"k": "pc",
+"q": "Amy Edmondson defines psychological safety as…",
+"o": [
+"Feeling safe from physical harm at work",
+"A shared belief that the team is safe for interpersonal risk-taking, such as speaking up or admitting mistakes",
+"Having a permanent contract",
+"Never receiving negative feedback"
+],
+"a": 1,
+"en": "Psychological safety is a team-level belief that you won’t be punished or humiliated for speaking up with ideas, questions, concerns or mistakes. Google’s Project Aristotle found it was the most important factor in effective teams.",
+"tr": "Psikolojik güvenlik, fikir, soru, endişe ya da hata dile getirildiğinde cezalandırılmayacağına veya küçük düşürülmeyeceğine dair ekip düzeyinde ortak bir inançtır. Google’ın Project Aristotle çalışması bunu etkili ekiplerdeki en önemli faktör olarak buldu.",
+"id": "1ce8t9t"
+},
+{
+"k": "pc",
+"q": "What does Cronbach’s alpha tell you about a group of survey items?",
+"o": [
+"Whether the results are statistically significant",
+"How consistently the items measure the same underlying thing (internal reliability)",
+"Whether the survey is valid",
+"What the response rate was"
+],
+"a": 1,
+"en": "Alpha measures internal consistency: do items in an index (say, five engagement items) move together? Around 0.7 or higher is usually seen as acceptable. High reliability does not prove the index measures the right thing — that is validity.",
+"tr": "Alfa, iç tutarlılığı ölçer: bir endeksteki maddeler (örneğin beş bağlılık maddesi) birlikte hareket ediyor mu? Genelde 0,7 ve üstü kabul edilebilir sayılır. Yüksek güvenilirlik, endeksin doğru şeyi ölçtüğünü kanıtlamaz; o, geçerlilik (validity) konusudur.",
+"id": "g35hx0"
+},
+{
+"k": "pc",
+"q": "A result is ‘statistically significant’ (p < 0.05). What does that mean?",
+"o": [
+"The difference is large and important",
+"A difference this big would be unlikely if there were truly no difference",
+"There is a 95% chance the finding is true",
+"The sample was large enough"
+],
+"a": 1,
+"en": "Significance only says the difference is unlikely to be pure chance. With big samples, tiny differences become significant, so always look at the size of the gap too — is 1 point worth acting on?",
+"tr": "Anlamlılık sadece farkın tamamen tesadüf olma ihtimalinin düşük olduğunu söyler. Büyük örneklemlerde çok küçük farklar bile anlamlı çıkar; bu yüzden farkın büyüklüğüne de bak: 1 puanlık fark aksiyon almaya değer mi?",
+"id": "1f5wu9w"
+},
+{
+"k": "pc",
+"q": "How is the voluntary turnover rate usually calculated for a year?",
+"o": [
+"Voluntary leavers ÷ average headcount over the year",
+"All leavers ÷ new hires",
+"Voluntary leavers ÷ headcount on 1 January only",
+"Resignations ÷ number of managers"
+],
+"a": 0,
+"en": "Voluntary leavers in the period divided by average headcount, times 100. Using the average smooths out growth or shrinkage. Many teams also track ‘regretted’ turnover — leavers the business wanted to keep.",
+"tr": "Dönem içindeki gönüllü ayrılanlar ÷ ortalama çalışan sayısı × 100. Ortalama kullanmak büyüme veya küçülmenin etkisini dengeler. Birçok ekip ayrıca ‘regretted’ (istenmeyen) ayrılmaları da izler: şirketin tutmak istediği ama kaybettiği kişiler.",
+"id": "xt910h"
+},
+{
+"k": "pc",
+"q": "What is organisational network analysis (ONA) used for?",
+"o": [
+"Checking the IT network’s speed",
+"Mapping who collaborates with whom, to find hubs, silos and overloaded people",
+"Counting how many people are in each department",
+"Testing internet access in offices"
+],
+"a": 1,
+"en": "ONA uses data such as surveys (‘who do you go to for advice?’) or collaboration metadata to map relationships. It shows hidden influencers, silos between teams and people at risk of collaboration overload. Privacy and transparency are essential.",
+"tr": "ONA, anketler (‘tavsiye için kime gidersin?’) veya iş birliği meta verileri gibi verilerle ilişkileri haritalar. Gizli etkileyicileri, ekipler arası siloları ve iş birliği yükü altında ezilen kişileri gösterir. Gizlilik ve şeffaflık burada çok önemlidir.",
+"id": "179pjp3"
+},
+{
+"k": "pc",
+"q": "What is the main risk of using an AI model to summarise thousands of open comments?",
+"o": [
+"It is always slower than reading them",
+"It can overgeneralise, miss minority views or invent themes, so outputs need checking against real comments",
+"It cannot handle more than 100 comments",
+"It reveals the names of respondents"
+],
+"a": 1,
+"en": "AI theme extraction is fast and useful, but it can smooth over small but important groups and sometimes states things the comments don’t say. Spot-check themes against sample comments and keep the confidentiality rules for small groups.",
+"tr": "Yapay zekâ ile tema çıkarma hızlı ve faydalıdır ama küçük ama önemli grupları gözden kaçırabilir, bazen de yorumlarda olmayan şeyler söyleyebilir. Temaları örnek yorumlarla kontrol et ve küçük gruplar için gizlilik kurallarını koru.",
+"id": "157hd2c"
+},
+{
+"k": "pc",
+"q": "What is an employee value proposition (EVP)?",
+"o": [
+"The salary range for a role",
+"The full set of what employees get in return for their work — pay, growth, culture, purpose — and what makes it distinctive",
+"A performance rating scale",
+"The company’s customer promise"
+],
+"a": 1,
+"en": "The EVP is the ‘deal’: what the organisation offers (rewards, career, work environment, culture, purpose) in return for people’s skills and effort. A good EVP is true to the lived experience — survey data is a key way to test that.",
+"tr": "EVP bir ‘anlaşma’dır: kurumun insanların beceri ve emeğine karşılık sunduğu şeyler (ödüller, kariyer, çalışma ortamı, kültür, amaç). İyi bir EVP yaşanan deneyimle örtüşür; anket verisi bunu test etmenin önemli bir yoludur.",
+"id": "15qmye7"
+},
+{
+"k": "pc",
+"q": "What does ‘closing the loop’ mean in employee listening?",
+"o": [
+"Ending the survey on time",
+"Telling people what was heard and what will change (or why not), then following through",
+"Sending a reminder email",
+"Deleting raw data after analysis"
+],
+"a": 1,
+"en": "Closing the loop means sharing results, agreeing actions and showing visible change — ‘you said, we did’. When people don’t see action, response rates and trust fall, which is often called action fatigue rather than survey fatigue.",
+"tr": "Döngüyü kapatmak, sonuçları paylaşmak, aksiyonlar üzerinde anlaşmak ve görünür değişim göstermek demektir: ‘siz söylediniz, biz yaptık’. İnsanlar aksiyon görmezse katılım ve güven düşer; buna genelde anket yorgunluğundan çok aksiyon yorgunluğu denir.",
+"id": "1uxh83o"
+},
+{
+"k": "pc",
+"q": "Which of these is NOT one of the five stages of Prosci’s ADKAR change model?",
+"o": [
+"Awareness",
+"Desire",
+"Knowledge",
+"Alignment"
+],
+"a": 3,
+"en": "Prosci’s ADKAR model has five stages: Awareness, Desire, Knowledge, Ability and Reinforcement. It focuses on how each individual moves through a change.",
+"tr": "Prosci’nin ADKAR modelinde beş aşama vardır: Farkındalık (Awareness), İstek (Desire), Bilgi (Knowledge), Yetenek (Ability) ve Pekiştirme (Reinforcement). Model, her bireyin değişimden nasıl geçtiğine odaklanır.",
+"id": "1hrsrwz"
+},
+{
+"k": "pc",
+"q": "In Kirkpatrick’s four levels of training evaluation, what is Level 3?",
+"o": [
+"Reaction",
+"Learning",
+"Behaviour",
+"Results"
+],
+"a": 2,
+"en": "Level 1 Reaction (did they like it?), Level 2 Learning (did they learn it?), Level 3 Behaviour (do they do things differently at work?), Level 4 Results (did it affect business outcomes?).",
+"tr": "Seviye 1 Tepki (beğendiler mi?), Seviye 2 Öğrenme (öğrendiler mi?), Seviye 3 Davranış (işte farklı davranıyorlar mı?), Seviye 4 Sonuçlar (iş sonuçlarını etkiledi mi?).",
+"id": "zwop3w"
+},
+{
+"k": "pc",
+"q": "An exit survey shows most leavers cite pay. Why might this overstate pay as the real reason?",
+"o": [
+"Pay questions are always first",
+"Pay is a safe, impersonal reason to give, while issues like a poor manager are harder to say on the way out",
+"Leavers are usually paid more",
+"Exit surveys never ask about managers"
+],
+"a": 1,
+"en": "People often give a socially easy reason when leaving. Combining exit data with earlier survey answers of the same groups, stay interviews and manager-level patterns gives a truer picture.",
+"tr": "İnsanlar ayrılırken genelde söylemesi kolay bir neden verir. Çıkış verisini aynı grupların önceki anket cevaplarıyla, stay interview’larla ve yönetici bazındaki örüntülerle birleştirmek daha gerçekçi bir tablo verir.",
+"id": "10rgdjj"
+},
+{
+"k": "pc",
+"q": "What is a stay interview?",
+"o": [
+"An interview to decide whether to keep a probation employee",
+"A conversation with current employees about what keeps them and what might make them leave",
+"A second job interview",
+"An interview held after someone resigns"
+],
+"a": 1,
+"en": "Stay interviews ask valued people, while they are still here, what they enjoy, what frustrates them and what would tempt them away. Unlike exit interviews, they give a chance to act before someone leaves.",
+"tr": "Stay interview’lar değerli çalışanlara, henüz şirketteyken neyi sevdiklerini, onları neyin rahatsız ettiğini ve neyin onları başka yere çekebileceğini sorar. Çıkış görüşmelerinin aksine, kişi ayrılmadan önce aksiyon alma şansı verir.",
+"id": "19004ng"
+},
+{
+"k": "pc",
+"q": "What is acquiescence bias in surveys?",
+"o": [
+"The tendency to agree with statements regardless of content",
+"The tendency to skip difficult questions",
+"Giving the middle answer every time",
+"Answering faster at the end of a survey"
+],
+"a": 0,
+"en": "Some people tend to agree with whatever is put to them, which inflates favourable scores. Clear, specific wording and checking patterns such as ‘agree to everything’ help reduce it.",
+"tr": "Bazı insanlar kendilerine sunulan her ifadeye katılma eğilimindedir; bu da olumlu skorları şişirir. Net ve somut ifadeler kullanmak ve ‘her şeye katılıyorum’ gibi örüntüleri kontrol etmek bunu azaltır.",
+"id": "mozkjn"
+},
+{
+"k": "pc",
+"q": "What does ‘always-on’ or continuous listening mean?",
+"o": [
+"Recording all meetings",
+"Collecting feedback through many channels at any time — pulses, lifecycle surveys, open comment tools — instead of only once a year",
+"Running the annual survey every month",
+"Monitoring employees’ screens"
+],
+"a": 1,
+"en": "Continuous listening mixes short pulses, moments-that-matter surveys (onboarding, after a promotion, exit), open feedback channels and sometimes passive data. The aim is timely insight that leads to quicker action.",
+"tr": "Sürekli dinleme; kısa pulse’ları, önemli anlara (işe giriş, terfi sonrası, çıkış) bağlı anketleri, açık geri bildirim kanallarını ve bazen pasif verileri birleştirir. Amaç, daha hızlı aksiyona dönüşen zamanında içgörüdür.",
+"id": "2klt62"
+},
+{
+"k": "pc",
+"q": "Which is the best description of ‘passive listening’ data?",
+"o": [
+"Survey answers given without thinking",
+"Insights drawn from existing data such as collaboration patterns, HR records or internal comms, without asking people directly",
+"Comments posted anonymously",
+"Data from people who did not respond"
+],
+"a": 1,
+"en": "Passive listening analyses data that already exists — for example meeting load, after-hours email or helpdesk tickets. It can add context, but it raises privacy and trust questions, so employees should know what is used and why.",
+"tr": "Pasif dinleme, zaten var olan verileri analiz eder; örneğin toplantı yükü, mesai dışı e-postalar ya da destek talepleri. Bağlam katabilir ama gizlilik ve güven soruları doğurur; çalışanlar neyin ve neden kullanıldığını bilmelidir.",
+"id": "4wda55"
+},
+{
+"k": "pc",
+"q": "What is a ‘high-performing company’ benchmark in an engagement survey?",
+"o": [
+"The average of all companies in the provider’s database",
+"Scores from a set of companies with strong financial and people results, used as a stretch comparison",
+"The company’s own score from last year",
+"A target set by the CEO"
+],
+"a": 1,
+"en": "Providers usually offer a general norm (average of many companies) and a high-performance norm (companies that do well financially and on people measures). The general norm shows where you stand; the high-performance norm shows where you could aim.",
+"tr": "Sağlayıcılar genelde genel bir norm (birçok şirketin ortalaması) ve yüksek performans normu (finansal ve insan metriklerinde iyi olan şirketler) sunar. Genel norm nerede durduğunu, yüksek performans normu ise neyi hedefleyebileceğini gösterir.",
+"id": "ket79s"
+},
+{
+"k": "ps",
+"c": "A manager’s engagement score fell 12 points since last year. The team has 6 people and 5 of them responded.",
+"q": "What is the best first step?",
+"o": [
+"Share the result with HR leadership as a red flag",
+"Talk with the manager about what changed, before drawing conclusions",
+"Re-run the survey for that team next month",
+"Compare the team with the company average and set a target"
+],
+"a": 1,
+"en": "With n = 5, one or two people moving changes the score a lot, so treat it as a signal, not a verdict. Start with a conversation about context (new joiners, workload, a re-org) and then agree a small action with the team.",
+"tr": "n = 5 iken bir iki kişinin fikir değiştirmesi skoru çok oynatır; bunu hüküm değil sinyal olarak gör. Önce bağlamı konuş (yeni gelenler, iş yükü, yeniden yapılanma), sonra ekiple küçük bir aksiyon belirle.",
+"id": "txxd1t"
+},
+{
+"k": "ps",
+"c": "A senior leader asks you for the names of people who wrote negative comments in a confidential survey.",
+"q": "What should you do?",
+"o": [
+"Share the names privately, since the leader is senior",
+"Decline, explain the confidentiality promise, and offer to help the leader understand the themes instead",
+"Share only the department of each person",
+"Ask the survey provider to decide"
+],
+"a": 1,
+"en": "Breaking confidentiality once destroys trust in every future survey. Hold the line politely, explain why, and redirect to what the leader really needs: the themes and what to do about them.",
+"tr": "Gizliliği bir kez bozmak, gelecekteki tüm anketlere olan güveni yok eder. Kibarca ama net bir şekilde reddet, nedenini açıkla ve liderin asıl ihtiyacına yönlendir: temalar ve bunlarla ilgili ne yapılacağı.",
+"id": "81gamr"
+},
+{
+"k": "ps",
+"c": "Response rates have dropped from 78% to 61% over three years. Comments include “nothing changes anyway”.",
+"q": "What is the most likely fix?",
+"o": [
+"Make the survey shorter",
+"Offer a prize draw for completing it",
+"Show visible actions linked to past results before the next survey",
+"Run the survey more often"
+],
+"a": 2,
+"en": "The comments point to action fatigue, not survey length. People respond when they believe it leads somewhere, so communicate ‘you said, we did’ examples — big and small — before launching again.",
+"tr": "Yorumlar anket uzunluğuna değil, aksiyon yorgunluğuna işaret ediyor. İnsanlar bir şeyin değişeceğine inanırsa katılır; yeni anketten önce büyük küçük ‘siz söylediniz, biz yaptık’ örneklerini paylaş.",
+"id": "j7f8gt"
+},
+{
+"k": "ps",
+"c": "Your survey shows a new office location scores 15 points lower on ‘I have the tools I need’. The site lead says the team are just complainers.",
+"q": "What is the best response?",
+"o": [
+"Accept the site lead’s view",
+"Dig into the comments and a few short conversations to find what tools are missing",
+"Remove the question next year",
+"Report the site lead to HR"
+],
+"a": 1,
+"en": "Treat the gap as data. Open comments and a quick follow-up (a focus group or a few chats) usually reveal concrete issues — slow laptops, missing software, poor Wi-Fi — that are easy to fix and build trust.",
+"tr": "Bu farkı veri olarak ele al. Açık yorumlar ve hızlı bir takip (odak grup ya da birkaç sohbet) genelde somut sorunları ortaya çıkarır: yavaş bilgisayarlar, eksik yazılım, kötü Wi-Fi. Bunlar kolay çözülür ve güven yaratır.",
+"id": "g90krc"
+},
+{
+"k": "ps",
+"c": "The executive committee wants one number to track culture every quarter.",
+"q": "What is the best advice?",
+"o": [
+"Use eNPS alone; it is simple",
+"Agree a small set of 3–5 measures linked to the culture you want, with one headline index",
+"Track only response rate",
+"Avoid numbers; culture can’t be measured"
+],
+"a": 1,
+"en": "One number is easy to communicate but hides what is driving it. A headline index plus a few targeted items (for example speak-up, collaboration, recognition) gives focus and still tells you where to act.",
+"tr": "Tek bir rakam iletişim için kolaydır ama onu neyin etkilediğini gizler. Bir ana endeks ve birkaç hedefli madde (örneğin söz alma, iş birliği, takdir) hem odak sağlar hem de nerede aksiyon alınacağını gösterir.",
+"id": "mqopxt"
+},
+{
+"k": "ps",
+"c": "After results go out, a manager with low scores is upset and says the survey is unfair.",
+"q": "What is the most helpful approach?",
+"o": [
+"Tell the manager the data is correct and move on",
+"Acknowledge the feelings, focus on two or three themes, and help plan one conversation with the team",
+"Escalate to the manager’s boss",
+"Offer to remove the results from the report"
+],
+"a": 1,
+"en": "Defensive managers rarely act. Empathy first, then narrow the focus and make the next step small: a team conversation about one or two themes. Coaching managers through results is one of the highest-impact things an EX team does.",
+"tr": "Savunmaya geçen yöneticiler nadiren aksiyon alır. Önce empati, sonra odağı daralt ve bir sonraki adımı küçük tut: bir iki tema hakkında ekip sohbeti. Yöneticilere sonuçlarda koçluk yapmak, EX ekibinin en etkili işlerinden biridir.",
+"id": "hqimy8"
+},
+{
+"k": "ps",
+"c": "A business area wants to add 25 of its own questions to the company-wide survey.",
+"q": "What is the best response?",
+"o": [
+"Agree; more data is always better",
+"Refuse all local questions",
+"Agree to a small number (for example 3–5) that are clearly linked to decisions they will take",
+"Move all their questions to the end"
+],
+"a": 2,
+"en": "Every extra item lowers completion and dilutes focus. Ask what decision each question will inform; keep a few that pass that test, and suggest a separate pulse for the rest if needed.",
+"tr": "Her ek soru tamamlanma oranını düşürür ve odağı dağıtır. Her sorunun hangi karara hizmet edeceğini sor; bu testi geçen birkaçını tut, gerekirse geri kalanı için ayrı bir pulse öner.",
+"id": "fop0xc"
+},
+{
+"k": "ps",
+"c": "You have a two-week survey window. After one week the response rate is 35%, mostly from head office.",
+"q": "What should you do first?",
+"o": [
+"Extend the survey by a month",
+"Check participation by site and team, then target reminders and leader messages where it is low",
+"Send the same reminder to everyone daily",
+"Close the survey early"
+],
+"a": 1,
+"en": "Live participation tracking lets you aim effort where it is needed. For frontline sites, practical help matters — QR codes, kiosks, time in shift to complete it, and site managers explaining why it matters.",
+"tr": "Anlık katılım takibi, çabayı gereken yere yönlendirmeni sağlar. Saha çalışanları için pratik destek önemlidir: QR kodlar, kiosklar, vardiya içinde ayrılan süre ve saha yöneticilerinin anketin neden önemli olduğunu anlatması.",
+"id": "1d3wxme"
+},
+{
+"k": "ps",
+"c": "Engagement is stable at 72%, but ‘I see myself here in two years’ dropped 9 points among high performers.",
+"q": "What is the best next step?",
+"o": [
+"Celebrate the stable engagement score",
+"Look deeper at this group’s drivers and comments, and talk to their leaders about retention risk",
+"Ignore it; high performers always want to move",
+"Raise everyone’s pay"
+],
+"a": 1,
+"en": "Averages can hide risk in key groups. A drop in intent to stay among high performers is an early warning; find out what is behind it (growth, pay, workload, manager) before it shows up as turnover.",
+"tr": "Ortalamalar kritik gruplardaki riski gizleyebilir. Yüksek performanslılarda kalma niyetinin düşmesi erken bir uyarıdır; bu turnover’a dönüşmeden önce arkasında ne olduğunu (gelişim, ücret, iş yükü, yönetici) bul.",
+"id": "7cmvfe"
+},
+{
+"k": "ps",
+"c": "The CEO wants to share full survey results with all employees, including weak areas.",
+"q": "Why is this usually a good idea?",
+"o": [
+"It is legally required",
+"Transparency about both strengths and weaknesses builds trust and shows the feedback was heard",
+"It reduces the work for HR",
+"It improves the next year’s scores automatically"
+],
+"a": 1,
+"en": "Sharing the hard parts signals honesty. People already know the weak spots; hiding them makes leadership look out of touch. Pair the results with a few clear priorities and owners.",
+"tr": "Zor kısımları da paylaşmak dürüstlük sinyali verir. Çalışanlar zayıf noktaları zaten bilir; bunları saklamak yönetimi gerçeklikten kopuk gösterir. Sonuçları birkaç net öncelik ve sorumluyla birlikte paylaş.",
+"id": "19e0nig"
+},
+{
+"k": "ps",
+"c": "A team’s scores are excellent, but one comment says “people are afraid to disagree with our manager”.",
+"q": "How should you treat this?",
+"o": [
+"Ignore it; one comment is not data",
+"Remove it from the report",
+"Note it as a possible signal and look for related evidence (speak-up items, turnover, other channels)",
+"Tell the manager who wrote it"
+],
+"a": 2,
+"en": "High scores can sometimes reflect fear rather than satisfaction. One comment isn’t proof, but check speak-up and psychological safety items and other signals before deciding.",
+"tr": "Yüksek skorlar bazen memnuniyetten değil korkudan kaynaklanabilir. Tek yorum kanıt değildir ama karar vermeden önce söz alma ve psikolojik güvenlik maddelerine ve diğer sinyallere bak.",
+"id": "2rtmcr"
+},
+{
+"k": "ps",
+"c": "You are asked to design listening for a new hybrid working policy.",
+"q": "Which plan is strongest?",
+"o": [
+"One question in next year’s annual survey",
+"A short baseline pulse, a follow-up after three months, and a few focus groups with different groups such as parents and new joiners",
+"Ask managers what their teams think",
+"Monitor office badge data only"
+],
+"a": 1,
+"en": "Change needs a before-and-after view plus depth. A baseline, a follow-up and targeted qualitative work show both the trend and the why, including impacts on groups that might be missed in averages.",
+"tr": "Değişim, öncesi-sonrası görünümü ve derinlik ister. Başlangıç ölçümü, takip ölçümü ve hedefli nitel çalışmalar hem trendi hem nedenini gösterir; ortalamalarda kaybolabilecek grupların durumunu da ortaya çıkarır.",
+"id": "49ih0o"
+},
+{
+"k": "ps",
+"c": "A leader wants to use survey results in managers’ performance ratings.",
+"q": "What is the main risk?",
+"o": [
+"Managers will ask for higher salaries",
+"Managers may pressure teams to score high, so results stop being honest",
+"The survey will take longer",
+"It is illegal in the UK"
+],
+"a": 1,
+"en": "When a measure becomes a target, it stops being a good measure. Tying ratings directly to scores invites gaming. A better approach is to assess whether managers discussed results and followed through on actions.",
+"tr": "Bir ölçüt hedef hâline gelince iyi bir ölçüt olmaktan çıkar. Değerlendirmeyi doğrudan skorlara bağlamak manipülasyona davetiye çıkarır. Daha iyi yaklaşım, yöneticinin sonuçları ekiple konuşup konuşmadığını ve aksiyonları takip edip etmediğini değerlendirmektir.",
+"id": "jl9m63"
+},
+{
+"k": "ps",
+"c": "Your frontline warehouse staff rarely use email and work in shifts.",
+"q": "What is the best way to reach them?",
+"o": [
+"Send the survey link by email",
+"QR codes on posters and payslips, kiosks or tablets on site, and time in shift to complete it",
+"Only survey their team leaders",
+"Skip them; office staff are representative"
+],
+"a": 1,
+"en": "Access is the biggest barrier for non-desk workers. Make it easy and paid: QR codes, shared devices, paper where needed, and site managers who explain why it matters.",
+"tr": "Masa başı çalışmayanlar için en büyük engel erişimdir. Katılımı kolay ve mesaiye dahil yap: QR kodlar, ortak cihazlar, gerekirse kâğıt anket ve anketin neden önemli olduğunu anlatan saha yöneticileri.",
+"id": "1x5hx2q"
+},
+{
+"k": "ps",
+"c": "Engagement fell sharply right after a restructuring was announced.",
+"q": "How should you present this to leadership?",
+"o": [
+"As proof the restructuring was wrong",
+"As an expected reaction to change, with the specific concerns raised and what would help",
+"Leave it out of the report",
+"Delay sharing until scores recover"
+],
+"a": 1,
+"en": "Dips after big change are common. Leaders need context and specifics: which concerns (job security, clarity, workload), in which groups, and what communications or support would address them.",
+"tr": "Büyük değişimlerden sonra düşüş yaygındır. Liderlerin bağlama ve somut bilgilere ihtiyacı var: hangi endişeler (iş güvencesi, netlik, iş yükü), hangi gruplarda ve bunları hangi iletişim veya destek giderebilir.",
+"id": "1rnhfch"
+},
+{
+"k": "ps",
+"c": "You have three weeks after a survey closes and 400 managers to support.",
+"q": "What scales best?",
+"o": [
+"One-to-one meetings with every manager",
+"Self-serve dashboards, a short guide and template for team conversations, plus focused support for teams with the biggest issues",
+"Email all managers the raw data",
+"Wait until next quarter"
+],
+"a": 1,
+"en": "You can’t coach everyone personally. Give every manager simple tools and a clear next step, and spend your own time where the need is greatest — very low scores, large drops or big teams.",
+"tr": "Herkese bire bir koçluk yapamazsın. Her yöneticiye basit araçlar ve net bir sonraki adım ver; kendi zamanını ihtiyacın en büyük olduğu yerlere ayır: çok düşük skorlar, büyük düşüşler ya da büyük ekipler.",
+"id": "11yojaz"
+},
+{
+"k": "ps",
+"c": "A new EX platform vendor promises AI that ‘predicts who will resign’.",
+"q": "What is the most important question to ask first?",
+"o": [
+"How fast the dashboard loads",
+"What data it uses, how accurate it is, and how people would be told and protected",
+"Whether it has a mobile app",
+"How many colours the charts use"
+],
+"a": 1,
+"en": "Predicting individual resignations raises accuracy, fairness and privacy issues, and may fall under the EU AI Act as high-risk if used in the EU. Ask about data sources, validation, bias testing and transparency before anything else.",
+"tr": "Bireysel istifaları tahmin etmek doğruluk, adalet ve gizlilik soruları doğurur; AB’de kullanılırsa AI Act kapsamında yüksek riskli sayılabilir. Her şeyden önce veri kaynaklarını, doğrulamayı, önyargı testlerini ve şeffaflığı sor.",
+"id": "19gxd28"
+},
+{
+"k": "ps",
+"c": "Results show women in one division score 10 points lower on ‘fair promotion decisions’ than men.",
+"q": "What is the best next step?",
+"o": [
+"Assume it is just perception",
+"Check the gap’s size and group sizes, compare with actual promotion data, and share with the division’s leaders",
+"Publish it company-wide immediately",
+"Remove the question"
+],
+"a": 1,
+"en": "Pair perception data with hard data (promotion rates, time in grade). If both show a gap, it’s a strong case for action; if not, transparency about the process may be the fix. Watch group sizes for confidentiality.",
+"tr": "Algı verisini somut veriyle (terfi oranları, kademede geçen süre) birleştir. İkisi de fark gösteriyorsa aksiyon için güçlü bir gerekçe vardır; göstermiyorsa çözüm sürecin şeffaflığı olabilir. Gizlilik için grup büyüklüklerine dikkat et.",
+"id": "gkklhu"
+},
+{
+"k": "ps",
+"c": "Your annual survey has 85 questions and completion takes about 25 minutes.",
+"q": "What is the best way to shorten it?",
+"o": [
+"Cut questions at random",
+"Keep items that feed the index, the key drivers and planned decisions; drop the rest or move them to pulses",
+"Remove all open comments",
+"Keep only the first 20 questions"
+],
+"a": 1,
+"en": "Review each item: does it feed the engagement index, does it drive outcomes, or will someone act on it? Items that do none of these can go. Keep trend items where possible so year-on-year comparison survives.",
+"tr": "Her maddeyi gözden geçir: bağlılık endeksini besliyor mu, sonuçları etkiliyor mu, ya da biri ona göre aksiyon alacak mı? Hiçbirini yapmayan maddeler çıkarılabilir. Yıllar arası karşılaştırma bozulmasın diye trend maddelerini mümkünse koru.",
+"id": "14mn7vk"
+},
+{
+"k": "ps",
+"c": "A culture champion network of 100 people has lost energy; attendance at meetings has halved.",
+"q": "What is most likely to help?",
+"o": [
+"Make attendance mandatory",
+"Give champions a clear role, real tasks linked to survey results, and visible recognition from leaders",
+"Replace all champions",
+"Send meeting invites more often"
+],
+"a": 1,
+"en": "Networks fade when the role is vague. A clear purpose, concrete activities (for example running results conversations), regular sharing of wins and senior sponsorship keep people involved.",
+"tr": "Rol belirsiz olduğunda ağlar söner. Net bir amaç, somut faaliyetler (örneğin sonuç konuşmalarını yürütmek), başarıların düzenli paylaşılması ve üst yönetim desteği insanları dahil tutar.",
+"id": "1w010uw"
+},
+{
+"k": "ps",
+"c": "Scores improved by 2 points this year. A director wants to announce ‘a big improvement’.",
+"q": "What should you check first?",
+"o": [
+"Whether 2 points is meaningful given the sample size and normal year-to-year movement",
+"Whether the director is senior enough",
+"Whether the font is right",
+"Nothing; any increase is good news"
+],
+"a": 0,
+"en": "Small changes can be noise. Check the margin of error and how much scores usually move. If it isn’t meaningful, say ‘stable’ — overclaiming hurts credibility when it reverses next year.",
+"tr": "Küçük değişimler gürültü olabilir. Hata payına ve skorların normalde ne kadar oynadığına bak. Anlamlı değilse ‘stabil’ de; abartılı iddia, ertesi yıl tersine dönünce güvenilirliğe zarar verir.",
+"id": "175lnob"
+},
+{
+"k": "ps",
+"c": "An onboarding survey shows new joiners at 3 months feel welcomed but unclear about what is expected of them.",
+"q": "Which action fits best?",
+"o": [
+"Shorten the welcome event",
+"Add clear 30-60-90 day goals and a manager check-in in the first month",
+"Remove the onboarding survey",
+"Give new joiners a gift"
+],
+"a": 1,
+"en": "The data points to clarity, not culture. Structured early goals and regular manager check-ins address role clarity, which is strongly linked to early engagement and retention.",
+"tr": "Veri kültüre değil, netliğe işaret ediyor. Yapılandırılmış ilk hedefler ve düzenli yönetici görüşmeleri rol netliğini çözer; bu da erken dönem bağlılık ve elde tutmayla güçlü şekilde ilişkilidir.",
+"id": "19gnfk4"
+},
+{
+"k": "ps",
+"c": "Leadership asks whether to switch the annual survey to quarterly pulses.",
+"q": "Which point is most important to raise?",
+"o": [
+"Pulses are always better",
+"More frequent surveys only help if teams can act between them; otherwise they add fatigue",
+"Quarterly pulses are cheaper",
+"Annual surveys are outdated, so switch immediately"
+],
+"a": 1,
+"en": "Frequency should match the organisation’s ability to act. If action cycles take months, quarterly pulses just measure the same problems. Many organisations keep an annual census plus short targeted pulses.",
+"tr": "Sıklık, kurumun aksiyon alma kapasitesine uymalı. Aksiyon döngüleri aylar sürüyorsa üç aylık pulse’lar aynı sorunları tekrar tekrar ölçer. Birçok kurum yıllık census’u korur ve yanına kısa, hedefli pulse’lar ekler.",
+"id": "13cs7w9"
+},
+{
+"k": "ps",
+"c": "An employee writes in a survey comment that they are being harassed by a colleague, giving details.",
+"q": "What should you do?",
+"o": [
+"Treat it as normal feedback and include it in the themes",
+"Follow the agreed escalation process for serious concerns, which the survey’s privacy notice should explain",
+"Contact the employee directly using HR data",
+"Delete the comment"
+],
+"a": 1,
+"en": "Surveys should have a clear, published process for serious disclosures (harassment, safety, self-harm). Follow it rather than improvising, and remind people of proper speak-up channels in results communications.",
+"tr": "Anketlerin ciddi bildirimler (taciz, güvenlik, kendine zarar verme) için açık ve duyurulmuş bir süreci olmalı. Doğaçlama yapmak yerine bu süreci izle ve sonuç iletişimlerinde doğru bildirim kanallarını hatırlat.",
+"id": "10ucv0u"
+},
+{
+"k": "ps",
+"c": "A global survey shows Japan scores far below other countries on most items.",
+"q": "What is the most likely explanation to consider first?",
+"o": [
+"Japanese employees are much less engaged",
+"Cultural response styles — some cultures avoid extreme answers — so compare with country norms",
+"The translation is wrong",
+"The data is corrupted"
+],
+"a": 1,
+"en": "Response styles differ by culture: some countries rarely choose ‘strongly agree’. Country benchmarks and within-country trends are fairer than comparing raw scores across countries.",
+"tr": "Cevap verme tarzları kültüre göre değişir; bazı ülkelerde ‘kesinlikle katılıyorum’ nadiren seçilir. Ülkeler arasında ham skorları karşılaştırmak yerine ülke normlarına ve ülke içi trendlere bakmak daha adildir.",
+"id": "rch1o1"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Team</th><th>Responses</th><th>Favourable</th></tr><tr><td>Sales</td><td>200</td><td>80%</td></tr><tr><td>Ops</td><td>50</td><td>40%</td></tr></table>",
+"q": "What is the combined favourable score?",
+"o": [
+"60%",
+"72%",
+"68%",
+"76%"
+],
+"a": 1,
+"en": "Weight by responses: 160 + 20 = 180 favourable out of 250 = 72%. Averaging 80% and 40% (60%) ignores that Sales is four times bigger.",
+"tr": "Cevap sayısına göre ağırlıklandır: 160 + 20 = 250 kişiden 180 olumlu = %72. %80 ile %40’ın düz ortalaması (%60), Sales’in dört kat büyük olduğunu göz ardı eder.",
+"id": "ekuaff"
+},
+{
+"k": "pd",
+"c": "On ‘How likely are you to recommend us as a place to work?’ (0–10): 40% scored 9–10, 35% scored 7–8, 25% scored 0–6.",
+"q": "What is the eNPS?",
+"o": [
+"+40",
+"+15",
+"+75",
+"−15"
+],
+"a": 1,
+"en": "eNPS = % promoters (9–10) − % detractors (0–6) = 40 − 25 = +15. Passives (7–8) are ignored in the subtraction.",
+"tr": "eNPS = destekçi yüzdesi (9–10) − eleştirmen yüzdesi (0–6) = 40 − 25 = +15. Pasifler (7–8) çıkarma işlemine dahil edilmez.",
+"id": "1k8yhrm"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Year</th><th>Favourable</th><th>Responses</th></tr><tr><td>2025</td><td>64%</td><td>4,200</td></tr><tr><td>2026</td><td>66%</td><td>2,100</td></tr></table>",
+"q": "Which conclusion is most careful?",
+"o": [
+"Engagement clearly improved",
+"Scores are up slightly, but responses halved — check who stopped answering before claiming improvement",
+"Engagement fell because fewer people answered",
+"The 2026 survey was better designed"
+],
+"a": 1,
+"en": "A 2-point rise with half the respondents could simply mean less engaged people stopped responding (non-response bias). Compare respondent profiles across the two years first.",
+"tr": "Katılımcı sayısı yarıya inmişken 2 puanlık artış, sadece bağlılığı düşük kişilerin cevap vermeyi bırakmasından kaynaklanıyor olabilir (cevapsızlık yanlılığı). Önce iki yılın katılımcı profillerini karşılaştır.",
+"id": "1uv5tio"
+},
+{
+"k": "pd",
+"c": "Teams that hold regular one-to-ones have engagement 14 points higher than teams that don’t.",
+"q": "Which statement does the data support?",
+"o": [
+"One-to-ones cause higher engagement",
+"Regular one-to-ones and higher engagement go together; other factors such as better managers could explain both",
+"One-to-ones have no effect",
+"Low engagement causes managers to skip one-to-ones"
+],
+"a": 1,
+"en": "This is a correlation. Good managers may both run one-to-ones and drive engagement. To get closer to cause, compare before and after a one-to-one programme, or control for other factors.",
+"tr": "Bu bir korelasyon. İyi yöneticiler hem bire bir görüşme yapıyor hem de bağlılığı artırıyor olabilir. Nedenselliğe yaklaşmak için bir bire bir programının öncesi ve sonrasını karşılaştır ya da diğer faktörleri kontrol et.",
+"id": "8h0why"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Item</th><th>Score</th><th>Link to engagement</th></tr><tr><td>Pay is fair</td><td>48%</td><td>Low</td></tr><tr><td>Career growth</td><td>52%</td><td>High</td></tr><tr><td>Tools</td><td>81%</td><td>High</td></tr></table>",
+"q": "Which is the best priority for action?",
+"o": [
+"Pay is fair — it has the lowest score",
+"Career growth — it is both low and strongly linked to engagement",
+"Tools — it has a high link",
+"All three equally"
+],
+"a": 1,
+"en": "The best focus areas combine a low score with a strong link to the outcome. Pay is lowest but moves engagement less here; tools are already strong. Career growth is the clear priority.",
+"tr": "En iyi odak alanları düşük skoru sonuçla güçlü bağlantıyla birleştirir. Ücret en düşük ama burada bağlılığı daha az etkiliyor; araçlar zaten güçlü. Net öncelik kariyer gelişimi.",
+"id": "108ez5c"
+},
+{
+"k": "pd",
+"c": "A company had 2,000 employees at the start of the year and 2,400 at the end. 330 people resigned during the year.",
+"q": "What is the voluntary turnover rate?",
+"o": [
+"13.75%",
+"15%",
+"16.5%",
+"12%"
+],
+"a": 1,
+"en": "Average headcount = (2,000 + 2,400) ÷ 2 = 2,200. Turnover = 330 ÷ 2,200 = 15%. Using the start figure (16.5%) or end figure (13.75%) would distort it while headcount is growing.",
+"tr": "Ortalama çalışan sayısı = (2.000 + 2.400) ÷ 2 = 2.200. Turnover = 330 ÷ 2.200 = %15. Çalışan sayısı artarken başlangıç (%16,5) veya bitiş (%13,75) rakamını kullanmak sonucu çarpıtır.",
+"id": "83hedf"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th></th><th>Responses</th><th>Favourable</th></tr><tr><td>Team A</td><td>6</td><td>50%</td></tr><tr><td>Team B</td><td>120</td><td>70%</td></tr></table>",
+"q": "Which reading is most sensible?",
+"o": [
+"Team A has a serious problem",
+"Team A’s result rests on 6 people, so one person changing their answer moves it about 17 points — treat it with care",
+"Team B is less engaged",
+"The two teams are the same"
+],
+"a": 1,
+"en": "With 6 responses, each person is about 17% of the score. Small-group results swing a lot from year to year; use them for conversation, not firm conclusions.",
+"tr": "6 cevapta her kişi skorun yaklaşık %17’sine denk gelir. Küçük grupların sonuçları yıldan yıla çok dalgalanır; bunları kesin sonuç için değil, sohbet başlatmak için kullan.",
+"id": "jgyidn"
+},
+{
+"k": "pd",
+"c": "Last year, the 10 lowest-scoring teams got extra support. This year all 10 improved by 8 points on average.",
+"q": "Why should you be careful before crediting the support?",
+"o": [
+"Because 8 points is too small",
+"Because very low scores tend to move back toward the average anyway (regression to the mean)",
+"Because support never works",
+"Because the survey changed"
+],
+"a": 1,
+"en": "Groups picked for extreme scores often look better next time even without help, partly because some of the low score was bad luck. Compare with similar low-scoring teams that got no support.",
+"tr": "Uç skorları nedeniyle seçilen gruplar, destek almasalar bile bir sonraki ölçümde genelde daha iyi görünür; çünkü düşük skorun bir kısmı şanssızlıktır. Destek almayan benzer düşük skorlu ekiplerle karşılaştır.",
+"id": "aoj3nd"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Group</th><th>2025</th><th>2026</th></tr><tr><td>Managers</td><td>78%</td><td>79%</td></tr><tr><td>Non-managers</td><td>62%</td><td>63%</td></tr><tr><td>All</td><td>66%</td><td>65%</td></tr></table>",
+"q": "Both groups went up but the total went down. What explains it?",
+"o": [
+"A calculation error",
+"The mix changed: the share of non-managers (who score lower) grew",
+"Managers answered twice",
+"Rounding"
+],
+"a": 1,
+"en": "This is Simpson’s paradox. If the workforce shifted toward the lower-scoring group, the overall average can fall even when every group improves. Always check composition changes.",
+"tr": "Bu Simpson paradoksudur. Çalışan yapısı daha düşük skorlu gruba doğru kaydıysa, her grup iyileşse bile genel ortalama düşebilir. Kompozisyon değişikliklerini her zaman kontrol et.",
+"id": "a4ncck"
+},
+{
+"k": "pd",
+"c": "A survey of 400 people out of 5,000 shows 60% favourable. The margin of error is about ±5 points.",
+"q": "Last year it was 57%. What can you say?",
+"o": [
+"Engagement rose by 3 points",
+"The change is within the margin of error, so it may not be a real change",
+"Engagement definitely fell",
+"The survey is invalid"
+],
+"a": 1,
+"en": "A 3-point change with about ±5 points of uncertainty could just be sampling noise. Report it as ‘broadly stable’ unless other evidence points the same way.",
+"tr": "Yaklaşık ±5 puan belirsizlik varken 3 puanlık değişim sadece örneklem gürültüsü olabilir. Başka kanıtlar da aynı yönü göstermiyorsa ‘genel olarak stabil’ diye raporla.",
+"id": "1r8qwp0"
+},
+{
+"k": "pd",
+"c": "Exit survey: 70% of leavers rated their manager ‘good’ or ‘very good’.",
+"q": "What is the main limitation of this figure?",
+"o": [
+"70% is too high to be real",
+"Only leavers are asked, and people leaving may be polite; it says little about why others stay",
+"Exit surveys are illegal",
+"It should be 100%"
+],
+"a": 1,
+"en": "Exit data is a biased slice: leavers may soften criticism, and it lacks comparison with stayers. Look at the same item for current employees and in stay interviews.",
+"tr": "Çıkış verisi yanlı bir kesittir: ayrılanlar eleştirilerini yumuşatabilir ve kalanlarla karşılaştırma yoktur. Aynı maddeye mevcut çalışanlarda ve stay interview’larda da bak.",
+"id": "11hh35b"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Answer</th><th>%</th></tr><tr><td>Strongly agree</td><td>18</td></tr><tr><td>Agree</td><td>41</td></tr><tr><td>Neutral</td><td>23</td></tr><tr><td>Disagree</td><td>12</td></tr><tr><td>Strongly disagree</td><td>6</td></tr></table>",
+"q": "What are the favourable and unfavourable scores?",
+"o": [
+"59% favourable, 18% unfavourable",
+"41% favourable, 6% unfavourable",
+"82% favourable, 18% unfavourable",
+"59% favourable, 41% unfavourable"
+],
+"a": 0,
+"en": "Favourable = 18 + 41 = 59%. Unfavourable = 12 + 6 = 18%. The remaining 23% are neutral — a group worth understanding, as they can often be moved.",
+"tr": "Olumlu = 18 + 41 = %59. Olumsuz = 12 + 6 = %18. Kalan %23 nötr; bu grup anlaşılmaya değer, çünkü genelde fikirleri değiştirilebilir.",
+"id": "1980bq9"
+},
+{
+"k": "pd",
+"c": "Engagement in a division is 71%. The company is 68% and the external benchmark is 74%.",
+"q": "How would you best summarise the division?",
+"o": [
+"Excellent — above company",
+"Poor — below benchmark",
+"Above the company average but 3 points below the external benchmark",
+"Exactly average"
+],
+"a": 2,
+"en": "Give both comparisons so leaders see the full picture: ahead internally, with room to grow against the market. Choosing only one comparison can make the story too rosy or too harsh.",
+"tr": "Liderlerin tam tabloyu görmesi için iki karşılaştırmayı da ver: şirket içinde önde, pazara göre gelişim alanı var. Tek bir karşılaştırma seçmek hikâyeyi fazla iyimser ya da fazla sert gösterebilir.",
+"id": "10w3ypz"
+},
+{
+"k": "pd",
+"c": "Response rate is 82% at head office and 31% in stores. Overall it is 58%.",
+"q": "What is the biggest risk in the overall results?",
+"o": [
+"Head office views dominate, so store issues may be underrepresented",
+"The overall number is wrong",
+"Stores are more engaged",
+"Head office answered twice"
+],
+"a": 0,
+"en": "When one group responds far more, the overall picture leans toward its views. Report results by segment, and consider weighting or targeted follow-up in stores.",
+"tr": "Bir grup çok daha fazla cevap verdiğinde genel tablo onun görüşlerine kayar. Sonuçları segment bazında raporla; mağazalar için ağırlıklandırma ya da hedefli takip düşün.",
+"id": "1hfl32v"
+},
+{
+"k": "pd",
+"c": "Open comments: 300 mention workload, 40 mention pay. 1,500 people responded.",
+"q": "What can you say about workload?",
+"o": [
+"80% of employees think workload is too high",
+"Workload is the most common theme, mentioned in 20% of responses",
+"Workload is not an issue",
+"Pay matters more than workload"
+],
+"a": 1,
+"en": "300 ÷ 1,500 = 20% of respondents mentioned it. Comment counts show what is top of mind, not the share of everyone who agrees — check the rated workload item too.",
+"tr": "300 ÷ 1.500 = katılımcıların %20’si bundan bahsetti. Yorum sayıları akla ilk geleni gösterir, herkesin ne kadarının katıldığını değil; iş yükü ile ilgili puanlı maddeye de bak.",
+"id": "2uncpm"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Tenure</th><th>Intent to stay</th></tr><tr><td>&lt; 1 year</td><td>74%</td></tr><tr><td>1–3 years</td><td>58%</td></tr><tr><td>3+ years</td><td>77%</td></tr></table>",
+"q": "Where is the clearest retention risk?",
+"o": [
+"New joiners under 1 year",
+"People with 1–3 years’ tenure",
+"People with 3+ years",
+"No risk"
+],
+"a": 1,
+"en": "The dip at 1–3 years is a common pattern: the honeymoon is over and growth questions start. Look at career and development items for this group.",
+"tr": "1–3 yıldaki düşüş yaygın bir örüntüdür: balayı dönemi biter ve gelişim soruları başlar. Bu grup için kariyer ve gelişim maddelerine bak.",
+"id": "ii4hul"
+},
+{
+"k": "pd",
+"c": "A pulse survey of 300 randomly chosen employees (out of 6,000) shows 55% favourable on ‘change is well managed’.",
+"q": "Is a sample of 300 enough to estimate company-wide opinion?",
+"o": [
+"No, you need at least half the workforce",
+"Yes — a random sample of 300 gives a margin of error of roughly ±6 points, fine for a company-wide view",
+"Only if all 300 are managers",
+"No sample can ever be trusted"
+],
+"a": 1,
+"en": "For a company-wide estimate, sample size matters more than the share of the workforce. Around 300 random responses give roughly ±6 points. It is not enough for team-level results, though.",
+"tr": "Şirket geneli bir tahmin için örneklem büyüklüğü, çalışanların ne kadarının seçildiğinden daha önemlidir. Yaklaşık 300 rastgele cevap kabaca ±6 puan hata payı verir. Ama ekip düzeyinde sonuçlar için yeterli değildir.",
+"id": "1u8tg6g"
+},
+{
+"k": "pd",
+"c": "Scores by grade: Directors 81%, Managers 72%, Analysts 63%. The report headline says ‘Engagement is 66%’.",
+"q": "What is the most useful thing to add?",
+"o": [
+"Nothing; the headline is enough",
+"The grade breakdown, since the gap between senior and junior staff is the real story",
+"Last year’s font choices",
+"Only the directors’ score"
+],
+"a": 1,
+"en": "An 18-point gap between directors and analysts is the key insight — leaders often see the organisation through their own (much better) experience. Show it clearly.",
+"tr": "Direktörlerle analistler arasındaki 18 puanlık fark asıl içgörüdür; liderler kurumu genelde kendi (çok daha iyi) deneyimleri üzerinden görür. Bunu açıkça göster.",
+"id": "1qv4060"
+},
+{
+"k": "pd",
+"c": "Engagement rose from 60% to 68% in a year. In the same year, 20% of the least engaged team members left.",
+"q": "What should you consider?",
+"o": [
+"The improvement is entirely due to new initiatives",
+"Part of the rise may come from who left, not from people feeling better",
+"Leavers don’t affect scores",
+"The survey was too easy"
+],
+"a": 1,
+"en": "This is a survivorship effect. If disengaged people left, the average of those remaining rises even if nobody’s experience changed. Track the same people over time, if your data allows it, to separate the effects.",
+"tr": "Bu bir hayatta kalan (survivorship) etkisidir. Bağlılığı düşük kişiler ayrıldıysa, kimsenin deneyimi değişmese bile kalanların ortalaması yükselir. Verin izin veriyorsa aynı kişileri zaman içinde izleyerek etkileri ayır.",
+"id": "fyhe4h"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Item</th><th>You</th><th>Benchmark</th></tr><tr><td>Wellbeing support</td><td>70%</td><td>64%</td></tr><tr><td>Workload is manageable</td><td>55%</td><td>63%</td></tr></table>",
+"q": "Which story fits best?",
+"o": [
+"Wellbeing is fine; no action needed",
+"Support is above market but workload is well below — support may be treating the symptom, not the cause",
+"Both are below benchmark",
+"Workload is above benchmark"
+],
+"a": 1,
+"en": "Good wellbeing programmes can’t fully offset unmanageable workload. The contrast suggests looking at demands — resourcing, priorities, meeting load — not just adding more support.",
+"tr": "İyi esenlik programları yönetilemez iş yükünü tam olarak dengeleyemez. Bu zıtlık, sadece daha fazla destek eklemek yerine taleplere (kaynak, öncelikler, toplantı yükü) bakmayı öneriyor.",
+"id": "bt9kto"
+},
+{
+"k": "pl",
+"q": "Under the Employment Rights Act 2025, what is the new qualifying period for ordinary unfair dismissal claims?",
+"o": [
+"Day one",
+"Six months",
+"One year",
+"Two years (unchanged)"
+],
+"a": 1,
+"en": "The qualifying period falls from two years to six months, for dismissals from 1 January 2027. An earlier plan for a day-one right was dropped during the bill’s passage.",
+"tr": "Haksız fesih için gereken çalışma süresi iki yıldan altı aya iniyor; 1 Ocak 2027’den itibaren yapılan fesihler için geçerli. Yasa sürecinde ilk gündeki ‘ilk günden itibaren’ planından vazgeçildi.",
+"id": "7makol"
+},
+{
+"k": "pl",
+"q": "When did the Employment Rights Act 2025 receive Royal Assent?",
+"o": [
+"July 2025",
+"December 2025",
+"April 2026",
+"January 2027"
+],
+"a": 1,
+"en": "The Employment Rights Bill became law on 18 December 2025. Its measures come in phases from 2026 to 2027 and beyond.",
+"tr": "Employment Rights Bill, 18 Aralık 2025’te yasalaştı. Önlemleri 2026’dan 2027’ye ve sonrasına aşamalı olarak yürürlüğe giriyor.",
+"id": "1m88xh5"
+},
+{
+"k": "pl",
+"q": "From 6 April 2026, what changed for Statutory Sick Pay (SSP)?",
+"o": [
+"It was abolished",
+"It is paid from the first day of sickness and the lower earnings limit was removed",
+"It doubled in value",
+"It only applies after four weeks"
+],
+"a": 1,
+"en": "The three ‘waiting days’ were removed, so SSP is payable from day one, and the lower earnings limit was removed so low earners qualify too.",
+"tr": "Üç günlük ‘bekleme süresi’ kaldırıldı, böylece SSP ilk günden ödeniyor; alt kazanç sınırı da kaldırıldı, düşük gelirliler de hak kazanıyor.",
+"id": "8p0clo"
+},
+{
+"k": "pl",
+"q": "From 1 October 2026, what is the usual time limit for bringing most employment tribunal claims?",
+"o": [
+"Three months",
+"Six months",
+"One year",
+"Two years"
+],
+"a": 1,
+"en": "The Employment Rights Act 2025 extended the time limit from three months to six months (less one day) for most claims, giving more time for early conciliation and settlement.",
+"tr": "Employment Rights Act 2025, çoğu dava için başvuru süresini üç aydan altı aya (bir gün eksik) çıkardı; bu da arabuluculuk ve uzlaşma için daha fazla zaman tanıyor.",
+"id": "kzpirh"
+},
+{
+"k": "pl",
+"q": "From 30 October 2026, what must employers do to prevent sexual harassment at work?",
+"o": [
+"Nothing new",
+"Take ‘all reasonable steps’ to prevent it, including not permitting harassment by third parties such as clients",
+"Only respond when a complaint is made",
+"Appoint an external investigator for every complaint"
+],
+"a": 1,
+"en": "The 2024 duty to take ‘reasonable steps’ was strengthened to ‘all reasonable steps’, and employers must not permit third-party harassment (for example by customers). Risk assessments, training and clear reporting routes matter.",
+"tr": "2024’teki ‘makul adımlar’ yükümlülüğü ‘tüm makul adımlar’ olarak güçlendirildi; işverenler üçüncü kişilerin (örneğin müşterilerin) tacizine de izin vermemeli. Risk değerlendirmesi, eğitim ve net bildirim kanalları önemli.",
+"id": "1camx2r"
+},
+{
+"k": "pl",
+"q": "What happens to the cap on compensatory awards for unfair dismissal under the Employment Rights Act 2025?",
+"o": [
+"It stays the same",
+"It is removed from 1 January 2027",
+"It doubles",
+"It is replaced by a fixed payment"
+],
+"a": 1,
+"en": "Alongside the shorter qualifying period, the cap on the compensatory award for unfair dismissal is removed from 1 January 2027, which raises the stakes of getting dismissals right.",
+"tr": "Kısalan çalışma süresiyle birlikte, haksız fesihte tazminat tavanı da 1 Ocak 2027’den itibaren kaldırılıyor; bu da fesihleri doğru yönetmenin önemini artırıyor.",
+"id": "121q64p"
+},
+{
+"k": "pl",
+"q": "What does the Employment Rights Act 2025 say about non-disclosure agreements (NDAs)?",
+"o": [
+"All NDAs are banned",
+"Terms that stop workers speaking out about harassment or discrimination become void",
+"NDAs must be approved by a tribunal",
+"Nothing changes"
+],
+"a": 1,
+"en": "Clauses that try to prevent workers from disclosing harassment or discrimination become void (expected by January 2027). Ordinary confidentiality, such as trade secrets, is not affected.",
+"tr": "Çalışanların taciz veya ayrımcılığı anlatmasını engellemeye çalışan maddeler geçersiz hâle geliyor (Ocak 2027’ye kadar bekleniyor). Ticari sırlar gibi normal gizlilik maddeleri etkilenmiyor.",
+"id": "xb3q8o"
+},
+{
+"k": "pl",
+"q": "When do gender equality and menopause action plans become mandatory for large private-sector employers?",
+"o": [
+"April 2026",
+"April 2027",
+"October 2027",
+"They stay voluntary"
+],
+"a": 1,
+"en": "They were voluntary from April 2026 and become mandatory for private and voluntary sector employers in April 2027, aligned with gender pay gap reporting (250+ employees).",
+"tr": "Nisan 2026’dan itibaren gönüllüydü; Nisan 2027’de özel ve gönüllü sektör işverenleri için zorunlu hâle geliyor ve cinsiyete dayalı ücret farkı raporlamasıyla (250+ çalışan) uyumlu.",
+"id": "rxnb09"
+},
+{
+"k": "pl",
+"q": "What changed for the maximum protective award in collective redundancy from April 2026?",
+"o": [
+"It was abolished",
+"It doubled from 90 to 180 days’ pay",
+"It fell to 30 days",
+"It became unlimited"
+],
+"a": 1,
+"en": "If an employer fails to consult properly on collective redundancies, a tribunal can now award up to 180 days’ pay per employee, up from 90.",
+"tr": "İşveren toplu işten çıkarmada usulüne uygun danışma yapmazsa, mahkeme artık çalışan başına 90 yerine 180 güne kadar ücret tazminatına hükmedebiliyor.",
+"id": "t759xp"
+},
+{
+"k": "pl",
+"q": "What is the Fair Work Agency, set up in April 2026?",
+"o": [
+"A trade union",
+"A single enforcement body for employment rights such as minimum wage, holiday pay and SSP",
+"A new tribunal for discrimination cases",
+"A recruitment agency for the public sector"
+],
+"a": 1,
+"en": "The Fair Work Agency brings existing enforcement bodies together and takes on enforcement of rights such as holiday pay and statutory sick pay.",
+"tr": "Fair Work Agency, mevcut denetim kurumlarını bir araya getiriyor ve tatil ücreti, yasal hastalık ödemesi gibi hakların denetimini üstleniyor.",
+"id": "up5bqy"
+},
+{
+"k": "pl",
+"q": "Since April 2024, when can employees in Great Britain make a statutory flexible working request?",
+"o": [
+"After 26 weeks’ service",
+"From their first day",
+"After one year",
+"Only after returning from parental leave"
+],
+"a": 1,
+"en": "It became a day-one right, with up to two requests in any 12 months, and employers must decide within two months. The Employment Rights Act 2025 adds a stronger ‘reasonableness’ test later.",
+"tr": "İlk günden itibaren bir hak hâline geldi; 12 ay içinde en fazla iki talep yapılabiliyor ve işveren iki ay içinde karar vermeli. Employment Rights Act 2025 ileride daha güçlü bir ‘makullük’ testi ekliyor.",
+"id": "2lfd4c"
+},
+{
+"k": "pl",
+"q": "Which organisations in Great Britain must publish gender pay gap data each year?",
+"o": [
+"All employers",
+"Employers with 50+ employees",
+"Employers with 250+ employees",
+"Only public-sector bodies"
+],
+"a": 2,
+"en": "Employers with 250 or more employees must report six measures, including mean and median hourly pay gaps, bonus gaps and pay quartiles. Private-sector snapshot date is 5 April.",
+"tr": "250 ve üzeri çalışanı olan işverenler altı ölçüt raporlamak zorunda: ortalama ve medyan saatlik ücret farkı, prim farkları ve ücret çeyrekleri gibi. Özel sektör için referans tarihi 5 Nisan.",
+"id": "1jn502v"
+},
+{
+"k": "pl",
+"q": "Under the EU AI Act, how is AI used for recruitment, promotion or monitoring workers classified?",
+"o": [
+"Minimal risk",
+"High risk",
+"Prohibited",
+"Not covered"
+],
+"a": 1,
+"en": "Employment uses such as screening CVs, evaluating candidates, deciding promotions or terminations, allocating tasks and monitoring performance are listed as high-risk in Annex III.",
+"tr": "CV taraması, aday değerlendirme, terfi veya fesih kararları, görev dağıtımı ve performans izleme gibi istihdam kullanımları Ek III’te yüksek riskli olarak listelenmiştir.",
+"id": "1lgkroa"
+},
+{
+"k": "pl",
+"q": "After the 2026 ‘Digital Omnibus’ amendment, when do the EU AI Act’s high-risk rules for employment AI apply?",
+"o": [
+"2 August 2026",
+"2 December 2027",
+"1 January 2030",
+"They were scrapped"
+],
+"a": 1,
+"en": "The Omnibus, in force since July 2026, moved obligations for stand-alone high-risk systems in Annex III (including employment) from 2 August 2026 to 2 December 2027.",
+"tr": "Temmuz 2026’dan beri yürürlükte olan Omnibus, Ek III’teki bağımsız yüksek riskli sistemlerin (istihdam dahil) yükümlülüklerini 2 Ağustos 2026’dan 2 Aralık 2027’ye kaydırdı.",
+"id": "1amx5j1"
+},
+{
+"k": "pl",
+"q": "Which use of AI at work is prohibited under the EU AI Act (since February 2025)?",
+"o": [
+"Chatbots for HR questions",
+"Emotion recognition in the workplace, except for medical or safety reasons",
+"Scheduling shifts",
+"Translating documents"
+],
+"a": 1,
+"en": "Inferring employees’ emotions from biometric data (for example facial expressions or voice) is banned in workplaces, apart from medical or safety uses. This matters for some ‘sentiment’ tools that analyse video or voice.",
+"tr": "Çalışanların duygularını biyometrik veriden (örneğin yüz ifadesi ya da ses) çıkarmak, tıbbi veya güvenlik amaçları dışında işyerinde yasaktır. Bu, video ya da ses analiz eden bazı ‘duygu’ araçları için önemlidir.",
+"id": "jquu5p"
+},
+{
+"k": "pl",
+"q": "Under GDPR, why is consent usually a weak legal basis for processing employee data?",
+"o": [
+"Employees can’t give consent",
+"The power imbalance means consent may not be freely given",
+"Consent forms are too long",
+"Consent only applies to customers"
+],
+"a": 1,
+"en": "Because employees may feel they can’t say no to their employer, regulators see consent as rarely ‘freely given’ at work. Employers usually rely on legitimate interests or legal obligation instead, with a clear privacy notice.",
+"tr": "Çalışanlar işverenlerine hayır diyemeyeceklerini hissedebildiği için, düzenleyiciler işyerinde rızanın nadiren ‘özgürce verilmiş’ sayılabileceğini düşünür. İşverenler genelde meşru menfaate veya yasal yükümlülüğe dayanır ve net bir aydınlatma metni sunar.",
+"id": "dmsvxd"
+},
+{
+"k": "pl",
+"q": "Is pseudonymised survey data (names replaced by an ID that can be linked back) still personal data under GDPR?",
+"o": [
+"No, it is anonymous",
+"Yes, because it can still be linked to individuals",
+"Only if it includes salaries",
+"Only in the EU, not the UK"
+],
+"a": 1,
+"en": "Pseudonymised data is still personal data because re-identification is possible. Only truly anonymised data, where people can no longer be identified, falls outside data protection law.",
+"tr": "Takma adlandırılmış (pseudonymised) veri hâlâ kişisel veridir, çünkü kişiyi yeniden tanımlamak mümkündür. Sadece gerçekten anonimleştirilmiş, kişilerin artık tanımlanamadığı veriler veri koruma hukukunun dışında kalır.",
+"id": "4kdn57"
+},
+{
+"k": "pl",
+"q": "Which of these is ‘special category’ data under UK and EU GDPR?",
+"o": [
+"Job title",
+"Salary",
+"Trade union membership",
+"Office location"
+],
+"a": 2,
+"en": "Special category data includes racial or ethnic origin, religious beliefs, health, sex life or sexual orientation, trade union membership, political opinions, genetic and biometric data. Diversity questions in surveys need extra safeguards.",
+"tr": "Özel nitelikli veriler arasında ırk veya etnik köken, dini inanç, sağlık, cinsel yaşam veya yönelim, sendika üyeliği, siyasi görüş, genetik ve biyometrik veriler bulunur. Anketlerdeki çeşitlilik soruları ek güvenceler gerektirir.",
+"id": "ocvk9i"
+},
+{
+"k": "pl",
+"q": "When should an organisation run a Data Protection Impact Assessment (DPIA)?",
+"o": [
+"Only after a data breach",
+"Before processing that is likely to result in high risk to people, such as new employee monitoring",
+"Once every ten years",
+"Only for customer data"
+],
+"a": 1,
+"en": "A DPIA is required before high-risk processing — for example new monitoring tools, large-scale special category data or innovative technology like AI analytics on employees.",
+"tr": "Yüksek risk taşıması muhtemel işlemlerden önce DPIA gerekir; örneğin yeni izleme araçları, büyük ölçekli özel nitelikli veri ya da çalışanlar üzerinde yapay zekâ analitiği gibi yenilikçi teknolojiler.",
+"id": "a995fj"
+},
+{
+"k": "pl",
+"q": "Under the EU Pay Transparency Directive, what triggers a joint pay assessment?",
+"o": [
+"Any pay gap at all",
+"A gender pay gap of at least 5% in a worker category that the employer can’t justify and doesn’t fix within six months",
+"A gap of 20% or more",
+"A complaint from a union"
+],
+"a": 1,
+"en": "If reporting shows an unexplained gap of 5% or more in any category of workers, and it isn’t remedied within six months, the employer must carry out a joint pay assessment with worker representatives.",
+"tr": "Raporlama, herhangi bir çalışan kategorisinde açıklanamayan %5 veya üzeri bir fark gösterirse ve bu altı ay içinde giderilmezse, işveren çalışan temsilcileriyle birlikte ortak ücret değerlendirmesi yapmak zorundadır.",
+"id": "57t4or"
+},
+{
+"k": "pl",
+"q": "Under the EU Pay Transparency Directive, what can employers no longer ask job applicants?",
+"o": [
+"Their notice period",
+"Their pay history",
+"Their qualifications",
+"Their availability"
+],
+"a": 1,
+"en": "Employers may not ask candidates about their current or past pay, and must share the starting pay or pay range before interview or in the job ad. The UK is not bound by the directive, but UK firms with EU staff are.",
+"tr": "İşverenler adaylara mevcut veya geçmiş ücretlerini soramaz; başlangıç ücretini veya ücret aralığını mülakattan önce ya da ilanda paylaşmak zorundadır. Birleşik Krallık bu direktife bağlı değil, ama AB’de çalışanı olan Birleşik Krallık şirketleri bağlı.",
+"id": "1f9ez1g"
+},
+{
+"k": "pl",
+"q": "What is Carer’s Leave in Great Britain (since April 2024)?",
+"o": [
+"Two weeks’ paid leave",
+"Up to one week of unpaid leave a year to care for a dependant with a long-term care need, from day one",
+"Unlimited unpaid leave",
+"Leave only for parents of newborns"
+],
+"a": 1,
+"en": "Employees can take up to one week of unpaid leave in any 12 months to provide or arrange care for a dependant with a long-term care need, in days or half-days.",
+"tr": "Çalışanlar, uzun süreli bakım ihtiyacı olan bir yakınlarına bakmak veya bakım ayarlamak için 12 ay içinde en fazla bir hafta ücretsiz izin alabilir; gün ya da yarım gün olarak kullanılabilir.",
+"id": "14eu2ir"
+},
+{
+"k": "pl",
+"q": "When do the Employment Rights Act’s new restrictions on ‘fire and rehire’ take effect?",
+"o": [
+"April 2026",
+"March 2027 (after being pushed back)",
+"They took effect at Royal Assent",
+"2030"
+],
+"a": 1,
+"en": "Originally expected in October 2026, the fire-and-rehire protections were moved back and are now scheduled for March 2027 in the government’s timeline.",
+"tr": "İlk olarak Ekim 2026’da beklenen ‘fire and rehire’ (çıkar-yeniden işe al) korumaları ertelendi; hükümetin takviminde artık Mart 2027’ye planlanıyor.",
+"id": "1yiz3kd"
+},
+{
+"k": "pv",
+"q": "How do you close the loop after an engagement survey?",
+"pts": [
+{
+"en": "Share results quickly and honestly, including the weak spots.",
+"tr": "Sonuçları hızlıca ve dürüstçe paylaş, zayıf noktalar dahil."
+},
+{
+"en": "Help managers hold a team conversation and agree one or two actions.",
+"tr": "Yöneticilerin ekip sohbeti yapıp bir iki aksiyon belirlemesine yardım et."
+},
+{
+"en": "Communicate progress as ‘you said, we did’ during the year.",
+"tr": "Yıl boyunca ilerlemeyi ‘siz söylediniz, biz yaptık’ diye duyur."
+},
+{
+"en": "Check the effect in the next pulse and on response rates.",
+"tr": "Etkisini bir sonraki pulse’ta ve katılım oranlarında kontrol et."
+}
+],
+"id": "1x98fuc"
+},
+{
+"k": "pv",
+"q": "Tell me about a time you turned survey data into action.",
+"pts": [
+{
+"en": "Situation: the result and why it mattered.",
+"tr": "Durum: sonuç neydi ve neden önemliydi."
+},
+{
+"en": "What you did: analysis, who you worked with, how you influenced.",
+"tr": "Ne yaptın: analiz, kiminle çalıştın, nasıl etki ettin."
+},
+{
+"en": "The action taken by the business.",
+"tr": "Şirketin aldığı aksiyon."
+},
+{
+"en": "A measurable result, plus what you learned.",
+"tr": "Ölçülebilir bir sonuç ve ne öğrendiğin."
+}
+],
+"id": "7yqu03"
+},
+{
+"k": "pv",
+"q": "How would you design a listening strategy for a global organisation?",
+"pts": [
+{
+"en": "Start from business priorities and the decisions listening should inform.",
+"tr": "İş önceliklerinden ve dinlemenin hangi kararları besleyeceğinden başla."
+},
+{
+"en": "Mix channels: an annual census, pulses, lifecycle surveys and qualitative input.",
+"tr": "Kanalları karıştır: yıllık census, pulse’lar, yaşam döngüsü anketleri ve nitel girdiler."
+},
+{
+"en": "Plan governance: confidentiality, cadence, roles, and local versus global questions.",
+"tr": "Yönetişimi planla: gizlilik, sıklık, roller ve yerel–küresel sorular."
+},
+{
+"en": "Build in action planning and how you will measure impact.",
+"tr": "Aksiyon planlamayı ve etkiyi nasıl ölçeceğini baştan dahil et."
+}
+],
+"id": "fq3etd"
+},
+{
+"k": "pv",
+"q": "How do you handle a senior leader who dismisses the survey results?",
+"pts": [
+{
+"en": "Listen to their concern first — is it the method, the timing, or the message?",
+"tr": "Önce endişesini dinle: yöntem mi, zamanlama mı, yoksa mesaj mı?"
+},
+{
+"en": "Link the results to outcomes they care about, such as retention or performance.",
+"tr": "Sonuçları önem verdiği çıktılarla ilişkilendir: elde tutma ya da performans gibi."
+},
+{
+"en": "Use comments and examples to make the data real.",
+"tr": "Veriyi somutlaştırmak için yorumları ve örnekleri kullan."
+},
+{
+"en": "Propose one small, low-risk action to build momentum.",
+"tr": "İvme yaratmak için küçük, düşük riskli bir aksiyon öner."
+}
+],
+"id": "1vqzof2"
+},
+{
+"k": "pv",
+"q": "What is the difference between engagement and satisfaction, and why does it matter?",
+"pts": [
+{
+"en": "Satisfaction is about being content with conditions.",
+"tr": "Memnuniyet, koşullardan hoşnut olmakla ilgilidir."
+},
+{
+"en": "Engagement is about energy, commitment and willingness to go the extra mile.",
+"tr": "Bağlılık enerji, adanmışlık ve fazlasını yapma isteğiyle ilgilidir."
+},
+{
+"en": "Someone can be satisfied but not engaged.",
+"tr": "Biri memnun olup bağlı olmayabilir."
+},
+{
+"en": "Engagement links more strongly to performance and retention.",
+"tr": "Bağlılık, performans ve elde tutmayla daha güçlü ilişkilidir."
+}
+],
+"id": "13dta53"
+},
+{
+"k": "pv",
+"q": "How would you explain driver analysis to a non-technical leader?",
+"pts": [
+{
+"en": "It shows which topics move most with engagement.",
+"tr": "Hangi konuların bağlılıkla en çok birlikte hareket ettiğini gösterir."
+},
+{
+"en": "Focus where scores are low and the link is strong.",
+"tr": "Skorların düşük ve bağlantının güçlü olduğu yere odaklan."
+},
+{
+"en": "It shows association, not proof of cause.",
+"tr": "İlişki gösterir, nedenselliği kanıtlamaz."
+},
+{
+"en": "Use a simple 2×2: importance versus score.",
+"tr": "Basit bir 2×2 kullan: önem ve skor."
+}
+],
+"id": "10truww"
+},
+{
+"k": "pv",
+"q": "How do you protect confidentiality while still giving managers useful results?",
+"pts": [
+{
+"en": "Set a minimum group size for reports and comments.",
+"tr": "Raporlar ve yorumlar için minimum grup büyüklüğü belirle."
+},
+{
+"en": "Roll small teams up into the next level.",
+"tr": "Küçük ekipleri bir üst seviyede birleştir."
+},
+{
+"en": "Block filters that could narrow results to a few people.",
+"tr": "Sonuçları birkaç kişiye daraltabilecek filtreleri engelle."
+},
+{
+"en": "Explain the rules clearly in survey communications.",
+"tr": "Kuralları anket iletişimlerinde açıkça anlat."
+}
+],
+"id": "1lnm4er"
+},
+{
+"k": "pv",
+"q": "What would you do in your first 90 days in an employee experience role?",
+"pts": [
+{
+"en": "Listen: meet stakeholders and understand business priorities.",
+"tr": "Dinle: paydaşlarla tanış ve iş önceliklerini anla."
+},
+{
+"en": "Review existing data, tools and past actions.",
+"tr": "Mevcut veriyi, araçları ve geçmiş aksiyonları incele."
+},
+{
+"en": "Find a quick win to build credibility.",
+"tr": "Güvenilirlik kazanmak için hızlı bir kazanım bul."
+},
+{
+"en": "Propose a roadmap with clear measures of success.",
+"tr": "Net başarı ölçütleriyle bir yol haritası öner."
+}
+],
+"id": "21vuke"
+},
+{
+"k": "pv",
+"q": "How do you reach frontline or non-desk workers in a survey?",
+"pts": [
+{
+"en": "Make access easy: QR codes, kiosks, shared devices, paper if needed.",
+"tr": "Erişimi kolaylaştır: QR kod, kiosk, ortak cihaz, gerekirse kâğıt."
+},
+{
+"en": "Give time in shift to complete it.",
+"tr": "Vardiya içinde doldurmak için zaman ayır."
+},
+{
+"en": "Brief site managers so they explain why it matters.",
+"tr": "Saha yöneticilerini bilgilendir ki anketin neden önemli olduğunu anlatsınlar."
+},
+{
+"en": "Track participation live and act where it is low.",
+"tr": "Katılımı anlık izle ve düşük olduğu yerlerde harekete geç."
+}
+],
+"id": "huwfcm"
+},
+{
+"k": "pv",
+"q": "How can AI help an employee listening programme — and what are the risks?",
+"pts": [
+{
+"en": "Helps: summarising comments, finding themes fast, tailored manager insights.",
+"tr": "Faydası: yorumları özetlemek, temaları hızla bulmak, yöneticiye özel içgörüler."
+},
+{
+"en": "Risks: errors or invented themes, missing minority views.",
+"tr": "Riskler: hatalar veya uydurma temalar, azınlık görüşlerini kaçırmak."
+},
+{
+"en": "Privacy and trust: be clear what is analysed and how.",
+"tr": "Gizlilik ve güven: neyin ve nasıl analiz edildiğini açıkça söyle."
+},
+{
+"en": "Keep humans checking outputs and deciding actions.",
+"tr": "Çıktıları insanlar kontrol etsin, aksiyonlara insanlar karar versin."
+}
+],
+"id": "1q72l9q"
+},
+{
+"k": "pv",
+"q": "How do you measure whether action planning made a difference?",
+"pts": [
+{
+"en": "Agree success measures when the action is set.",
+"tr": "Aksiyon belirlenirken başarı ölçütlerini kararlaştır."
+},
+{
+"en": "Compare teams that acted with those that didn’t.",
+"tr": "Aksiyon alan ekipleri almayanlarla karşılaştır."
+},
+{
+"en": "Ask directly: ‘I’ve seen positive change since the last survey.’",
+"tr": "Doğrudan sor: ‘Son anketten bu yana olumlu bir değişim gördüm.’"
+},
+{
+"en": "Link to hard outcomes such as turnover or absence.",
+"tr": "Turnover veya devamsızlık gibi somut çıktılara bağla."
+}
+],
+"id": "1yww8ys"
+},
+{
+"k": "pv",
+"q": "Why does the manager matter so much for engagement?",
+"pts": [
+{
+"en": "Managers shape daily experience: clarity, support, recognition, growth.",
+"tr": "Yöneticiler günlük deneyimi şekillendirir: netlik, destek, takdir, gelişim."
+},
+{
+"en": "Gallup links at least 70% of the variance in team engagement to the manager.",
+"tr": "Gallup, ekip bağlılığındaki farkın en az %70’ini yöneticiye bağlar."
+},
+{
+"en": "So equip managers with simple data and conversation tools.",
+"tr": "Bu yüzden yöneticilere basit veri ve sohbet araçları ver."
+},
+{
+"en": "Support managers’ own wellbeing and workload too.",
+"tr": "Yöneticilerin kendi esenliğini ve iş yükünü de destekle."
+}
+],
+"id": "11o783w"
+},
+{
+"k": "pv",
+"q": "What makes a good survey question?",
+"pts": [
+{
+"en": "One idea per item — no double-barrelled questions.",
+"tr": "Her maddede tek fikir; çift sorulu madde yok."
+},
+{
+"en": "Neutral, simple wording that translates well.",
+"tr": "Nötr, basit ve iyi çevrilebilen ifadeler."
+},
+{
+"en": "About the person’s own experience, which they can actually judge.",
+"tr": "Kişinin gerçekten değerlendirebileceği kendi deneyimi hakkında olsun."
+},
+{
+"en": "Linked to a decision someone will make.",
+"tr": "Birinin vereceği bir karara bağlı olsun."
+}
+],
+"id": "rg8lkw"
+},
+{
+"k": "pv",
+"q": "How do you present survey results to an executive committee?",
+"pts": [
+{
+"en": "Lead with the headline and the ‘so what’.",
+"tr": "Ana mesaj ve ‘yani ne?’ ile başla."
+},
+{
+"en": "Show two or three priorities, not every item.",
+"tr": "Her maddeyi değil, iki üç önceliği göster."
+},
+{
+"en": "Use trend and benchmark for context.",
+"tr": "Bağlam için trend ve benchmark kullan."
+},
+{
+"en": "End with clear asks: owners, decisions, timeline.",
+"tr": "Net taleplerle bitir: sorumlular, kararlar, zaman çizelgesi."
+}
+],
+"id": "6iia0d"
+},
+{
+"k": "pv",
+"q": "How do you keep a culture champion network engaged?",
+"pts": [
+{
+"en": "Give a clear purpose and concrete tasks.",
+"tr": "Net bir amaç ve somut görevler ver."
+},
+{
+"en": "Connect their work to survey results and actions.",
+"tr": "Çalışmalarını anket sonuçları ve aksiyonlarla ilişkilendir."
+},
+{
+"en": "Share wins and recognise them publicly.",
+"tr": "Başarıları paylaş ve onları açıkça takdir et."
+},
+{
+"en": "Secure visible sponsorship from senior leaders.",
+"tr": "Üst yönetimden görünür destek sağla."
+}
+],
+"id": "d71aan"
+},
+{
+"k": "pv",
+"q": "How would the Employment Rights Act 2025 affect an employee listening programme?",
+"pts": [
+{
+"en": "New topics to track: flexible working, harassment prevention, fairness.",
+"tr": "İzlenecek yeni konular: esnek çalışma, tacizi önleme, adalet."
+},
+{
+"en": "Listening can show whether ‘all reasonable steps’ on harassment work in practice.",
+"tr": "Dinleme, tacizle ilgili ‘tüm makul adımların’ pratikte işe yarayıp yaramadığını gösterebilir."
+},
+{
+"en": "Shorter unfair dismissal qualifying period raises the value of good early-tenure experience.",
+"tr": "Kısalan haksız fesih süresi, işe girişteki iyi deneyimin değerini artırır."
+},
+{
+"en": "Equality action plans need evidence — survey data can feed them.",
+"tr": "Eşitlik aksiyon planları kanıt ister; anket verisi bunları besleyebilir."
+}
+],
+"id": "czhadc"
+},
+{
+"k": "pv",
+"q": "How do you choose between building surveys in-house and using an external provider?",
+"pts": [
+{
+"en": "External: benchmarks, expertise, perceived confidentiality.",
+"tr": "Dış sağlayıcı: benchmark, uzmanlık, algılanan gizlilik."
+},
+{
+"en": "In-house: flexibility, cost, closer link to HR data.",
+"tr": "Kurum içi: esneklik, maliyet, İK verisine daha yakın bağlantı."
+},
+{
+"en": "Consider scale, skills in the team and data security.",
+"tr": "Ölçeği, ekipteki becerileri ve veri güvenliğini düşün."
+},
+{
+"en": "Many organisations mix both: provider for the census, in-house for pulses.",
+"tr": "Birçok kurum ikisini karıştırır: census için sağlayıcı, pulse’lar için kurum içi."
+}
+],
+"id": "mf2wn"
+},
+{
+"k": "pv",
+"q": "What is psychological safety and how would you improve it?",
+"pts": [
+{
+"en": "A shared belief that it is safe to speak up and admit mistakes.",
+"tr": "Söz almanın ve hataları kabul etmenin güvenli olduğuna dair ortak inanç."
+},
+{
+"en": "Measure it with team-level items and comments.",
+"tr": "Ekip düzeyinde maddeler ve yorumlarla ölç."
+},
+{
+"en": "Leaders model it: ask questions, thank people who disagree.",
+"tr": "Liderler örnek olur: soru sorar, katılmayanlara teşekkür eder."
+},
+{
+"en": "Respond to bad news constructively, never punishing.",
+"tr": "Kötü haberlere yapıcı tepki ver, asla cezalandırma."
+}
+],
+"id": "224kv2"
+},
+{
+"k": "pv",
+"q": "How do you link employee experience to business results?",
+"pts": [
+{
+"en": "Join survey data with outcomes: turnover, absence, customer scores, sales.",
+"tr": "Anket verisini çıktılarla birleştir: turnover, devamsızlık, müşteri skorları, satış."
+},
+{
+"en": "Compare high- and low-engagement teams on those outcomes.",
+"tr": "Bağlılığı yüksek ve düşük ekipleri bu çıktılarda karşılaştır."
+},
+{
+"en": "Put a cost on it, for example the cost of regretted turnover.",
+"tr": "Maliyetini çıkar; örneğin istenmeyen ayrılmaların maliyeti."
+},
+{
+"en": "Be honest that it shows links, not always cause.",
+"tr": "Her zaman nedensellik değil, ilişki gösterdiğini dürüstçe söyle."
+}
+],
+"id": "ac11e0"
+},
+{
+"k": "pv",
+"q": "Why should someone hire you for an employee experience role?",
+"pts": [
+{
+"en": "Your experience on both sides: consultancy and in-house.",
+"tr": "İki taraftaki deneyimin: danışmanlık ve kurum içi."
+},
+{
+"en": "Scale: global programmes and many client organisations.",
+"tr": "Ölçek: küresel programlar ve birçok müşteri kurumu."
+},
+{
+"en": "Turning data into insight leaders act on.",
+"tr": "Veriyi liderlerin harekete geçtiği içgörüye dönüştürmek."
+},
+{
+"en": "One concrete result that proves it.",
+"tr": "Bunu kanıtlayan somut bir sonuç."
+}
+],
+"id": "74bvqr"
+}
+]
