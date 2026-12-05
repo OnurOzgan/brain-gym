@@ -3,6 +3,164 @@
 "l": 2,
 "w": "Week of 30 November 2026",
 "d": "2026-11-30",
+"day": "2026-12-05",
+"q": "How long a prison sentence did John Bolton receive for keeping classified information?",
+"o": [
+"Five years",
+"Six months",
+"Probation with no prison",
+"Eighteen months"
+],
+"a": 1,
+"en": "Bolton was sentenced to six months in prison; prosecutors had asked for five years.",
+"tr": "Bolton altı ay hapis cezası aldı; savcılar beş yıl istemişti.",
+"id": "u7wx9y"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "In which Russian town is the nuclear research centre where five staff were killed?",
+"o": [
+"Murmansk",
+"Kaliningrad",
+"Novosibirsk",
+"Sarov"
+],
+"a": 3,
+"en": "The incident happened at VNIIEF, Russia's leading nuclear weapons research centre in the closed town of Sarov.",
+"tr": "Olay, Rusya'nın kapalı şehri Sarov'daki önde gelen nükleer silah araştırma merkezi VNIIEF'te yaşandı.",
+"id": "jjtx18"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "What happened to US payrolls in November, according to official figures?",
+"o": [
+"They fell by about 6,000",
+"They rose by about 90,000",
+"They rose by about 165,000",
+"They fell by about 129,000"
+],
+"a": 0,
+"en": "Payrolls were essentially flat, slipping by 6,000, with unemployment at 4.0%.",
+"tr": "İstihdam neredeyse yatay kalarak 6.000 azaldı; işsizlik oranı yüzde 4,0 oldu.",
+"id": "5r3fpp"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "Which California national forest did President Trump rename after John Wayne?",
+"o": [
+"Angeles National Forest",
+"Sequoia National Forest",
+"San Bernardino National Forest",
+"Los Padres National Forest"
+],
+"a": 2,
+"en": "San Bernardino National Forest became John Wayne National Forest, days after Orange County dropped Wayne's name from its airport.",
+"tr": "San Bernardino Ulusal Ormanı, Orange County'nin Wayne'in adını havalimanından kaldırmasından günler sonra John Wayne Ulusal Ormanı oldu.",
+"id": "1vddi3t"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "What is the name of the AI principles that tech giants agreed after meeting King Charles?",
+"o": [
+"The Bletchley Declaration",
+"The Dumfries House Agreement",
+"The Windsor Accord",
+"The Balmoral Charter"
+],
+"a": 1,
+"en": "The voluntary principles are called the Dumfries House Agreement, after the King's AI summit in Scotland in September.",
+"tr": "Gönüllü ilkelere, Kral'ın eylülde İskoçya'da düzenlediği yapay zekâ zirvesine atfen Dumfries House Anlaşması adı verildi.",
+"s": "uk",
+"id": "tcw9zr"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "Why did France mock the 'transcript' of a Burnham–Macron call shared by Russian media?",
+"o": [
+"It was dated 2008, long before either leader took office",
+"It said the call lasted twelve hours",
+"It was written entirely in Latin",
+"It named the wrong capital cities"
+],
+"a": 0,
+"en": "The fake document was dated 16 October 2008, so France joked that time travel must exist.",
+"tr": "Sahte belge 16 Ekim 2008 tarihliydi; bu yüzden Fransa zaman yolculuğunun var olması gerektiğiyle dalga geçti.",
+"s": "uk",
+"id": "f7m0fn"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "What share of new cars sold in the UK in November were battery electric, a record for the month?",
+"o": [
+"About 12%",
+"About 52%",
+"About 34%",
+"About 21%"
+],
+"a": 2,
+"en": "Battery electric cars took a record 34.3% of the market in November, as total registrations rose 5.6%.",
+"tr": "Tam elektrikli otomobiller kasımda pazarın rekor düzeyde yüzde 34,3'ünü aldı; toplam kayıtlar yüzde 5,6 arttı.",
+"s": "uk",
+"id": "zt3p8"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "In the Bank of England's latest business survey, what did firms expect consumer price inflation to be a year ahead?",
+"o": [
+"2.0%",
+"3.5%",
+"4.9%",
+"1.2%"
+],
+"a": 1,
+"en": "Year-ahead CPI expectations rose by 0.2 points to 3.5%, while firms reported falling employment.",
+"tr": "Bir yıl sonrası için TÜFE beklentisi 0,2 puan artarak yüzde 3,5'e çıktı; şirketler istihdamın azaldığını bildirdi.",
+"s": "uk",
+"id": "yhywox"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"day": "2026-12-05",
+"q": "What did Elinor Barker say was the main reason for her retirement from cycling?",
+"o": [
+"Failing to be selected for the next Olympics",
+"Her team folding",
+"Lingering concussion effects from a training crash",
+"Wanting to become a coach"
+],
+"a": 2,
+"en": "Barker said ongoing concussion effects from a training crash in July were the main factor.",
+"tr": "Barker, temmuzdaki antrenman kazasından kalan beyin sarsıntısı etkilerinin başlıca etken olduğunu söyledi.",
+"s": "uk",
+"id": "3qt6s"
+},
+{
+"l": 2,
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
 "day": "2026-12-04",
 "q": "Which building in Kyiv was damaged in Russia's latest wave of strikes, prompting Germany to summon Russia's ambassador?",
 "o": [
