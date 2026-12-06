@@ -1663,5 +1663,155 @@
 "en": "Founded by Walter Gropius in Weimar, Germany.",
 "tr": "Walter Gropius tarafından Almanya’nın Weimar şehrinde kuruldu.",
 "id": "ed9rb4"
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Which film series features the Jedi knight Luke Skywalker?",
+"o": [
+"Star Trek",
+"Star Wars",
+"Dune",
+"The Matrix"
+],
+"a": 1,
+"en": "Luke Skywalker is the hero of George Lucas's original Star Wars trilogy, which began in 1977.",
+"tr": "Luke Skywalker, George Lucas'ın 1977'de başlayan ilk Star Wars üçlemesinin kahramanıdır.",
+"id": "1n45dio"
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Which instrument is Yo-Yo Ma famous for playing?",
+"o": [
+"Violin",
+"Piano",
+"Cello",
+"Flute"
+],
+"a": 2,
+"en": "Yo-Yo Ma is one of the world's best-known cellists.",
+"tr": "Yo-Yo Ma dünyanın en tanınmış çellistlerinden biridir.",
+"id": "rfjodw"
+},
+{
+"l": 1,
+"cat": "Architecture",
+"q": "In which Indian city is the Taj Mahal?",
+"o": [
+"Agra",
+"Delhi",
+"Jaipur",
+"Mumbai"
+],
+"a": 0,
+"en": "The Taj Mahal stands on the Yamuna river in Agra; Shah Jahan built it in memory of his wife Mumtaz Mahal.",
+"tr": "Tac Mahal, Agra'da Yamuna nehri kıyısındadır; Şah Cihan onu eşi Mümtaz Mahal'in anısına yaptırdı.",
+"id": "gtsge6"
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which Spanish artist painted “The Third of May 1808”?",
+"o": [
+"Diego Velázquez",
+"El Greco",
+"Bartolomé Murillo",
+"Francisco Goya"
+],
+"a": 3,
+"en": "Goya painted it in 1814 to show French troops executing Spanish civilians in Madrid.",
+"tr": "Goya bu tabloyu 1814'te, Fransız askerlerinin Madrid'de İspanyol sivilleri kurşuna dizmesini anlatmak için yaptı.",
+"id": "1bzlkim"
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Who wrote the novel “Jane Eyre” (1847)?",
+"o": [
+"Emily Brontë",
+"Charlotte Brontë",
+"Jane Austen",
+"George Eliot"
+],
+"a": 1,
+"en": "Charlotte Brontë published it under the pen name Currer Bell; her sister Emily wrote “Wuthering Heights”.",
+"tr": "Charlotte Brontë romanı Currer Bell takma adıyla yayımladı; kız kardeşi Emily ise “Uğultulu Tepeler”i yazdı.",
+"id": "1pz3g60"
+},
+{
+"l": 2,
+"cat": "Music",
+"q": "Which composer wrote “The Rite of Spring”, whose 1913 Paris premiere caused an uproar?",
+"o": [
+"Igor Stravinsky",
+"Claude Debussy",
+"Maurice Ravel",
+"Sergei Prokofiev"
+],
+"a": 0,
+"en": "Stravinsky's ballet, with its harsh rhythms, provoked a near-riot at its premiere in Paris in 1913.",
+"tr": "Stravinsky'nin sert ritimli bu balesi, 1913'te Paris'teki prömiyerinde neredeyse arbedeye yol açtı.",
+"id": "18xxfz0"
+},
+{
+"l": 2,
+"cat": "Awards",
+"q": "What is the top prize at the Berlin International Film Festival?",
+"o": [
+"The Golden Lion",
+"The Palme d'Or",
+"The Golden Bear",
+"The Golden Globe"
+],
+"a": 2,
+"en": "The Berlinale awards the Golden Bear; Venice gives the Golden Lion and Cannes the Palme d'Or.",
+"tr": "Berlin Film Festivali Altın Ayı verir; Venedik Altın Aslan, Cannes ise Altın Palmiye verir.",
+"id": "74hogx"
+},
+{
+"l": 3,
+"cat": "Film",
+"q": "Which director made “Bicycle Thieves” (1948), a landmark of Italian neorealism?",
+"o": [
+"Roberto Rossellini",
+"Vittorio De Sica",
+"Federico Fellini",
+"Luchino Visconti"
+],
+"a": 1,
+"en": "Vittorio De Sica's film used non-professional actors and real Rome locations, typical of neorealism.",
+"tr": "Vittorio De Sica'nın filmi, yeni gerçekçiliğe özgü biçimde amatör oyuncular ve gerçek Roma mekânları kullandı.",
+"id": "1o6jqwl"
+},
+{
+"l": 3,
+"cat": "Architecture",
+"q": "Mimar Sinan called the Selimiye Mosque in Edirne his masterpiece. For which sultan was it built?",
+"o": [
+"Selim I",
+"Suleiman I",
+"Murad III",
+"Selim II"
+],
+"a": 3,
+"en": "It was built for Selim II and completed in 1575; it is a UNESCO World Heritage Site.",
+"tr": "Cami II. Selim için yapıldı ve 1575'te tamamlandı; UNESCO Dünya Mirası'dır.",
+"id": "1uoe2vu"
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "Which Russian author wrote “The Master and Margarita”?",
+"o": [
+"Boris Pasternak",
+"Nikolai Gogol",
+"Mikhail Bulgakov",
+"Vladimir Nabokov"
+],
+"a": 2,
+"en": "Bulgakov wrote it in the 1930s; it was published only in the 1960s, long after his death.",
+"tr": "Bulgakov romanı 1930'larda yazdı; eser ancak ölümünden çok sonra, 1960'larda yayımlandı.",
+"id": "o7s6hu"
 }
 ]

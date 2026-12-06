@@ -448,5 +448,80 @@
 "en": "Hot-hand fallacy: believing a streak makes success more likely. It’s the mirror image of the gambler’s fallacy (which expects a streak to end).",
 "tr": "Sıcak el yanılgısı: Bir seriye girmenin başarı olasılığını artırdığına inanmak. Kumarbaz yanılgısının (serinin biteceğini beklemek) ayna görüntüsüdür.",
 "id": "1i92c0x"
+},
+{
+"l": 1,
+"c": "Sarah is sure everyone noticed the coffee stain on her shirt during the meeting, but afterwards nobody remembers it.",
+"q": "Which thinking trap is this?",
+"o": [
+"Halo effect",
+"Spotlight effect",
+"Anchoring",
+"Bandwagon effect"
+],
+"a": 1,
+"en": "Spotlight effect: we overestimate how much other people notice our appearance or mistakes.",
+"tr": "Spot ışığı etkisi: Başkalarının görünüşümüzü ya da hatalarımızı ne kadar fark ettiğini abartırız.",
+"id": "18uj68d"
+},
+{
+"l": 2,
+"c": "Ben, an experienced engineer, explains a new system to beginners using technical jargon and can't understand why they look confused.",
+"q": "Which thinking trap is this?",
+"o": [
+"Recency bias",
+"Sunk cost fallacy",
+"Curse of knowledge",
+"Framing effect"
+],
+"a": 2,
+"en": "Curse of knowledge: once you know something well, it is hard to imagine not knowing it, so you explain it badly to beginners.",
+"tr": "Bilgi laneti: Bir şeyi iyi bildiğinizde onu bilmemeyi hayal etmek zorlaşır, bu yüzden yeni başlayanlara kötü anlatırsınız.",
+"id": "11v0blw"
+},
+{
+"l": 2,
+"c": "“This herbal remedy is natural, so it must be safer than medicine made in a lab.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Appeal to nature",
+"Slippery slope",
+"Ad hominem",
+"Circular reasoning"
+],
+"a": 0,
+"en": "Appeal to nature: assuming something is good or safe just because it is 'natural'.",
+"tr": "Doğaya başvurma: Bir şeyin sırf 'doğal' olduğu için iyi ya da güvenli olduğunu varsaymak.",
+"id": "132ci2m"
+},
+{
+"l": 3,
+"c": "Chris says no true professional would ever work from a café. When told that Amy, a respected consultant, often does, he replies: “Then she isn't a real professional.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Straw man",
+"Red herring",
+"No true Scotsman",
+"Post hoc fallacy"
+],
+"a": 2,
+"en": "No true Scotsman: protecting a sweeping claim by redefining the group to exclude any counter-example.",
+"tr": "Gerçek İskoçyalı yanılgısı: Genellemeyi korumak için grubu, karşı örneği dışarıda bırakacak şekilde yeniden tanımlamak.",
+"id": "1de0hhd"
+},
+{
+"l": 3,
+"c": "A cinema sells small popcorn for £3 and large for £7. After it adds a medium for £6.50, far more people buy the large.",
+"q": "Which thinking trap is this?",
+"o": [
+"Gambler's fallacy",
+"Decoy effect",
+"Endowment effect",
+"Status quo bias"
+],
+"a": 1,
+"en": "Decoy effect: adding an unattractive option (the £6.50 medium) makes a nearby option (the £7 large) look like better value.",
+"tr": "Tuzak (yem) etkisi: Cazip olmayan bir seçenek eklemek (£6,50'lik orta boy), yakındaki bir seçeneği (£7'lik büyük boy) daha avantajlı gösterir.",
+"id": "148xbhx"
 }
 ]

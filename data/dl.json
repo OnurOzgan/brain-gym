@@ -839,5 +839,173 @@
 "en": "She says she’ll knit you three more for Christmas. Does your answer change?",
 "tr": "Yılbaşı için sana üç tane daha öreceğini söylüyor. Cevabın değişir mi?"
 }
+},
+{
+"id": "lifeboat",
+"title": "The crowded lifeboat",
+"s": {
+"en": "After a shipwreck, ten people are in a lifeboat built for eight. A storm is coming, and the boat will sink with everyone unless two people leave it.",
+"tr": "Bir gemi kazasından sonra sekiz kişilik bir filikada on kişi var. Fırtına yaklaşıyor ve iki kişi filikayı terk etmezse tekne herkesle birlikte batacak."
+},
+"o": [
+{
+"t": "Draw lots so everyone has an equal chance",
+"tr": "Herkesin eşit şansı olsun diye kura çekeriz",
+"k": "p"
+},
+{
+"t": "Choose by who is least likely to survive anyway",
+"tr": "Zaten hayatta kalma şansı en düşük olanları seçeriz",
+"k": "o"
+},
+{
+"t": "Refuse to push anyone out and stay together",
+"tr": "Kimseyi dışarı itmeyi reddeder, birlikte kalırız",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"Eight lives saved beats ten lives lost. If someone must go, picking those least likely to survive may save the most.",
+"Sekiz hayatın kurtulması on hayatın kaybından iyidir. Birinin gitmesi gerekiyorsa, hayatta kalma şansı en düşük olanları seçmek en çok hayatı kurtarabilir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"In R v Dudley and Stephens (1884), English judges convicted two shipwrecked sailors of murder for killing a cabin boy to survive: necessity was no defence.",
+"R v Dudley and Stephens (1884) davasında İngiliz yargıçlar, hayatta kalmak için bir miço öldüren iki kazazede denizciyi cinayetten mahkûm etti: zorunluluk savunma sayılmadı."
+],
+[
+"Character",
+"Karakter",
+"Courage, fairness and self-sacrifice all pull in different directions here. Would you volunteer before asking others to go?",
+"Cesaret, adalet ve fedakârlık burada farklı yönlere çeker. Başkalarından gitmesini istemeden önce kendin gönüllü olur muydun?"
+],
+[
+"Psychology",
+"Psikoloji",
+"People often accept a hard outcome more readily when it comes from a fair procedure, such as a lottery, than from someone's personal choice.",
+"İnsanlar zor bir sonucu, birinin kişisel tercihinden çok kura gibi adil bir yöntemden çıktığında daha kolay kabullenir."
+]
+],
+"tw": {
+"en": "Would your answer change if one of the ten were your own child?",
+"tr": "Ondan biri kendi çocuğun olsaydı cevabın değişir miydi?"
+}
+},
+{
+"id": "reference",
+"title": "The reference",
+"s": {
+"en": "A friendly former colleague who often missed deadlines asks you for a job reference. They really need this job.",
+"tr": "Teslim tarihlerini sık sık kaçıran, cana yakın eski bir iş arkadaşın senden iş için referans istiyor. Bu işe gerçekten ihtiyacı var."
+},
+"o": [
+{
+"t": "Write a glowing reference",
+"tr": "Övgü dolu bir referans yazarım",
+"k": "c"
+},
+{
+"t": "Write an honest, balanced reference",
+"tr": "Dürüst ve dengeli bir referans yazarım",
+"k": "p"
+},
+{
+"t": "Give only the basic facts: role and dates",
+"tr": "Yalnızca temel bilgileri veririm: görev ve tarihler",
+"k": "o"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A glowing reference helps your friend now but may hurt the new employer — and your own credibility if the truth comes out.",
+"Övgü dolu bir referans arkadaşına şimdi yardım eder ama yeni işverene zarar verebilir; gerçek ortaya çıkarsa senin güvenilirliğine de."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"A reference is a statement others rely on. Many see a duty not to mislead the reader, even out of kindness.",
+"Referans, başkalarının güvendiği bir beyandır. Birçok kişi, iyi niyetle bile olsa okuyanı yanıltmama ödevi olduğunu düşünür."
+],
+[
+"Character",
+"Karakter",
+"Loyalty and honesty can both be virtues. Could you be truthful about weaknesses while still speaking warmly about real strengths?",
+"Sadakat de dürüstlük de erdem olabilir. Gerçek güçlü yönlerden sıcak bir dille söz ederken zayıflıklar konusunda dürüst olabilir misin?"
+],
+[
+"Psychology",
+"Psikoloji",
+"We tend to judge people we like more generously, so it can help to ask what you would write about someone you felt neutral about.",
+"Sevdiğimiz insanları daha cömertçe değerlendirme eğilimindeyiz; tarafsız hissettiğin biri için ne yazacağını düşünmek yardımcı olabilir."
+]
+],
+"tw": {
+"en": "What if the new job involved patients' safety, where missed deadlines could cause real harm?",
+"tr": "Ya yeni iş, kaçırılan teslim tarihlerinin gerçek zarara yol açabileceği hasta güvenliğiyle ilgili olsaydı?"
+}
+},
+{
+"id": "overcharge",
+"title": "The overcharged client",
+"s": {
+"en": "You discover your company overcharged a loyal client by £2,000 last year. Nobody else has noticed, and the client has never complained.",
+"tr": "Şirketinin geçen yıl sadık bir müşteriden 2.000 sterlin fazla para aldığını fark ediyorsun. Başka kimse fark etmedi ve müşteri hiç şikâyet etmedi."
+},
+"o": [
+{
+"t": "Tell the client and refund the money",
+"tr": "Müşteriye söyler ve parayı iade ederim",
+"k": "p"
+},
+{
+"t": "Quietly fix future invoices only",
+"tr": "Sessizce yalnızca gelecekteki faturaları düzeltirim",
+"k": "o"
+},
+{
+"t": "Raise it with my manager and follow the team's decision",
+"tr": "Yöneticime iletir ve ekibin kararına uyarım",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A refund costs money now but may build trust and keep the client for years. Staying quiet saves £2,000 — unless it is found out later.",
+"İade şimdi paraya mal olur ama güven inşa edip müşteriyi yıllarca elde tutabilir. Sessiz kalmak 2.000 sterlini korur; tabii sonradan ortaya çıkmazsa."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"The money was never yours to keep. Fairness suggests putting the client back where they should have been.",
+"Bu para hiçbir zaman sizin değildi. Adalet, müşteriyi olması gereken duruma geri getirmeyi gerektirir."
+],
+[
+"Character",
+"Karakter",
+"Honesty matters most when no one is watching. What kind of colleague, and company, do you want to be?",
+"Dürüstlük en çok kimse bakmıyorken önemlidir. Nasıl bir çalışan ve nasıl bir şirket olmak istiyorsun?"
+],
+[
+"Psychology",
+"Psikoloji",
+"Errors that benefit us are easy to explain away as 'nobody was hurt'. Asking how you'd feel in the client's place can cut through that.",
+"Lehimize olan hataları 'kimse zarar görmedi' diye geçiştirmek kolaydır. Müşterinin yerinde olsan ne hissedeceğini sormak bunu aşmaya yardım eder."
+]
+],
+"tw": {
+"en": "Would you feel the same if the client were a huge corporation rather than a small family business?",
+"tr": "Müşteri küçük bir aile işletmesi değil de dev bir şirket olsaydı aynı şeyi hisseder miydin?"
+}
 }
 ]

@@ -408,5 +408,35 @@
 "y": 2022,
 "e": "ChatGPT is released",
 "tr": "ChatGPT kullanıma sunulur"
+},
+{
+"y": -27,
+"e": "Augustus becomes the first Roman emperor",
+"tr": "Augustus ilk Roma imparatoru olur"
+},
+{
+"y": 1415,
+"e": "Henry V's English army wins the Battle of Agincourt",
+"tr": "V. Henry'nin İngiliz ordusu Agincourt Muharebesi'ni kazanır"
+},
+{
+"y": 1605,
+"e": "The Gunpowder Plot to blow up Parliament is foiled",
+"tr": "Parlamentoyu havaya uçurmayı amaçlayan Barut Komplosu engellenir"
+},
+{
+"y": 1851,
+"e": "The Great Exhibition opens in London's Crystal Palace",
+"tr": "Büyük Sergi Londra'daki Kristal Saray'da açılır"
+},
+{
+"y": 1986,
+"e": "The Chernobyl nuclear disaster",
+"tr": "Çernobil nükleer felaketi"
+},
+{
+"y": 1990,
+"e": "Nelson Mandela is released from prison",
+"tr": "Nelson Mandela hapisten çıkar"
 }
 ]

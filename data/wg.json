@@ -898,5 +898,95 @@
 ]
 }
 ]
+},
+{
+"id": "wg21",
+"g": [
+{
+"n": "Shades of red",
+"tr": "Kırmızı tonları",
+"w": [
+"SCARLET",
+"CRIMSON",
+"MAROON",
+"BURGUNDY"
+]
+},
+{
+"n": "Cat breeds",
+"tr": "Kedi cinsleri",
+"w": [
+"SIAMESE",
+"PERSIAN",
+"BENGAL",
+"SPHYNX"
+]
+},
+{
+"n": "Seas",
+"tr": "Denizler",
+"w": [
+"CASPIAN",
+"BALTIC",
+"CORAL",
+"RED"
+]
+},
+{
+"n": "Hidden body parts",
+"tr": "Gizli vücut bölümleri",
+"w": [
+"SHINDIG",
+"PEARL",
+"CHIPS",
+"CHINA"
+]
+}
+]
+},
+{
+"id": "wg22",
+"g": [
+{
+"n": "Vegetables",
+"tr": "Sebzeler",
+"w": [
+"CARROT",
+"LEEK",
+"CELERY",
+"TURNIP"
+]
+},
+{
+"n": "Tools",
+"tr": "Aletler",
+"w": [
+"HAMMER",
+"CHISEL",
+"PLIERS",
+"SAW"
+]
+},
+{
+"n": "Cluedo weapons",
+"tr": "Cluedo silahları",
+"w": [
+"ROPE",
+"DAGGER",
+"REVOLVER",
+"SPANNER"
+]
+},
+{
+"n": "___light",
+"tr": "___light",
+"w": [
+"MOON",
+"SPOT",
+"FLASH",
+"HEAD"
+]
+}
+]
 }
 ]

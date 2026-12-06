@@ -358,5 +358,59 @@
 ],
 "a": "He sleeps at night.",
 "atr": "Geceleri uyuyor."
+},
+{
+"id": "rd21",
+"l": 1,
+"q": "What can you hold in your right hand but never in your left hand?",
+"qtr": "Sağ elinde tutabildiğin ama sol elinde asla tutamadığın şey nedir?",
+"h": [
+[
+"It's something you always carry with you.",
+"Her zaman yanında taşıdığın bir şey."
+],
+[
+"Think about your own body.",
+"Kendi bedenini düşün."
+]
+],
+"a": "Your left elbow (or your left hand itself).",
+"atr": "Sol dirseğin (ya da sol elinin kendisi)."
+},
+{
+"id": "rd22",
+"l": 2,
+"q": "A woman builds a house whose four walls all face south. A bear walks past. What colour is the bear?",
+"qtr": "Bir kadın, dört duvarı da güneye bakan bir ev yapıyor. Evin önünden bir ayı geçiyor. Ayı ne renk?",
+"h": [
+[
+"Where on Earth could every wall face south?",
+"Dünya'nın neresinde bütün duvarlar güneye bakabilir?"
+],
+[
+"Which bears live there?",
+"Orada hangi ayılar yaşar?"
+]
+],
+"a": "White. A house whose walls all face south must be at the North Pole, so the bear is a polar bear.",
+"atr": "Beyaz. Bütün duvarları güneye bakan bir ev ancak Kuzey Kutbu'nda olabilir; demek ki ayı bir kutup ayısı."
+},
+{
+"id": "rd23",
+"l": 3,
+"q": "A man looks at a portrait and says: “Brothers and sisters I have none, but that man's father is my father's son.” Who is in the portrait?",
+"qtr": "Bir adam bir portreye bakıp şöyle diyor: “Kardeşim yok, ama o adamın babası benim babamın oğlu.” Portredeki kim?",
+"h": [
+[
+"Who is “my father's son” if he has no brothers?",
+"Erkek kardeşi yoksa “babamın oğlu” kimdir?"
+],
+[
+"So the man in the portrait's father is…",
+"Öyleyse portredeki adamın babası…"
+]
+],
+"a": "His son. With no brothers, “my father's son” is himself, so the man in the portrait is someone whose father is the speaker.",
+"atr": "Oğlu. Erkek kardeşi olmadığına göre “babamın oğlu” kendisidir; yani portredeki adamın babası konuşan kişidir."
 }
 ]

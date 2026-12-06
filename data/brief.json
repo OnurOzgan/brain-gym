@@ -1,77 +1,77 @@
 {
-"date": "2026-12-05",
+"date": "2026-12-06",
 "items": [
 {
-"h": "John Bolton sentenced to six months for keeping classified notes",
-"en": "Former US national security adviser John Bolton was sentenced to six months in prison for unlawfully keeping classified information from Donald Trump's first term, which he had emailed to relatives. Prosecutors had asked for five years; Bolton told the court he was sorry and had broken the law, and he must report to prison in February.",
-"tr": "ABD'nin eski ulusal güvenlik danışmanı John Bolton, Donald Trump'ın ilk dönemine ait gizli bilgileri yasa dışı biçimde saklayıp yakınlarına e-postayla gönderdiği için altı ay hapis cezasına çarptırıldı. Savcılar beş yıl istemişti; Bolton mahkemede özür dilediğini ve yasayı çiğnediğini söyledi, şubat ayında cezaevine girmesi gerekiyor.",
-"src": "ABC News",
-"url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
-},
-{
-"h": "Five killed in incident at Russia's main nuclear weapons research centre",
-"en": "Five staff members were killed in an incident at VNIIEF, Russia's leading nuclear weapons research centre in the closed town of Sarov, part of the state company Rosatom. The centre said the site does non-nuclear work and posed no threat to people or the environment, and officials said radiation levels were normal.",
-"tr": "Rusya'nın kapalı şehri Sarov'da bulunan ve devlet şirketi Rosatom'a bağlı önde gelen nükleer silah araştırma merkezi VNIIEF'te yaşanan bir olayda beş çalışan hayatını kaybetti. Merkez, olayın yaşandığı bölümde nükleer olmayan işler yapıldığını ve insanlar ya da çevre için tehlike bulunmadığını açıkladı; yetkililer radyasyon düzeyinin normal olduğunu söyledi.",
+"h": "Iran says five oil tankers caught fire in the Strait of Hormuz",
+"en": "Iran's Revolutionary Guard navy said five tankers caught fire in the Strait of Hormuz after breaking its rules, including using 'unauthorised' routes with their tracking systems switched off. The UK's maritime trade agency separately reported four incidents involving tankers anchored off the UAE, including one hit by an unknown projectile east of Fujairah, whose crew were all safe.",
+"tr": "İran Devrim Muhafızları donanması, Hürmüz Boğazı'nda beş tankerin kurallarını ihlal ettikten sonra alev aldığını açıkladı; tankerlerin takip sistemlerini kapatıp 'izinsiz' rotalar kullandığını söyledi. İngiltere'nin deniz ticaret kurumu da BAE açıklarında demirli tankerleri içeren dört olay bildirdi; bunlardan biri Fujairah'ın doğusunda kimliği belirsiz bir mermiyle vuruldu ve mürettebatın tamamı kurtuldu.",
 "src": "Al Jazeera",
-"url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+"url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
 },
 {
-"h": "US payrolls slip by 6,000 in November",
-"en": "US employers' payrolls were essentially flat in November, falling by 6,000 jobs, while the unemployment rate stood at 4.0%. Hiring figures for September and October were also revised down by a combined 78,000, though health care and manufacturing still added jobs.",
-"tr": "ABD'de tarım dışı istihdam kasımda neredeyse yatay kalarak 6.000 kişi azaldı, işsizlik oranı ise yüzde 4,0 oldu. Eylül ve ekim ayı rakamları da toplam 78.000 aşağı yönlü revize edildi; yine de sağlık ve imalat sektörleri istihdam eklemeye devam etti.",
-"src": "US Bureau of Labor Statistics",
-"url": "https://www.bls.gov/news.release/empsit.htm"
+"h": "Tunnel fire in China kills 26 people",
+"en": "At least 26 people died when a lorry caught fire late on Friday in the 2.4 km Jikeng tunnel on an expressway in China's Fujian province. Most of the victims were on a bus travelling behind the lorry; investigators believe its tyres caught fire first, and both drivers survived and were taken into police custody.",
+"tr": "Çin'in Fujian eyaletinde bir otoyoldaki 2,4 km uzunluğundaki Jikeng tünelinde cuma gecesi bir kamyonun alev alması sonucu en az 26 kişi öldü. Ölenlerin çoğu kamyonun arkasından gelen bir otobüsteydi; müfettişler yangının önce lastiklerde başladığını düşünüyor, iki sürücü de kurtuldu ve gözaltına alındı.",
+"src": "Euronews",
+"url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years"
 },
 {
-"h": "Trump renames a California forest and peak after John Wayne",
-"en": "President Trump signed an order renaming San Bernardino National Forest as John Wayne National Forest and Orange County's highest point, Santiago Peak, as John Wayne Peak. The move came days after Orange County supervisors voted 3-2 to drop the actor's name from their local airport.",
-"tr": "Başkan Trump, San Bernardino Ulusal Ormanı'nın adını John Wayne Ulusal Ormanı, Orange County'nin en yüksek noktası Santiago Zirvesi'nin adını da John Wayne Zirvesi olarak değiştiren bir kararname imzaladı. Bu adım, Orange County yöneticilerinin aktörün adını yerel havalimanından kaldırmak için 3'e karşı 2 oyla karar vermesinden birkaç gün sonra geldi.",
-"src": "CBS News Los Angeles",
-"url": "https://www.cbsnews.com/losangeles/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/"
+"h": "Nvidia misses deadline for its quarterly report",
+"en": "Chipmaker Nvidia delayed its quarterly report to US regulators, citing 'material weaknesses' in its financial controls while its board investigates chief executive Jensen Huang. The inquiry covers his personal relationships and whether Nvidia's AI chips were illegally diverted to China.",
+"tr": "Çip üreticisi Nvidia, yönetim kurulu CEO Jensen Huang hakkında soruşturma yürütürken finansal kontrollerindeki 'önemli zayıflıkları' gerekçe göstererek ABD düzenleyicilerine sunacağı çeyrek raporunu erteledi. Soruşturma, Huang'ın kişisel ilişkilerini ve Nvidia'nın yapay zekâ çiplerinin yasa dışı yollarla Çin'e aktarılıp aktarılmadığını kapsıyor.",
+"src": "PBS NewsHour",
+"url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
 },
 {
-"h": "Tech giants sign AI principles after meeting King Charles",
-"en": "Major AI companies including Nvidia, OpenAI, Anthropic, Microsoft and Google have agreed a set of voluntary guidelines for developing AI after meeting King Charles. Called the Dumfries House Agreement, it describes AI as an engine of human progress while stressing human accountability and new chances for work and education.",
-"tr": "Nvidia, OpenAI, Anthropic, Microsoft ve Google gibi büyük yapay zekâ şirketleri, Kral Charles ile görüştükten sonra yapay zekâ geliştirmeye yönelik gönüllü ilkeler üzerinde anlaştı. Dumfries House Anlaşması adı verilen metin, yapay zekâyı insan ilerlemesinin bir motoru olarak tanımlarken insanın hesap verebilirliğini ve iş ile eğitim alanındaki yeni fırsatları vurguluyor.",
-"src": "ABC News (Australia)",
-"url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164"
+"h": "YouTube stops subscription payouts for fully AI-made music",
+"en": "YouTube says songs made entirely by AI will no longer share in the subscription money that pays human artists, although they can still earn from adverts. It is also launching a tool that spots AI imitations of an artist's singing voice and will show less low-quality AI music in recommendations.",
+"tr": "YouTube, tamamen yapay zekâyla üretilen şarkıların artık insan sanatçılara ödenen abonelik gelirinden pay almayacağını, ancak reklamlardan kazanmaya devam edebileceğini açıkladı. Şirket ayrıca bir sanatçının şarkı sesini taklit eden yapay zekâ içeriklerini tespit eden bir araç sunuyor ve önerilerde düşük kaliteli yapay zekâ müziğini daha az gösterecek.",
+"src": "Axios",
+"url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+},
+{
+"h": "Hadjar takes first F1 pole for season finale",
+"en": "Red Bull's 22-year-old Isack Hadjar took his first Formula 1 pole position for the season-ending Abu Dhabi Grand Prix, topping all three qualifying sessions. World champion Kimi Antonelli was second and George Russell third, while Hadjar's teammate Max Verstappen qualified fourth.",
+"tr": "Red Bull'un 22 yaşındaki pilotu Isack Hadjar, sezonun son yarışı Abu Dabi Grand Prix'sinde üç sıralama turunun da en hızlısı olarak Formula 1'deki ilk pole pozisyonunu aldı. Dünya şampiyonu Kimi Antonelli ikinci, George Russell üçüncü oldu; Hadjar'ın takım arkadaşı Max Verstappen ise dördüncü sıradan başlayacak.",
+"src": "ESPN",
+"url": "https://www.espn.com/f1/story/_/id/50673273/isack-hadjar-red-bull-abu-dhabi-grand-prix-formula-1"
 }
 ],
 "uk": [
 {
-"h": "Russia spreads fake Burnham–Macron call to accuse UK over Kaliningrad",
-"en": "Russian state media and officials shared a supposed transcript of a call between Prime Minister Andy Burnham and President Macron, using it to claim Britain and France were plotting over Ukraine and Kaliningrad. UK and French officials called it fake; France mocked it because the document was dated 2008, and Russia summoned both countries' ambassadors.",
-"tr": "Rus devlet medyası ve yetkililer, Başbakan Andy Burnham ile Cumhurbaşkanı Macron arasında geçtiği iddia edilen bir telefon görüşmesinin dökümünü paylaşarak İngiltere ve Fransa'nın Ukrayna ve Kaliningrad konusunda plan yaptığını öne sürdü. İngiliz ve Fransız yetkililer belgenin sahte olduğunu söyledi; Fransa, belgenin 2008 tarihli olmasıyla alay etti, Rusya ise iki ülkenin büyükelçilerini çağırdı.",
-"src": "LBC",
-"url": "https://www.lbc.co.uk/article/russia-burnham-macron-fake-call-kaliningrad-5Hjdnyy_2/"
+"h": "MI6 chief warns of a world of 'unpeace'",
+"en": "In a rare public speech at the Doha Forum, MI6 chief Blaise Metreweli said conflict, technology and trust are shaping a 'world of unpeace', while insisting conflict is not inevitable. She asked AI developers for independent testing before release, priority for defenders and a human kept at the point of decision, and said only a diplomatic deal can restore free passage through the Strait of Hormuz.",
+"tr": "MI6 başkanı Blaise Metreweli, Doha Forumu'ndaki nadir bir kamuya açık konuşmasında çatışma, teknoloji ve güvenin bir 'barışsızlık dünyası' oluşturduğunu söyledi, ancak çatışmanın kaçınılmaz olmadığını vurguladı. Yapay zekâ geliştiricilerinden piyasaya sürmeden önce bağımsız test, savunanlara öncelik ve karar anında bir insanın bulunmasını istedi; Hürmüz Boğazı'nda serbest geçişi ancak diplomatik bir anlaşmanın sağlayabileceğini söyledi.",
+"src": "GOV.UK",
+"url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
 },
 {
-"h": "Electric cars take a record November share of UK sales",
-"en": "UK new car registrations rose 5.6% to about 159,700 in November, the best November since 2017, and battery electric cars took a record 34.3% of the market for the month. Carmakers warned that, with the year's electric share still below the 33% mandate target, the zero-emission rules need urgent reform.",
-"tr": "İngiltere'de yeni otomobil kayıtları kasımda yüzde 5,6 artarak yaklaşık 159.700'e ulaştı; bu, 2017'den bu yana en iyi kasım ayı oldu ve tam elektrikli otomobiller pazarın rekor düzeyde yüzde 34,3'ünü aldı. Otomobil üreticileri, yılın elektrikli payı hâlâ yüzde 33'lük zorunlu hedefin altında olduğu için sıfır emisyon kurallarının acilen değiştirilmesi gerektiği uyarısında bulundu.",
-"src": "SMMT",
-"url": "https://www.smmt.co.uk/record-ev-share-in-november-as-manufacturers-push-to-hit-targets/"
+"h": "Former miners get £1.2bn pension boost",
+"en": "Chancellor John Healey agreed to release a £1.2bn fund to the Mineworkers' Pension Scheme, calling it the end of a 'decades-long injustice'. Eligible former miners will get about £18 a week more from April, with extra payments backdated to November 2024, and more than 100,000 mineworkers and families could benefit.",
+"tr": "Maliye Bakanı John Healey, 1,2 milyar sterlinlik bir fonun Maden İşçileri Emeklilik Planı'na aktarılmasını kabul etti ve bunu 'onlarca yıllık bir adaletsizliğin' sonu olarak nitelendirdi. Hak sahibi eski madenciler nisandan itibaren haftada yaklaşık 18 sterlin fazla alacak, ek ödemeler Kasım 2024'e kadar geriye dönük yapılacak; 100.000'den fazla madenci ve ailesi yararlanabilir.",
+"src": "ITV News",
+"url": "https://www.itv.com/news/calendar/2026-12-04/ex-miners-to-receive-pension-boost-from-12bn-fund"
 },
 {
-"h": "Bank of England survey: firms expect higher inflation and are cutting jobs",
-"en": "UK businesses in the Bank of England's Decision Maker Panel raised their expectation for consumer price inflation a year ahead to 3.5%, up 0.2 points. Firms reported shrinking employment, while expected pay growth stayed at 3.4%.",
-"tr": "İngiltere Merkez Bankası'nın Karar Verici Paneli'ndeki şirketler, bir yıl sonrası için tüketici fiyatları enflasyonu beklentisini 0,2 puan artırarak yüzde 3,5'e yükseltti. Şirketler istihdamın azaldığını bildirirken beklenen ücret artışı yüzde 3,4'te sabit kaldı.",
-"src": "Bank of England",
-"url": "https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026"
+"h": "Three die in Channel crossings in two days",
+"en": "Kent Police said two men were found dead at Dover's Western Docks on Saturday after a small-boat crossing, a day after an 11-year-old girl died following an incident on another small boat. Small-boat arrivals in 2026 are down by more than a third, but at least 32 people have died trying to cross this year by AFP's count.",
+"tr": "Kent Polisi, cumartesi günü küçük bir tekneyle yapılan geçişin ardından Dover'daki Western Docks'ta iki adamın ölü bulunduğunu açıkladı; bir gün önce de 11 yaşında bir kız başka bir küçük teknedeki olayın ardından hayatını kaybetmişti. 2026'da küçük teknelerle gelenlerin sayısı üçte birden fazla düştü, ancak AFP'nin sayımına göre bu yıl geçmeye çalışırken en az 32 kişi öldü.",
+"src": "Arab News",
+"url": "https://www.arabnews.com/world/two-men-die-crossing-channel-in-small-boat-uk-police-3015398"
 },
 {
-"h": "King hosts tech chiefs as AI principles are unveiled at the Palace",
-"en": "At Buckingham Palace, King Charles warned there was little time to lose on responsible AI as leading tech firms signed up to the Dumfries House Agreement, named after his September AI summit in Scotland. Prime Minister Andy Burnham attended, and the principles stress keeping humans accountable and creating chances for work and education.",
-"tr": "Buckingham Sarayı'nda Kral Charles, önde gelen teknoloji şirketleri adını onun eylülde İskoçya'da düzenlediği yapay zekâ zirvesinden alan Dumfries House Anlaşması'nı kabul ederken sorumlu yapay zekâ konusunda kaybedecek fazla zaman olmadığı uyarısında bulundu. Başbakan Andy Burnham da törene katıldı; ilkeler insanların hesap verebilir kalmasını ve iş ile eğitim fırsatları yaratılmasını vurguluyor.",
-"src": "ABC News (Australia)",
-"url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164"
+"h": "Shoppers urged to back Small Business Saturday",
+"en": "Small Business Saturday took place on 5 December, after Chancellor John Healey hosted nearly 100 small-business owners at 11 Downing Street to back the 'shop small' campaign. Research for the campaign found 82% of Britons think small-business owners deserve more support and recognition.",
+"tr": "Küçük İşletmeler Cumartesisi 5 Aralık'ta yapıldı; öncesinde Maliye Bakanı John Healey, 'küçükten alışveriş yap' kampanyasına destek için 11 Downing Street'te yaklaşık 100 küçük işletme sahibini ağırladı. Kampanya için yapılan araştırmaya göre Britanyalıların %82'si küçük işletme sahiplerinin daha fazla destek ve takdiri hak ettiğini düşünüyor.",
+"src": "Business Matters",
+"url": "https://bmmagazine.co.uk/in-business/healey-hosts-small-business-saturday-reception/"
 },
 {
-"h": "Olympic champion Elinor Barker retires from cycling",
-"en": "Welsh track cyclist Elinor Barker, 32, has retired after a 14-year career that brought four Olympic medals, including team pursuit gold at Rio 2016, and seven world titles. She said lingering concussion effects from a training crash in July were the main reason, and she plans to study sports nutrition.",
-"tr": "Galli pist bisikletçisi Elinor Barker, 32 yaşında, 2016 Rio'daki takım takibi altın madalyası dahil dört olimpiyat madalyası ve yedi dünya şampiyonluğu getiren 14 yıllık kariyerini noktaladı. Temmuzda antrenmanda geçirdiği kazanın ardından süren beyin sarsıntısı etkilerinin başlıca neden olduğunu söyleyen Barker, spor beslenmesi alanında yüksek lisans yapmayı planlıyor.",
-"src": "Cycling Weekly",
-"url": "https://www.cyclingweekly.com/racing/ive-achieved-far-more-than-i-ever-thought-former-olympic-and-world-champion-elinor-barker-retires"
+"h": "Science Museum plans big Star Wars 50th birthday",
+"en": "London's Science Museum will mark 50 years of Star Wars in 2027 with a free trail of props, including Darth Vader's helmet, running from 20 January to 31 August. Its IMAX screen will show the newly restored original film from 19 February.",
+"tr": "Londra'daki Bilim Müzesi, 2027'de Star Wars'un 50. yılını Darth Vader'ın kaskı dahil film aksesuarlarından oluşan ve 20 Ocak–31 Ağustos arasında sürecek ücretsiz bir rotayla kutlayacak. Müzenin IMAX salonu da yeniden restore edilen ilk filmi 19 Şubat'tan itibaren gösterecek.",
+"src": "Time Out",
+"url": "https://www.timeout.com/london/news/star-wars-50th-anniversary-science-museum-2027-120326"
 }
 ]
 }

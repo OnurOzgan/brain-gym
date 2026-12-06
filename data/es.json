@@ -558,5 +558,75 @@
 "en": "Rule of 72: 72 ÷ 7 ≈ 10 years to double, so ≈ £20,000 (exactly £19,672).",
 "tr": "72 kuralı: 72 ÷ 7 ≈ 10 yılda ikiye katlanır; ≈ £20.000 (tam olarak £19.672).",
 "id": "1ehr6rw"
+},
+{
+"l": 1,
+"q": "Roughly how many seconds are there in an hour?",
+"o": [
+"≈ 360",
+"≈ 3,600",
+"≈ 36,000",
+"≈ 360,000"
+],
+"a": 1,
+"en": "60 seconds × 60 minutes = 3,600 seconds.",
+"tr": "60 saniye × 60 dakika = 3.600 saniye.",
+"id": "kq13fn"
+},
+{
+"l": 2,
+"q": "Roughly how far does light travel in one year (a light-year)?",
+"o": [
+"≈ 9.5 million km",
+"≈ 95 billion km",
+"≈ 9.5 trillion km",
+"≈ 950 trillion km"
+],
+"a": 2,
+"en": "About 300,000 km/s × 31.6 million seconds ≈ 9.5 trillion km.",
+"tr": "Yaklaşık 300.000 km/sn × 31,6 milyon saniye ≈ 9,5 trilyon km.",
+"id": "12evnp7"
+},
+{
+"l": 2,
+"q": "A tap drips once a second, and about 20 drips make 1 ml. Roughly how much water is lost in a day?",
+"o": [
+"≈ 40 ml",
+"≈ 400 ml",
+"≈ 4 litres",
+"≈ 40 litres"
+],
+"a": 2,
+"en": "A day has 86,400 seconds; 86,400 ÷ 20 ≈ 4,300 ml ≈ 4 litres.",
+"tr": "Bir günde 86.400 saniye var; 86.400 ÷ 20 ≈ 4.300 ml ≈ 4 litre.",
+"id": "1hhkz3r"
+},
+{
+"l": 3,
+"q": "If everyone on Earth (≈ 8 billion people) stood together at 4 people per square metre, roughly what area would they need?",
+"o": [
+"≈ 20 km²",
+"≈ 2,000 km²",
+"≈ 200,000 km²",
+"≈ 20 million km²"
+],
+"a": 1,
+"en": "8 billion ÷ 4 = 2 billion m², and 1 km² = 1 million m², so ≈ 2,000 km².",
+"tr": "8 milyar ÷ 4 = 2 milyar m²; 1 km² = 1 milyon m² olduğundan ≈ 2.000 km².",
+"id": "4s6y1"
+},
+{
+"l": 3,
+"q": "A £1,000 debt grows by 20% a year and nothing is repaid. Roughly how much is owed after 4 years?",
+"o": [
+"≈ £1,800",
+"≈ £2,100",
+"≈ £2,800",
+"≈ £4,000"
+],
+"a": 1,
+"en": "Interest compounds: 1.2⁴ ≈ 2.07, so about £2,070. (£1,800 would be simple interest without compounding.)",
+"tr": "Faiz bileşik işler: 1,2⁴ ≈ 2,07, yani yaklaşık £2.070. (£1.800 bileşik olmayan basit faiz olurdu.)",
+"id": "qt8k56"
 }
 ]

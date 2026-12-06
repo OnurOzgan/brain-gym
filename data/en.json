@@ -2112,5 +2112,145 @@
 "en": "Its = belonging to it. It’s = it is / it has.",
 "tr": "Its = onun (iyelik). It’s = it is / it has.",
 "id": "4qhfm9"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to collaborate”",
+"o": [
+"to compete against others",
+"to work together with others",
+"to argue in public",
+"to work alone"
+],
+"a": 1,
+"en": "Collaborate = to work together with others. “The two teams collaborated on the new app.”",
+"tr": "Collaborate = iş birliği yapmak. Örnek: “The two teams collaborated on the new app.”",
+"id": "1xy0x4"
+},
+{
+"l": 1,
+"q": "Could you tell me where the station ___?",
+"o": [
+"is",
+"is it",
+"does",
+"be"
+],
+"a": 0,
+"en": "In indirect questions we use statement word order: “where the station is”, not “where is the station”.",
+"tr": "Dolaylı sorularda düz cümle sırası kullanılır: “where the station is” doğru, “where is the station” yanlış.",
+"id": "1h01ky5"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “frequent”",
+"o": [
+"happening rarely",
+"very expensive",
+"happening often",
+"lasting a long time"
+],
+"a": 2,
+"en": "Frequent = happening often. “There are frequent trains to Brighton.”",
+"tr": "Frequent = sık, sık sık olan. Örnek: “There are frequent trains to Brighton.”",
+"id": "k6gu9j"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “obsolete”",
+"o": [
+"very old and valuable",
+"no longer used because something newer exists",
+"broken beyond repair",
+"not yet finished"
+],
+"a": 1,
+"en": "Obsolete = no longer used because something newer has replaced it. “Fax machines are almost obsolete.”",
+"tr": "Obsolete = modası geçmiş, artık kullanılmayan. Örnek: “Fax machines are almost obsolete.”",
+"id": "1qmw72k"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to jeopardise”",
+"o": [
+"to make stronger",
+"to delay",
+"to keep secret",
+"to put at risk"
+],
+"a": 3,
+"en": "Jeopardise = to put something at risk. “One mistake could jeopardise the whole deal.”",
+"tr": "Jeopardise = tehlikeye atmak. Örnek: “One mistake could jeopardise the whole deal.”",
+"id": "8s3p9o"
+},
+{
+"l": 2,
+"q": "I'm not used ___ in an open-plan office.",
+"o": [
+"to work",
+"to working",
+"work",
+"working"
+],
+"a": 1,
+"en": "“Be used to” is followed by a noun or -ing form, because “to” is a preposition here: used to working.",
+"tr": "“Be used to” kalıbında “to” bir edattır, bu yüzden ardından isim ya da -ing gelir: used to working.",
+"id": "1bc5fy8"
+},
+{
+"l": 2,
+"q": "The manager insisted ___ the figures again.",
+"o": [
+"to check",
+"checking",
+"on checking",
+"for checking"
+],
+"a": 2,
+"en": "“Insist” takes the preposition “on” + -ing: insist on doing something.",
+"tr": "“Insist” fiili “on” edatı ve -ing ile kullanılır: insist on doing something.",
+"id": "jqka1e"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to obfuscate”",
+"o": [
+"to explain in detail",
+"to make deliberately unclear",
+"to shorten",
+"to make illegal"
+],
+"a": 1,
+"en": "Obfuscate = to make something deliberately unclear or confusing. “The report obfuscates the real costs.”",
+"tr": "Obfuscate = kasıtlı olarak bulanıklaştırmak, anlaşılmaz kılmak. Örnek: “The report obfuscates the real costs.”",
+"id": "xgo8kq"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “recalcitrant”",
+"o": [
+"easily persuaded",
+"shy and quiet",
+"stubbornly uncooperative",
+"forgetful"
+],
+"a": 2,
+"en": "Recalcitrant = stubbornly refusing to cooperate or obey. “A few recalcitrant suppliers ignored the new rules.”",
+"tr": "Recalcitrant = inatla iş birliği yapmayan, söz dinlemeyen. Örnek: “A few recalcitrant suppliers ignored the new rules.”",
+"id": "1ggvod"
+},
+{
+"l": 3,
+"q": "So severe ___ the storm that all flights were cancelled.",
+"o": [
+"were",
+"did",
+"had",
+"was"
+],
+"a": 3,
+"en": "After “So + adjective” at the start, subject and verb invert: So severe was the storm that… (= The storm was so severe that…).",
+"tr": "Cümle “So + sıfat” ile başlayınca özne ve fiil yer değiştirir: So severe was the storm that… (= The storm was so severe that…).",
+"id": "157q786"
 }
 ]

@@ -1265,5 +1265,145 @@
 "en": "9 is not prime (3 × 3); the others are prime.",
 "tr": "9 asal değildir (3 × 3); diğerleri asaldır.",
 "id": "f5m4l3"
+},
+{
+"l": 1,
+"q": "What comes next? 4, 8, 12, 16, …",
+"o": [
+"18",
+"20",
+"22",
+"24"
+],
+"a": 1,
+"en": "Add 4 each time: 16 + 4 = 20.",
+"tr": "Her seferinde 4 eklenir: 16 + 4 = 20.",
+"id": "1c5aeqb"
+},
+{
+"l": 1,
+"c": "The gym is open from 6am to 10pm on weekdays and from 8am to 6pm at weekends.",
+"q": "Statement: The gym is open at 7am on a Saturday.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "At weekends it opens at 8am, so it is not open at 7am on Saturday.",
+"tr": "Hafta sonları sabah 8'de açılıyor, bu yüzden cumartesi sabah 7'de açık değil.",
+"id": "1djh5sr"
+},
+{
+"l": 1,
+"q": "If 3 notebooks cost £4.50, how much do 7 cost?",
+"o": [
+"£9.50",
+"£10.50",
+"£11.00",
+"£12.50"
+],
+"a": 1,
+"en": "One notebook costs £4.50 ÷ 3 = £1.50, so 7 cost 7 × £1.50 = £10.50.",
+"tr": "Bir defter £4,50 ÷ 3 = £1,50; 7 defter 7 × £1,50 = £10,50.",
+"id": "g4rpvq"
+},
+{
+"l": 2,
+"q": "A team of 12 people is split into three groups in the ratio 1 : 2 : 3. How many are in the largest group?",
+"o": [
+"4",
+"5",
+"6",
+"8"
+],
+"a": 2,
+"en": "1 + 2 + 3 = 6 parts, so each part is 12 ÷ 6 = 2 people. The largest group is 3 × 2 = 6.",
+"tr": "1 + 2 + 3 = 6 pay; her pay 12 ÷ 6 = 2 kişi. En büyük grup 3 × 2 = 6 kişi.",
+"id": "1d2gpa5"
+},
+{
+"l": 2,
+"c": "Everyone who works in the design team uses a tablet. Grace uses a tablet.",
+"q": "Statement: Grace works in the design team.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "The passage says design-team members use tablets, not that only they do. Grace could use a tablet without being in the team.",
+"tr": "Metin tasarım ekibindekilerin tablet kullandığını söylüyor, yalnızca onların kullandığını değil. Grace ekipte olmadan da tablet kullanıyor olabilir.",
+"id": "gipnsk"
+},
+{
+"l": 2,
+"q": "Which is the odd one out? Oak, birch, rose, maple",
+"o": [
+"Oak",
+"Birch",
+"Rose",
+"Maple"
+],
+"a": 2,
+"en": "Oak, birch and maple are trees; a rose is a shrub.",
+"tr": "Meşe, huş ve akçaağaç ağaçtır; gül ise bir çalıdır.",
+"id": "zpbb09"
+},
+{
+"l": 2,
+"q": "A job needs 6 people working for 10 days. At the same rate, how many days would 4 people take?",
+"o": [
+"12",
+"15",
+"16",
+"20"
+],
+"a": 1,
+"en": "The job is 6 × 10 = 60 person-days. With 4 people: 60 ÷ 4 = 15 days.",
+"tr": "İş 6 × 10 = 60 kişi-gün. 4 kişiyle: 60 ÷ 4 = 15 gün.",
+"id": "6in0qy"
+},
+{
+"l": 3,
+"q": "What comes next? 1, 3, 7, 15, 31, …",
+"o": [
+"47",
+"62",
+"63",
+"64"
+],
+"a": 2,
+"en": "Each term is double the previous one plus 1 (31 × 2 + 1 = 63); the terms are also 2ⁿ − 1.",
+"tr": "Her terim bir öncekinin iki katı artı 1'dir (31 × 2 + 1 = 63); terimler 2ⁿ − 1 biçimindedir.",
+"id": "1duy1w4"
+},
+{
+"l": 3,
+"c": "All staff who joined before 2020 have a parking permit. Nobody in the IT team has a parking permit.",
+"q": "Statement: Nobody in the IT team joined before 2020.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "If an IT team member had joined before 2020, they would have a permit — but no one in IT has one. So none of them joined before 2020.",
+"tr": "IT ekibinden biri 2020'den önce katılmış olsaydı izni olurdu; ama IT'de kimsenin izni yok. Demek ki hiçbiri 2020'den önce katılmadı.",
+"id": "15gs7y8"
+},
+{
+"l": 3,
+"q": "A clock gains 5 minutes every hour. It is set correctly at noon. What time does it show when the real time is 6pm?",
+"o": [
+"6:05 pm",
+"6:25 pm",
+"6:30 pm",
+"6:35 pm"
+],
+"a": 2,
+"en": "Six hours pass, so the clock gains 6 × 5 = 30 minutes and shows 6:30 pm.",
+"tr": "Altı saat geçer; saat 6 × 5 = 30 dakika ileri gider ve 18:30'u gösterir.",
+"id": "1uc2b8n"
 }
 ]

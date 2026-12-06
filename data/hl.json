@@ -55,6 +55,10 @@
 {
 "n": "Ben Nevis",
 "v": 1345
+},
+{
+"n": "Mount Kosciuszko",
+"v": 2228
 }
 ]
 },
@@ -149,6 +153,10 @@
 {
 "n": "Leaning Tower of Pisa",
 "v": 56
+},
+{
+"n": "Taipei 101",
+"v": 508
 }
 ]
 },
@@ -247,6 +255,10 @@
 {
 "n": "The Moon",
 "v": 3474
+},
+{
+"n": "Venus",
+"v": 12104
 }
 ]
 }

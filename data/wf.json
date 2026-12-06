@@ -1762,5 +1762,145 @@
 "en": "Arduous = needing a lot of effort and hard work. Other options: assiduous = hard-working and persistent; ardent = very enthusiastic and passionate; ardour = great enthusiasm or passion.",
 "tr": "Arduous = zahmetli, çetin. Diğer şıklar: assiduous = çalışkan, gayretli; ardent = ateşli, tutkulu; ardour = şevk, tutku.",
 "id": "19oqehc"
+},
+{
+"l": 1,
+"q": "A person who is visiting someone's home or staying in a hotel",
+"o": [
+"guess",
+"guest",
+"gust",
+"quest"
+],
+"a": 1,
+"en": "Guest = a person visiting someone's home or staying in a hotel. Other options: guess = an answer you give without being sure; gust = a sudden strong rush of wind; quest = a long search for something.",
+"tr": "Guest = misafir, konuk. Diğer şıklar: guess = tahmin; gust = ani rüzgâr, bora; quest = uzun bir arayış.",
+"id": "1r1nwxc"
+},
+{
+"l": 1,
+"q": "To give something to someone for a short time, expecting to get it back",
+"o": [
+"land",
+"bend",
+"lend",
+"send"
+],
+"a": 2,
+"en": "Lend = to give something to someone for a short time, expecting it back. Other options: land = to come down to the ground after flying; bend = to make or become curved; send = to make something go to another place.",
+"tr": "Lend = ödünç vermek. Diğer şıklar: land = (uçak vb.) yere inmek; bend = bükmek, eğilmek; send = göndermek.",
+"id": "ycxoi"
+},
+{
+"l": 1,
+"q": "Having a lot of money",
+"o": [
+"wealthy",
+"healthy",
+"stealthy",
+"worthy"
+],
+"a": 0,
+"en": "Wealthy = having a lot of money. Other options: healthy = in good physical condition; stealthy = moving quietly and secretly; worthy = deserving respect or attention.",
+"tr": "Wealthy = zengin, varlıklı. Diğer şıklar: healthy = sağlıklı; stealthy = sinsi, gizlice hareket eden; worthy = değerli, layık.",
+"id": "bqztts"
+},
+{
+"l": 2,
+"q": "A polite remark that praises someone",
+"o": [
+"complement",
+"complaint",
+"compartment",
+"compliment"
+],
+"a": 3,
+"en": "Compliment = a polite remark that praises someone. Other options: complement = something that goes well with something else or completes it; complaint = a statement that you are unhappy about something; compartment = a separate section inside a container or train.",
+"tr": "Compliment = iltifat, övgü. Diğer şıklar: complement = tamamlayıcı şey; complaint = şikâyet; compartment = bölme, kompartıman.",
+"id": "1mcw5z0"
+},
+{
+"l": 2,
+"q": "A basic rule or belief that guides how you behave",
+"o": [
+"principal",
+"principle",
+"participle",
+"precipice"
+],
+"a": 1,
+"en": "Principle = a basic rule or belief that guides behaviour. Other options: principal = the head of a school or college; participle = a verb form such as “broken” or “running”; precipice = a very steep cliff edge.",
+"tr": "Principle = ilke, prensip. Diğer şıklar: principal = okul müdürü; participle = ortaç (“broken”, “running” gibi fiil biçimi); precipice = uçurum.",
+"id": "z1l1i9"
+},
+{
+"l": 2,
+"q": "Certain to happen and impossible to avoid",
+"o": [
+"inedible",
+"invaluable",
+"inevitable",
+"indelible"
+],
+"a": 2,
+"en": "Inevitable = certain to happen; unavoidable. Other options: inedible = not fit to be eaten; invaluable = extremely useful; indelible = impossible to remove or forget.",
+"tr": "Inevitable = kaçınılmaz. Diğer şıklar: inedible = yenmez; invaluable = paha biçilmez, çok yararlı; indelible = silinmez, unutulmaz.",
+"id": "n8yckb"
+},
+{
+"l": 2,
+"q": "To come before something in time or order",
+"o": [
+"precede",
+"proceed",
+"recede",
+"concede"
+],
+"a": 0,
+"en": "Precede = to come before something in time or order. Other options: proceed = to continue or go forward; recede = to move back or become smaller; concede = to admit, often unwillingly, that something is true.",
+"tr": "Precede = önce gelmek, öncesinde olmak. Diğer şıklar: proceed = devam etmek, ilerlemek; recede = geri çekilmek, azalmak; concede = (istemeyerek) kabul etmek.",
+"id": "6grtix"
+},
+{
+"l": 3,
+"q": "Too proud of yourself and your abilities",
+"o": [
+"concealed",
+"conceited",
+"conceived",
+"convicted"
+],
+"a": 1,
+"en": "Conceited = too proud of yourself; vain. Other options: concealed = hidden; conceived = thought of or planned; convicted = officially found guilty of a crime.",
+"tr": "Conceited = kendini beğenmiş. Diğer şıklar: concealed = gizlenmiş; conceived = tasarlanmış; convicted = mahkûm edilmiş, suçlu bulunmuş.",
+"id": "raxyq4"
+},
+{
+"l": 3,
+"q": "To show that someone is involved in a crime or wrongdoing",
+"o": [
+"implement",
+"improvise",
+"imitate",
+"implicate"
+],
+"a": 3,
+"en": "Implicate = to show that someone is involved in a crime or wrongdoing. Other options: implement = to put a plan or system into action; improvise = to make or do something without preparation; imitate = to copy someone's behaviour.",
+"tr": "Implicate = (suça) karıştırmak, suçla ilişkilendirmek. Diğer şıklar: implement = uygulamaya koymak; improvise = doğaçlama yapmak; imitate = taklit etmek.",
+"id": "sxbh7v"
+},
+{
+"l": 3,
+"q": "Hostile and eager to fight or argue",
+"o": [
+"benevolent",
+"beleaguered",
+"belligerent",
+"beneficent"
+],
+"a": 2,
+"en": "Belligerent = hostile and eager to fight or argue. Other options: benevolent = kind and wanting to help; beleaguered = under pressure from many problems; beneficent = doing good for others; generous.",
+"tr": "Belligerent = kavgacı, saldırgan. Diğer şıklar: benevolent = iyiliksever; beleaguered = sıkıntılarla kuşatılmış, zor durumda; beneficent = hayırsever, cömert.",
+"id": "yl8a87"
 }
 ]

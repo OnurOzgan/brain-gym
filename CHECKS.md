@@ -1,5 +1,8 @@
 # Monthly question checks
 
+## 2026-12-06 (reports)
+- No open "Reported questions" issues in OnurOzgan/brain-gym this week — nothing to fix.
+
 ## 2026-12-02
 - data/hl.json (mountains): removed K2 (8,611 m) — only 2.8% below Everest (8,849 m), under the 3% minimum gap → added Matterhorn (4,478 m) instead.
 - data/gk.json #157: duplicated #98 (both on the Hawthorne effect) → now asks about the placebo effect (same options, answer "Placebo effect").

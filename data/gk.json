@@ -2252,5 +2252,145 @@
 "en": "0 means perfect equality; 1 (or 100) means one person has everything.",
 "tr": "0 tam eşitlik, 1 (veya 100) ise her şeyin tek bir kişide olması demektir.",
 "id": "gnj0k8"
+},
+{
+"l": 1,
+"q": "Which planet is famous for its Great Red Spot, a giant long-lasting storm?",
+"o": [
+"Mars",
+"Jupiter",
+"Saturn",
+"Neptune"
+],
+"a": 1,
+"en": "Jupiter's Great Red Spot is a storm larger than Earth that has been observed for centuries.",
+"tr": "Jüpiter'in Büyük Kırmızı Leke'si, Dünya'dan büyük ve yüzyıllardır gözlemlenen bir fırtınadır.",
+"id": "ulht5y"
+},
+{
+"l": 1,
+"q": "What is the capital of Scotland?",
+"o": [
+"Glasgow",
+"Aberdeen",
+"Edinburgh",
+"Dundee"
+],
+"a": 2,
+"en": "Edinburgh is Scotland's capital and home to the Scottish Parliament; Glasgow is its largest city.",
+"tr": "Edinburgh İskoçya'nın başkentidir ve İskoç Parlamentosu buradadır; en büyük şehri ise Glasgow'dur.",
+"id": "1m6fuyf"
+},
+{
+"l": 1,
+"q": "Which gas do humans breathe out as a waste product?",
+"o": [
+"Carbon dioxide",
+"Oxygen",
+"Nitrogen",
+"Helium"
+],
+"a": 0,
+"en": "Our cells use oxygen and produce carbon dioxide, which we breathe out.",
+"tr": "Hücrelerimiz oksijen kullanır ve karbondioksit üretir; bunu nefesle dışarı veririz.",
+"id": "nzzch3"
+},
+{
+"l": 2,
+"q": "Which Ottoman sultan conquered Constantinople in 1453?",
+"o": [
+"Murad II",
+"Bayezid I",
+"Selim I",
+"Mehmed II"
+],
+"a": 3,
+"en": "Mehmed II, later called 'the Conqueror' (Fatih), took the city on 29 May 1453.",
+"tr": "Daha sonra 'Fatih' olarak anılan II. Mehmed, şehri 29 Mayıs 1453'te fethetti.",
+"id": "1t20wz6"
+},
+{
+"l": 2,
+"q": "Which element has the chemical symbol “K”?",
+"o": [
+"Krypton",
+"Potassium",
+"Calcium",
+"Phosphorus"
+],
+"a": 1,
+"en": "K comes from the Latin 'kalium'; potassium is a soft, highly reactive metal.",
+"tr": "K, Latince 'kalium' sözcüğünden gelir; potasyum yumuşak ve çok tepkin bir metaldir.",
+"id": "12jltlz"
+},
+{
+"l": 2,
+"q": "Who is usually regarded as Britain's first Prime Minister?",
+"o": [
+"William Pitt the Younger",
+"Lord North",
+"Robert Walpole",
+"Benjamin Disraeli"
+],
+"a": 2,
+"en": "Sir Robert Walpole led the government from 1721 to 1742 and is traditionally counted as the first Prime Minister.",
+"tr": "Sir Robert Walpole 1721–1742 arasında hükümeti yönetti ve geleneksel olarak ilk Başbakan sayılır.",
+"id": "1r8ejkf"
+},
+{
+"l": 2,
+"q": "Which strait links the Mediterranean Sea to the Atlantic Ocean?",
+"o": [
+"Strait of Gibraltar",
+"Bosphorus",
+"Dardanelles",
+"Strait of Hormuz"
+],
+"a": 0,
+"en": "The Strait of Gibraltar separates Spain from Morocco and joins the Mediterranean to the Atlantic.",
+"tr": "Cebelitarık Boğazı İspanya'yı Fas'tan ayırır ve Akdeniz'i Atlas Okyanusu'na bağlar.",
+"id": "5k5v93"
+},
+{
+"l": 3,
+"q": "Which physicist formulated the uncertainty principle in 1927?",
+"o": [
+"Niels Bohr",
+"Werner Heisenberg",
+"Erwin Schrödinger",
+"Max Planck"
+],
+"a": 1,
+"en": "Heisenberg showed that a particle's position and momentum cannot both be known exactly at the same time.",
+"tr": "Heisenberg, bir parçacığın konumunun ve momentumunun aynı anda tam olarak bilinemeyeceğini gösterdi.",
+"id": "1lv86dm"
+},
+{
+"l": 3,
+"q": "In economics, what is “quantitative easing”?",
+"o": [
+"A legal cap on public debt",
+"A central bank buying bonds with new money",
+"A government cutting income taxes",
+"Banks relaxing their lending rules"
+],
+"a": 1,
+"en": "Under QE a central bank creates money to buy assets such as government bonds, pushing down long-term interest rates.",
+"tr": "Niceliksel genişlemede merkez bankası yeni para yaratıp devlet tahvili gibi varlıklar satın alır ve uzun vadeli faizleri düşürür.",
+"id": "wb"
+},
+{
+"l": 3,
+"q": "Hattusa, in central Anatolia, was the capital of which ancient people?",
+"o": [
+"The Phrygians",
+"The Lydians",
+"The Hittites",
+"The Urartians"
+],
+"a": 2,
+"en": "Hattusa, near today's Boğazkale in Çorum, was the Hittite capital in the Bronze Age and is a UNESCO World Heritage Site.",
+"tr": "Bugünkü Çorum Boğazkale yakınındaki Hattuşa, Tunç Çağı'nda Hititlerin başkentiydi ve UNESCO Dünya Mirası'dır.",
+"id": "9oj0ln"
 }
 ]
