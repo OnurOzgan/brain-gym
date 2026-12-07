@@ -1,6 +1,181 @@
 [
 {
 "l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "How long does Gadi Eisenkot have to win a Knesset confidence vote for his new government?",
+"o": [
+"One day",
+"One week",
+"One month",
+"Until the next election"
+],
+"a": 1,
+"en": "Eisenkot has one week to bring his emergency government to a confidence vote.",
+"tr": "Eisenkot'un acil durum hükümetini güven oylamasına götürmek için bir haftası var.",
+"id": "1ikcr80"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "What did LG Energy Solution do after detecting a cyberattack?",
+"o": [
+"Paid a ransom to the hackers",
+"Shut only its US factory",
+"Suspended production at all its plants worldwide",
+"Sold its battery business"
+],
+"a": 2,
+"en": "It took its systems offline and suspended production across all its global facilities.",
+"tr": "Şirket sistemlerini devre dışı bıraktı ve dünyadaki tüm tesislerinde üretimi durdurdu.",
+"id": "1f0pjuo"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "Under the 'no find, no fee' deal, when will Ocean Infinity be paid $70m for the new MH370 search?",
+"o": [
+"Only if the wreckage is found",
+"When the 60 days of searching end",
+"In monthly instalments",
+"Before the search begins"
+],
+"a": 0,
+"en": "Ocean Infinity is paid $70m only if it finds the wreckage.",
+"tr": "Ocean Infinity 70 milyon doları yalnızca enkazı bulursa alacak.",
+"id": "104umu3"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "Roughly what share of the vote did Adama Barrow win in the Gambia's presidential election?",
+"o": [
+"About 25%",
+"About 34%",
+"About 51%",
+"About 39%"
+],
+"a": 3,
+"en": "Barrow won about 39%, ahead of Ousainou Darboe on about 34%.",
+"tr": "Barrow yaklaşık yüzde 39 oy aldı; Ousainou Darboe ise yaklaşık yüzde 34'te kaldı.",
+"id": "1fp8okq"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "Who won the season-ending Abu Dhabi Grand Prix?",
+"o": [
+"Kimi Antonelli",
+"Max Verstappen",
+"Oscar Piastri",
+"Isack Hadjar"
+],
+"a": 1,
+"en": "Verstappen won with a late pass on Piastri; champion Antonelli was third.",
+"tr": "Verstappen, Piastri'yi son turlarda geçerek kazandı; şampiyon Antonelli üçüncü oldu.",
+"id": "15q4354"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "Where did President Zelensky land at the start of his UK visit?",
+"o": [
+"Heathrow Airport",
+"RAF Brize Norton",
+"RAF Lossiemouth",
+"London City Airport"
+],
+"a": 1,
+"en": "He landed at RAF Brize Norton in Oxfordshire, where Defence Secretary Wes Streeting met him.",
+"tr": "Oxfordshire'daki RAF Brize Norton üssüne indi ve onu Savunma Bakanı Wes Streeting karşıladı.",
+"s": "uk",
+"id": "tz9mnv"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "By when does the government aim to eliminate corridor care from England's A&Es and wards?",
+"o": [
+"Christmas 2026",
+"March 2027",
+"December 2028",
+"2035"
+],
+"a": 2,
+"en": "The target is to end corridor care in A&Es and wards by December 2028; hospital plans are due by Christmas.",
+"tr": "Hedef, Aralık 2028'e kadar acil servislerde ve servislerde koridor bakımını bitirmek; hastane planları Noel'e kadar hazır olmalı.",
+"s": "uk",
+"id": "4en0mg"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "According to the KPMG and REC Report on Jobs, which was the only region where temporary work rose in November?",
+"o": [
+"London",
+"The North of England",
+"Scotland",
+"The South West"
+],
+"a": 1,
+"en": "The North of England was the only region where temp billings rose; London saw the steepest fall.",
+"tr": "Geçici işlerin arttığı tek bölge Kuzey İngiltere oldu; en sert düşüş Londra'da yaşandı.",
+"s": "uk",
+"id": "rbi2o0"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "What did Thames Valley Police say about the suspicious package sent to Vauxhall Barracks in Didcot?",
+"o": [
+"It contained a live explosive",
+"It was addressed to the wrong base",
+"It posed no further risk",
+"It was sent from London"
+],
+"a": 2,
+"en": "Police said the package posed no further risk, and the cordon was removed.",
+"tr": "Polis, paketin artık bir risk oluşturmadığını söyledi ve güvenlik şeridi kaldırıldı.",
+"s": "uk",
+"id": "3yvzja"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-07",
+"q": "How did Sunderland score the only goal in their derby win at Newcastle?",
+"o": [
+"A Trai Hume penalty",
+"A late header from a corner",
+"An own goal",
+"A long-range free kick"
+],
+"a": 0,
+"en": "Trai Hume scored a penalty in first-half stoppage time.",
+"tr": "Trai Hume ilk yarının uzatma dakikalarında penaltıdan golü attı.",
+"s": "uk",
+"id": "1p7g3sc"
+},
+{
+"l": 2,
 "w": "Week of 30 November 2026",
 "d": "2026-11-30",
 "day": "2026-12-06",

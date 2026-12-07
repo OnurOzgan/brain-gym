@@ -1098,5 +1098,60 @@
 "tr": "Şirketler gönüllü katıldığı için değişime tipik bir firmadan daha uygun olabilirlerdi."
 }
 ]
+},
+{
+"l": 2,
+"title": "The delayed desks",
+"text": "On Tuesday, Sarah, the office manager at Greenfield Design, discovered that the new desks ordered for the team would arrive nine days late. The supplier blamed a shortage of steel frames and offered a 15 percent discount or a full refund. Sarah needed a solution before Monday, when four new designers were starting. She asked Ben from IT whether the new staff could work from the meeting room. Ben agreed but warned that the room had only two network points, so he would need to set up extra wireless access. Sarah accepted the discount rather than cancelling the order, because other suppliers had quoted delivery times of at least three weeks. She emailed the team to say the meeting room could not be booked until the desks arrived.",
+"qs": [
+{
+"q": "Why were the desks going to arrive late?",
+"o": [
+"The order had been lost",
+"There was a shortage of steel frames",
+"The delivery van broke down",
+"Sarah ordered the wrong size"
+],
+"a": 1,
+"en": "The supplier blamed a shortage of steel frames.",
+"tr": "Tedarikçi gecikmeyi çelik çerçeve sıkıntısına bağladı."
+},
+{
+"q": "What did Sarah decide to do about the order?",
+"o": [
+"Cancel it for a full refund",
+"Order from another supplier",
+"Keep it and accept the 15 percent discount",
+"Ask Ben to collect the desks"
+],
+"a": 2,
+"en": "She accepted the discount rather than cancelling the order.",
+"tr": "Siparişi iptal etmek yerine indirimi kabul etti."
+},
+{
+"q": "Why did she not switch to another supplier?",
+"o": [
+"They would take at least three weeks",
+"They were much more expensive",
+"They had no steel desks",
+"Her manager would not allow it"
+],
+"a": 0,
+"en": "Other suppliers quoted delivery times of at least three weeks.",
+"tr": "Diğer tedarikçiler en az üç haftalık teslim süresi verdi."
+},
+{
+"q": "What problem did Ben point out about the meeting room?",
+"o": [
+"It was too small for four people",
+"It was already booked on Monday",
+"It had no heating",
+"It had only two network points"
+],
+"a": 3,
+"en": "The room had only two network points, so he needed to add wireless access.",
+"tr": "Odada yalnızca iki ağ girişi vardı, bu yüzden ek kablosuz erişim kurması gerekiyordu."
+}
+]
 }
 ]

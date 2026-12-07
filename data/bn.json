@@ -122,5 +122,67 @@
 "tr": "Hükümetin lehine oy veren bir çoğunluğa ihtiyacı olmadığı için azınlık hükümetleri daha kolay kurulabilir."
 }
 ]
+},
+{
+"id": "bn-quantum-2026-12-07",
+"w": "Week of 30 November 2026",
+"d": "2026-11-30",
+"title": "Why could quantum computers break today's encryption?",
+"hook": {
+"en": "Last week eight tech companies urged a switch to 'post-quantum' encryption after a warning from the US National Security Agency about AI and older encryption. Behind it lies a simple question: why could a future quantum computer pick the locks that protect today's internet?",
+"tr": "Geçen hafta sekiz teknoloji şirketi, ABD Ulusal Güvenlik Ajansı'nın (NSA) yapay zekâ ve eski şifreleme yöntemleri hakkındaki uyarısının ardından 'kuantum sonrası' şifrelemeye geçilmesi çağrısında bulundu. Bunun arkasında basit bir soru var: Gelecekteki bir kuantum bilgisayar, bugünkü interneti koruyan kilitleri neden açabilir?"
+},
+"p": [
+[
+"Much of the internet's security relies on public-key encryption such as RSA. It works because some maths problems are easy in one direction and extremely hard in reverse. Multiplying two huge prime numbers takes a computer a fraction of a second, but working out the two primes from their product would take ordinary computers far longer than any attacker could realistically wait.",
+"İnternet güvenliğinin büyük kısmı RSA gibi açık anahtarlı şifrelemeye dayanır. Bu sistem, bazı matematik problemlerinin bir yönde kolay, tersine ise son derece zor olmasından yararlanır. İki dev asal sayıyı çarpmak bir bilgisayar için saniyenin kesri kadar sürer; ama çarpımdan yola çıkarak bu iki asal sayıyı bulmak, sıradan bilgisayarlarda hiçbir saldırganın gerçekçi olarak bekleyemeyeceği kadar uzun sürer."
+],
+[
+"In 1994 the mathematician Peter Shor showed that a large, reliable quantum computer could solve this factoring problem quickly. No machine powerful enough exists yet, but experts worry about 'harvest now, decrypt later': attackers could copy encrypted data today and store it until a quantum computer can unlock it. Secrets that must stay safe for decades are most at risk.",
+"1994'te matematikçi Peter Shor, büyük ve güvenilir bir kuantum bilgisayarın bu çarpanlara ayırma problemini hızla çözebileceğini gösterdi. Henüz bu kadar güçlü bir makine yok; ancak uzmanlar 'şimdi topla, sonra çöz' tehlikesinden endişe ediyor: Saldırganlar şifreli verileri bugün kopyalayıp bir kuantum bilgisayar onları açabilene kadar saklayabilir. En büyük risk, onlarca yıl gizli kalması gereken bilgilerde."
+],
+[
+"The answer is post-quantum cryptography: new methods built on maths problems that are believed to be hard even for quantum computers. In August 2024 the US National Institute of Standards and Technology (NIST) published its first three finalised standards. Switching is slow, because encryption is built into billions of devices and programs, so governments urge organisations to start early.",
+"Çözüm, kuantum sonrası kriptografi: Kuantum bilgisayarlar için bile zor olduğu düşünülen matematik problemlerine dayanan yeni yöntemler. ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST), Ağustos 2024'te ilk üç kesinleşmiş standardını yayımladı. Geçiş yavaştır, çünkü şifreleme milyarlarca cihaza ve programa yerleşmiştir; bu yüzden hükümetler kurumları erken başlamaya çağırıyor."
+]
+],
+"qs": [
+{
+"q": "Why is RSA encryption hard to break with ordinary computers?",
+"o": [
+"Its keys are changed every second",
+"Finding the two primes from their product takes far too long",
+"It uses quantum physics",
+"Its code is kept secret"
+],
+"a": 1,
+"en": "Multiplying primes is easy, but recovering them from the product is extremely slow for ordinary computers.",
+"tr": "Asal sayıları çarpmak kolaydır, ama çarpımdan onları geri bulmak sıradan bilgisayarlar için son derece yavaştır."
+},
+{
+"q": "What does 'harvest now, decrypt later' mean?",
+"o": [
+"Storing encrypted data today to unlock it with a future quantum computer",
+"Deleting old data before it can be stolen",
+"Encrypting data twice for extra safety",
+"Selling stolen passwords later at a higher price"
+],
+"a": 0,
+"en": "Attackers copy encrypted data now and wait until a quantum computer can break it.",
+"tr": "Saldırganlar şifreli veriyi şimdi kopyalar ve bir kuantum bilgisayar onu kırabilene kadar bekler."
+},
+{
+"q": "When did NIST publish its first three finalised post-quantum standards?",
+"o": [
+"1994",
+"August 2024",
+"December 2026",
+"They have not been published yet"
+],
+"a": 1,
+"en": "NIST released its first three finalised post-quantum standards in August 2024.",
+"tr": "NIST ilk üç kesinleşmiş kuantum sonrası standardını Ağustos 2024'te yayımladı."
+}
+]
 }
 ]

@@ -1,77 +1,77 @@
 {
-"date": "2026-12-06",
+"date": "2026-12-07",
 "items": [
 {
-"h": "Iran says five oil tankers caught fire in the Strait of Hormuz",
-"en": "Iran's Revolutionary Guard navy said five tankers caught fire in the Strait of Hormuz after breaking its rules, including using 'unauthorised' routes with their tracking systems switched off. The UK's maritime trade agency separately reported four incidents involving tankers anchored off the UAE, including one hit by an unknown projectile east of Fujairah, whose crew were all safe.",
-"tr": "İran Devrim Muhafızları donanması, Hürmüz Boğazı'nda beş tankerin kurallarını ihlal ettikten sonra alev aldığını açıkladı; tankerlerin takip sistemlerini kapatıp 'izinsiz' rotalar kullandığını söyledi. İngiltere'nin deniz ticaret kurumu da BAE açıklarında demirli tankerleri içeren dört olay bildirdi; bunlardan biri Fujairah'ın doğusunda kimliği belirsiz bir mermiyle vuruldu ve mürettebatın tamamı kurtuldu.",
+"h": "Eisenkot says he has formed a government to replace Netanyahu",
+"en": "Israeli opposition leader Gadi Eisenkot, head of the Yashar party, said late on Sunday that he had put together an emergency government just before his deadline ran out. President Isaac Herzog had given him the task after the October election. He now has one week to win a confidence vote in the 120-seat Knesset, where 61 votes are needed.",
+"tr": "İsrail muhalefet lideri ve Yaşar partisinin başkanı Gadi Eisenkot, pazar gecesi süresi dolmadan hemen önce bir acil durum hükümeti kurduğunu açıkladı. Bu görevi kendisine Ekim seçiminden sonra Cumhurbaşkanı Isaac Herzog vermişti. Eisenkot'un şimdi 120 sandalyeli Knesset'te, 61 oyun gerektiği bir güven oylamasını kazanmak için bir haftası var.",
 "src": "Al Jazeera",
-"url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+"url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
 },
 {
-"h": "Tunnel fire in China kills 26 people",
-"en": "At least 26 people died when a lorry caught fire late on Friday in the 2.4 km Jikeng tunnel on an expressway in China's Fujian province. Most of the victims were on a bus travelling behind the lorry; investigators believe its tyres caught fire first, and both drivers survived and were taken into police custody.",
-"tr": "Çin'in Fujian eyaletinde bir otoyoldaki 2,4 km uzunluğundaki Jikeng tünelinde cuma gecesi bir kamyonun alev alması sonucu en az 26 kişi öldü. Ölenlerin çoğu kamyonun arkasından gelen bir otobüsteydi; müfettişler yangının önce lastiklerde başladığını düşünüyor, iki sürücü de kurtuldu ve gözaltına alındı.",
-"src": "Euronews",
-"url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years"
+"h": "Cyberattack halts LG battery factories worldwide",
+"en": "South Korea's LG Energy Solution, one of the world's biggest makers of electric-car batteries, suspended production at all its plants around the world after detecting a cyberattack early on Sunday. The company took its systems offline to prevent further damage and said it was working round the clock to restore normal operations. The attack follows a wave of hacks on big companies and governments.",
+"tr": "Dünyanın en büyük elektrikli araç bataryası üreticilerinden Güney Koreli LG Energy Solution, pazar sabahı erken saatlerde bir siber saldırı tespit etmesinin ardından dünyadaki tüm fabrikalarında üretimi durdurdu. Şirket daha fazla zararı önlemek için sistemlerini devre dışı bıraktı ve normal faaliyete dönmek için gece gündüz çalıştığını söyledi. Saldırı, büyük şirketleri ve hükümetleri hedef alan bir dizi siber saldırının ardından geldi.",
+"src": "RTÉ News",
+"url": "https://www.rte.ie/news/world/2026/1207/1601908-korea-cyber-attack/"
 },
 {
-"h": "Nvidia misses deadline for its quarterly report",
-"en": "Chipmaker Nvidia delayed its quarterly report to US regulators, citing 'material weaknesses' in its financial controls while its board investigates chief executive Jensen Huang. The inquiry covers his personal relationships and whether Nvidia's AI chips were illegally diverted to China.",
-"tr": "Çip üreticisi Nvidia, yönetim kurulu CEO Jensen Huang hakkında soruşturma yürütürken finansal kontrollerindeki 'önemli zayıflıkları' gerekçe göstererek ABD düzenleyicilerine sunacağı çeyrek raporunu erteledi. Soruşturma, Huang'ın kişisel ilişkilerini ve Nvidia'nın yapay zekâ çiplerinin yasa dışı yollarla Çin'e aktarılıp aktarılmadığını kapsıyor.",
-"src": "PBS NewsHour",
-"url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+"h": "New search for missing flight MH370 begins",
+"en": "Malaysia says the hunt for flight MH370, which vanished in 2014 with 239 people on board, has resumed in the southern Indian Ocean. The company Ocean Infinity will search an area of about 7,500 square kilometres for a total of 60 days. Under a 'no find, no fee' deal it will be paid 70 million dollars only if the wreckage is found.",
+"tr": "Malezya, 2014'te 239 kişiyle birlikte kaybolan MH370 sefer sayılı uçağın aranmasına güney Hint Okyanusu'nda yeniden başlandığını açıkladı. Ocean Infinity şirketi yaklaşık 7.500 kilometrekarelik bir alanı toplam 60 gün boyunca tarayacak. 'Bulamazsan ücret yok' anlaşmasına göre şirket, 70 milyon doları yalnızca enkaz bulunursa alacak.",
+"src": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
 },
 {
-"h": "YouTube stops subscription payouts for fully AI-made music",
-"en": "YouTube says songs made entirely by AI will no longer share in the subscription money that pays human artists, although they can still earn from adverts. It is also launching a tool that spots AI imitations of an artist's singing voice and will show less low-quality AI music in recommendations.",
-"tr": "YouTube, tamamen yapay zekâyla üretilen şarkıların artık insan sanatçılara ödenen abonelik gelirinden pay almayacağını, ancak reklamlardan kazanmaya devam edebileceğini açıkladı. Şirket ayrıca bir sanatçının şarkı sesini taklit eden yapay zekâ içeriklerini tespit eden bir araç sunuyor ve önerilerde düşük kaliteli yapay zekâ müziğini daha az gösterecek.",
-"src": "Axios",
-"url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+"h": "Gambia's President Barrow wins a third term",
+"en": "Adama Barrow has been re-elected president of the Gambia with about 39% of the vote, according to official results announced on Sunday. His main rival, Ousainou Darboe of the United Democratic Party, received about 34%. Barrow first came to power in 2017, and attempts to introduce presidential term limits have failed twice.",
+"tr": "Pazar günü açıklanan resmi sonuçlara göre Adama Barrow, oyların yaklaşık yüzde 39'unu alarak yeniden Gambiya cumhurbaşkanı seçildi. Ana rakibi, Birleşik Demokratik Parti'den Ousainou Darboe yaklaşık yüzde 34 oy aldı. Barrow ilk kez 2017'de iktidara gelmişti ve cumhurbaşkanlığı için görev süresi sınırı getirme girişimleri iki kez başarısız oldu.",
+"src": "ITV News",
+"url": "https://www.itv.com/news/2026-12-06/president-barrow-secures-controversial-third-term-in-gambias-election"
 },
 {
-"h": "Hadjar takes first F1 pole for season finale",
-"en": "Red Bull's 22-year-old Isack Hadjar took his first Formula 1 pole position for the season-ending Abu Dhabi Grand Prix, topping all three qualifying sessions. World champion Kimi Antonelli was second and George Russell third, while Hadjar's teammate Max Verstappen qualified fourth.",
-"tr": "Red Bull'un 22 yaşındaki pilotu Isack Hadjar, sezonun son yarışı Abu Dabi Grand Prix'sinde üç sıralama turunun da en hızlısı olarak Formula 1'deki ilk pole pozisyonunu aldı. Dünya şampiyonu Kimi Antonelli ikinci, George Russell üçüncü oldu; Hadjar'ın takım arkadaşı Max Verstappen ise dördüncü sıradan başlayacak.",
-"src": "ESPN",
-"url": "https://www.espn.com/f1/story/_/id/50673273/isack-hadjar-red-bull-abu-dhabi-grand-prix-formula-1"
+"h": "Verstappen wins the F1 season finale in Abu Dhabi",
+"en": "Max Verstappen won the last race of the Formula 1 season in Abu Dhabi with a late overtake on Oscar Piastri, while new champion Kimi Antonelli finished third. It was Verstappen's final race with his long-time engineer Gianpiero Lambiase, who is moving to McLaren. A post-race penalty for Lando Norris meant Red Bull finished one point ahead of McLaren for third in the team standings.",
+"tr": "Max Verstappen, Formula 1 sezonunun Abu Dabi'deki son yarışını Oscar Piastri'yi son turlarda geçerek kazandı; yeni şampiyon Kimi Antonelli ise üçüncü oldu. Bu, Verstappen'in McLaren'a geçecek olan uzun süreli yarış mühendisi Gianpiero Lambiase ile son yarışıydı. Lando Norris'e yarış sonrası verilen ceza nedeniyle Red Bull, takımlar sıralamasında McLaren'ın bir puan önünde üçüncü oldu.",
+"src": "Sky Sports",
+"url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
 }
 ],
 "uk": [
 {
-"h": "MI6 chief warns of a world of 'unpeace'",
-"en": "In a rare public speech at the Doha Forum, MI6 chief Blaise Metreweli said conflict, technology and trust are shaping a 'world of unpeace', while insisting conflict is not inevitable. She asked AI developers for independent testing before release, priority for defenders and a human kept at the point of decision, and said only a diplomatic deal can restore free passage through the Strait of Hormuz.",
-"tr": "MI6 başkanı Blaise Metreweli, Doha Forumu'ndaki nadir bir kamuya açık konuşmasında çatışma, teknoloji ve güvenin bir 'barışsızlık dünyası' oluşturduğunu söyledi, ancak çatışmanın kaçınılmaz olmadığını vurguladı. Yapay zekâ geliştiricilerinden piyasaya sürmeden önce bağımsız test, savunanlara öncelik ve karar anında bir insanın bulunmasını istedi; Hürmüz Boğazı'nda serbest geçişi ancak diplomatik bir anlaşmanın sağlayabileceğini söyledi.",
-"src": "GOV.UK",
-"url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
-},
-{
-"h": "Former miners get £1.2bn pension boost",
-"en": "Chancellor John Healey agreed to release a £1.2bn fund to the Mineworkers' Pension Scheme, calling it the end of a 'decades-long injustice'. Eligible former miners will get about £18 a week more from April, with extra payments backdated to November 2024, and more than 100,000 mineworkers and families could benefit.",
-"tr": "Maliye Bakanı John Healey, 1,2 milyar sterlinlik bir fonun Maden İşçileri Emeklilik Planı'na aktarılmasını kabul etti ve bunu 'onlarca yıllık bir adaletsizliğin' sonu olarak nitelendirdi. Hak sahibi eski madenciler nisandan itibaren haftada yaklaşık 18 sterlin fazla alacak, ek ödemeler Kasım 2024'e kadar geriye dönük yapılacak; 100.000'den fazla madenci ve ailesi yararlanabilir.",
+"h": "Zelensky arrives in Britain for talks with Burnham",
+"en": "Ukraine's President Volodymyr Zelensky landed at RAF Brize Norton in Oxfordshire, where Defence Secretary Wes Streeting met him and they visited Ukrainian pilots training with British, Canadian and US help. He is due to meet Prime Minister Andy Burnham at Downing Street on Monday. He will also attend a Crimea Platform summit of parliamentarians in London.",
+"tr": "Ukrayna Devlet Başkanı Volodimir Zelenski, Oxfordshire'daki RAF Brize Norton üssüne indi; burada onu Savunma Bakanı Wes Streeting karşıladı ve birlikte İngiltere, Kanada ve ABD desteğiyle eğitim alan Ukraynalı pilotları ziyaret ettiler. Zelenski'nin pazartesi günü Downing Street'te Başbakan Andy Burnham ile görüşmesi bekleniyor. Ayrıca Londra'da parlamenterlerin katıldığı bir Kırım Platformu zirvesine katılacak.",
 "src": "ITV News",
-"url": "https://www.itv.com/news/calendar/2026-12-04/ex-miners-to-receive-pension-boost-from-12bn-fund"
+"url": "https://www.itv.com/news/2026-12-06/zelenskyy-lands-in-uk-to-make-very-important-joint-decisions-with-britain"
 },
 {
-"h": "Three die in Channel crossings in two days",
-"en": "Kent Police said two men were found dead at Dover's Western Docks on Saturday after a small-boat crossing, a day after an 11-year-old girl died following an incident on another small boat. Small-boat arrivals in 2026 are down by more than a third, but at least 32 people have died trying to cross this year by AFP's count.",
-"tr": "Kent Polisi, cumartesi günü küçük bir tekneyle yapılan geçişin ardından Dover'daki Western Docks'ta iki adamın ölü bulunduğunu açıkladı; bir gün önce de 11 yaşında bir kız başka bir küçük teknedeki olayın ardından hayatını kaybetmişti. 2026'da küçük teknelerle gelenlerin sayısı üçte birden fazla düştü, ancak AFP'nin sayımına göre bu yıl geçmeye çalışırken en az 32 kişi öldü.",
-"src": "Arab News",
-"url": "https://www.arabnews.com/world/two-men-die-crossing-channel-in-small-boat-uk-police-3015398"
+"h": "Hospitals told to plan an end to corridor care",
+"en": "Health Secretary Yvette Cooper has told hospital bosses in England to draw up urgent plans by Christmas to stop treating patients in corridors, and the worst-performing trusts will be named in league tables. More than a third of trusts are expected to end corridor care in A&E by March 2027. The aim is to eliminate it from A&Es and wards by December 2028.",
+"tr": "Sağlık Bakanı Yvette Cooper, İngiltere'deki hastane yöneticilerinden hastaların koridorlarda tedavi edilmesine son vermek için Noel'e kadar acil planlar hazırlamalarını istedi; en kötü performans gösteren kurumlar sıralama tablolarında açıklanacak. Kurumların üçte birinden fazlasının Mart 2027'ye kadar acil servislerde koridor bakımına son vermesi bekleniyor. Hedef, Aralık 2028'e kadar acil servislerde ve servislerde koridor bakımını tamamen bitirmek.",
+"src": "ITV News",
+"url": "https://www.itv.com/news/2026-12-06/hospitals-given-deadline-to-end-corridor-care-after-itv-news-investigation"
 },
 {
-"h": "Shoppers urged to back Small Business Saturday",
-"en": "Small Business Saturday took place on 5 December, after Chancellor John Healey hosted nearly 100 small-business owners at 11 Downing Street to back the 'shop small' campaign. Research for the campaign found 82% of Britons think small-business owners deserve more support and recognition.",
-"tr": "Küçük İşletmeler Cumartesisi 5 Aralık'ta yapıldı; öncesinde Maliye Bakanı John Healey, 'küçükten alışveriş yap' kampanyasına destek için 11 Downing Street'te yaklaşık 100 küçük işletme sahibini ağırladı. Kampanya için yapılan araştırmaya göre Britanyalıların %82'si küçük işletme sahiplerinin daha fazla destek ve takdiri hak ettiğini düşünüyor.",
-"src": "Business Matters",
-"url": "https://bmmagazine.co.uk/in-business/healey-hosts-small-business-saturday-reception/"
+"h": "Temporary hiring falls at fastest pace in over a year",
+"en": "UK firms cut back on temporary staff in November at the fastest rate in more than a year, and permanent hiring fell for a second month, according to the KPMG and REC Report on Jobs. Recruiters blamed higher employment costs, energy bills and interest rates. London saw the steepest drop in temporary work, while the North of England was the only region where it rose.",
+"tr": "KPMG ve REC'in İstihdam Raporu'na göre İngiltere'deki şirketler kasım ayında geçici personel alımını bir yıldan uzun sürenin en hızlı temposuyla azalttı, kalıcı işe alımlar da üst üste ikinci ay düştü. İşe alım şirketleri bunu artan istihdam maliyetlerine, enerji faturalarına ve faiz oranlarına bağladı. Geçici işlerdeki en sert düşüş Londra'da görülürken, artış yaşanan tek bölge Kuzey İngiltere oldu.",
+"src": "City AM",
+"url": "https://www.cityam.com/temporary-hiring-falls-at-fastest-pace-in-a-year-as-rising-costs-hit-firms/"
 },
 {
-"h": "Science Museum plans big Star Wars 50th birthday",
-"en": "London's Science Museum will mark 50 years of Star Wars in 2027 with a free trail of props, including Darth Vader's helmet, running from 20 January to 31 August. Its IMAX screen will show the newly restored original film from 19 February.",
-"tr": "Londra'daki Bilim Müzesi, 2027'de Star Wars'un 50. yılını Darth Vader'ın kaskı dahil film aksesuarlarından oluşan ve 20 Ocak–31 Ağustos arasında sürecek ücretsiz bir rotayla kutlayacak. Müzenin IMAX salonu da yeniden restore edilen ilk filmi 19 Şubat'tan itibaren gösterecek.",
-"src": "Time Out",
-"url": "https://www.timeout.com/london/news/star-wars-50th-anniversary-science-museum-2027-120326"
+"h": "Suspicious package sent to Oxfordshire army barracks",
+"en": "A bomb disposal team was called to Vauxhall Barracks in Didcot, Oxfordshire, on Sunday after a suspicious package was sent there, and a 100-metre cordon was set up around the base. Thames Valley Police later said the package posed no further risk, and the Ministry of Defence said the area was safe. An investigation is continuing.",
+"tr": "Pazar günü Oxfordshire, Didcot'taki Vauxhall Kışlası'na şüpheli bir paket gönderilmesi üzerine bomba imha ekibi çağrıldı ve üssün çevresinde 100 metrelik bir güvenlik şeridi oluşturuldu. Thames Valley Polisi daha sonra paketin artık bir risk oluşturmadığını açıkladı, Savunma Bakanlığı da bölgenin güvenli olduğunu söyledi. Soruşturma sürüyor.",
+"src": "LBC",
+"url": "https://www.lbc.co.uk/article/evacuation-suspicious-package-vauxhall-barracks-5Hjdp6H_2/"
+},
+{
+"h": "Sunderland win the Tyne-Wear derby at Newcastle",
+"en": "Sunderland beat Newcastle 1-0 at St James' Park, with Trai Hume scoring a penalty in first-half stoppage time. Newcastle's Amar Dedic, who gave away the penalty, was sent off for a second yellow card just seconds after the restart. Newcastle have now gone 12 games without beating their north-east rivals.",
+"tr": "Sunderland, St James' Park'ta Newcastle'ı 1-0 yendi; golü ilk yarının uzatma dakikalarında Trai Hume penaltıdan attı. Penaltıya neden olan Newcastle'dan Amar Dedic, ikinci yarı başladıktan saniyeler sonra ikinci sarı karttan kırmızı kart gördü. Newcastle, kuzeydoğudaki rakibini artık 12 maçtır yenemiyor.",
+"src": "Sky Sports",
+"url": "https://www.skysports.com/football/news/13619705/newcastle-0-1-sunderland-trai-hume-penalty-extends-black-cats-unbeaten-tyne-wear-derby-run"
 }
 ]
 }
