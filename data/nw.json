@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 7 December 2026",
 "d": "2026-12-07",
+"day": "2026-12-08",
+"q": "What reason did Tesla's filing give for ending merger talks with SpaceX?",
+"o": [
+"Regulators blocked the deal",
+"The two companies could not agree on the terms, including valuation",
+"Elon Musk decided to step down from Tesla",
+"SpaceX chose to list on the stock market instead"
+],
+"a": 1,
+"en": "Tesla's filing said the two Musk-run companies could not agree on terms, with valuation one point of disagreement.",
+"tr": "Tesla'nın bildirimine göre Musk'ın yönettiği iki şirket şartlarda anlaşamadı; değerleme anlaşmazlık konularından biriydi.",
+"id": "1eftviu"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"q": "Roughly how large is the tropical marine forest mapped off Brazil's coast?",
+"o": [
+"At least 1,450 sq km",
+"At least 14,500 sq km",
+"At least 145,000 sq km",
+"At least 1.45 million sq km"
+],
+"a": 1,
+"en": "The forest covers at least 14,500 sq km, about 19 times the size of New York City, and may reach 20,000 sq km.",
+"tr": "Orman en az 14.500 kilometrekare, yani New York şehrinin yaklaşık 19 katı büyüklüğünde ve 20.000 kilometrekareye ulaşabilir.",
+"id": "qc9r2"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"q": "Which party's candidate are the SPD and Greens backing in Saxony-Anhalt to block the AfD?",
+"o": [
+"The Left",
+"The Free Democrats (FDP)",
+"The Christian Democrats (CDU)",
+"The Sahra Wagenknecht Alliance"
+],
+"a": 2,
+"en": "The SPD and Greens are backing the CDU's Tamara Zieschang against the AfD's Ulrich Siegmund.",
+"tr": "SPD ve Yeşiller, AfD'nin adayı Ulrich Siegmund'a karşı CDU'dan Tamara Zieschang'ı destekliyor.",
+"id": "gh0d29"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"q": "What is UNIFIL, which begins winding up at the end of December?",
+"o": [
+"An EU trade mission in Syria",
+"The UN peacekeeping force in southern Lebanon",
+"A NATO naval patrol in the Mediterranean",
+"A Red Cross aid convoy in Gaza"
+],
+"a": 1,
+"en": "UNIFIL is the UN peacekeeping force in southern Lebanon; aid groups fear a security vacuum when it leaves.",
+"tr": "UNIFIL, güney Lübnan'daki BM barış gücüdür; yardım kuruluşları ayrılmasıyla bir güvenlik boşluğu oluşmasından korkuyor.",
+"id": "rwa0yn"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"q": "Why did WHI Holdings call off what would have been Japan's biggest stock market listing of 2026?",
+"o": [
+"A cyberattack exposed client data at a subsidiary",
+"Its main investor pulled out",
+"Japan's stock market fell sharply",
+"Regulators found accounting errors"
+],
+"a": 0,
+"en": "A cyberattack on a subsidiary exposed salary and appraisal data at ten client companies, so the listing was scrapped.",
+"tr": "Bir bağlı şirkete yönelik siber saldırı on müşteri şirketin maaş ve değerlendirme verilerini açığa çıkardı, bu yüzden halka arz iptal edildi.",
+"id": "r74uyk"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"s": "uk",
+"q": "On what date will the UK's social media ban for under-16s come into force?",
+"o": [
+"1 January 2027",
+"7 May 2027",
+"26 May 2027",
+"1 September 2027"
+],
+"a": 2,
+"en": "The ban starts on 26 May 2027; Ofcom publishes the final list of affected platforms on 7 May.",
+"tr": "Yasak 26 Mayıs 2027'de başlıyor; Ofcom etkilenen platformların nihai listesini 7 Mayıs'ta yayımlayacak.",
+"id": "267rha"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"s": "uk",
+"q": "What did Andy Burnham announce the UK will send Ukraine from January 2027?",
+"o": [
+"Challenger tanks",
+"Typhoon fighter jets",
+"A new package of Storm Shadow cruise missiles",
+"Air-defence radar systems"
+],
+"a": 2,
+"en": "Burnham said Britain will deliver a significant new package of Storm Shadow cruise missiles from January.",
+"tr": "Burnham, İngiltere'nin ocaktan itibaren önemli bir yeni Storm Shadow seyir füzesi paketi teslim edeceğini söyledi.",
+"id": "1dicvsv"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"s": "uk",
+"q": "By how much did total UK retail sales grow year on year in November, according to the BRC and KPMG?",
+"o": [
+"0.6%",
+"1.4%",
+"2.6%",
+"4.1%"
+],
+"a": 0,
+"en": "Sales rose just 0.6%, below the 12-month average of 1.4%; food grew 2.6% while non-food fell 1.1%.",
+"tr": "Satışlar yalnızca yüzde 0,6 arttı ve 12 aylık ortalama olan yüzde 1,4'ün altında kaldı; gıda yüzde 2,6 artarken gıda dışı yüzde 1,1 düştü.",
+"id": "yknhlr"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"s": "uk",
+"q": "How many engineering and manufacturing apprenticeships a year have the government and industry pledged from 2030?",
+"o": [
+"4,500",
+"15,000",
+"45,000",
+"450,000"
+],
+"a": 2,
+"en": "The plan promises 45,000 apprenticeships a year from 2030 for under-25s, plus at least 50,000 work experience places.",
+"tr": "Plan, 2030'dan itibaren 25 yaş altındakiler için yılda 45.000 çıraklık ve en az 50.000 iş deneyimi imkânı vaat ediyor.",
+"id": "10ee3oz"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-08",
+"s": "uk",
+"q": "Which event is pictured on this year's Christmas card from the King and Queen?",
+"o": [
+"The State Opening of Parliament",
+"Trooping the Colour",
+"The Chelsea Flower Show",
+"Royal Ascot"
+],
+"a": 1,
+"en": "The card shows the couple on the Buckingham Palace balcony during Trooping the Colour in June.",
+"tr": "Kartta çift, haziran ayındaki Trooping the Colour töreni sırasında Buckingham Sarayı balkonunda görülüyor.",
+"id": "1f5rw8b"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
 "day": "2026-12-07",
 "q": "How long does Gadi Eisenkot have to win a Knesset confidence vote for his new government?",
 "o": [
