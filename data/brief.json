@@ -1,76 +1,77 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "items": [
   {
-   "h": "AfD wins its first German state premiership",
-   "en": "Ulrich Siegmund of the far-right AfD has been elected premier of Saxony-Anhalt, winning 44 votes in a secret ballot in the 83-seat state parliament. It is the first time a far-right politician has led a German state government since the Second World War, and Chancellor Friedrich Merz called it a historic turning point.",
-   "tr": "Aşırı sağcı AfD'den Ulrich Siegmund, 83 sandalyeli eyalet meclisindeki gizli oylamada 44 oy alarak Saksonya-Anhalt başbakanı seçildi. İkinci Dünya Savaşı'ndan bu yana ilk kez aşırı sağcı bir politikacı bir Alman eyalet hükümetinin başına geçiyor; Başbakan Friedrich Merz bunu tarihi bir dönüm noktası olarak nitelendirdi.",
-   "src": "RTÉ News",
-   "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
+   "h": "US Federal Reserve raises rates again",
+   "en": "The Federal Reserve raised its key interest rate by a quarter of a percentage point to a range of 4% to 4.25%, its second increase this year. All 12 voting members backed the move, saying the economy is growing strongly but inflation remains too high compared with the 2% goal.",
+   "tr": "ABD Merkez Bankası (Fed), politika faizini çeyrek puan artırarak %4–4,25 aralığına çıkardı; bu, bu yılki ikinci artış oldu. Oy kullanan 12 üyenin tamamı karara destek verdi; ekonominin güçlü büyüdüğünü ancak enflasyonun %2 hedefinin hâlâ üzerinde olduğunu belirttiler.",
+   "src": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   {
-   "h": "Airline profits set to shrink again in 2027",
-   "en": "The airline industry body IATA expects global airline net profit to fall to $13.9 billion in 2027, from $21.6 billion this year, as a record fuel bill eats into margins. Revenue is forecast to hit a record $1.315 trillion, but costs are rising faster, leaving a net margin of just 1.1%.",
-   "tr": "Havayolu sektör kuruluşu IATA, rekor yakıt faturası kâr marjlarını aşındırırken küresel havayolu net kârının bu yılki 21,6 milyar dolardan 2027'de 13,9 milyar dolara düşmesini bekliyor. Gelirin rekor seviyede 1,315 trilyon dolara ulaşması öngörülüyor, ancak maliyetler daha hızlı arttığı için net kâr marjı yalnızca %1,1'de kalıyor.",
-   "src": "IATA",
-   "url": "https://www.iata.org/en/pressroom/2026-releases/08-12-airline-margins-will-be-squeezed-in-2027/"
+   "h": "Houthi strike damages Riyadh's Kingdom Tower",
+   "en": "Thirteen people were injured when a projectile hit a tower in Riyadh early on Wednesday, damaging the landmark Kingdom Tower; the Saudi-led coalition said it intercepted two ballistic missiles. Yemen's Houthis said they had targeted the tower, and it was the sixth strike on a tall building in the Saudi capital since November.",
+   "tr": "Çarşamba sabaha karşı Riyad'da bir kuleye isabet eden mermi 13 kişiyi yaraladı ve simge yapı Kingdom Tower'a zarar verdi; Suudi liderliğindeki koalisyon iki balistik füzeyi önlediğini açıkladı. Yemen'deki Husiler kuleyi hedef aldıklarını söyledi; bu, Kasım'dan bu yana Suudi başkentinde yüksek bir binaya yapılan altıncı saldırı oldu.",
+   "src": "The Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/article-917640"
   },
   {
-   "h": "NASA shows first pictures from the Roman telescope",
-   "en": "NASA has released the first seven images from its Nancy Grace Roman Space Telescope, which launched in August and should begin full science work by 1 January 2027. Roman can map huge areas of sky quickly: one mosaic of the Carina Nebula took nine hours, a job that would have taken earlier telescopes more than a month.",
-   "tr": "NASA, Ağustos'ta fırlatılan ve 1 Ocak 2027'ye kadar tam bilimsel çalışmaya başlaması beklenen Nancy Grace Roman Uzay Teleskobu'nun ilk yedi görüntüsünü yayımladı. Roman gökyüzünün geniş bölgelerini hızla haritalayabiliyor: Karina Bulutsusu'nun bir mozaiği dokuz saat sürdü; önceki teleskoplar bu işi bir aydan uzun sürede yapabilirdi.",
-   "src": "NASA",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+   "h": "Nvidia cuts Jensen Huang's salary to $1",
+   "en": "Nvidia says chief executive Jensen Huang will take a base salary of just $1 a year, with no cash bonuses or new share awards, until at least 2028. Huang resigned in November and was reinstated 11 days later; the company says he gave up about $189 million in unvested shares when he stepped down.",
+   "tr": "Nvidia, CEO Jensen Huang'ın en az 2028'e kadar yılda yalnızca 1 dolar temel maaş alacağını, nakit prim ya da yeni hisse ödülü almayacağını açıkladı. Huang Kasım'da istifa etmiş ve 11 gün sonra görevine geri dönmüştü; şirkete göre istifa ettiğinde henüz hak edilmemiş yaklaşık 189 milyon dolarlık hisseden vazgeçti.",
+   "src": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026"
   },
   {
-   "h": "Brazil proposes a tax on Big Tech",
-   "en": "Brazil's government has proposed a levy on large technology companies operating in the country, even if they are based abroad, expected to raise about 18 billion reais ($3.2bn). It is part of a wider fiscal package that also includes higher taxes on banks and a cap on federal spending growth.",
-   "tr": "Brezilya hükümeti, merkezi yurt dışında olsa bile ülkede faaliyet gösteren büyük teknoloji şirketlerine yaklaşık 18 milyar real (3,2 milyar dolar) gelir getirmesi beklenen bir vergi önerdi. Öneri, bankalara daha yüksek vergiler ve federal harcama artışına bir üst sınır da içeren daha geniş bir mali paketin parçası.",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
+   "h": "Ignazio Cassis elected Swiss president for 2027",
+   "en": "Switzerland's parliament elected Foreign Minister Ignazio Cassis as the country's president for 2027 with 155 votes. The largely ceremonial post rotates each year among the seven members of the Federal Council, and Cassis, who also held it in 2022, takes over from Guy Parmelin on 1 January.",
+   "tr": "İsviçre parlamentosu, Dışişleri Bakanı Ignazio Cassis'i 155 oyla 2027 yılı için ülkenin cumhurbaşkanı seçti. Büyük ölçüde törensel olan bu görev her yıl Federal Konsey'in yedi üyesi arasında dönüşümlü olarak el değiştiriyor; görevi 2022'de de üstlenmiş olan Cassis, 1 Ocak'ta Guy Parmelin'in yerini alacak.",
+   "src": "eNCA (AFP)",
+   "url": "https://www.enca.com/news/cassis-elected-swiss-president"
   },
   {
-   "h": "Dark Side of the Moon reaches 1,000 chart weeks",
-   "en": "Pink Floyd's 1973 album The Dark Side of the Moon has become the first album to spend 1,000 weeks on the US Billboard 200 chart. Its nearest rivals are Bob Marley and the Wailers' Legend, with 968 weeks, and Journey's Greatest Hits, with 938.",
-   "tr": "Pink Floyd'un 1973 tarihli albümü The Dark Side of the Moon, ABD Billboard 200 listesinde 1.000 hafta geçiren ilk albüm oldu. En yakın rakipleri 968 haftayla Bob Marley and the Wailers'ın Legend albümü ve 938 haftayla Journey'nin Greatest Hits albümü.",
-   "src": "Anadolu Agency",
-   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
+   "h": "Christian Eriksen retires from football at 34",
+   "en": "Denmark's Christian Eriksen, his country's most-capped men's player with 151 appearances, has retired at 34. He survived a cardiac arrest at Euro 2020 and collapsed again during a friendly in June, but said no doctor had told him to stop; the decision was his own.",
+   "tr": "151 maçla Danimarka erkek milli takımının en çok forma giyen oyuncusu olan Christian Eriksen, 34 yaşında futbolu bıraktı. Euro 2020'de kalp durmasından kurtulan ve Haziran'daki bir hazırlık maçında yeniden yere yığılan Eriksen, hiçbir doktorun ona bırakmasını söylemediğini, kararın kendisine ait olduğunu belirtti.",
+   "src": "RTÉ",
+   "url": "https://www.rte.ie/sport/soccer/2026/1209/1602296-eriksen-retires-from-football-aged-34/"
   }
  ],
  "uk": [
   {
-   "h": "MPs approve £3bn first phase of Parliament repairs",
-   "en": "MPs voted 324 to 112 to spend £3bn over seven years on the first stage of restoring the crumbling Palace of Westminster, starting with temporary homes for both Houses. A final choice between moving both Houses out or only the Lords is not due until 2030, and the full bill could run into tens of billions.",
-   "tr": "Milletvekilleri, çökmekte olan Westminster Sarayı'nın restorasyonunun ilk aşaması için yedi yılda 3 milyar sterlin harcanmasını 324'e karşı 112 oyla onayladı; işe her iki Meclis için geçici binalarla başlanacak. İki Meclisin de taşınması ile yalnızca Lordlar Kamarası'nın taşınması arasındaki nihai seçim 2030'dan önce yapılmayacak ve toplam fatura on milyarlarca sterline ulaşabilir.",
-   "src": "AP",
-   "url": "https://www.dtnext.in/news/world/lawmakers-vote-to-spend-billions-and-years-fixing-britains-crumbling-parliament"
-  },
-  {
-   "h": "Council shake-up has already cost at least £41m",
-   "en": "A BBC investigation found English councils have spent at least £41m preparing for the reorganisation of local government, with plans in 13 areas now paused. Councils say the delays are holding up decisions on things like depots and road schemes; a ruling on the paused plans is expected early next year.",
-   "tr": "BBC'nin araştırmasına göre İngiltere'deki belediyeler yerel yönetim yeniden yapılanmasına hazırlık için en az 41 milyon sterlin harcadı ve 13 bölgedeki planlar şu anda askıya alınmış durumda. Belediyeler gecikmelerin depo ve yol projeleri gibi kararları geciktirdiğini söylüyor; askıdaki planlarla ilgili kararın gelecek yılın başında açıklanması bekleniyor.",
-   "src": "BBC",
-   "url": "https://www.bbc.com/news/articles/cxvg2r6r9jgvo"
-  },
-  {
-   "h": "GTA VI lifts card spending, but not past inflation",
-   "en": "Barclays says UK card spending rose 2.6% year on year in November, the fastest pace since April 2025 but still below inflation of 3.6%. Spending on digital content and subscriptions jumped 14.3%, a five-year high, after the release of Grand Theft Auto VI.",
-   "tr": "Barclays'e göre İngiltere'de kartlı harcamalar Kasım'da yıllık %2,6 arttı; bu Nisan 2025'ten bu yana en hızlı artış, ancak hâlâ %3,6'lık enflasyonun altında. Grand Theft Auto VI'nın çıkışının ardından dijital içerik ve aboneliklere yapılan harcama %14,3 artarak beş yılın en yüksek seviyesine ulaştı.",
-   "src": "Reuters"
-  },
-  {
-   "h": "Blocked ditch caused the Shap train derailment",
-   "en": "Rail accident investigators say a blocked drainage ditch let rainwater wash a cutting slope onto the West Coast Main Line near Shap in Cumbria, where a Glasgow–London train hit the debris at 83mph and derailed in November 2025. Network Rail had identified the risk, but the work to fix it had not started; five people suffered minor injuries.",
-   "tr": "Demiryolu kaza müfettişlerine göre tıkalı bir drenaj hendeği, yağmur suyunun Cumbria'daki Shap yakınlarında bir yarma şevini Batı Kıyısı Ana Hattı'na sürüklemesine yol açtı; Kasım 2025'te Glasgow–Londra treni enkaza saatte 83 milde çarparak raydan çıktı. Network Rail riski tespit etmişti, ancak düzeltme çalışmaları başlamamıştı; beş kişi hafif yaralandı.",
-   "src": "GOV.UK (RAIB)",
-   "url": "https://www.gov.uk/raib-reports/report-15-slash-2026-derailment-of-a-passenger-train-at-shap"
-  },
-  {
-   "h": "Banksy honours Sir Michael Caine in Whitehall",
-   "en": "Banksy has painted a tribute to the late actor Sir Michael Caine on a wall in Whitehall, adding a nose and a smile beneath two CCTV cameras so that the cameras become his eyes. Caine, born Maurice Micklewhite in south London, won two Oscars and made more than 160 films.",
-   "tr": "Banksy, merhum aktör Sir Michael Caine için Whitehall'daki bir duvara bir saygı eseri yaptı: iki güvenlik kamerasının altına bir burun ve bir gülümseme ekleyerek kameraları onun gözlerine dönüştürdü. Güney Londra'da Maurice Micklewhite adıyla doğan Caine iki Oscar kazanmış ve 160'tan fazla filmde rol almıştı.",
+   "h": "Burnham promises 'fair deal' on BBC licence fee",
+   "en": "At Prime Minister's Questions, Andy Burnham said the licence fee model is unfair because about 80% of people pay it while 95% use BBC services, and promised a fair deal in plans due next week. He did not rule out a flat household levy, which Kemi Badenoch called a 'poll tax'; a Conservative motion on BBC funding was defeated by 289 votes to 95.",
+   "tr": "Başbakanın Soru Saati'nde Andy Burnham, halkın yaklaşık %80'i lisans ücretini öderken %95'inin BBC hizmetlerini kullandığını, bu yüzden mevcut modelin adil olmadığını söyledi ve gelecek hafta açıklanacak planlarda adil bir düzenleme sözü verdi. Kemi Badenoch'un 'kelle vergisi' dediği sabit hane harcını ise dışlamadı; BBC finansmanına ilişkin Muhafazakâr önerge 95'e karşı 289 oyla reddedildi.",
    "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-07/banksy-pays-tribute-to-sir-michael-caine-with-artwork-on-london-wall"
+   "url": "https://www.itv.com/news/2026-12-09/burnham-promises-fair-deal-on-bbc-licence-fee-but-declines-to-rule-out-poll-tax"
+  },
+  {
+   "h": "Government launches National Cyber Action Plan",
+   "en": "The government has published a National Cyber Action Plan with more than 40 measures, including a ban on public sector bodies and critical national infrastructure paying ransomware demands. It also plans to reform the Computer Misuse Act, create a new Cyber Risk Order and spend £2.5bn over four years on defence cyber capabilities.",
+   "tr": "Hükümet, kamu kurumlarının ve kritik ulusal altyapı sağlayıcılarının fidye yazılımı taleplerini ödemesini yasaklayan düzenleme dahil 40'tan fazla önlem içeren Ulusal Siber Eylem Planı'nı yayımladı. Plan ayrıca Bilgisayar Kötüye Kullanım Yasası'nda reformu, yeni bir Siber Risk Kararı'nı ve savunma siber yetenekleri için dört yılda 2,5 milyar sterlin harcamayı öngörüyor.",
+   "src": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan"
+  },
+  {
+   "h": "Surveyors report widest house price falls since 2023",
+   "en": "A net 41% of property surveyors reported falling house prices in November, up from 37% in October and the weakest reading since October 2023, according to the RICS survey. Buyer enquiries fell for a third month in a row, and surveyors expect sales to weaken further over the next three months.",
+   "tr": "RICS anketine göre emlak ekspertizcilerinin net %41'i Kasım'da konut fiyatlarının düştüğünü bildirdi; bu oran Ekim'de %37'ydi ve Ekim 2023'ten bu yana en zayıf sonuç oldu. Alıcı talepleri üst üste üçüncü ay geriledi ve ekspertizciler önümüzdeki üç ayda satışların daha da zayıflamasını bekliyor.",
+   "src": "The Irish News (PA)",
+   "url": "https://www.irishnews.com/news/uk/downward-pressure-on-house-prices-as-surveyors-record-weakest-reading-since-2023-ACXC5NKQ6VMMXD44EDB52JEKXM/"
+  },
+  {
+   "h": "Senior doctors in Scotland to strike in January",
+   "en": "Consultants and specialist (SAS) doctors in Scotland will strike on 27 and 28 January after 79.7% of consultants and 86.1% of SAS doctors voted for action over pay and conditions. Health Secretary Angela Constance said she was disappointed, pointed to a 3.5% pay rise and urged the BMA to call off the strike.",
+   "tr": "İskoçya'da uzman hekimler (konsültanlar) ve SAS doktorları, konsültanların %79,7'si ve SAS doktorlarının %86,1'inin maaş ve çalışma koşulları nedeniyle eylem yönünde oy vermesinin ardından 27 ve 28 Ocak'ta greve gidecek. Sağlık Bakanı Angela Constance hayal kırıklığına uğradığını söyledi, %3,5'lik maaş artışını hatırlattı ve BMA'yı grevi iptal etmeye çağırdı.",
+   "src": "STV News",
+   "url": "https://news.stv.tv/scotland/senior-doctors-in-scotland-to-strike-in-january-following-decisive-vote"
+  },
+  {
+   "h": "Real Madrid beat Arsenal 4-2 at the Emirates",
+   "en": "Kylian Mbappé scored twice as Real Madrid won 4-2 at Arsenal in the Champions League, with Jude Bellingham adding a stoppage-time goal before half-time. Madrid have won all six league-phase games and secured a last-16 place, while Arsenal sit ninth and could need a play-off.",
+   "tr": "Kylian Mbappé'nin iki gol attığı maçta Real Madrid, Şampiyonlar Ligi'nde Arsenal'i deplasmanda 4-2 yendi; Jude Bellingham da ilk yarının uzatma dakikalarında bir gol ekledi. Madrid lig aşamasındaki altı maçın hepsini kazanarak son 16'ya kalırken, dokuzuncu sıradaki Arsenal'in play-off oynaması gerekebilir.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401915367"
   }
  ]
 }

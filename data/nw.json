@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 7 December 2026",
 "d": "2026-12-07",
+"day": "2026-12-10",
+"q": "What new range did the US Federal Reserve set for its key interest rate?",
+"o": [
+"3.5%–3.75%",
+"3.75%–4%",
+"4%–4.25%",
+"4.5%–4.75%"
+],
+"a": 2,
+"en": "The Fed raised rates by a quarter point to 4%–4.25%, its second rise this year, in a 12-0 vote.",
+"tr": "Fed faizi çeyrek puan artırarak %4–4,25'e çıkardı; bu yılki ikinci artış 12-0 oyla kararlaştırıldı.",
+"id": "wzv0nl"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "How many people were injured when a projectile hit a tower in Riyadh this week?",
+"o": [
+"3",
+"13",
+"30",
+"130"
+],
+"a": 1,
+"en": "Saudi civil defence said 13 people were injured; the landmark Kingdom Tower was damaged.",
+"tr": "Suudi sivil savunması 13 kişinin yaralandığını açıkladı; simge yapı Kingdom Tower hasar gördü.",
+"id": "czi8ri"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "What annual base salary will Nvidia's Jensen Huang take until at least 2028?",
+"o": [
+"$1",
+"$1,000",
+"$150,000",
+"$1.5 million"
+],
+"a": 0,
+"en": "Huang will take $1 a year with no cash bonuses or new share awards; his previous target base salary was $1.5 million.",
+"tr": "Huang, nakit prim ya da yeni hisse ödülü olmadan yılda 1 dolar alacak; önceki hedef temel maaşı 1,5 milyon dolardı.",
+"id": "1181rcv"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "Ignazio Cassis, elected Swiss president for 2027, currently serves as which minister?",
+"o": [
+"Finance minister",
+"Economy minister",
+"Defence minister",
+"Foreign minister"
+],
+"a": 3,
+"en": "Cassis is Switzerland's foreign minister; the one-year presidency rotates among the seven Federal Council members.",
+"tr": "Cassis İsviçre'nin dışişleri bakanı; bir yıllık cumhurbaşkanlığı Federal Konsey'in yedi üyesi arasında dönüşümlü olarak el değiştiriyor.",
+"id": "1xa3syr"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "What record does Christian Eriksen, who has just retired, hold?",
+"o": [
+"Denmark's record goalscorer",
+"Denmark's most-capped men's player",
+"Most Premier League assists",
+"Youngest Ajax captain"
+],
+"a": 1,
+"en": "Eriksen won 151 caps, more than any other Danish men's international, and scored 46 goals.",
+"tr": "Eriksen 151 kez milli forma giyerek Danimarka erkek futbolunda rekor kırdı ve 46 gol attı.",
+"id": "1h0r6i1"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "Why did Andy Burnham call the current BBC licence fee model unfair?",
+"o": [
+"It costs more than most streaming services",
+"About 80% pay it but 95% use the BBC",
+"Pensioners pay a higher rate than others",
+"Viewers in Scotland do not have to pay"
+],
+"a": 1,
+"en": "Burnham said around 80% of people pay the fee while 95% use BBC services; plans are due next week.",
+"tr": "Burnham, halkın yaklaşık %80'inin ücreti ödediğini ancak %95'inin BBC hizmetlerini kullandığını söyledi; planlar gelecek hafta açıklanacak.",
+"s": "uk",
+"id": "19nlfu5"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "Under the new National Cyber Action Plan, who will be banned from paying ransomware demands?",
+"o": [
+"All UK businesses of any size",
+"Banks and insurance companies only",
+"Public sector and critical infrastructure",
+"Small and medium-sized firms only"
+],
+"a": 2,
+"en": "The plan bans public sector organisations and critical national infrastructure from paying ransoms, alongside mandatory reporting for medium and large firms.",
+"tr": "Plan, kamu kurumlarının ve kritik ulusal altyapının fidye ödemesini yasaklıyor; orta ve büyük şirketler için de bildirim zorunluluğu getiriyor.",
+"s": "uk",
+"id": "15xeqq8"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "What share of surveyors reported falling house prices in November, according to RICS?",
+"o": [
+"A net 14%",
+"A net 29%",
+"A net 41%",
+"A net 60%"
+],
+"a": 2,
+"en": "A net 41% reported falls, up from 37% in October and the weakest reading since October 2023.",
+"tr": "Net %41 düşüş bildirdi; bu oran Ekim'de %37'ydi ve Ekim 2023'ten beri en zayıf sonuç.",
+"s": "uk",
+"id": "1xva85o"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "When will senior doctors in Scotland strike?",
+"o": [
+"23–24 December",
+"1–2 January",
+"27–28 January",
+"15–16 February"
+],
+"a": 2,
+"en": "Consultants and SAS doctors will strike on 27 and 28 January in a dispute over pay and conditions.",
+"tr": "Konsültanlar ve SAS doktorları maaş ve çalışma koşulları anlaşmazlığı nedeniyle 27 ve 28 Ocak'ta greve gidecek.",
+"s": "uk",
+"id": "fukqyc"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-10",
+"q": "Who scored twice for Real Madrid in their 4-2 win at Arsenal?",
+"o": [
+"Jude Bellingham",
+"Vinícius Júnior",
+"Kylian Mbappé",
+"Viktor Gyökeres"
+],
+"a": 2,
+"en": "Mbappé scored twice; Diomande and Bellingham also scored, while Ødegaard and Gyökeres replied for Arsenal.",
+"tr": "Mbappé iki gol attı; Diomande ve Bellingham da skora katkı yaptı, Arsenal'in gollerini Ødegaard ve Gyökeres attı.",
+"s": "uk",
+"id": "1ftk0ti"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
 "day": "2026-12-09",
 "q": "How many votes did Ulrich Siegmund win to become premier of Saxony-Anhalt?",
 "o": [
