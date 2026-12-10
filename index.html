@@ -1723,6 +1723,8 @@ function dilemmaList(){
   paint(head('Dilemmas')+`<main class="wrap">${compassCard(false)}<p class="note" style="margin:14px 0 10px">${Object.keys(S.dl.ans).length} of ${DL.length} answered. There are no wrong answers.</p><div class="qgrid">${(td?[td,...DL.filter(x=>x!==td)]:DL).map(d=>{const a=S.dl.ans[d.id],isT=td&&td.id===d.id;return qcard({c:GCOL.dl,ico:'dl',name:esc(d.title),sub:a!=null?'You chose: '+esc(d.o[a].t):'Not answered yet',act:'o',arg:d.id,foot:`<em>${isT?'Today'+(a!=null?' ✓':''):a!=null?'✓':'New'}</em>`})}).join('')}</div></main>`);
   UP=thinkTab;H={o:id=>dilemmaView(id)};
 }
+/* Stable option order for Behind the news questions: mixed, but the same every time the piece is opened */
+const bnOrd=(key,n)=>{let h=0;for(const ch of String(key))h=(h*31+ch.charCodeAt(0))>>>0;const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){h=(Math.imul(h,1103515245)+12345)>>>0;const j=(h>>>16)%(i+1);[o[i],o[j]]=[o[j],o[i]]}return o};
 function riddleView(i,flow){
   stopTimers();if(!RD.length)return thinkTab();
   if(i==null){i=RD.findIndex(r=>S.rd[r.id]==null);if(i<0)i=0}
@@ -1855,7 +1857,7 @@ function bnView(id){
     <section class="fact twist"><p class="tag">In the news</p>${exp(esc(b.hook.en),esc(b.hook.tr))}</section>
     ${b.p.map(p=>`<div class="bnp">${exp(esc(p[0]),esc(p[1]))}</div>`).join('')}
     <h3 class="gh">Check your understanding</h3>
-    ${b.qs.map((q,qi)=>{const a=r.a[qi];return `<section class="fact"><p class="bnq">${qi+1}. ${esc(q.q)}</p><div class="opts">${q.o.map((o,oi)=>`<button class="opt${a==null?'':oi===q.a?' ok':oi===a?' bad':' dim'}" data-act="a" data-arg="${qi}:${oi}"${a==null?'':' disabled'}>${esc(o)}</button>`).join('')}</div>${a==null?'':exp(esc(q.en),esc(q.tr))}</section>`}).join('')}
+    ${b.qs.map((q,qi)=>{const a=r.a[qi];return `<section class="fact"><p class="bnq">${qi+1}. ${esc(q.q)}</p><div class="opts">${bnOrd(b.id+qi,q.o.length).map(oi=>{const o=q.o[oi];return `<button class="opt${a==null?'':oi===q.a?' ok':oi===a?' bad':' dim'}" data-act="a" data-arg="${qi}:${oi}"${a==null?'':' disabled'}>${esc(o)}</button>`}).join('')}</div>${a==null?'':exp(esc(q.en),esc(q.tr))}</section>`}).join('')}
     ${r.done?`<p class="note" style="text-align:center">You got ${r.s} of ${b.qs.length}.</p>`:''}
     <div class="row"><button class="btn ghost" data-act="list">All pieces</button><button class="btn ghost" data-act="home">Done</button></div></main>`);
     app.scrollTop=y;UP=bnList};
