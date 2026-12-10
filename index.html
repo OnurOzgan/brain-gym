@@ -352,7 +352,8 @@ button.wrong,.sc.wrong,.mc.wrong,.ng.wrong,.ec.wrong{background:#e5484d!importan
 .ec.gv{background:#2d323b;border-color:transparent}.ec.gv .eui{opacity:.92}.ec .eui{width:76%;height:76%}
 .ec.bad{box-shadow:inset 0 0 0 2px #e5484d}
 .ec.hp{box-shadow:inset 0 0 0 2px rgba(255,179,92,.75)}.ec.hn{box-shadow:inset 0 0 0 3px #ffb35c}[data-theme=light] .ec.hp{box-shadow:inset 0 0 0 2px rgba(178,106,0,.6)}[data-theme=light] .ec.hn{box-shadow:inset 0 0 0 3px #b26a00}
-.sc.hp,.ng.hp{box-shadow:inset 0 0 0 2px rgba(255,179,92,.7)}.sc.hn,.ng.hn{box-shadow:inset 0 0 0 3px #ffb35c}[data-theme=light] .sc.hp,[data-theme=light] .ng.hp{box-shadow:inset 0 0 0 2px rgba(178,106,0,.55)}[data-theme=light] .sc.hn,[data-theme=light] .ng.hn{box-shadow:inset 0 0 0 3px #b26a00}.mc.hp{outline:2px dashed var(--ink);outline-offset:-3px}.mc.hn{outline:3px solid var(--ink);outline-offset:-3px;z-index:1}.ehint{margin:2px 0 8px}.ehint .exp p{font-size:14px;line-height:1.45}.ehint .exp{padding-bottom:10px}
+.sc.hp,.ng.hp{box-shadow:inset 0 0 0 2px rgba(255,179,92,.7)}.sc.hn,.ng.hn{box-shadow:inset 0 0 0 3px #ffb35c}[data-theme=light] .sc.hp,[data-theme=light] .ng.hp{box-shadow:inset 0 0 0 2px rgba(178,106,0,.55)}[data-theme=light] .sc.hn,[data-theme=light] .ng.hn{box-shadow:inset 0 0 0 3px #b26a00}.mc.hp{outline:2px dashed var(--ink);outline-offset:-3px}.mc.hn{outline:3px solid var(--ink);outline-offset:-3px;z-index:1}.twopts{display:grid;gap:8px;margin-top:10px}
+.ehint{margin:2px 0 8px}.ehint .exp p{font-size:14px;line-height:1.45}.ehint .exp{padding-bottom:10px}
 
 .egrid.solved{width:min(100%,280px)!important;gap:2px}.egrid.solved .ec{border-radius:5px}
 .emode{grid-template-columns:1fr 1fr;width:min(100%,420px);margin:4px auto 8px;padding:3px}.emode button{min-height:36px;font-size:13px}
@@ -1696,6 +1697,10 @@ const dtRiddle=()=>{const t=today();if(S.dtr[t]==null){let i=RD.findIndex(r=>S.r
 const dtState=()=>{const t=today(),d=todayDL(),ri=dtRiddle(),r=RD[ri];return{d,r,ri,dDone:!!d&&S.dl.ans[d.id]!=null,rDone:!!r&&S.rd[r.id]!=null&&S.dtr[t]!=null&&!!S.dtd[t+'r'],done:!!S.dt[t]}};
 function dailyThink(){const st=dtState();if(st.done||!st.d)return thinkTab();if(!st.dDone)return dilemmaView(st.d.id,true);return riddleView(st.ri,true)}
 function finishDT(){const t=today();if(!S.dt[t]){S.dt[t]=1;save();didAct()}thinkTab();overlay('Daily Think done','A dilemma weighed and a riddle cracked — that’s today’s thinking done. See you tomorrow.',[['Nice',()=>{}]])}
+/* Twist answers: each twist can have its own options; older twists fall back to changed / held */
+const twHTML=(d,id)=>{const to=d.tw.o,pick=S.dl.to&&S.dl.to[id],done=pick!=null&&!!to&&!!to[pick];
+  if(to)return `<div class="twopts">${to.map((o,i)=>`<button class="opt dlo${done?(i===pick?' pick':' dim'):''}" data-act="tw" data-arg="${i}"${done?' disabled':''}>${esc(o.t)}${(t=>t?`<small class="dltr hx"${S.opt.tr?'':' hidden'}>${esc(t)}</small>`:'')(HT(o.t,o.tr))}</button>`).join('')}</div>`;
+  return S.dl.tw[id]==null?`<div class="row" style="margin-top:6px"><button class="btn ghost" data-act="tw" data-arg="1">It changes my mind</button><button class="btn ghost" data-act="tw" data-arg="0">Same answer</button></div>`:`<p class="note">${S.dl.tw[id]?'The twist changed your mind.':'You held your position.'}</p>`};
 function dilemmaView(id,flow){
   const d=DL.find(x=>x.id===id);if(!d)return thinkTab();stopTimers();
   const a=S.dl.ans[id],done=a!=null,isToday=todayDL()&&todayDL().id===id;
@@ -1703,13 +1708,13 @@ function dilemmaView(id,flow){
   const nextBtn=flow?`<button class="btn" data-act="tord">Next: riddle ›</button>`:`<button class="btn" data-act="nextd">${DL.some(x=>S.dl.ans[x.id]==null&&x.id!==id)?'Next dilemma':'All dilemmas'}</button>`;
   const after=done?`<section class="fact"><p class="tag">What others choose</p>${d.poll?exp(esc(d.poll.en),esc(d.poll.tr)):exp('There’s no right answer here — thoughtful people disagree. Here are the main ways of looking at it.','Burada doğru bir cevap yok; düşünceli insanlar farklı sonuçlara varıyor. İşte bakmanın başlıca yolları.')}</section>
     <h3 class="gh">Perspectives</h3>${d.p.map(p=>`<section class="fact pers"><p class="tag">${esc(p[0])}</p>${exp(esc(p[2]),esc(p[3]))}</section>`).join('')}
-    <section class="fact twist"><p class="tag">Twist</p>${exp(esc(d.tw.en),esc(d.tw.tr))}${S.dl.tw[id]==null?`<div class="row" style="margin-top:6px"><button class="btn ghost" data-act="tw" data-arg="1">It changes my mind</button><button class="btn ghost" data-act="tw" data-arg="0">Same answer</button></div>`:`<p class="note">${S.dl.tw[id]?'The twist changed your mind.':'You held your position.'}</p>`}</section>
+    <section class="fact twist"><p class="tag">Twist</p>${exp(esc(d.tw.en),esc(d.tw.tr))}${twHTML(d,id)}</section>
     ${compassCard(true)}
     <div class="row">${nextBtn}<button class="btn ghost" data-act="home">${flow?'Later':'Done'}</button></div>`:'';
   paint(head(flow?'Daily Think · 1/2':isToday?'Today’s dilemma':'Dilemma')+`<main class="wrap"><h2 class="big" style="margin-bottom:8px">${esc(d.title)}</h2>${exp(esc(d.s.en),esc(d.s.tr))}<div class="opts" style="margin-top:12px">${opts}</div>${after}</main>`);
   UP=flow?thinkTab:dilemmaList;
   H={pick:i=>{S.dl.ans[id]=+i;save();dilemmaView(id,flow);setTimeout(()=>{const f=app.querySelector('.fact');if(f)f.scrollIntoView({behavior:'smooth',block:'start'})},60)},
-    tw:v=>{S.dl.tw[id]=+v;save();const y=app.scrollTop;dilemmaView(id,flow);app.scrollTop=y},
+    tw:v=>{const to=d.tw.o;if(to){const o=to[+v];if(!o)return;(S.dl.to=S.dl.to||{})[id]=+v;if(o.ch!=null)S.dl.tw[id]=o.ch;else delete S.dl.tw[id]}else S.dl.tw[id]=+v;save();const y=app.scrollTop;dilemmaView(id,flow);app.scrollTop=y},
     tord:()=>riddleView(dtRiddle(),true),
     nextd:()=>{const n=DL.find(x=>S.dl.ans[x.id]==null&&x.id!==id);n?dilemmaView(n.id):dilemmaList()}};
 }

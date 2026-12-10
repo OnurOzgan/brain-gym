@@ -50,7 +50,21 @@
 ],
 "tw": {
 "en": "Now there is no lever. You are on a footbridge above the track, next to a very large stranger. Pushing him off would stop the trolley and save the five. Far fewer people say they would push. Same numbers — so why does it feel so different?",
-"tr": "Bu kez kol yok. Rayın üstündeki bir yaya köprüsündesin, yanında iri yapılı bir yabancı var. Onu aşağı itersen tramvay durur ve beş kişi kurtulur. Çok daha az kişi iteceğini söylüyor. Sayılar aynı; peki neden bu kadar farklı hissettiriyor?"
+"tr": "Bu kez kol yok. Rayın üstündeki bir yaya köprüsündesin, yanında iri yapılı bir yabancı var. Onu aşağı itersen tramvay durur ve beş kişi kurtulur. Çok daha az kişi iteceğini söylüyor. Sayılar aynı; peki neden bu kadar farklı hissettiriyor?",
+"o": [
+{
+"t": "Using a person as a tool feels worse than redirecting harm",
+"tr": "Bir insanı araç olarak kullanmak, zararı başka yöne çevirmekten daha kötü geliyor"
+},
+{
+"t": "Pushing someone with my own hands feels more like killing",
+"tr": "Birini kendi ellerimle itmek daha çok öldürmek gibi geliyor"
+},
+{
+"t": "It shouldn’t feel different — the outcome is the same",
+"tr": "Farklı hissettirmemeli; sonuç aynı"
+}
+]
 }
 },
 {
@@ -109,7 +123,21 @@
 ],
 "tw": {
 "en": "The wallet also contains a key. In the same study, adding a key raised return rates further. Why would something useless to you make you more likely to give it back?",
-"tr": "Cüzdanda bir de anahtar var. Aynı çalışmada anahtar eklemek iade oranını daha da artırdı. Senin işine yaramayan bir şey, neden onu geri verme olasılığını artırsın?"
+"tr": "Cüzdanda bir de anahtar var. Aynı çalışmada anahtar eklemek iade oranını daha da artırdı. Senin işine yaramayan bir şey, neden onu geri verme olasılığını artırsın?",
+"o": [
+{
+"t": "The key matters to the owner, so I picture them more",
+"tr": "Anahtar sahibi için önemli, bu yüzden onu daha çok düşünüyorum"
+},
+{
+"t": "Keeping a key would feel like real harm, not just luck",
+"tr": "Anahtarı tutmak şans değil, gerçek bir zarar gibi gelir"
+},
+{
+"t": "It wouldn’t change what I do",
+"tr": "Yaptığım şeyi değiştirmezdi"
+}
+]
 }
 },
 {
@@ -165,7 +193,23 @@
 ],
 "tw": {
 "en": "Your friend would never find out you had another option. Does that make breaking the promise easier — or does it change nothing?",
-"tr": "Arkadaşın başka bir seçeneğin olduğunu asla öğrenmeyecek. Bu, sözü bozmayı kolaylaştırır mı, yoksa hiçbir şeyi değiştirmez mi?"
+"tr": "Arkadaşın başka bir seçeneğin olduğunu asla öğrenmeyecek. Bu, sözü bozmayı kolaylaştırır mı, yoksa hiçbir şeyi değiştirmez mi?",
+"o": [
+{
+"t": "It changes nothing — a promise is a promise",
+"tr": "Hiçbir şeyi değiştirmez; söz sözdür",
+"ch": 0
+},
+{
+"t": "It makes breaking it a little easier",
+"tr": "Sözü bozmayı biraz kolaylaştırır",
+"ch": 1
+},
+{
+"t": "It matters only if they’d be hurt",
+"tr": "Sadece arkadaşım üzülecekse önemli"
+}
+]
 }
 },
 {
@@ -219,7 +263,21 @@
 ],
 "tw": {
 "en": "You wake up and are told your whole life so far has been inside the machine. You can unplug into an unknown real world — or stay. A 2010 study found many people would choose to STAY. If you’d refuse to plug in but also refuse to unplug, what do you really value?",
-"tr": "Uyanıyorsun ve şimdiye kadarki tüm hayatının makinenin içinde geçtiği söyleniyor. Bilinmeyen gerçek dünyaya çıkabilir ya da kalabilirsin. 2010’daki bir çalışmada birçok kişi KALMAYI seçti. Hem bağlanmayı hem de çıkmayı reddediyorsan, gerçekte neye değer veriyorsun?"
+"tr": "Uyanıyorsun ve şimdiye kadarki tüm hayatının makinenin içinde geçtiği söyleniyor. Bilinmeyen gerçek dünyaya çıkabilir ya da kalabilirsin. 2010’daki bir çalışmada birçok kişi KALMAYI seçti. Hem bağlanmayı hem de çıkmayı reddediyorsan, gerçekte neye değer veriyorsun?",
+"o": [
+{
+"t": "Real contact with the world and people",
+"tr": "Dünyayla ve insanlarla gerçek temas"
+},
+{
+"t": "Mostly the life I already know",
+"tr": "Çoğunlukla zaten bildiğim hayatı"
+},
+{
+"t": "Being the one who chooses, not the machine",
+"tr": "Seçimi makinenin değil benim yapmamı"
+}
+]
 }
 },
 {
@@ -273,7 +331,21 @@
 ],
 "tw": {
 "en": "The same amount of money as your shoes could, through a reliable charity, help save a child far away. Singer asks: if distance doesn’t change the child’s worth, why do we feel so differently about giving?",
-"tr": "Ayakkabıların kadar para, güvenilir bir hayır kurumu aracılığıyla uzaklardaki bir çocuğun hayatını kurtarmaya yardım edebilir. Singer soruyor: Mesafe çocuğun değerini değiştirmiyorsa, bağış konusunda neden bu kadar farklı hissediyoruz?"
+"tr": "Ayakkabıların kadar para, güvenilir bir hayır kurumu aracılığıyla uzaklardaki bir çocuğun hayatını kurtarmaya yardım edebilir. Singer soruyor: Mesafe çocuğun değerini değiştirmiyorsa, bağış konusunda neden bu kadar farklı hissediyoruz?",
+"o": [
+{
+"t": "Distance shouldn’t matter — I should give more",
+"tr": "Mesafe fark etmemeli; daha fazla bağışlamalıyım"
+},
+{
+"t": "Being right there creates a special duty",
+"tr": "Olay yerinde olmak özel bir sorumluluk yaratır"
+},
+{
+"t": "It’s hard to be sure far-away help works",
+"tr": "Uzaktaki yardımın işe yaradığından emin olmak zor"
+}
+]
 }
 },
 {
@@ -329,7 +401,21 @@
 ],
 "tw": {
 "en": "Everyone else gets a ring too. Does that make you more careful — or does it feel like the rules are off for everyone?",
-"tr": "Herkese birer yüzük veriliyor. Bu seni daha dikkatli mi yapar, yoksa herkes için kurallar kalkmış gibi mi hissettirir?"
+"tr": "Herkese birer yüzük veriliyor. Bu seni daha dikkatli mi yapar, yoksa herkes için kurallar kalkmış gibi mi hissettirir?",
+"o": [
+{
+"t": "More careful — the stakes are higher",
+"tr": "Daha dikkatli olurum; riskler daha yüksek"
+},
+{
+"t": "Same as before — my choice doesn’t depend on others",
+"tr": "Öncekiyle aynı; seçimim başkalarına bağlı değil"
+},
+{
+"t": "The rules would feel off for everyone",
+"tr": "Kurallar herkes için geçersiz gibi gelir"
+}
+]
 }
 },
 {
@@ -388,7 +474,21 @@
 ],
 "tw": {
 "en": "If cars that protect passengers are the only ones people buy, more people overall may die from slower adoption of safer cars. Should governments decide the rule instead of buyers?",
-"tr": "İnsanlar yalnızca yolcuyu koruyan araçları satın alırsa, daha güvenli araçlar daha yavaş yayılacağı için toplamda daha fazla insan ölebilir. Kuralı alıcılar yerine hükümetler mi belirlemeli?"
+"tr": "İnsanlar yalnızca yolcuyu koruyan araçları satın alırsa, daha güvenli araçlar daha yavaş yayılacağı için toplamda daha fazla insan ölebilir. Kuralı alıcılar yerine hükümetler mi belirlemeli?",
+"o": [
+{
+"t": "Yes — a single rule set by government",
+"tr": "Evet, hükümetin koyduğu tek bir kural"
+},
+{
+"t": "No — buyers should choose",
+"tr": "Hayır, alıcılar seçmeli"
+},
+{
+"t": "Car makers should agree a shared standard",
+"tr": "Otomobil üreticileri ortak bir standart belirlemeli"
+}
+]
 }
 },
 {
@@ -444,7 +544,21 @@
 ],
 "tw": {
 "en": "You tell your teammate privately, and they ask you to keep quiet — ‘it’s too late to change it now’. What do you do?",
-"tr": "Takım arkadaşına özelden söylüyorsun, o da senden sessiz kalmanı istiyor: “Artık değiştirmek için çok geç.” Ne yaparsın?"
+"tr": "Takım arkadaşına özelden söylüyorsun, o da senden sessiz kalmanı istiyor: “Artık değiştirmek için çok geç.” Ne yaparsın?",
+"o": [
+{
+"t": "Tell the manager anyway",
+"tr": "Yine de yöneticiye söylerim"
+},
+{
+"t": "Give them one more day to fix it themselves",
+"tr": "Kendisi düzeltsin diye bir gün daha tanırım"
+},
+{
+"t": "Respect their wish and stay quiet",
+"tr": "İsteğine saygı duyar, sessiz kalırım"
+}
+]
 }
 },
 {
@@ -503,7 +617,24 @@
 ],
 "tw": {
 "en": "Now the stranger CANNOT reject — they must accept whatever you give (the ‘dictator game’). Does your offer change? In studies, average offers drop, but many still give something.",
-"tr": "Bu kez yabancı reddedemiyor, ne verirsen kabul etmek zorunda (“diktatör oyunu”). Teklifin değişir mi? Çalışmalarda ortalama teklifler düşüyor ama birçok kişi yine de bir şey veriyor."
+"tr": "Bu kez yabancı reddedemiyor, ne verirsen kabul etmek zorunda (“diktatör oyunu”). Teklifin değişir mi? Çalışmalarda ortalama teklifler düşüyor ama birçok kişi yine de bir şey veriyor.",
+"o": [
+{
+"t": "Yes — I’d give less",
+"tr": "Evet, daha az veririm",
+"ch": 1
+},
+{
+"t": "No — I’d offer the same",
+"tr": "Hayır, aynı miktarı veririm",
+"ch": 0
+},
+{
+"t": "I’d give even more",
+"tr": "Daha fazla bile veririm",
+"ch": 1
+}
+]
 }
 },
 {
@@ -559,7 +690,21 @@
 ],
 "tw": {
 "en": "Someone collected all the old planks and rebuilt them into a ship. Now there are two. Which one is the Ship of Theseus?",
-"tr": "Biri tüm eski tahtaları toplayıp onlardan yeniden bir gemi yaptı. Artık iki gemi var. Hangisi Theseus’un Gemisi?"
+"tr": "Biri tüm eski tahtaları toplayıp onlardan yeniden bir gemi yaptı. Artık iki gemi var. Hangisi Theseus’un Gemisi?",
+"o": [
+{
+"t": "The repaired ship in the museum",
+"tr": "Müzedeki onarılmış gemi"
+},
+{
+"t": "The one rebuilt from the old planks",
+"tr": "Eski tahtalardan yeniden yapılan"
+},
+{
+"t": "Both, or neither",
+"tr": "İkisi de ya da hiçbiri"
+}
+]
 }
 },
 {
@@ -615,7 +760,23 @@
 ],
 "tw": {
 "en": "They’ve already signed the lease and paid the deposit. Does honesty still help — or is support now the kinder choice?",
-"tr": "Kira sözleşmesini çoktan imzalamış ve depozitoyu ödemişler. Dürüstlük hâlâ işe yarar mı, yoksa artık destek olmak daha mı nazik bir seçim?"
+"tr": "Kira sözleşmesini çoktan imzalamış ve depozitoyu ödemişler. Dürüstlük hâlâ işe yarar mı, yoksa artık destek olmak daha mı nazik bir seçim?",
+"o": [
+{
+"t": "Honesty still helps — they can plan for problems",
+"tr": "Dürüstlük hâlâ işe yarar; sorunlara hazırlanabilirler",
+"ch": 0
+},
+{
+"t": "Support is kinder now",
+"tr": "Artık destek olmak daha şefkatli",
+"ch": 1
+},
+{
+"t": "Offer practical help rather than opinions",
+"tr": "Görüş yerine pratik yardım öneririm"
+}
+]
 }
 },
 {
@@ -671,7 +832,21 @@
 ],
 "tw": {
 "en": "A colleague already reported it anonymously, and nothing happened. Does that make your responsibility greater — or smaller?",
-"tr": "Bir meslektaşın bunu zaten isimsiz olarak bildirmiş ve hiçbir şey olmamış. Bu senin sorumluluğunu büyütür mü, küçültür mü?"
+"tr": "Bir meslektaşın bunu zaten isimsiz olarak bildirmiş ve hiçbir şey olmamış. Bu senin sorumluluğunu büyütür mü, küçültür mü?",
+"o": [
+{
+"t": "Greater — someone must push it further",
+"tr": "Daha büyük; birinin konuyu ileri taşıması gerek"
+},
+{
+"t": "Smaller — it’s been reported",
+"tr": "Daha küçük; zaten bildirilmiş"
+},
+{
+"t": "The same as before",
+"tr": "Öncekiyle aynı"
+}
+]
 }
 },
 {
@@ -727,7 +902,23 @@
 ],
 "tw": {
 "en": "Your friend has been out of work for a year and is struggling; the stranger already has a good job. Should that count?",
-"tr": "Arkadaşın bir yıldır işsiz ve zor durumda; yabancının ise zaten iyi bir işi var. Bu hesaba katılmalı mı?"
+"tr": "Arkadaşın bir yıldır işsiz ve zor durumda; yabancının ise zaten iyi bir işi var. Bu hesaba katılmalı mı?",
+"o": [
+{
+"t": "No — the best candidate should win",
+"tr": "Hayır, en iyi aday kazanmalı",
+"ch": 0
+},
+{
+"t": "Yes — need should count",
+"tr": "Evet, ihtiyaç da hesaba katılmalı",
+"ch": 1
+},
+{
+"t": "It’s still a reason to step aside",
+"tr": "Bu yine de çekilmem için bir neden"
+}
+]
 }
 },
 {
@@ -781,7 +972,22 @@
 ],
 "tw": {
 "en": "You’ll play this with the same person every week for a year. Does your first move change?",
-"tr": "Bu oyunu bir yıl boyunca her hafta aynı kişiyle oynayacaksın. İlk hamlen değişir mi?"
+"tr": "Bu oyunu bir yıl boyunca her hafta aynı kişiyle oynayacaksın. İlk hamlen değişir mi?",
+"o": [
+{
+"t": "Yes — I’d start by cooperating",
+"tr": "Evet, işbirliğiyle başlarım"
+},
+{
+"t": "No — same move as before",
+"tr": "Hayır, öncekiyle aynı hamle",
+"ch": 0
+},
+{
+"t": "I’d start cautiously and copy them",
+"tr": "Temkinli başlar, sonra onun hamlesini taklit ederim"
+}
+]
 }
 },
 {
@@ -837,7 +1043,23 @@
 ],
 "tw": {
 "en": "She says she’ll knit you three more for Christmas. Does your answer change?",
-"tr": "Yılbaşı için sana üç tane daha öreceğini söylüyor. Cevabın değişir mi?"
+"tr": "Yılbaşı için sana üç tane daha öreceğini söylüyor. Cevabın değişir mi?",
+"o": [
+{
+"t": "Yes — I’d gently be honest now",
+"tr": "Evet, artık nazikçe dürüst olurum",
+"ch": 1
+},
+{
+"t": "No — I’d say the same",
+"tr": "Hayır, aynı şeyi söylerim",
+"ch": 0
+},
+{
+"t": "I’d steer her to something I’d use",
+"tr": "Kullanacağım bir şeye yönlendiririm"
+}
+]
 }
 },
 {
@@ -893,7 +1115,23 @@
 ],
 "tw": {
 "en": "Would your answer change if one of the ten were your own child?",
-"tr": "Ondan biri kendi çocuğun olsaydı cevabın değişir miydi?"
+"tr": "Ondan biri kendi çocuğun olsaydı cevabın değişir miydi?",
+"o": [
+{
+"t": "Yes, it would",
+"tr": "Evet, değişirdi",
+"ch": 1
+},
+{
+"t": "No — the same rule for everyone",
+"tr": "Hayır, herkes için aynı kural",
+"ch": 0
+},
+{
+"t": "I can’t say for sure",
+"tr": "Kesin söyleyemem"
+}
+]
 }
 },
 {
@@ -949,7 +1187,23 @@
 ],
 "tw": {
 "en": "What if the new job involved patients' safety, where missed deadlines could cause real harm?",
-"tr": "Ya yeni iş, kaçırılan teslim tarihlerinin gerçek zarara yol açabileceği hasta güvenliğiyle ilgili olsaydı?"
+"tr": "Ya yeni iş, kaçırılan teslim tarihlerinin gerçek zarara yol açabileceği hasta güvenliğiyle ilgili olsaydı?",
+"o": [
+{
+"t": "Yes — I’d be fully honest",
+"tr": "Evet, tamamen dürüst olurum",
+"ch": 1
+},
+{
+"t": "No — same answer",
+"tr": "Hayır, aynı cevap",
+"ch": 0
+},
+{
+"t": "I’d decline to give a reference",
+"tr": "Referans vermeyi reddederim"
+}
+]
 }
 },
 {
@@ -1005,7 +1259,24 @@
 ],
 "tw": {
 "en": "Would you feel the same if the client were a huge corporation rather than a small family business?",
-"tr": "Müşteri küçük bir aile işletmesi değil de dev bir şirket olsaydı aynı şeyi hisseder miydin?"
+"tr": "Müşteri küçük bir aile işletmesi değil de dev bir şirket olsaydı aynı şeyi hisseder miydin?",
+"o": [
+{
+"t": "Yes — it would feel less urgent",
+"tr": "Evet, daha az acil gelirdi",
+"ch": 1
+},
+{
+"t": "No — the size of the client doesn’t matter",
+"tr": "Hayır, müşterinin büyüklüğü fark etmez",
+"ch": 0
+},
+{
+"t": "I’d feel even more sure to refund",
+"tr": "İade etmem gerektiğinden daha da emin olurdum",
+"ch": 0
+}
+]
 }
 }
 ]
