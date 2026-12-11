@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 7 December 2026",
 "d": "2026-12-07",
+"day": "2026-12-11",
+"q": "By what margin did Gadi Eisenkot win Israel's parliamentary confidence vote?",
+"o": [
+"61 to 59",
+"58 to 50",
+"64 to 56",
+"70 to 40"
+],
+"a": 1,
+"en": "Eisenkot won the Knesset vote 58–50 and was sworn in, ending Netanyahu's time as prime minister.",
+"tr": "Eisenkot Knesset oylamasını 50'ye karşı 58 oyla kazanarak yemin etti ve Netanyahu'nun başbakanlığı sona erdi.",
+"id": "v1f4wx"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "Which existing agency will house Canada's new foreign intelligence service at first?",
+"o": [
+"The RCMP",
+"Global Affairs Canada",
+"CSIS",
+"The Canadian Armed Forces"
+],
+"a": 2,
+"en": "The new service will start within CSIS, Canada's domestic security intelligence agency, and could later become separate.",
+"tr": "Yeni servis, Kanada'nın iç güvenlik istihbarat kurumu CSIS bünyesinde başlayacak ve ileride ayrı bir kurum olabilir.",
+"id": "135a9tp"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "When is the first of EDF's six new EPR2 reactors due to start up?",
+"o": [
+"2030",
+"2034",
+"2038",
+"2045"
+],
+"a": 2,
+"en": "EDF targets 2038 for the first reactor at Penly, with the others following 12 to 18 months apart.",
+"tr": "EDF, Penly'deki ilk reaktör için 2038'i hedefliyor; diğerleri 12–18 ay arayla gelecek.",
+"id": "1sxe7ik"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "Which company does TIME's 2026 Person of the Year, Dario Amodei, lead?",
+"o": [
+"OpenAI",
+"Anthropic",
+"Nvidia",
+"Google DeepMind"
+],
+"a": 1,
+"en": "Dario Amodei is the co-founder and chief executive of the AI company Anthropic.",
+"tr": "Dario Amodei, yapay zekâ şirketi Anthropic'in kurucu ortağı ve CEO'sudur.",
+"id": "ud3tf3"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "Which country does new world chess champion Javokhir Sindarov represent?",
+"o": [
+"Kazakhstan",
+"India",
+"Azerbaijan",
+"Uzbekistan"
+],
+"a": 3,
+"en": "Sindarov, from Uzbekistan, beat India's Gukesh Dommaraju 7.5–5.5 in Geneva.",
+"tr": "Özbekistanlı Sindarov, Cenevre'de Hindistanlı Gukesh Dommaraju'yu 7,5–5,5 yendi.",
+"id": "1fj377c"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "By roughly how much did the number of flu patients in English hospitals rise in a week?",
+"o": [
+"10%",
+"25%",
+"51%",
+"100%"
+],
+"a": 2,
+"en": "The daily average rose 51%, from 3,834 to 5,793 flu patients.",
+"tr": "Günlük ortalama %51 artarak 3.834'ten 5.793 grip hastasına çıktı.",
+"s": "uk",
+"id": "rqz56d"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "Why has the UK suspended visit visas for Eritrean nationals?",
+"o": [
+"Over a dispute about taking back people with no right to stay",
+"Because of an outbreak of disease",
+"In response to a cyberattack",
+"Because of a trade dispute"
+],
+"a": 0,
+"en": "The Home Office says the ban lasts until Eritrea cooperates on returns of people with no right to remain in the UK.",
+"tr": "İçişleri Bakanlığı, yasağın Eritre İngiltere'de kalma hakkı olmayanların iadesinde iş birliği yapana kadar süreceğini söylüyor.",
+"s": "uk",
+"id": "aqfoh6"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "What global temperature does the Met Office forecast for 2027, compared with pre-industrial levels?",
+"o": [
+"About 1.2°C higher",
+"About 1.45°C higher",
+"About 1.70°C higher",
+"About 2.2°C higher"
+],
+"a": 2,
+"en": "The Met Office's central estimate for 2027 is about 1.70°C above the 1850–1900 average, beating 2024's 1.55°C record.",
+"tr": "Met Office'in 2027 için merkezi tahmini, 1850–1900 ortalamasının yaklaşık 1,70°C üzeri; bu, 2024'ün 1,55°C rekorunu geçiyor.",
+"s": "uk",
+"id": "ol64nc"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "How much is the government providing for extra Christmas and New Year buses in England?",
+"o": [
+"Up to £500,000",
+"Up to £5m",
+"Up to £50m",
+"Up to £1bn"
+],
+"a": 1,
+"en": "Up to £5m is available, with more than 50 local authorities taking part.",
+"tr": "5 milyon sterline kadar kaynak sağlanıyor ve 50'den fazla yerel yönetim katılıyor.",
+"s": "uk",
+"id": "1sddf2x"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-11",
+"q": "Where did broadcaster Eamonn Holmes begin his career, according to his family?",
+"o": [
+"As a farming reporter at Ulster Television",
+"As a sports reporter for the BBC",
+"As a newsreader on GMTV",
+"As a radio DJ in Dublin"
+],
+"a": 0,
+"en": "His family said his career of more than 45 years began as a farming correspondent at Ulster Television.",
+"tr": "Ailesi, 45 yılı aşan kariyerinin Ulster Television'da tarım muhabiri olarak başladığını söyledi.",
+"s": "uk",
+"id": "12r1w8h"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
 "day": "2026-12-10",
 "q": "What new range did the US Federal Reserve set for its key interest rate?",
 "o": [
