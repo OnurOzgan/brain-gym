@@ -523,5 +523,80 @@
 "en": "Decoy effect: adding an unattractive option (the £6.50 medium) makes a nearby option (the £7 large) look like better value.",
 "tr": "Tuzak (yem) etkisi: Cazip olmayan bir seçenek eklemek (£6,50'lik orta boy), yakındaki bir seçeneği (£7'lik büyük boy) daha avantajlı gösterir.",
 "id": "148xbhx"
+},
+{
+"l": 1,
+"c": "Ben had never thought about buying a smartwatch, but after half his office got one, he decided he needed one too.",
+"q": "Which thinking trap is this?",
+"o": [
+"Sunk cost fallacy",
+"Bandwagon effect",
+"Anchoring",
+"Halo effect"
+],
+"a": 1,
+"en": "Bandwagon effect: Ben adopts a belief or behaviour mainly because many other people are doing it.",
+"tr": "Sürü (bandwagon) etkisi: Ben bir davranışı, esas olarak pek çok kişi yaptığı için benimsiyor.",
+"id": "bs54yl"
+},
+{
+"l": 2,
+"c": "When Chris says Amy's report has several errors, she replies: “You missed a deadline last month, so you're hardly one to talk.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Appeal to authority",
+"Tu quoque",
+"False dilemma",
+"Straw man"
+],
+"a": 1,
+"en": "Tu quoque (“you too”): Amy dismisses the criticism by pointing out that the critic does the same, instead of answering whether the criticism is right.",
+"tr": "Tu quoque (“sen de”): Amy, eleştirinin doğru olup olmadığını yanıtlamak yerine eleştirenin de aynısını yaptığını söyleyerek eleştiriyi geçiştiriyor.",
+"id": "va89ds"
+},
+{
+"l": 2,
+"c": "Sarah knows most new restaurants close within a few years, but she is sure hers will be one of the exceptions, so she sees no need for a backup plan.",
+"q": "Which thinking trap is this?",
+"o": [
+"Optimism bias",
+"Gambler's fallacy",
+"Survivorship bias",
+"Spotlight effect"
+],
+"a": 0,
+"en": "Optimism bias: Sarah accepts the general risk but believes bad outcomes are less likely to happen to her than to others.",
+"tr": "İyimserlik yanlılığı: Sarah genel riski kabul ediyor ama kötü sonuçların kendi başına gelme olasılığının başkalarından daha düşük olduğuna inanıyor.",
+"id": "1plz2l8"
+},
+{
+"l": 3,
+"c": "Emma's manager said he'd approve remote Fridays if output stayed the same. When it did, he said it also needed to rise. When it rose, he said it had to rise for a full year first.",
+"q": "Which thinking trap is this?",
+"o": [
+"Moving the goalposts",
+"Circular reasoning",
+"Ad hominem",
+"Appeal to nature"
+],
+"a": 0,
+"en": "Moving the goalposts: each time the evidence asked for is provided, the manager raises the standard instead of accepting it.",
+"tr": "Kale direklerini oynatmak: Talep edilen kanıt her sunulduğunda yönetici onu kabul etmek yerine çıtayı yükseltiyor.",
+"id": "e6x4us"
+},
+{
+"l": 3,
+"c": "Dan loves the energy company's cheerful adverts, so when he reads about a safety problem at one of its plants he decides it must be minor and the benefits clearly outweigh the risks.",
+"q": "Which thinking trap is this?",
+"o": [
+"Affect heuristic",
+"Anchoring",
+"Hindsight bias",
+"Planning fallacy"
+],
+"a": 0,
+"en": "Affect heuristic: Dan's good feelings about the brand shape his judgement of its risks and benefits, rather than the evidence.",
+"tr": "Duygu (affect) sezgiseli: Dan'in markaya dair olumlu hisleri, kanıtlardan çok riskleri ve faydaları değerlendirmesini belirliyor.",
+"id": "1an7jt4"
 }
 ]

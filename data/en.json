@@ -2252,5 +2252,145 @@
 "en": "After “So + adjective” at the start, subject and verb invert: So severe was the storm that… (= The storm was so severe that…).",
 "tr": "Cümle “So + sıfat” ile başlayınca özne ve fiil yer değiştirir: So severe was the storm that… (= The storm was so severe that…).",
 "id": "157q786"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to overhaul”",
+"o": [
+"to examine and repair thoroughly",
+"to overtake on a road",
+"to carry a heavy load",
+"to listen secretly"
+],
+"a": 0,
+"en": "Overhaul = to examine and improve or repair something completely. “The company plans to overhaul its pay structure.”",
+"tr": "Overhaul = elden geçirmek, baştan sona yenilemek. Örnek: “The company plans to overhaul its pay structure.”",
+"id": "1552z8s"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “drawback”",
+"o": [
+"a disadvantage",
+"a refund",
+"a delay",
+"a sketch"
+],
+"a": 0,
+"en": "Drawback = a disadvantage or problem. “The main drawback of the plan is its cost.”",
+"tr": "Drawback = dezavantaj, sakınca. Örnek: “The main drawback of the plan is its cost.”",
+"id": "nsulq2"
+},
+{
+"l": 1,
+"q": "She apologised ___ being late to the meeting.",
+"o": [
+"for",
+"of",
+"about",
+"to"
+],
+"a": 0,
+"en": "We say “apologise (to someone) for something”: She apologised for being late.",
+"tr": "“Apologise (to someone) for something” kalıbı kullanılır: She apologised for being late.",
+"id": "zmkjhu"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to bolster”",
+"o": [
+"to support or strengthen",
+"to boast loudly",
+"to block completely",
+"to hurry along"
+],
+"a": 0,
+"en": "Bolster = to support or make stronger. “The good results bolstered her confidence.”",
+"tr": "Bolster = desteklemek, güçlendirmek. Örnek: “The good results bolstered her confidence.”",
+"id": "3tdb6l"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “succinct”",
+"o": [
+"brief and clearly expressed",
+"successful and rich",
+"slow and careful",
+"sudden and surprising"
+],
+"a": 0,
+"en": "Succinct = expressed clearly in few words. “Please keep your summary succinct.”",
+"tr": "Succinct = kısa ve öz. Örnek: “Please keep your summary succinct.”",
+"id": "111kyp9"
+},
+{
+"l": 2,
+"q": "The project was delayed, ___ we still met the final deadline.",
+"o": [
+"therefore",
+"yet",
+"so",
+"because"
+],
+"a": 1,
+"en": "“Yet” links two contrasting ideas, like “but”. “Therefore” and “so” show a result, and “because” gives a reason, which don't fit here.",
+"tr": "“Yet”, “but” gibi iki zıt fikri bağlar. “Therefore” ve “so” sonuç, “because” ise neden bildirir; burada uymazlar.",
+"id": "18gfkl5"
+},
+{
+"l": 2,
+"q": "If you ___ the instructions, you wouldn't have broken it.",
+"o": [
+"followed",
+"had followed",
+"would follow",
+"have followed"
+],
+"a": 1,
+"en": "This is the third conditional about an unreal past: If + past perfect (had followed), would have + past participle.",
+"tr": "Bu, gerçekleşmemiş geçmiş için üçüncü tip koşul cümlesidir: If + past perfect (had followed), would have + past participle.",
+"id": "11y2q10"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “perfidious”",
+"o": [
+"deceitful and untrustworthy",
+"extremely careful",
+"very well informed",
+"full of energy"
+],
+"a": 0,
+"en": "Perfidious = deliberately disloyal or treacherous. “He felt betrayed by his perfidious business partner.”",
+"tr": "Perfidious = hain, güvenilmez. Örnek: “He felt betrayed by his perfidious business partner.”",
+"id": "beyil"
+},
+{
+"l": 3,
+"q": "Little ___ that the decision would cost him his job.",
+"o": [
+"he knew",
+"did he know",
+"he did know",
+"knew he"
+],
+"a": 1,
+"en": "After a negative adverbial such as “Little” at the start, we use inversion with an auxiliary: Little did he know…",
+"tr": "Cümle “Little” gibi olumsuz bir zarfla başlarsa yardımcı fiille devrik yapı kullanılır: Little did he know…",
+"id": "1vq7exg"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to equivocate”",
+"o": [
+"to speak vaguely to avoid committing yourself",
+"to make two things equal",
+"to calculate precisely",
+"to argue angrily"
+],
+"a": 0,
+"en": "Equivocate = to use unclear language to avoid giving a direct answer. “When asked about the budget, the minister equivocated.”",
+"tr": "Equivocate = lafı dolandırmak, net cevap vermekten kaçınmak. Örnek: “When asked about the budget, the minister equivocated.”",
+"id": "181ve2w"
 }
 ]

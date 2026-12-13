@@ -3,6 +3,164 @@
 "l": 2,
 "w": "Week of 7 December 2026",
 "d": "2026-12-07",
+"day": "2026-12-13",
+"q": "Roughly how many people were injured in the explosions at Serbia's Prva Iskra defence complex?",
+"o": [
+"About 170",
+"About 700",
+"More than 1,700",
+"More than 17,000"
+],
+"a": 2,
+"en": "At least 11 people died and more than 1,700 were injured in the blasts at Baric, near Belgrade.",
+"tr": "Belgrad yakınlarındaki Bariç'teki patlamalarda en az 11 kişi öldü, 1.700'den fazla kişi yaralandı.",
+"id": "1k4ktll"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "Why did Belgian Prime Minister Bart De Wever resign?",
+"o": [
+"He lost a general election",
+"Budget talks in his coalition broke down",
+"He was appointed to an EU post",
+"A court ruled against his government"
+],
+"a": 1,
+"en": "His five-party coalition could not agree how to cut about 10 billion euros from the deficit by 2029, so budget talks collapsed.",
+"tr": "Beş partili koalisyonu 2029'a kadar açıktan yaklaşık 10 milyar euronun nasıl kesileceğinde anlaşamadı ve bütçe görüşmeleri çöktü.",
+"id": "jlbe0b"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "According to Iran's Revolutionary Guards, what caused a supertanker to explode near the Strait of Hormuz?",
+"o": [
+"A drone strike",
+"An engine-room fire",
+"A collision with another ship",
+"A sea mine"
+],
+"a": 3,
+"en": "The IRGC said the tanker, carrying about 2 million barrels of crude, hit a sea mine; the claim was not independently confirmed.",
+"tr": "Devrim Muhafızları, yaklaşık 2 milyon varil ham petrol taşıyan tankerin bir deniz mayınına çarptığını söyledi; iddia bağımsız olarak doğrulanmadı.",
+"id": "177b1wh"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "Where did the data breach affecting about 500,000 Ryanair customers happen?",
+"o": [
+"At Ryanair's booking website",
+"At its payment provider Apexx",
+"At Dublin Airport",
+"At a travel-insurance partner"
+],
+"a": 1,
+"en": "Ryanair said the breach was at Apexx, its London-based payment provider; no card details were leaked.",
+"tr": "Ryanair, ihlalin Londra merkezli ödeme sağlayıcısı Apexx'te yaşandığını, kart bilgilerinin sızmadığını açıkladı.",
+"id": "1qtgtix"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "How many of the 54 Manchester City-related events on Andy Burnham's list involved the club's owners?",
+"o": [
+"Four",
+"Twelve",
+"Twenty-seven",
+"All 54"
+],
+"a": 0,
+"en": "The dossier covered 2017–2025; only four of the 54 events involved the owners, and those were already public.",
+"tr": "Dosya 2017–2025 dönemini kapsıyordu; 54 etkinliğin yalnızca dördünde kulüp sahipleri vardı ve bunlar zaten biliniyordu.",
+"s": "uk",
+"id": "pb1nxx"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "Which organisation said a cybersecurity incident affecting it had been 'contained'?",
+"o": [
+"The Met Office",
+"The UK Atomic Energy Authority",
+"The Bank of England",
+"Transport for London"
+],
+"a": 1,
+"en": "The UK Atomic Energy Authority shut some Microsoft services as a precaution; the National Cyber Security Centre is investigating.",
+"tr": "Birleşik Krallık Atom Enerjisi Kurumu önlem olarak bazı Microsoft hizmetlerini kapattı; Ulusal Siber Güvenlik Merkezi soruşturuyor.",
+"s": "uk",
+"id": "euhhcl"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "Why did the High Court throw out 530 rugby brain-injury claims?",
+"o": [
+"The players had signed waivers",
+"The claims were filed too late",
+"Repeated failures to follow court orders",
+"The judges found no link to concussion"
+],
+"a": 2,
+"en": "The judges struck the claims out because court orders on disclosure were repeatedly not followed; an appeal is the only route left.",
+"tr": "Hâkimler, belge sunmaya ilişkin mahkeme kararlarına defalarca uyulmadığı için davaları düşürdü; geriye yalnızca temyiz yolu kaldı.",
+"s": "uk",
+"id": "1b5oejk"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "How did UK officials describe this week's defence talks with China?",
+"o": [
+"A new military alliance",
+"A routine dialogue with no new commitments",
+"An emergency crisis meeting",
+"A signed arms agreement"
+],
+"a": 1,
+"en": "China spoke of expanding cooperation, but UK officials said nothing was signed and no new commitments were made.",
+"tr": "Çin iş birliğini genişletmekten söz etti, ancak İngiliz yetkililer hiçbir şey imzalanmadığını ve yeni taahhüt verilmediğini söyledi.",
+"s": "uk",
+"id": "3x8ad3"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"day": "2026-12-13",
+"q": "With Ethel Caterham's death at 117, to which country does the title of world's oldest person pass?",
+"o": [
+"Japan",
+"Brazil",
+"The United States",
+"France"
+],
+"a": 2,
+"en": "The title passes to Naomi Whitehead, 116, of Pennsylvania; Caterham was the only Briton ever to reach 117.",
+"tr": "Unvan Pensilvanyalı 116 yaşındaki Naomi Whitehead'e geçiyor; Caterham 117 yaşına ulaşan tek Britanyalıydı.",
+"s": "uk",
+"id": "1ccqhqw"
+},
+{
+"l": 2,
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
 "day": "2026-12-12",
 "q": "Which two holiday periods would Putin's proposed short ceasefires in Ukraine cover?",
 "o": [

@@ -1902,5 +1902,145 @@
 "en": "Belligerent = hostile and eager to fight or argue. Other options: benevolent = kind and wanting to help; beleaguered = under pressure from many problems; beneficent = doing good for others; generous.",
 "tr": "Belligerent = kavgacı, saldırgan. Diğer şıklar: benevolent = iyiliksever; beleaguered = sıkıntılarla kuşatılmış, zor durumda; beneficent = hayırsever, cömert.",
 "id": "yl8a87"
+},
+{
+"l": 1,
+"q": "Happening every day",
+"o": [
+"daily",
+"dairy",
+"dainty",
+"dally"
+],
+"a": 0,
+"en": "Daily = happening every day. Other options: dairy = milk products, or a place that makes them; dainty = small and delicate; dally = to act slowly or waste time.",
+"tr": "Daily = günlük, her gün olan. Diğer şıklar: dairy = süt ürünleri ya da mandıra; dainty = narin, zarif; dally = oyalanmak, vakit kaybetmek.",
+"id": "ti8uhj"
+},
+{
+"l": 1,
+"q": "To say sorry for something you have done",
+"o": [
+"apologise",
+"appetise",
+"apprise",
+"appease"
+],
+"a": 0,
+"en": "Apologise = to say you are sorry. Other options: appetise = to make someone hungry; apprise = to inform someone formally; appease = to calm someone by giving them what they want.",
+"tr": "Apologise = özür dilemek. Diğer şıklar: appetise = iştah açmak; apprise = resmî olarak bilgilendirmek; appease = istediğini vererek yatıştırmak.",
+"id": "1oz8cf"
+},
+{
+"l": 1,
+"q": "A person you compete against",
+"o": [
+"rival",
+"revival",
+"arrival",
+"ravel"
+],
+"a": 0,
+"en": "Rival = a person or group you compete against. Other options: revival = a return to popularity or life; arrival = the act of reaching a place; ravel = to tangle or untangle threads.",
+"tr": "Rival = rakip. Diğer şıklar: revival = yeniden canlanma; arrival = varış; ravel = (iplik) dolaşmak ya da çözmek.",
+"id": "kpco8r"
+},
+{
+"l": 2,
+"q": "To praise someone very highly and publicly",
+"o": [
+"extol",
+"extort",
+"exhort",
+"expel"
+],
+"a": 0,
+"en": "Extol = to praise enthusiastically. Other options: extort = to obtain something by force or threats; exhort = to strongly urge someone to do something; expel = to force someone to leave.",
+"tr": "Extol = göklere çıkarmak, övmek. Diğer şıklar: extort = zorla ya da tehditle almak, şantajla koparmak; exhort = hararetle teşvik etmek; expel = kovmak, ihraç etmek.",
+"id": "102fgz"
+},
+{
+"l": 2,
+"q": "Careful and wise in managing money and resources; not wasteful",
+"o": [
+"frugal",
+"fragile",
+"futile",
+"fertile"
+],
+"a": 0,
+"en": "Frugal = careful with money, not wasteful. Other options: fragile = easily broken; futile = pointless, having no effect; fertile = able to produce crops or offspring.",
+"tr": "Frugal = tutumlu, idareli. Diğer şıklar: fragile = kırılgan; futile = boşuna, sonuçsuz; fertile = verimli, doğurgan.",
+"id": "1q5mhn3"
+},
+{
+"l": 2,
+"q": "To make a problem or feeling less severe",
+"o": [
+"alleviate",
+"alliterate",
+"allocate",
+"alienate"
+],
+"a": 0,
+"en": "Alleviate = to make pain or a problem less severe. Other options: alliterate = to repeat the same first sound in nearby words; allocate = to give out for a purpose; alienate = to make someone feel isolated or unfriendly.",
+"tr": "Alleviate = hafifletmek. Diğer şıklar: alliterate = aliterasyon yapmak (yakın sözcüklerde aynı ilk sesi tekrarlamak); allocate = tahsis etmek; alienate = yabancılaştırmak, soğutmak.",
+"id": "1ywg73b"
+},
+{
+"l": 2,
+"q": "Having or showing a clear sense of right and wrong; strict about rules of behaviour",
+"o": [
+"scrupulous",
+"scurrilous",
+"scrumptious",
+"screeching"
+],
+"a": 0,
+"en": "Scrupulous = very careful to do what is right and honest. Other options: scurrilous = insulting and damaging to someone's reputation; scrumptious = delicious; screeching = making a loud, harsh, high sound.",
+"tr": "Scrupulous = titiz ve vicdanlı, dürüstlüğe özen gösteren. Diğer şıklar: scurrilous = karalayıcı, hakaret dolu; scrumptious = nefis, çok lezzetli; screeching = cırlayan, tiz ses çıkaran.",
+"id": "1gomj56"
+},
+{
+"l": 2,
+"q": "To formally give up a position or job",
+"o": [
+"resign",
+"resin",
+"reassign",
+"re-sign"
+],
+"a": 0,
+"en": "Resign = to formally leave a job or position. Other options: resin = a sticky substance from trees, used in varnish; reassign = to give someone a different task or post; re-sign = to sign again, e.g. a new contract.",
+"tr": "Resign = istifa etmek. Diğer şıklar: resin = reçine; reassign = başka bir göreve atamak; re-sign = (sözleşmeyi) yeniden imzalamak.",
+"id": "1oqny6b"
+},
+{
+"l": 3,
+"q": "Sharp and biting in tone or manner; sarcastic",
+"o": [
+"acerbic",
+"acetic",
+"aerobic",
+"arable"
+],
+"a": 0,
+"en": "Acerbic = sharp and critical in a witty or harsh way. Other options: acetic = relating to vinegar; aerobic = needing oxygen, or exercise that raises breathing; arable = suitable for growing crops.",
+"tr": "Acerbic = iğneleyici, sert ve alaycı. Diğer şıklar: acetic = sirkeyle ilgili, asetik; aerobic = oksijen gerektiren, aerobik; arable = ekilebilir (toprak).",
+"id": "1kup8ih"
+},
+{
+"l": 3,
+"q": "To criticise someone or something severely and formally",
+"o": [
+"castigate",
+"castrate",
+"captivate",
+"cultivate"
+],
+"a": 0,
+"en": "Castigate = to criticise severely. Other options: castrate = to remove an animal's testicles; captivate = to attract and hold attention; cultivate = to grow crops, or to develop a skill or relationship.",
+"tr": "Castigate = sert biçimde eleştirmek, azarlamak. Diğer şıklar: castrate = hadım etmek; captivate = büyülemek, cezbetmek; cultivate = yetiştirmek, geliştirmek.",
+"id": "2105al"
 }
 ]

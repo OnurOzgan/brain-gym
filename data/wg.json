@@ -988,5 +988,95 @@
 ]
 }
 ]
+},
+{
+"id": "wg23",
+"g": [
+{
+"n": "Kitchen utensils",
+"tr": "Mutfak gereçleri",
+"w": [
+"WHISK",
+"LADLE",
+"SPATULA",
+"COLANDER"
+]
+},
+{
+"n": "Capital cities",
+"tr": "Başkentler",
+"w": [
+"OSLO",
+"LIMA",
+"ROME",
+"CAIRO"
+]
+},
+{
+"n": "Shades of yellow",
+"tr": "Sarı tonları",
+"w": [
+"LEMON",
+"MUSTARD",
+"CANARY",
+"SAFFRON"
+]
+},
+{
+"n": "Hidden animals",
+"tr": "Gizli hayvanlar",
+"w": [
+"SCATTER",
+"BEARD",
+"COWARD",
+"PIGMENT"
+]
+}
+]
+},
+{
+"id": "wg24",
+"g": [
+{
+"n": "Fruits",
+"tr": "Meyveler",
+"w": [
+"MANGO",
+"PLUM",
+"CHERRY",
+"PEACH"
+]
+},
+{
+"n": "Sports played on a court",
+"tr": "Kortta oynanan sporlar",
+"w": [
+"TENNIS",
+"SQUASH",
+"BADMINTON",
+"NETBALL"
+]
+},
+{
+"n": "Chess terms",
+"tr": "Satranç terimleri",
+"w": [
+"CHECK",
+"CASTLE",
+"PAWN",
+"MATE"
+]
+},
+{
+"n": "___bell",
+"tr": "___bell (zil, çan)",
+"w": [
+"DOOR",
+"BLUE",
+"DUMB",
+"BAR"
+]
+}
+]
 }
 ]

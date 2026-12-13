@@ -1278,5 +1278,206 @@
 }
 ]
 }
+},
+{
+"id": "credit",
+"title": "The borrowed idea",
+"s": {
+"en": "In a team meeting, your colleague Mark presents an idea you shared with him privately last week as his own. The manager loves it.",
+"tr": "Bir ekip toplantısında iş arkadaşın Mark, geçen hafta ona özelde anlattığın bir fikri kendi fikriymiş gibi sunuyor. Yönetici fikre bayılıyor."
+},
+"o": [
+{
+"t": "Speak up politely in the meeting",
+"tr": "Toplantıda kibarca söz alırım",
+"k": "p"
+},
+{
+"t": "Talk to Mark privately afterwards",
+"tr": "Sonra Mark'la özelde konuşurum",
+"k": "c"
+},
+{
+"t": "Let it go — the idea gets done either way",
+"tr": "Üstelemem — fikir nasılsa hayata geçecek",
+"k": "o"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"Speaking up may win you credit but could embarrass Mark and sour the team. Staying quiet keeps the peace now, but may teach Mark that this works.",
+"Söz almak sana takdir kazandırabilir ama Mark'ı mahcup edip ekip havasını bozabilir. Susmak şimdilik huzuru korur ama Mark'a bunun işe yaradığını öğretebilir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Taking credit for someone else's work is a form of dishonesty. Fairness suggests the record should show who had the idea.",
+"Başkasının emeğini sahiplenmek bir tür sahtekârlıktır. Adalet, fikrin kime ait olduğunun kayda geçmesini gerektirir."
+],
+[
+"Character",
+"Karakter",
+"Can you stand up for yourself without humiliating someone else? Courage and kindness can work together.",
+"Başkasını küçük düşürmeden kendi hakkını savunabilir misin? Cesaret ve nezaket birlikte işleyebilir."
+],
+[
+"Psychology",
+"Psikoloji",
+"People often remember ideas as their own after hearing them (cryptomnesia). Mark may not realise what he did, which makes a private chat less confrontational.",
+"İnsanlar bazen duydukları fikirleri sonradan kendi fikirleri gibi hatırlar (kriptomnezi). Mark ne yaptığının farkında olmayabilir; bu da özel bir konuşmayı daha az çatışmalı kılar."
+]
+],
+"tw": {
+"en": "You learn the idea may decide who gets a promotion — and you and Mark are both candidates. Does your answer change?",
+"tr": "Bu fikrin terfiyi kimin alacağını belirleyebileceğini öğreniyorsun — ve sen de Mark da adaysınız. Cevabın değişir mi?",
+"o": [
+{
+"t": "Yes — now I'd make sure the manager knows",
+"tr": "Evet — artık yöneticinin bilmesini sağlarım",
+"ch": 1
+},
+{
+"t": "No — I'd handle it exactly the same way",
+"tr": "Hayır — tamamen aynı şekilde davranırım",
+"ch": 0
+}
+]
+}
+},
+{
+"id": "surgeon",
+"title": "The transplant surgeon",
+"s": {
+"en": "A surgeon has five patients who will die without organ transplants. A healthy visitor comes in for a check-up and is a perfect match for all five. No one would ever find out.",
+"tr": "Bir cerrahın organ nakli olmazsa ölecek beş hastası var. Sağlıklı bir ziyaretçi kontrol için geliyor ve beşi için de mükemmel uyumlu. Kimse bunu asla öğrenmeyecek."
+},
+"o": [
+{
+"t": "Refuse — you can't kill one to save five",
+"tr": "Reddederim — beşini kurtarmak için birini öldüremezsin",
+"k": "p"
+},
+{
+"t": "Operate — five lives outweigh one",
+"tr": "Ameliyat ederim — beş hayat birinden ağır basar",
+"k": "o"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"On the numbers alone, five survive instead of one. But if doctors did this, people would avoid hospitals, and far more would die.",
+"Yalnızca sayılara bakarsak bir yerine beş kişi hayatta kalır. Ama doktorlar bunu yapsaydı insanlar hastanelerden kaçar, çok daha fazlası ölürdü."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"The visitor has a right not to be used merely as a means to others' ends. A doctor's first duty is to do no harm.",
+"Ziyaretçinin, başkalarının amaçları için salt bir araç olarak kullanılmama hakkı vardır. Doktorun ilk görevi zarar vermemektir."
+],
+[
+"Character",
+"Karakter",
+"What kind of person could quietly kill a trusting patient? Most traditions see this as a betrayal of the healer's role.",
+"Kendisine güvenen bir hastayı sessizce öldürebilen kişi nasıl biridir? Çoğu gelenek bunu hekimliğe ihanet olarak görür."
+],
+[
+"Psychology",
+"Psikoloji",
+"Most people who would pull the lever in the trolley problem refuse here. Direct, personal harm triggers much stronger moral resistance than redirecting a threat.",
+"Tramvay probleminde makası çekecek çoğu kişi burada reddeder. Doğrudan, kişisel zarar vermek, bir tehlikeyi yönlendirmekten çok daha güçlü bir ahlaki direnç uyandırır."
+]
+],
+"tw": {
+"en": "Most people would divert a runaway trolley to save five but won't operate here. What makes the difference?",
+"tr": "Çoğu insan beş kişiyi kurtarmak için kontrolden çıkan tramvayı başka yola saptırır ama burada ameliyat etmez. Farkı ne yaratıyor?",
+"o": [
+{
+"t": "Here the person is used as a means",
+"tr": "Burada kişi bir araç olarak kullanılıyor"
+},
+{
+"t": "Killing directly feels worse than redirecting harm",
+"tr": "Doğrudan öldürmek, zararı yönlendirmekten daha kötü geliyor"
+},
+{
+"t": "Nothing — the two cases are really the same",
+"tr": "Hiçbir şey — iki durum aslında aynı"
+}
+]
+}
+},
+{
+"id": "veil",
+"title": "The veil of ignorance",
+"s": {
+"en": "You must choose the rules for a new society before you know who you will be in it — rich or poor, healthy or ill, talented or not.",
+"tr": "Yeni bir toplumun kurallarını, o toplumda kim olacağını bilmeden seçmen gerekiyor — zengin ya da yoksul, sağlıklı ya da hasta, yetenekli ya da değil."
+},
+"o": [
+{
+"t": "Maximise total wealth, even with big gaps",
+"tr": "Büyük uçurumlar olsa da toplam refahı en üste çıkarırım",
+"k": "o"
+},
+{
+"t": "Guarantee everyone a decent minimum",
+"tr": "Herkese insanca bir asgari düzey güvence altına alırım",
+"k": "p"
+},
+{
+"t": "Let families and communities care for their own",
+"tr": "Aileler ve topluluklar kendi insanlarına baksın",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A richer society may produce more for everyone overall, but some people could be left with very little. What matters more: the average or the worst case?",
+"Daha zengin bir toplum genel olarak herkes için daha fazla üretebilir, ama bazıları çok az şeyle kalabilir. Hangisi daha önemli: ortalama mı, en kötü durum mu?"
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"The philosopher John Rawls argued that, behind this veil, fair-minded people would protect the worst-off, since anyone might end up there.",
+"Filozof John Rawls, bu perdenin ardında adil düşünen insanların en dezavantajlıları koruyacağını savundu; çünkü herkes o konuma düşebilir."
+],
+[
+"Character",
+"Karakter",
+"Would you be content with rules you'd only accept because you hoped to be lucky? Fairness here means choosing rules you could defend to anyone.",
+"Yalnızca şanslı olmayı umduğun için kabul edeceğin kurallarla huzurlu olur muydun? Burada adalet, herkese savunabileceğin kuralları seçmek demek."
+],
+[
+"Psychology",
+"Psikoloji",
+"People differ in appetite for risk: some gamble on doing well, others play it safe. Your choice may reveal how risk-averse you are.",
+"İnsanların risk iştahı farklıdır: Bazıları iyi bir konuma düşeceği umuduyla kumar oynar, bazıları temkinli davranır. Seçimin ne kadar riskten kaçındığını gösterebilir."
+]
+],
+"tw": {
+"en": "Suddenly you learn you'll be born into the richest 10%. Does your choice change?",
+"tr": "Birden en zengin %10'un içinde doğacağını öğreniyorsun. Seçimin değişir mi?",
+"o": [
+{
+"t": "Yes — I'd now pick different rules",
+"tr": "Evet — artık farklı kurallar seçerim",
+"ch": 1
+},
+{
+"t": "No — fair rules shouldn't depend on my luck",
+"tr": "Hayır — adil kurallar şansıma bağlı olmamalı",
+"ch": 0
+}
+]
+}
 }
 ]

@@ -1813,5 +1813,155 @@
 "en": "Bulgakov wrote it in the 1930s; it was published only in the 1960s, long after his death.",
 "tr": "Bulgakov romanı 1930'larda yazdı; eser ancak ölümünden çok sonra, 1960'larda yayımlandı.",
 "id": "o7s6hu"
+},
+{
+"l": 2,
+"cat": "Awards",
+"q": "Which artist won the 2026 Turner Prize, announced in December 2026?",
+"o": [
+"Tanoa Sasraku",
+"Simeon Barclay",
+"Marguerite Humeau",
+"Kira Freije"
+],
+"a": 1,
+"en": "Huddersfield-born Simeon Barclay won the 2026 Turner Prize for “The Ruin”; the other three were his fellow shortlisted artists.",
+"tr": "Huddersfield doğumlu Simeon Barclay, 2026 Turner Ödülü'nü “The Ruin” adlı eseriyle kazandı; diğer üç isim kısa listedeki öteki sanatçılardı.",
+"id": "rq4mm1"
+},
+{
+"l": 3,
+"cat": "Awards",
+"q": "In which town was the 2026 Turner Prize exhibition and ceremony held?",
+"o": [
+"Middlesbrough",
+"St Ives",
+"Bradford",
+"Eastbourne"
+],
+"a": 0,
+"en": "The 2026 Turner Prize show and ceremony were at the Middlesbrough Institute of Modern Art (MIMA); the 2027 edition will be at Tate St Ives.",
+"tr": "2026 Turner Ödülü sergisi ve töreni Middlesbrough Modern Sanat Enstitüsü'nde (MIMA) yapıldı; 2027 ödülü Tate St Ives'te olacak.",
+"id": "kcb5re"
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote the play “Hamlet”?",
+"o": [
+"Christopher Marlowe",
+"William Shakespeare",
+"Ben Jonson",
+"Oscar Wilde"
+],
+"a": 1,
+"en": "Shakespeare wrote Hamlet around 1600; it is one of his four great tragedies.",
+"tr": "Shakespeare Hamlet'i 1600 civarında yazdı; büyük dört trajedisinden biridir.",
+"id": "1qay405"
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Which composer wrote the “Moonlight” Sonata?",
+"o": [
+"Mozart",
+"Beethoven",
+"Bach",
+"Chopin"
+],
+"a": 1,
+"en": "Beethoven's Piano Sonata No. 14 (1801) got the nickname “Moonlight” after his death.",
+"tr": "Beethoven'ın 14 No.lu Piyano Sonatı (1801), “Ay Işığı” lakabını ölümünden sonra aldı.",
+"id": "3gzvkw"
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Which film franchise features the character James Bond, created by Ian Fleming?",
+"o": [
+"Mission: Impossible",
+"007 (Bond films)",
+"The Bourne series",
+"Kingsman"
+],
+"a": 1,
+"en": "Ian Fleming created James Bond in the 1953 novel “Casino Royale”; the official film series began with “Dr. No” in 1962.",
+"tr": "Ian Fleming, James Bond'u 1953'teki “Casino Royale” romanında yarattı; resmî film serisi 1962'de “Dr. No” ile başladı.",
+"id": "n58esm"
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which Dutch artist painted “The Milkmaid” (c. 1658)?",
+"o": [
+"Rembrandt",
+"Johannes Vermeer",
+"Frans Hals",
+"Jan Steen"
+],
+"a": 1,
+"en": "Vermeer's “The Milkmaid” hangs in the Rijksmuseum in Amsterdam.",
+"tr": "Vermeer'in “Sütçü Kız” tablosu Amsterdam'daki Rijksmuseum'da sergileniyor.",
+"id": "1yqsh42"
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Which Turkish poet wrote “Yaşamak bir ağaç gibi tek ve hür / ve bir orman gibi kardeşçesine” and spent many years in prison?",
+"o": [
+"Orhan Veli Kanık",
+"Nâzım Hikmet",
+"Attilâ İlhan",
+"Cemal Süreya"
+],
+"a": 1,
+"en": "These famous lines are by Nâzım Hikmet, who was imprisoned for years and died in exile in Moscow in 1963.",
+"tr": "Bu ünlü dizeler, yıllarca hapis yatan ve 1963'te Moskova'da sürgünde ölen Nâzım Hikmet'e aittir.",
+"id": "1qtlux0"
+},
+{
+"l": 2,
+"cat": "Architecture",
+"q": "Which architect designed London's Shard, completed in 2012?",
+"o": [
+"Norman Foster",
+"Renzo Piano",
+"Zaha Hadid",
+"Richard Rogers"
+],
+"a": 1,
+"en": "Italian architect Renzo Piano designed the Shard, which stands about 310 m tall.",
+"tr": "İtalyan mimar Renzo Piano tasarladı; Shard yaklaşık 310 m yüksekliğindedir.",
+"id": "1w4btmt"
+},
+{
+"l": 3,
+"cat": "Film",
+"q": "Which director made the “Three Colours” trilogy (Blue, White, Red)?",
+"o": [
+"Krzysztof Kieślowski",
+"Andrzej Wajda",
+"Michael Haneke",
+"Roman Polański"
+],
+"a": 0,
+"en": "Polish director Krzysztof Kieślowski made the trilogy in 1993–94, named after the colours of the French flag.",
+"tr": "Polonyalı yönetmen Krzysztof Kieślowski, Fransız bayrağının renklerinden adını alan üçlemeyi 1993–94'te çekti.",
+"id": "k4we7f"
+},
+{
+"l": 3,
+"cat": "Music",
+"q": "Which composer wrote the opera cycle “Der Ring des Nibelungen”, lasting about 15 hours in total?",
+"o": [
+"Richard Strauss",
+"Richard Wagner",
+"Giuseppe Verdi",
+"Gustav Mahler"
+],
+"a": 1,
+"en": "Wagner's Ring cycle is four operas, from “Das Rheingold” to “Götterdämmerung”, first performed complete at Bayreuth in 1876.",
+"tr": "Wagner'in Ring döngüsü “Das Rheingold”dan “Götterdämmerung”a dört operadan oluşur; ilk kez bütün olarak 1876'da Bayreuth'ta sahnelendi.",
+"id": "t5hplj"
 }
 ]

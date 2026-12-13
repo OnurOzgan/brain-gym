@@ -1405,5 +1405,145 @@
 "en": "Six hours pass, so the clock gains 6 × 5 = 30 minutes and shows 6:30 pm.",
 "tr": "Altı saat geçer; saat 6 × 5 = 30 dakika ileri gider ve 18:30'u gösterir.",
 "id": "1uc2b8n"
+},
+{
+"l": 1,
+"q": "What comes next? 7, 14, 21, 28, …",
+"o": [
+"32",
+"35",
+"36",
+"42"
+],
+"a": 1,
+"en": "The numbers go up by 7 each time (multiples of 7): 28 + 7 = 35.",
+"tr": "Sayılar her seferinde 7 artıyor (7'nin katları): 28 + 7 = 35.",
+"id": "11e09aw"
+},
+{
+"l": 1,
+"q": "A meal costs £36 and is split equally between 4 friends. How much does each pay?",
+"o": [
+"£8",
+"£9",
+"£10",
+"£12"
+],
+"a": 1,
+"en": "£36 ÷ 4 = £9 each.",
+"tr": "£36 ÷ 4 = kişi başı £9.",
+"id": "w0j1bj"
+},
+{
+"l": 1,
+"q": "Which is the odd one out? Violin, cello, flute, harp",
+"o": [
+"Violin",
+"Cello",
+"Flute",
+"Harp"
+],
+"a": 2,
+"en": "The flute is a wind instrument; the other three are string instruments.",
+"tr": "Flüt üflemeli bir çalgıdır; diğer üçü telli çalgıdır.",
+"id": "tikws5"
+},
+{
+"l": 2,
+"q": "A project needs 240 hours of work. Amy works 30 hours a week and Ben works 18 hours a week on it. How many weeks will it take them together?",
+"o": [
+"4",
+"5",
+"6",
+"8"
+],
+"a": 1,
+"en": "Together they work 30 + 18 = 48 hours a week; 240 ÷ 48 = 5 weeks.",
+"tr": "Birlikte haftada 30 + 18 = 48 saat çalışırlar; 240 ÷ 48 = 5 hafta.",
+"id": "jdlzcm"
+},
+{
+"l": 2,
+"q": "Staff numbers grew from 250 to 290. What is the percentage increase?",
+"o": [
+"14%",
+"15%",
+"16%",
+"40%"
+],
+"a": 2,
+"en": "The increase is 40; 40 ÷ 250 = 0.16, so 16%.",
+"tr": "Artış 40'tır; 40 ÷ 250 = 0,16, yani %16.",
+"id": "smzrzm"
+},
+{
+"l": 2,
+"c": "Everyone who attended the Monday meeting received the minutes. The minutes were also emailed to the whole team, including Chris.",
+"q": "Statement: Chris attended the Monday meeting.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "The passage only says that everyone who attended received the minutes. Chris received them, but they were also emailed to the whole team, so we cannot tell whether he attended.",
+"tr": "Metin yalnızca toplantıya katılan herkesin tutanakları aldığını söylüyor. Chris tutanakları aldı, ama tutanaklar tüm ekibe e-postayla da gönderildi; bu yüzden katılıp katılmadığını bilemeyiz.",
+"id": "9dsoub"
+},
+{
+"l": 2,
+"c": "The shop opens from 9am to 6pm Monday to Saturday, and from 10am to 1pm on Sundays.",
+"q": "Statement: The shop is open on Sunday afternoons.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "The shop closes at 1pm on Sundays, so it is not open in the afternoon.",
+"tr": "Mağaza pazar günleri 13.00'te kapanıyor, dolayısıyla öğleden sonra açık değil.",
+"id": "1wunexc"
+},
+{
+"l": 2,
+"q": "Sarah is older than Tom but younger than Kate. Kate is younger than Dan. Who is the second oldest?",
+"o": [
+"Sarah",
+"Tom",
+"Kate",
+"Dan"
+],
+"a": 2,
+"en": "From oldest: Dan > Kate > Sarah > Tom, so Kate is second oldest.",
+"tr": "En yaşlıdan başlayarak: Dan > Kate > Sarah > Tom; yani ikinci en yaşlı Kate.",
+"id": "9oj16l"
+},
+{
+"l": 3,
+"q": "A shop raises a price by 25%, then cuts the new price by 20%. What is the overall change?",
+"o": [
+"+5%",
+"0%",
+"−5%",
+"+4%"
+],
+"a": 1,
+"en": "1.25 × 0.80 = 1.00, so the price ends exactly where it started: 0% change.",
+"tr": "1,25 × 0,80 = 1,00; fiyat tam başladığı yere döner: %0 değişim.",
+"id": "197lg3k"
+},
+{
+"l": 3,
+"q": "Two trains leave stations 300 km apart at the same time and travel towards each other at 70 km/h and 80 km/h. How long until they meet?",
+"o": [
+"1 hour 30 minutes",
+"2 hours",
+"2 hours 30 minutes",
+"3 hours"
+],
+"a": 1,
+"en": "They close the gap at 70 + 80 = 150 km/h; 300 ÷ 150 = 2 hours.",
+"tr": "Aradaki mesafeyi saatte 70 + 80 = 150 km kapatırlar; 300 ÷ 150 = 2 saat.",
+"id": "1u217c"
 }
 ]

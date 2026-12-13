@@ -628,5 +628,75 @@
 "en": "Interest compounds: 1.2⁴ ≈ 2.07, so about £2,070. (£1,800 would be simple interest without compounding.)",
 "tr": "Faiz bileşik işler: 1,2⁴ ≈ 2,07, yani yaklaşık £2.070. (£1.800 bileşik olmayan basit faiz olurdu.)",
 "id": "qt8k56"
+},
+{
+"l": 1,
+"q": "Roughly how many weeks are there in 10 years?",
+"o": [
+"≈ 52",
+"≈ 520",
+"≈ 5,200",
+"≈ 52,000"
+],
+"a": 1,
+"en": "About 52 weeks a year × 10 = about 520 weeks.",
+"tr": "Yılda yaklaşık 52 hafta × 10 = yaklaşık 520 hafta.",
+"id": "1ixhlkf"
+},
+{
+"l": 2,
+"q": "Roughly how long would it take to count to one million, saying one number per second without stopping?",
+"o": [
+"≈ 12 hours",
+"≈ 12 days",
+"≈ 4 months",
+"≈ 3 years"
+],
+"a": 1,
+"en": "1,000,000 seconds ÷ 86,400 seconds per day ≈ 11.6 days.",
+"tr": "1.000.000 saniye ÷ günde 86.400 saniye ≈ 11,6 gün.",
+"id": "f0nbho"
+},
+{
+"l": 2,
+"q": "If you read 20 pages a day, roughly how many 300-page books could you finish in a year?",
+"o": [
+"≈ 2",
+"≈ 8",
+"≈ 24",
+"≈ 80"
+],
+"a": 2,
+"en": "20 × 365 = 7,300 pages a year; 7,300 ÷ 300 ≈ 24 books.",
+"tr": "20 × 365 = yılda 7.300 sayfa; 7.300 ÷ 300 ≈ 24 kitap.",
+"id": "1hf9cyu"
+},
+{
+"l": 3,
+"q": "A coffee costs £3.50. Roughly how much would one coffee every working day (about 230 a year) cost over 10 years?",
+"o": [
+"≈ £800",
+"≈ £8,000",
+"≈ £80,000",
+"≈ £800,000"
+],
+"a": 1,
+"en": "230 × £3.50 ≈ £805 a year; × 10 ≈ £8,050.",
+"tr": "230 × £3,50 ≈ yılda £805; × 10 ≈ £8.050.",
+"id": "1ckbang"
+},
+{
+"l": 3,
+"q": "Light travels about 300,000 km per second. Roughly how long does it take to cross the Atlantic from London to New York (≈ 5,600 km)?",
+"o": [
+"≈ 0.02 seconds",
+"≈ 0.2 seconds",
+"≈ 2 seconds",
+"≈ 20 seconds"
+],
+"a": 0,
+"en": "5,600 ÷ 300,000 ≈ 0.019 seconds — about one fiftieth of a second.",
+"tr": "5.600 ÷ 300.000 ≈ 0,019 saniye — yaklaşık saniyenin ellide biri.",
+"id": "r4p63w"
 }
 ]

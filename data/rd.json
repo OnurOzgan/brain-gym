@@ -412,5 +412,59 @@
 ],
 "a": "His son. With no brothers, “my father's son” is himself, so the man in the portrait is someone whose father is the speaker.",
 "atr": "Oğlu. Erkek kardeşi olmadığına göre “babamın oğlu” kendisidir; yani portredeki adamın babası konuşan kişidir."
+},
+{
+"id": "rd24",
+"l": 1,
+"q": "What has many keys but can't open a single lock?",
+"qtr": "Birçok anahtarı (tuşu) olduğu hâlde tek bir kilidi bile açamayan şey nedir?",
+"h": [
+[
+"Think of a different meaning of “keys”.",
+"“Keys” sözcüğünün başka bir anlamını düşün."
+],
+[
+"You might find it in a concert hall.",
+"Bir konser salonunda bulabilirsin."
+]
+],
+"a": "A piano. Its “keys” are the black and white levers you press to play notes.",
+"atr": "Piyano. İngilizcede “keys”, notaları çalmak için basılan siyah-beyaz tuşlar anlamına da gelir."
+},
+{
+"id": "rd25",
+"l": 2,
+"q": "A cowboy rode into town on Friday, stayed for three days and left on Friday. How is that possible?",
+"qtr": "Bir kovboy kasabaya cuma günü geldi, üç gün kaldı ve cuma günü ayrıldı. Bu nasıl mümkün?",
+"h": [
+[
+"“Friday” doesn't have to be a day of the week.",
+"“Friday” haftanın bir günü olmak zorunda değil."
+],
+[
+"What did he ride?",
+"Neye binmişti?"
+]
+],
+"a": "His horse was called Friday. He rode in on Friday (the horse) and left on it too.",
+"atr": "Atının adı Friday'di (Cuma). Kasabaya Friday'in sırtında geldi ve onunla ayrıldı."
+},
+{
+"id": "rd26",
+"l": 3,
+"q": "The person who makes it doesn't want it. The person who buys it doesn't use it. The person who uses it never knows. What is it?",
+"qtr": "Onu yapan istemez. Onu satın alan kullanmaz. Onu kullanan ise bunu asla bilmez. Nedir bu?",
+"h": [
+[
+"It is bought for someone else.",
+"Başkası için satın alınır."
+],
+[
+"It's connected to a funeral.",
+"Bir cenazeyle ilgilidir."
+]
+],
+"a": "A coffin. The maker sells it, a relative buys it, and the person buried in it is no longer alive to know.",
+"atr": "Tabut. Yapan onu satar, bir yakın satın alır, içine konan kişi ise artık hayatta olmadığı için bunu bilmez."
 }
 ]

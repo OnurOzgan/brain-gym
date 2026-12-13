@@ -2392,5 +2392,145 @@
 "en": "Hattusa, near today's Boğazkale in Çorum, was the Hittite capital in the Bronze Age and is a UNESCO World Heritage Site.",
 "tr": "Bugünkü Çorum Boğazkale yakınındaki Hattuşa, Tunç Çağı'nda Hititlerin başkentiydi ve UNESCO Dünya Mirası'dır.",
 "id": "9oj0ln"
+},
+{
+"l": 1,
+"q": "Which planet is the largest in the solar system after Jupiter?",
+"o": [
+"Neptune",
+"Saturn",
+"Uranus",
+"Earth"
+],
+"a": 1,
+"en": "Saturn, about 116,000 km across, is the second-largest planet after Jupiter.",
+"tr": "Yaklaşık 116.000 km çapındaki Satürn, Jüpiter'den sonra en büyük ikinci gezegendir.",
+"id": "1wcwdgy"
+},
+{
+"l": 1,
+"q": "What is the capital of Portugal?",
+"o": [
+"Porto",
+"Lisbon",
+"Coimbra",
+"Faro"
+],
+"a": 1,
+"en": "Lisbon, on the River Tagus, is Portugal's capital and largest city.",
+"tr": "Tejo Nehri kıyısındaki Lizbon, Portekiz'in başkenti ve en büyük şehridir.",
+"id": "14opspl"
+},
+{
+"l": 1,
+"q": "Which gas do we need to breathe in to stay alive?",
+"o": [
+"Nitrogen",
+"Carbon dioxide",
+"Oxygen",
+"Helium"
+],
+"a": 2,
+"en": "Our cells use oxygen to release energy from food; we breathe out carbon dioxide as waste.",
+"tr": "Hücrelerimiz besinlerden enerji elde etmek için oksijen kullanır; atık olarak karbondioksit veririz.",
+"id": "motv76"
+},
+{
+"l": 2,
+"q": "Which English king had six wives?",
+"o": [
+"Henry VII",
+"Henry VIII",
+"Edward VI",
+"Richard III"
+],
+"a": 1,
+"en": "Henry VIII (reigned 1509–1547) married six times; his split from Rome began the English Reformation.",
+"tr": "VIII. Henry (1509–1547) altı kez evlendi; Roma'dan kopuşu İngiliz Reformu'nu başlattı.",
+"id": "alir4m"
+},
+{
+"l": 2,
+"q": "Who was the British Prime Minister for most of the Second World War?",
+"o": [
+"Neville Chamberlain",
+"Clement Attlee",
+"Winston Churchill",
+"Anthony Eden"
+],
+"a": 2,
+"en": "Winston Churchill became Prime Minister in May 1940 and led the wartime coalition until July 1945.",
+"tr": "Winston Churchill Mayıs 1940'ta başbakan oldu ve savaş dönemi koalisyonunu Temmuz 1945'e kadar yönetti.",
+"id": "11yakui"
+},
+{
+"l": 2,
+"q": "Which element has the chemical symbol “Na”?",
+"o": [
+"Nitrogen",
+"Neon",
+"Sodium",
+"Nickel"
+],
+"a": 2,
+"en": "Na comes from the Latin “natrium”; sodium is one of the two elements in table salt.",
+"tr": "Na, Latince “natrium”dan gelir; sodyum sofra tuzunu oluşturan iki elementten biridir.",
+"id": "1m9jmez"
+},
+{
+"l": 2,
+"q": "Which Ottoman architect is famed for the Süleymaniye and Selimiye mosques?",
+"o": [
+"Mimar Kemaleddin",
+"Mimar Sinan",
+"Sedefkâr Mehmed Ağa",
+"Davud Ağa"
+],
+"a": 1,
+"en": "Mimar Sinan (c. 1490–1588) was chief architect for three sultans and designed hundreds of buildings.",
+"tr": "Mimar Sinan (y. 1490–1588) üç padişahın baş mimarıydı ve yüzlerce yapı tasarladı.",
+"id": "70abzr"
+},
+{
+"l": 3,
+"q": "What is the name of the process by which a cell divides to produce sex cells with half the usual number of chromosomes?",
+"o": [
+"Mitosis",
+"Meiosis",
+"Osmosis",
+"Fission"
+],
+"a": 1,
+"en": "Meiosis produces eggs and sperm with half the chromosomes; mitosis makes two identical copies of a cell.",
+"tr": "Mayoz, kromozom sayısı yarıya inmiş yumurta ve sperm hücreleri üretir; mitoz ise bir hücrenin iki özdeş kopyasını oluşturur.",
+"id": "1lda3im"
+},
+{
+"l": 3,
+"q": "Which Act of 1832 extended the vote and redrew constituencies in Britain, abolishing many “rotten boroughs”?",
+"o": [
+"The Great Reform Act",
+"The Corn Laws",
+"The Act of Union",
+"The Factory Act"
+],
+"a": 0,
+"en": "The Representation of the People Act 1832, known as the Great Reform Act, removed many tiny 'rotten boroughs' and widened the franchise.",
+"tr": "1832 tarihli Halkın Temsili Yasası (Büyük Reform Yasası), pek çok küçük “çürük seçim bölgesini” kaldırdı ve oy hakkını genişletti.",
+"id": "1s8havc"
+},
+{
+"l": 3,
+"q": "Which scientist first used the word “cell” for the tiny compartments he saw in cork under a microscope in 1665?",
+"o": [
+"Antonie van Leeuwenhoek",
+"Robert Hooke",
+"Isaac Newton",
+"Louis Pasteur"
+],
+"a": 1,
+"en": "Robert Hooke described cork 'cells' in his book Micrographia (1665).",
+"tr": "Robert Hooke, Micrographia (1665) adlı kitabında mantardaki “hücreleri” tanımladı.",
+"id": "1tni22e"
 }
 ]
