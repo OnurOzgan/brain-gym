@@ -1,6 +1,164 @@
 [
 {
 "l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "What magnitude was the earthquake that struck Gansu province in China on Monday?",
+"o": [
+"5.8",
+"6.4",
+"7.1",
+"4.6"
+],
+"a": 0,
+"en": "The quake, centred on Huining county, measured magnitude 5.8 and killed at least 39 people.",
+"tr": "Huining ilçesi merkezli deprem 5,8 büyüklüğündeydi ve en az 39 kişinin ölümüne yol açtı.",
+"id": "fzs0yw"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "At roughly what level of global warming could the Ross Ice Shelf reach a tipping point, according to the British Antarctic Survey-led study?",
+"o": [
+"About 2°C",
+"About 3°C",
+"About 4°C",
+"About 6°C"
+],
+"a": 2,
+"en": "The study puts the Ross Ice Shelf's tipping point at around 4°C of warming, and the Filchner-Ronne's at about 5.5°C.",
+"tr": "Çalışma, Ross Buz Sahanlığı için eşiği yaklaşık 4°C, Filchner-Ronne için ise yaklaşık 5,5°C ısınma olarak belirliyor.",
+"id": "7jdekb"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "What helped Tokyo's Nikkei 225 rise 2.1% on Monday?",
+"o": [
+"An interest-rate cut by the Bank of Japan",
+"A new trade deal with the United States",
+"A jump in oil prices",
+"A Bank of Japan survey showing better business sentiment"
+],
+"a": 3,
+"en": "The Bank of Japan's quarterly survey showed business sentiment improving, lifting Japanese shares.",
+"tr": "Japonya Merkez Bankası'nın üç aylık anketi iş dünyasındaki güvenin arttığını gösterdi ve Japon hisselerini yükseltti.",
+"id": "w1l7b5"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "How was the escaped tiger T37 finally caught in Chennai?",
+"o": [
+"It walked back into its enclosure",
+"It was tranquilised with a dart and captured alive",
+"It was lured into a cage with food",
+"It was shot by forest officers"
+],
+"a": 1,
+"en": "After eight days on the loose, the tiger was hit with a tranquilliser dart and taken alive, as a court had ordered.",
+"tr": "Sekiz gün serbest kalan kaplan, mahkemenin kararı doğrultusunda uyuşturucu dartla vurularak canlı yakalandı.",
+"id": "1cda6tj"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "Which country takes over the G20 presidency at the end of the Miami summit?",
+"o": [
+"Canada",
+"The United Kingdom",
+"India",
+"South Africa"
+],
+"a": 1,
+"en": "The US hands the G20 presidency to the UK, which will host the 2027 summit in Manchester.",
+"tr": "ABD, G20 dönem başkanlığını 2027 zirvesine Manchester'da ev sahipliği yapacak olan Birleşik Krallık'a devrediyor.",
+"s": "uk",
+"id": "1wo06rf"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "Which body produced the declassified assessment that Putin will 'highly likely' intensify pressure on Ukraine in 2027?",
+"o": [
+"MI5",
+"GCHQ",
+"The Joint Intelligence Committee",
+"The National Audit Office"
+],
+"a": 2,
+"en": "The assessment came from the Joint Intelligence Committee and was revealed by Sir Richard Knighton, head of the armed forces.",
+"tr": "Değerlendirme Ortak İstihbarat Komitesi'ne ait ve silahlı kuvvetlerin başı Sir Richard Knighton tarafından açıklandı.",
+"s": "uk",
+"id": "13s49el"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "Which BBC funding option being considered would scrap the licence fee?",
+"o": [
+"Making the licence compulsory for streaming subscribers",
+"Showing adverts on all BBC channels",
+"Funding the BBC only from income tax",
+"A charge of about £150 a year on every household via council tax"
+],
+"a": 3,
+"en": "One option replaces the licence fee with a roughly £150-a-year household charge collected through council tax; the other keeps the licence but extends it to streaming subscribers.",
+"tr": "Seçeneklerden biri lisans ücretinin yerine belediye vergisi üzerinden toplanan yılda yaklaşık 150 sterlinlik hane ücretini getiriyor; diğeri lisansı koruyup yayın aboneliği olanlara genişletiyor.",
+"s": "uk",
+"id": "1bl97yo"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "By how much did the average UK asking price fall in December, according to Rightmove?",
+"o": [
+"2.9%",
+"1.2%",
+"4.6%",
+"0.6%"
+],
+"a": 0,
+"en": "Asking prices fell 2.9% (£10,479) to £353,791 – the biggest monthly drop since 2012; 4.6% was London's fall.",
+"tr": "Talep fiyatları yüzde 2,9 (10.479 sterlin) düşerek 353.791 sterline indi; bu 2012'den beri en büyük aylık düşüş. Yüzde 4,6 ise Londra'daki düşüştü.",
+"s": "uk",
+"id": "410owp"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-14",
+"q": "Which English archbishop is among the seven new cardinals named by Pope Leo XIV?",
+"o": [
+"The Archbishop of Birmingham",
+"The Archbishop of Liverpool",
+"The Archbishop of Southwark",
+"The Archbishop of Westminster"
+],
+"a": 3,
+"en": "Richard Moth, Catholic Archbishop of Westminster since February, will be made a cardinal on 22 February.",
+"tr": "Şubat'tan beri Westminster Katolik Başpiskoposu olan Richard Moth, 22 Şubat'ta kardinal olacak.",
+"s": "uk",
+"id": "16rpu71"
+},
+{
+"l": 2,
 "w": "Week of 7 December 2026",
 "d": "2026-12-07",
 "day": "2026-12-13",

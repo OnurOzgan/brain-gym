@@ -1153,5 +1153,60 @@
 "tr": "Odada yalnızca iki ağ girişi vardı, bu yüzden ek kablosuz erişim kurması gerekiyordu."
 }
 ]
+},
+{
+"l": 2,
+"title": "The double-booked room",
+"text": "Chris, a project manager at Harbour Analytics, noticed that three meetings had been booked in the same room for Thursday afternoon. He checked the shared calendar and found that the booking system had stopped sending confirmation emails after a software update on Monday. Without confirmations, colleagues had assumed their requests had failed and booked again. Chris asked Amy from IT to restore the emails, and she said a fix would take two days. Until then, he decided that all bookings would go through the office assistant, Tom, who would check the calendar by hand. Chris moved his own team's meeting online so that the other two groups could keep the room. He also asked everyone to delete any duplicate bookings by Wednesday evening.",
+"qs": [
+{
+"q": "What caused the double bookings?",
+"o": [
+"Tom entered bookings incorrectly",
+"The booking system stopped sending confirmation emails",
+"The meeting room was closed for repairs",
+"Two teams were sharing one login"
+],
+"a": 1,
+"en": "After Monday's software update, the system stopped sending confirmations, so people booked again.",
+"tr": "Pazartesi günkü yazılım güncellemesinden sonra sistem onay e-postası göndermeyi bıraktı, bu yüzden insanlar yeniden rezervasyon yaptı."
+},
+{
+"q": "How long did Amy say the fix would take?",
+"o": [
+"A week",
+"Until Thursday",
+"Two days",
+"One day"
+],
+"a": 2,
+"en": "Amy said restoring the confirmation emails would take two days.",
+"tr": "Amy, onay e-postalarını yeniden çalıştırmanın iki gün süreceğini söyledi."
+},
+{
+"q": "How will rooms be booked until the problem is fixed?",
+"o": [
+"Bookings are suspended",
+"Each team books its own room",
+"Amy approves every request",
+"Through Tom, who checks the calendar by hand"
+],
+"a": 3,
+"en": "Chris decided that all bookings would go through Tom, who would check the calendar manually.",
+"tr": "Chris, tüm rezervasyonların takvimi elle kontrol edecek olan Tom üzerinden yapılmasına karar verdi."
+},
+{
+"q": "Why did Chris move his team's meeting online?",
+"o": [
+"So the other two groups could keep the room",
+"Because his team works from home",
+"Because the room had no screen",
+"Because Amy asked him to"
+],
+"a": 0,
+"en": "He moved it online so that the other two groups could keep the room.",
+"tr": "Diğer iki grubun odayı kullanabilmesi için toplantıyı çevrim içi yaptı."
+}
+]
 }
 ]

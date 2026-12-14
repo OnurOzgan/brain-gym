@@ -184,5 +184,67 @@
 "tr": "NIST ilk üç kesinleşmiş kuantum sonrası standardını Ağustos 2024'te yayımladı."
 }
 ]
+},
+{
+"id": "bn-peacekeeping-2026-12-14",
+"w": "Week of 7 December 2026",
+"d": "2026-12-07",
+"title": "What can UN peacekeepers actually do?",
+"hook": {
+"en": "Last week the news reported that UNIFIL, the UN peacekeeping force in southern Lebanon, begins winding up at the end of December. That raises a basic question: what are UN peacekeepers allowed to do, and who decides?",
+"tr": "Geçen hafta haberlerde, Güney Lübnan'daki BM barış gücü UNIFIL'in aralık sonunda faaliyetlerini sonlandırmaya başlayacağı yer aldı. Bu da temel bir soruyu gündeme getiriyor: BM barış güçleri neler yapabilir ve buna kim karar verir?"
+},
+"p": [
+[
+"A UN peacekeeping mission is created by the UN Security Council. The Council writes a mandate, a list of tasks such as watching a ceasefire line, protecting civilians or helping to organise elections, and decides how long the mission lasts. Mandates are usually renewed for a year at a time. Member states volunteer the soldiers and police, who wear the familiar blue helmets.",
+"Bir BM barış gücü misyonu BM Güvenlik Konseyi tarafından kurulur. Konsey, ateşkes hattını izlemek, sivilleri korumak ya da seçimlerin düzenlenmesine yardım etmek gibi görevleri sıralayan bir yetki belgesi (mandate) yazar ve misyonun ne kadar süreceğine karar verir. Yetkiler genellikle birer yıllığına yenilenir. Bilinen mavi bereli askerleri ve polisleri üye devletler gönüllü olarak sağlar."
+],
+[
+"Peacekeeping rests on three basic principles: consent of the main parties to the conflict, impartiality, and no use of force except in self-defence and defence of the mandate. This is why peacekeepers are not an army that can impose peace. They can monitor, patrol, report and protect, but they depend on the parties being willing to keep the peace.",
+"Barışı koruma üç temel ilkeye dayanır: çatışmanın ana taraflarının rızası, tarafsızlık ve meşru müdafaa ile yetkinin savunulması dışında güç kullanmama. Bu nedenle barış güçleri barışı zorla dayatabilecek bir ordu değildir. Gözlem yapabilir, devriye gezebilir, rapor verebilir ve koruma sağlayabilirler, ancak tarafların barışı korumaya istekli olmasına bağımlıdırlar."
+],
+[
+"The first mission, UNTSO, began in the Middle East in 1948, and the first armed force, UNEF, was sent during the Suez crisis in 1956. UN peacekeepers received the Nobel Peace Prize in 1988. UNIFIL itself was set up in 1978. When the Security Council decides not to renew a mandate, the mission must wind down and withdraw.",
+"İlk misyon UNTSO 1948'de Orta Doğu'da başladı; ilk silahlı güç UNEF ise 1956'daki Süveyş krizi sırasında gönderildi. BM barış güçleri 1988'de Nobel Barış Ödülü'nü aldı. UNIFIL'in kendisi 1978'de kuruldu. Güvenlik Konseyi bir yetkiyi yenilememeye karar verdiğinde misyon faaliyetlerini sonlandırıp çekilmek zorundadır."
+]
+],
+"qs": [
+{
+"q": "Who creates a UN peacekeeping mission and sets its mandate?",
+"o": [
+"The UN General Assembly",
+"The UN Security Council",
+"The UN Secretary-General alone",
+"The country where it is deployed"
+],
+"a": 1,
+"en": "Missions are created by the Security Council, which writes the mandate and decides how long it lasts.",
+"tr": "Misyonları, yetki belgesini yazan ve süresine karar veren Güvenlik Konseyi kurar."
+},
+{
+"q": "Which of these is NOT one of the three basic principles of UN peacekeeping?",
+"o": [
+"Consent of the main parties",
+"Impartiality",
+"No use of force except in self-defence and defence of the mandate",
+"Defeating the aggressor by force"
+],
+"a": 3,
+"en": "Peacekeepers rely on consent, impartiality and minimal force; they are not meant to defeat one side.",
+"tr": "Barış güçleri rıza, tarafsızlık ve asgari güce dayanır; bir tarafı yenmek için orada değildirler."
+},
+{
+"q": "In which year did UN peacekeepers receive the Nobel Peace Prize?",
+"o": [
+"1948",
+"1956",
+"1988",
+"1978"
+],
+"a": 2,
+"en": "UN peacekeeping forces were awarded the Nobel Peace Prize in 1988.",
+"tr": "BM barış güçleri 1988'de Nobel Barış Ödülü'ne layık görüldü."
+}
+]
 }
 ]
