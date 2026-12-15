@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 14 December 2026",
 "d": "2026-12-14",
+"day": "2026-12-15",
+"q": "Under the trade deal signed at the G20, how much in US goods is India to buy over five years?",
+"o": [
+"$50 billion",
+"$150 billion",
+"$300 billion",
+"$500 billion"
+],
+"a": 3,
+"en": "India is to buy $500 billion of US goods, including energy, aircraft and data-centre equipment.",
+"tr": "Hindistan enerji, uçak ve veri merkezi ekipmanı dahil 500 milyar dolarlık ABD malı alacak.",
+"id": "1mrvlz3"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "Who will choose the members of Israel's state inquiry into the 7 October attack?",
+"o": [
+"The prime minister",
+"The president of the Supreme Court",
+"The speaker of the Knesset",
+"The head of the army"
+],
+"a": 1,
+"en": "The five members will be picked by the Supreme Court president; interim findings are planned within a year.",
+"tr": "Beş üyeyi Yüksek Mahkeme başkanı seçecek; ara bulguların bir yıl içinde açıklanması planlanıyor.",
+"id": "onipj9"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "What is thought to have caused the coal mine explosion in West Bengal?",
+"o": [
+"A build-up of methane",
+"A lightning strike",
+"A fuel tanker crash",
+"An earth tremor"
+],
+"a": 0,
+"en": "An early assessment points to a build-up of methane, which has also slowed the rescue of more than 50 trapped workers.",
+"tr": "İlk değerlendirme metan birikimine işaret ediyor; bu gaz, mahsur kalan 50'den fazla işçiyi kurtarma çalışmasını da yavaşlatıyor.",
+"id": "1rm9dmb"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "What does a new PNAS study conclude about Velociraptor fossils?",
+"o": [
+"They were unable to run fast",
+"They show no sign of feathers",
+"They probably belong to four species",
+"They come from young animals"
+],
+"a": 2,
+"en": "The study says fossils treated as one species are more likely four, and it names three new species.",
+"tr": "Çalışma, tek tür sayılan fosillerin büyük olasılıkla dört türe ait olduğunu söylüyor ve üç yeni türe ad veriyor.",
+"id": "babozj"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "What will the next euro banknotes show in place of imaginary bridges and windows?",
+"o": [
+"Composers and writers",
+"Rivers and birds",
+"National monuments",
+"Castles and flowers"
+],
+"a": 1,
+"en": "The ECB chose the “Rivers and birds” design, with a different bird on each of the six notes.",
+"tr": "ECB, altı banknotun her birinde farklı bir kuşun yer aldığı “Nehirler ve kuşlar” tasarımını seçti.",
+"id": "ff3uqg"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "Which organisation does the UK blame for June's cyberattack on its energy sector?",
+"o": [
+"North Korea's Lazarus Group",
+"China's security ministry",
+"Russia's FSB",
+"Iran's Revolutionary Guards"
+],
+"a": 2,
+"en": "Andy Burnham said the UK was “almost certain” it was the FSB, and its Centre 16 unit has been sanctioned.",
+"tr": "Andy Burnham, saldırıyı FSB'nin yaptığından “neredeyse emin” olduklarını söyledi; kurumun 16. Merkez birimine yaptırım uygulandı.",
+"s": "uk",
+"id": "1hs49d4"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "What was the UK unemployment rate in the three months to October?",
+"o": [
+"4.7%",
+"5.2%",
+"4.1%",
+"5.8%"
+],
+"a": 0,
+"en": "It rose to 4.7% from 4.6%, although analysts had expected no change.",
+"tr": "Analistler değişiklik beklemezken oran yüzde 4,6'dan yüzde 4,7'ye yükseldi.",
+"s": "uk",
+"id": "14atlsm"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "Which train operator moved into public ownership on 13 December?",
+"o": [
+"Avanti West Coast",
+"CrossCountry",
+"Grand Central",
+"Great Western Railway"
+],
+"a": 3,
+"en": "Great Western Railway was the 11th operation to transfer on the way to Great British Railways.",
+"tr": "Great Western Railway, Great British Railways'e giden yolda devredilen 11. işletme oldu.",
+"s": "uk",
+"id": "1nqjydj"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "Which company has agreed to buy BP's North Sea business?",
+"o": [
+"Harbour Energy",
+"Serica Energy",
+"Equinor",
+"Shell"
+],
+"a": 1,
+"en": "Serica Energy will pay up to $3.6 billion, with completion expected by the end of 2027.",
+"tr": "Serica Energy 3,6 milyar dolara kadar ödeyecek; işlemin 2027 sonuna kadar tamamlanması bekleniyor.",
+"s": "uk",
+"id": "7nccc0"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-15",
+"q": "What was unusual about the medals given to finishers of the IKEA marathon in Croydon?",
+"o": [
+"They were made of chocolate",
+"They worked as gift cards",
+"They glowed in the dark",
+"They had to be assembled"
+],
+"a": 3,
+"en": "In keeping with the store's flat-pack style, runners who completed the 34 laps had to put their medals together.",
+"tr": "34 turu tamamlayan koşucular, mağazanın demonte mobilya tarzına uygun olarak madalyalarını kendileri monte etmek zorundaydı.",
+"s": "uk",
+"id": "onu2br"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
 "day": "2026-12-14",
 "q": "What magnitude was the earthquake that struck Gansu province in China on Monday?",
 "o": [
