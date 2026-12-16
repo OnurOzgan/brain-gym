@@ -1,77 +1,77 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "items": [
   {
-   "h": "US and India sign trade deal at the G20",
-   "en": "The US and India signed a trade deal on the sidelines of the G20 summit in Florida after months of negotiation. India is to buy $500 billion of American goods over five years, including energy, aircraft and data-centre equipment, while Prime Minister Narendra Modi said Indian products would face a reduced US tariff of 18%. The deal still needs a final text and India's domestic legal approval before it takes effect.",
-   "tr": "ABD ve Hindistan, aylar süren müzakerelerin ardından Florida'daki G20 zirvesi sırasında bir ticaret anlaşması imzaladı. Hindistan beş yılda enerji, uçak ve veri merkezi ekipmanı dahil 500 milyar dolarlık Amerikan malı alacak; Başbakan Narendra Modi ise Hint ürünlerinin yüzde 18'e indirilmiş bir ABD gümrük vergisine tabi olacağını söyledi. Anlaşmanın yürürlüğe girmesi için nihai metnin imzalanması ve Hindistan'daki yasal onay sürecinin tamamlanması gerekiyor.",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+   "h": "G20 declaration leaves AI rules to each country",
+   "en": "The G20 summit in Miami ended on Tuesday with a declaration saying members will develop their own policies on emerging technologies and support voluntary cooperation on AI. Donald Trump had rejected global AI regulation, saying the US would accept 'guardrails' only if China did too. Brazil refused to recognise the text, saying it was silent on climate change.",
+   "tr": "Miami'deki G20 zirvesi salı günü, üyelerin yeni teknolojilerde kendi politikalarını geliştireceğini ve yapay zekâda gönüllü iş birliğini destekleyeceğini belirten bir bildirgeyle sona erdi. Donald Trump küresel yapay zekâ düzenlemesini reddetmiş, ABD'nin sınırlamaları ancak Çin de kabul ederse kabul edeceğini söylemişti. Brezilya, iklim değişikliğine hiç değinmediği gerekçesiyle metni tanımadı.",
+   "src": "AP (via KSTP)",
+   "url": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/"
   },
   {
-   "h": "Israel approves state inquiry into 7 October",
-   "en": "Israel's new cabinet, led by Prime Minister Gadi Eisenkot, has approved a state commission of inquiry into the Hamas attack of 7 October 2023 and the years before it, a step his predecessor Benjamin Netanyahu had refused. Its five members will be chosen by the president of the Supreme Court, and it aims to publish interim findings within a year and full findings within two. Netanyahu called it a political whitewash.",
-   "tr": "Başbakan Gadi Eisenkot liderliğindeki yeni İsrail kabinesi, 7 Ekim 2023'teki Hamas saldırısını ve öncesindeki yılları inceleyecek bir devlet soruşturma komisyonunu onayladı; selefi Benyamin Netanyahu bunu reddetmişti. Komisyonun beş üyesini Yüksek Mahkeme başkanı seçecek; ara bulguların bir yıl, nihai bulguların iki yıl içinde yayımlanması hedefleniyor. Netanyahu ise bunu siyasi bir aklama girişimi olarak nitelendirdi.",
-   "src": "The Times of Israel",
-   "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+   "h": "Zelensky says he would step down to help end the war",
+   "en": "Ukraine's President Volodymyr Zelensky said he would leave office and not seek re-election if that helped end the war with Russia, but he wants security guarantees backed by the US. He declined a request from Donald Trump to travel to Moscow, saying he would meet Vladimir Putin in a neutral country. Ukrainian law does not allow elections under martial law.",
+   "tr": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rusya ile savaşın bitmesine yardımcı olacaksa görevi bırakacağını ve yeniden aday olmayacağını söyledi; ancak ABD destekli güvenlik garantileri istiyor. Donald Trump'ın Moskova'ya gitmesi yönündeki isteğini geri çevirerek Vladimir Putin'le tarafsız bir ülkede görüşebileceğini belirtti. Ukrayna yasaları sıkıyönetim sırasında seçim yapılmasına izin vermiyor.",
+   "src": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
   },
   {
-   "h": "Race to reach miners trapped after blast in India",
-   "en": "Rescue teams are trying to reach more than 50 workers trapped about 340 metres underground after an explosion on Sunday evening at a coal mine near Asansol in India's West Bengal state. Officials have given conflicting tolls of one or two dead. Methane has slowed the search, and an early assessment suggests a build-up of the gas caused the blast.",
-   "tr": "Hindistan'ın Batı Bengal eyaletinde, Asansol yakınlarındaki bir kömür madeninde pazar akşamı meydana gelen patlamanın ardından kurtarma ekipleri, yaklaşık 340 metre derinde mahsur kalan 50'den fazla işçiye ulaşmaya çalışıyor. Yetkililer ölü sayısı için bir ve iki olmak üzere çelişkili rakamlar verdi. Metan gazı aramayı yavaşlatıyor; ilk değerlendirme patlamaya bu gazın birikmesinin yol açtığını düşündürüyor.",
-   "src": "AP (via WSLS)",
-   "url": "https://www.wsls.com/news/world/2026/12/15/rescuers-in-india-race-to-reach-dozens-of-workers-trapped-underground-after-coal-mine-explosion/"
+   "h": "EU countries approve Tesla's assisted driving",
+   "en": "EU member states have voted to approve Tesla's assisted-driving system across all 27 countries, about eight months after the Netherlands gave it provisional approval. Tesla had to rename the system, limit how far it can exceed the speed limit and tighten driver monitoring. Drivers must keep their hands on the wheel above 130 km/h, and no launch date has been given.",
+   "tr": "AB üyesi ülkeler, Hollanda'nın geçici onayından yaklaşık sekiz ay sonra Tesla'nın destekli sürüş sistemini 27 ülkenin tamamı için onayladı. Tesla'nın sistemin adını değiştirmesi, hız sınırını aşma payını kısması ve sürücü takibini sıkılaştırması gerekti. Sürücüler 130 km/s'nin üzerinde ellerini direksiyonda tutmak zorunda; kullanıma giriş tarihi henüz açıklanmadı.",
+   "src": "Electrek",
+   "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
   },
   {
-   "h": "Velociraptor may really be several species",
-   "en": "Fossils long grouped together as a single Velociraptor species probably belong to four separate ones, according to a study in the journal PNAS. Researchers used a statistical tool trained on natural variation within living animals to compare small skull differences. They named three new species, one of them different enough to get its own genus, Pterolestes, meaning “wing thief”.",
-   "tr": "PNAS dergisindeki bir çalışmaya göre uzun süredir tek bir Velociraptor türü sayılan fosiller büyük olasılıkla dört ayrı türe ait. Araştırmacılar, kafatasındaki küçük farkları karşılaştırmak için yaşayan hayvanların tür içi doğal çeşitliliğiyle eğitilmiş bir istatistik aracı kullandı. Üç yeni türe ad verdiler; bunlardan biri, “kanat hırsızı” anlamına gelen Pterolestes adıyla ayrı bir cins sayılacak kadar farklı.",
-   "src": "ScienceAlert",
-   "url": "https://www.sciencealert.com/weve-been-wrong-about-one-of-the-worlds-most-famous-dinosaurs-study-says"
+   "h": "Cuba to pardon 709 prisoners for Christmas",
+   "en": "Cuba's government says it will pardon 709 people in custody for Christmas, the third round of releases this year. It did not say when they will be freed or which offences are covered, so it is unclear whether people jailed for political reasons are included. The decision was also communicated to the Vatican.",
+   "tr": "Küba hükümeti, Noel dolayısıyla tutuklu ve hükümlü 709 kişiyi affedeceğini açıkladı; bu, yılın üçüncü tahliye dalgası. Ne zaman serbest bırakılacakları ve hangi suçların kapsamda olduğu belirtilmedi; bu yüzden siyasi nedenlerle hapsedilenlerin dahil olup olmadığı belirsiz. Karar Vatikan'a da iletildi.",
+   "src": "AP (via ABC News)",
+   "url": "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157"
   },
   {
-   "h": "Birds and rivers to appear on new euro banknotes",
-   "en": "The European Central Bank has chosen a “Rivers and birds” design for its next euro banknotes, replacing the imaginary bridges and windows used since 2002. The notes follow a river from a mountain spring on the €5 to the sea on the €200, each with a different bird. Nearly 10 million people voted in a public survey, and ECB President Christine Lagarde hopes the notes will be in use by 2030 or 2031.",
-   "tr": "Avrupa Merkez Bankası, yeni euro banknotları için 2002'den beri kullanılan hayali köprü ve pencerelerin yerini alacak “Nehirler ve kuşlar” tasarımını seçti. Banknotlar, 5 euroda bir dağ kaynağından doğan nehri 200 euroda denize kadar izliyor ve her birinde farklı bir kuş yer alıyor. Halk anketinde yaklaşık 10 milyon kişi oy kullandı; ECB Başkanı Christine Lagarde banknotların 2030 ya da 2031'de kullanıma girmesini umuyor.",
-   "src": "Euronews",
-   "url": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+   "h": "Taiwan jawbone may be oldest saltwater crocodile",
+   "en": "A jawbone found in Tainan, Taiwan, may be the oldest known saltwater crocodile fossil, at 400,000 to 800,000 years old. The previous oldest, from Australia, is only 40,000 to 47,000 years old. The researchers say more complete fossils are needed, and nobody knows why the species disappeared from Taiwan.",
+   "tr": "Tayvan'ın Tainan kentinde bulunan bir çene kemiği, 400.000 ila 800.000 yıllık yaşıyla bilinen en eski tuzlu su timsahı fosili olabilir. Avustralya'da bulunan önceki en eski örnek yalnızca 40.000 ila 47.000 yıllık. Araştırmacılar daha eksiksiz fosillere ihtiyaç olduğunu söylüyor; türün Tayvan'dan neden kaybolduğu ise bilinmiyor.",
+   "src": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/sci-tech/202612160007"
   }
  ],
  "uk": [
   {
-   "h": "UK blames Russia's FSB for attack on energy sector",
-   "en": "Prime Minister Andy Burnham says the UK is “almost certain” that Russia's FSB security service carried out a cyberattack on Britain's energy sector in June, the first such attack linked to Moscow. Downing Street says the impact was limited and energy supply was never at risk. The government has sanctioned the FSB's Centre 16 unit, which is also linked to an attack on Poland's energy system in December 2025.",
-   "tr": "Başbakan Andy Burnham, haziranda İngiltere'nin enerji sektörüne yapılan siber saldırıyı Rusya'nın güvenlik servisi FSB'nin gerçekleştirdiğinden “neredeyse emin” olduklarını söyledi; bu, Moskova'yla ilişkilendirilen ilk böyle saldırı. Başbakanlık, etkinin sınırlı kaldığını ve enerji arzının hiçbir zaman tehlikeye girmediğini belirtiyor. Hükümet, Aralık 2025'te Polonya'nın enerji sistemine yapılan saldırıyla da ilişkilendirilen FSB'nin 16. Merkez birimine yaptırım uyguladı.",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-14/uk-sanctions-russian-spies-over-cyber-attack-on-energy-sector"
+   "h": "UK inflation stays at 3.6%",
+   "en": "UK inflation was 3.6% in the year to November, the same as in October, although many forecasters had expected a small rise to 3.7%. Slower price growth in transport helped to hold the rate steady. The Bank of England announces its next interest rate decision on Thursday.",
+   "tr": "Birleşik Krallık'ta enflasyon kasımda yıllık %3,6 ile ekimdeki seviyesinde kaldı; oysa birçok tahminci %3,7'ye hafif bir yükseliş bekliyordu. Ulaşımda fiyat artışının yavaşlaması oranın sabit kalmasına yardımcı oldu. İngiltere Merkez Bankası bir sonraki faiz kararını perşembe günü açıklayacak.",
+   "src": "MoneyWeek",
+   "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
   },
   {
-   "h": "Unemployment edges up to 4.7%",
-   "en": "The UK unemployment rate rose to 4.7% in the three months to October, from 4.6% in the previous reading, according to Office for National Statistics figures published this morning. The increase was unexpected, as analysts had predicted that the rate would stay at 4.6%.",
-   "tr": "Ulusal İstatistik Ofisi'nin (ONS) bu sabah yayımladığı verilere göre Birleşik Krallık'ta işsizlik oranı ekime kadarki üç ayda, bir önceki verideki yüzde 4,6'dan yüzde 4,7'ye yükseldi. Analistler oranın yüzde 4,6'da kalmasını beklediğinden artış sürpriz oldu.",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/news/47-united-kingdom-unemployment-rate-unexpectedly-rises-in-three-months-to-october-202612150701"
+   "h": "Regulator drops car finance compensation scheme",
+   "en": "The Financial Conduct Authority has stopped defending its £9.1bn compensation scheme for mis-sold car finance after finding more errors in its data. The scheme, which faced legal challenges, would have paid about £830 on average. Lenders now go back to normal complaint rules, and the regulator promises an update by the end of January.",
+   "tr": "Finansal Denetim Kurumu (FCA), verilerinde yeni hatalar bulunmasının ardından, usulsüz satılan araç kredileri için hazırladığı 9,1 milyar sterlinlik tazminat planını savunmayı bıraktı. Hukuki itirazlarla karşılaşan plan, ortalama yaklaşık 830 sterlin ödeyecekti. Kredi verenler artık normal şikâyet kurallarına dönüyor; kurum ocak sonuna kadar yeni bir açıklama yapacağını söylüyor.",
+   "src": "City AM",
+   "url": "https://www.cityam.com/no-longer-in-the-public-interest-fca-axes-motor-finance-compensation-scheme-after-admitting-more-errors/"
   },
   {
-   "h": "Great Western Railway returns to public ownership",
-   "en": "Great Western Railway services moved into public ownership on Sunday 13 December, the 11th train operation to transfer as the government builds towards a single body, Great British Railways. The government promises upgraded seats on long-distance trains, better wi-fi and extra training for more than 3,000 customer-facing staff.",
-   "tr": "Great Western Railway seferleri 13 Aralık Pazar günü kamu mülkiyetine geçti; hükümet tek bir kurum olan Great British Railways'i oluştururken devredilen 11. tren işletmesi oldu. Hükümet, uzun mesafe trenlerinde yenilenmiş koltuklar, daha iyi wi-fi ve müşterilerle ilgilenen 3.000'den fazla çalışana ek eğitim sözü veriyor.",
+   "h": "£30m to free hospital beds during flu wave",
+   "en": "The government is giving £30 million to the busiest hospitals in England to pay for short-term care packages, so patients who are well enough can leave. About 13,800 beds are taken up by people who no longer need hospital care. Flu patients are filling a record average of 5,793 beds a day.",
+   "tr": "Hükümet, yeterince iyileşen hastaların taburcu olabilmesi için İngiltere'deki en yoğun hastanelere kısa süreli bakım paketlerinde kullanılmak üzere 30 milyon sterlin veriyor. Yaklaşık 13.800 yatak, artık hastane bakımına ihtiyacı olmayan kişilerce kullanılıyor. Grip hastaları ise günde ortalama 5.793 yatakla rekor düzeyde yer kaplıyor.",
    "src": "GOV.UK",
-   "url": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership"
+   "url": "https://www.gov.uk/government/news/flu-hit-hospitals-to-get-30-million-boost"
   },
   {
-   "h": "BP agrees to sell its North Sea business",
-   "en": "BP has agreed to sell its North Sea oil and gas business to Serica Energy for up to $3.6 billion, with $1.15 billion of that depending on future production and projects. About 1,000 employees are due to transfer, and the sale should be completed by the end of 2027 if regulators approve. BP says its headquarters will stay in the UK.",
-   "tr": "BP, Kuzey Denizi petrol ve gaz işini 3,6 milyar dolara varan bir bedelle Serica Energy'ye satmayı kabul etti; bunun 1,15 milyar doları gelecekteki üretime ve projelere bağlı. Yaklaşık 1.000 çalışanın yeni şirkete geçmesi ve düzenleyiciler onaylarsa satışın 2027 sonuna kadar tamamlanması bekleniyor. BP, genel merkezinin Birleşik Krallık'ta kalacağını söylüyor.",
-   "src": "BP",
-   "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy"
+   "h": "Sainsbury's warns customers after hack",
+   "en": "Sainsbury's says hackers may have accessed personal details of customers who used its food-to-order website, which takes Christmas pre-orders. The data could include names, home and email addresses and phone numbers, but not passwords or payment card numbers. The main grocery website and Argos were not affected, and orders will go ahead.",
+   "tr": "Sainsbury's, Noel ön siparişlerinin de alındığı yemek sipariş sitesini kullanan müşterilerin kişisel bilgilerine bilgisayar korsanlarının erişmiş olabileceğini açıkladı. Veriler ad, ev ve e-posta adresi ile telefon numarası içerebilir; ancak şifreler ve ödeme kartı numaraları etkilenmedi. Ana market sitesi ve Argos da etkilenmedi; siparişler planlandığı gibi teslim edilecek.",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"
   },
   {
-   "h": "Runners complete a marathon inside an IKEA",
-   "en": "Runners have taken on a full marathon inside the IKEA store in Croydon, south London, covering 34 laps on Sunday night. The 120 places, 20 of them for IKEA staff, sold out in June and nearly 1,000 people joined the waiting list. Part of the £80 entry fee went to the homelessness charity Shelter, and finishers received a medal they had to assemble themselves.",
-   "tr": "Koşucular pazar gecesi Londra'nın güneyindeki Croydon IKEA mağazasının içinde 34 turluk tam bir maraton koştu. 20'si IKEA çalışanlarına ayrılan 120 kişilik kontenjan haziranda doldu ve yaklaşık 1.000 kişi bekleme listesine yazıldı. 80 sterlinlik katılım ücretinin bir kısmı evsizlere yardım kuruluşu Shelter'a gitti; bitirenlere ise kendilerinin monte etmesi gereken bir madalya verildi.",
-   "src": "AP (via NBC Los Angeles)",
-   "url": "https://www.nbclosangeles.com/news/national-international/ikea-store-marathon-london-runners/3982468/"
+   "h": "Clare Balding to host Desert Island Discs",
+   "en": "Clare Balding will be the new presenter of Desert Island Discs when the BBC Radio 4 programme returns in January. She takes over from Lauren Laverne, whose last episode, with the actor Sigourney Weaver, airs on Sunday. Balding was herself a guest on the show in 2013.",
+   "tr": "BBC Radio 4 programı Desert Island Discs ocakta döndüğünde yeni sunucusu Clare Balding olacak. Görevi, oyuncu Sigourney Weaver'ın konuk olduğu son bölümü pazar günü yayımlanacak Lauren Laverne'den devralıyor. Balding 2013'te programa konuk olarak da katılmıştı.",
+   "src": "Prolific North",
+   "url": "https://www.prolificnorth.co.uk/news/clare-balding-to-take-lauren-lavernes-prime-beachfront-spot-as-new-desert-island-discs-host/"
   }
  ]
 }
