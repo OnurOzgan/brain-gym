@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 14 December 2026",
 "d": "2026-12-14",
+"day": "2026-12-18",
+"q": "What record did Iran's latest attacks on shipping set?",
+"o": [
+"The longest closure of a Gulf port",
+"The largest oil spill of the war",
+"The most tankers hit in a single day",
+"The first drone strike on a warship"
+],
+"a": 2,
+"en": "At least eight oil tankers were hit within 24 hours, the most in one day since the war began.",
+"tr": "24 saat içinde en az sekiz petrol tankeri vuruldu; bu, savaşın başından beri bir gündeki en yüksek sayı.",
+"id": "la72tu"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "Besides removal from office, what penalty did Sara Duterte receive after her conviction?",
+"o": [
+"A lifetime ban from public office",
+"A ten-year prison sentence",
+"The loss of her citizenship",
+"A fine equal to her wealth"
+],
+"a": 0,
+"en": "The Senate's conviction also bars her from public office for life, ending her plan to run for president in 2028.",
+"tr": "Senato'nun mahkûmiyet kararı onu ömür boyu kamu görevinden de men ediyor; böylece 2028 devlet başkanlığı adaylığı planı sona erdi.",
+"id": "lkojx4"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "To what level did the Bank of Japan raise its main interest rate on 18 December?",
+"o": [
+"0.5%",
+"2.6%",
+"3.0%",
+"1.5%"
+],
+"a": 3,
+"en": "It went up to 1.5%, the highest since 1995. The 2.6% figure is November's core inflation rate.",
+"tr": "Faiz, 1995'ten beri en yüksek düzey olan %1,5'e çıktı. %2,6 ise kasım ayının çekirdek enflasyon oranı.",
+"id": "84mk67"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "Why did the European Commission fine TikTok €1.91 billion?",
+"o": [
+"For sending user data to China",
+"For failing to tackle addictive design risks",
+"For refusing to label paid advertising",
+"For blocking rival video apps"
+],
+"a": 1,
+"en": "The Commission said TikTok had not dealt with the risks of its addictive design. It is the largest fine so far under the Digital Services Act.",
+"tr": "Komisyon, TikTok'un bağımlılık yapan tasarımının risklerine karşı yeterli önlem almadığını belirtti. Bu, Dijital Hizmetler Yasası kapsamındaki en büyük ceza.",
+"id": "i94grt"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "According to the study in Neuron, what quickly quietens the brain's thirst cells?",
+"o": [
+"The cold temperature of water",
+"Water reaching the blood",
+"The act of swallowing",
+"Holding water in the mouth"
+],
+"a": 2,
+"en": "In mice, swallowing calmed the thirst cells well before the water had spread through the body.",
+"tr": "Farelerde yutma eylemi, su vücuda yayılmadan çok önce susuzluk hücrelerini yatıştırdı.",
+"id": "vs4j6u"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "What does Andy Burnham want to replace the House of Lords with?",
+"o": [
+"A Senate of the Nations and Regions",
+"A council of retired judges",
+"A citizens' assembly chosen by lot",
+"A larger House of Commons"
+],
+"a": 0,
+"en": "The new Senate would be smaller and based on votes cast at the next general election, while the Commons would keep the final say.",
+"tr": "Yeni Senato daha küçük olacak ve bir sonraki genel seçimde kullanılan oylara göre oluşacak; son söz yine Avam Kamarası'nda kalacak.",
+"s": "uk",
+"id": "1t6pmek"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "How did the Bank of England's rate-setters vote in December?",
+"o": [
+"9–0 to hold at 4%",
+"6–3 to cut to 3.75%",
+"5–4 to raise to 4.25%",
+"5–4 to hold at 4%"
+],
+"a": 3,
+"en": "Five members voted to hold at 4%, while four wanted a rise to 4.25%.",
+"tr": "Beş üye faizin %4'te tutulması yönünde oy kullandı; dört üye ise %4,25'e çıkarılmasını istedi.",
+"s": "uk",
+"id": "17r2nl8"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "About how many people a day were in hospital with flu in England last week?",
+"o": [
+"240",
+"5,700",
+"1,200",
+"23,000"
+],
+"a": 1,
+"en": "The daily average was 5,699, of whom 238 were in critical care.",
+"tr": "Günlük ortalama 5.699'du; bunların 238'i yoğun bakımdaydı.",
+"s": "uk",
+"id": "nq5okc"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "When will the new fixed facial recognition cameras in London's West End be switched on?",
+"o": [
+"Only at night",
+"Only at weekends",
+"Only during police operations",
+"At all times, day and night"
+],
+"a": 2,
+"en": "The Met says the cameras will not run permanently, but only while police operations are taking place.",
+"tr": "Metropolitan Polisi, kameraların sürekli çalışmayacağını, yalnızca polis operasyonları sırasında açılacağını söylüyor.",
+"s": "uk",
+"id": "i1c1pj"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"day": "2026-12-18",
+"q": "Which foxes did best at solving food puzzles in the University of Hull study?",
+"o": [
+"Those in long-established city groups",
+"Those living in the countryside",
+"Those in newer city groups",
+"Those living near the coast"
+],
+"a": 0,
+"en": "In urban groups at least 40 years old, 12 of 46 foxes solved the puzzles, against 2 of 60 rural foxes and none of the 16 from newer urban groups.",
+"tr": "En az 40 yıllık kentsel gruplarda 46 tilkiden 12'si bulmacaları çözdü; kırsalda 60 tilkiden 2'si, daha yeni kentsel gruplarda ise 16 tilkiden hiçbiri çözemedi.",
+"s": "uk",
+"id": "prt7w9"
+},
+{
+"l": 2,
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
 "day": "2026-12-17",
 "q": "Where did the biggest Russia–Ukraine prisoner swap of the war take place?",
 "o": [
