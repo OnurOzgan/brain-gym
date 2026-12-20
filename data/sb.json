@@ -598,5 +598,80 @@
 "en": "Affect heuristic: Dan's good feelings about the brand shape his judgement of its risks and benefits, rather than the evidence.",
 "tr": "Duygu (affect) sezgiseli: Dan'in markaya dair olumlu hisleri, kanıtlardan çok riskleri ve faydaları değerlendirmesini belirliyor.",
 "id": "1an7jt4"
+},
+{
+"l": 1,
+"c": "“We've filled in these forms by hand for thirty years, so that must be the right way to do it.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Appeal to tradition",
+"Slippery slope",
+"Anchoring",
+"Straw man"
+],
+"a": 0,
+"en": "Appeal to tradition: something isn't right or best simply because it has been done that way for a long time.",
+"tr": "Geleneğe başvurma: Bir şey, yalnızca uzun süredir öyle yapıldığı için doğru ya da en iyi olmaz.",
+"id": "tbpwbm"
+},
+{
+"l": 1,
+"c": "Two reports contain the same mistakes. Sarah calls the one from her own department “a minor slip” and the one from another department “careless”.",
+"q": "Which thinking trap is this?",
+"o": [
+"Sunk cost fallacy",
+"Hindsight bias",
+"In-group bias",
+"Gambler's fallacy"
+],
+"a": 2,
+"en": "In-group bias: Sarah judges the same work more kindly when it comes from people in her own group.",
+"tr": "İç grup yanlılığı: Sarah aynı işi, kendi grubundan insanlar yaptığında daha olumlu değerlendiriyor.",
+"id": "c4mlwd"
+},
+{
+"l": 2,
+"c": "“Nobody has ever proved that this house isn't haunted, so it must be haunted.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Ad hominem",
+"Appeal to ignorance",
+"False dilemma",
+"Tu quoque"
+],
+"a": 1,
+"en": "Appeal to ignorance: a lack of proof against a claim is treated as if it were proof for it.",
+"tr": "Bilgisizliğe başvurma: Bir iddianın aksinin kanıtlanmamış olması, iddianın kanıtıymış gibi sunuluyor.",
+"id": "35y1nu"
+},
+{
+"l": 2,
+"c": "A fire alarm light flashes in a busy open-plan office. Forty people see it, and each assumes someone else has already reported it.",
+"q": "Which thinking trap is this?",
+"o": [
+"Endowment effect",
+"Halo effect",
+"Planning fallacy",
+"Bystander effect"
+],
+"a": 3,
+"en": "Bystander effect: the more people are present, the less likely each one is to act, because everyone expects someone else to do it.",
+"tr": "Seyirci etkisi: Ortamda ne kadar çok kişi varsa her birinin harekete geçme olasılığı o kadar azalır; çünkü herkes bir başkasının yapmasını bekler.",
+"id": "1gb78k5"
+},
+{
+"l": 3,
+"c": "Chris put all the team's budget into one untested supplier without checking it. The delivery went well, so he says it was an excellent decision.",
+"q": "Which thinking trap is this?",
+"o": [
+"Outcome bias",
+"Loss aversion",
+"Spotlight effect",
+"Circular reasoning"
+],
+"a": 0,
+"en": "Outcome bias: Chris judges the decision by its lucky result, not by how risky it was when he made it.",
+"tr": "Sonuç yanlılığı: Chris kararı, verildiği andaki riskine göre değil, şans eseri iyi çıkan sonucuna göre değerlendiriyor.",
+"id": "4l2vmx"
 }
 ]

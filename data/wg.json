@@ -1078,5 +1078,95 @@
 ]
 }
 ]
+},
+{
+"id": "wg25",
+"g": [
+{
+"n": "Drinks",
+"tr": "İçecekler",
+"w": [
+"COFFEE",
+"WATER",
+"JUICE",
+"MILK"
+]
+},
+{
+"n": "Team sports",
+"tr": "Takım sporları",
+"w": [
+"RUGBY",
+"HOCKEY",
+"FOOTBALL",
+"LACROSSE"
+]
+},
+{
+"n": "Insects",
+"tr": "Böcekler",
+"w": [
+"ANT",
+"WASP",
+"MOTH",
+"CRICKET"
+]
+},
+{
+"n": "___paper",
+"tr": "___paper (kâğıt)",
+"w": [
+"NEWS",
+"WALL",
+"SAND",
+"TOILET"
+]
+}
+]
+},
+{
+"id": "wg26",
+"g": [
+{
+"n": "European capitals",
+"tr": "Avrupa başkentleri",
+"w": [
+"PARIS",
+"VIENNA",
+"LISBON",
+"ATHENS"
+]
+},
+{
+"n": "Trees",
+"tr": "Ağaçlar",
+"w": [
+"OAK",
+"BIRCH",
+"WILLOW",
+"ELM"
+]
+},
+{
+"n": "Fish",
+"tr": "Balıklar",
+"w": [
+"COD",
+"TROUT",
+"PERCH",
+"SALMON"
+]
+},
+{
+"n": "Rain___",
+"tr": "Rain___ (yağmur)",
+"w": [
+"BOW",
+"COAT",
+"DROP",
+"FOREST"
+]
+}
+]
 }
 ]

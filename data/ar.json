@@ -1963,5 +1963,155 @@
 "en": "Wagner's Ring cycle is four operas, from “Das Rheingold” to “Götterdämmerung”, first performed complete at Bayreuth in 1876.",
 "tr": "Wagner'in Ring döngüsü “Das Rheingold”dan “Götterdämmerung”a dört operadan oluşur; ilk kez bütün olarak 1876'da Bayreuth'ta sahnelendi.",
 "id": "t5hplj"
+},
+{
+"l": 1,
+"cat": "Literature",
+"q": "Who wrote “The Hobbit” (1937)?",
+"o": [
+"C. S. Lewis",
+"J. R. R. Tolkien",
+"Roald Dahl",
+"Philip Pullman"
+],
+"a": 1,
+"en": "J. R. R. Tolkien wrote “The Hobbit” and later “The Lord of the Rings”, set in the same world.",
+"tr": "“Hobbit”i J. R. R. Tolkien yazdı; aynı dünyada geçen “Yüzüklerin Efendisi” daha sonra geldi.",
+"id": "1umaix3"
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Which family of instruments does the trumpet belong to?",
+"o": [
+"Strings",
+"Woodwind",
+"Percussion",
+"Brass"
+],
+"a": 3,
+"en": "The trumpet is a brass instrument, like the trombone and the tuba.",
+"tr": "Trompet, trombon ve tuba gibi bakır nefesli bir çalgıdır.",
+"id": "12vnp4c"
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Which studio made “Toy Story” (1995), the first feature film made entirely with computer animation?",
+"o": [
+"Pixar",
+"DreamWorks",
+"Aardman",
+"Studio Ghibli"
+],
+"a": 0,
+"en": "Pixar made “Toy Story”, which was directed by John Lasseter and released by Disney.",
+"tr": "“Oyuncak Hikâyesi”ni Pixar yaptı; filmi John Lasseter yönetti, Disney dağıttı.",
+"id": "1lsjazl"
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which director made “Parasite” (2019)?",
+"o": [
+"Park Chan-wook",
+"Wong Kar-wai",
+"Bong Joon-ho",
+"Ang Lee"
+],
+"a": 2,
+"en": "South Korean director Bong Joon-ho won the Oscar for Best Director for “Parasite”.",
+"tr": "Güney Koreli yönetmen Bong Joon-ho, “Parazit” ile En İyi Yönetmen Oscar'ını kazandı.",
+"id": "rtdg48"
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Who wrote “Frankenstein” (1818)?",
+"o": [
+"Mary Shelley",
+"Bram Stoker",
+"Emily Brontë",
+"Edgar Allan Poe"
+],
+"a": 0,
+"en": "Mary Shelley began the novel as a teenager, during a stay by Lake Geneva in 1816.",
+"tr": "Mary Shelley romana, 1816'da Cenevre Gölü kıyısında kalırken, henüz ergenlik çağındayken başladı.",
+"id": "r63al8"
+},
+{
+"l": 2,
+"cat": "Architecture",
+"q": "Which architect designed the spiral-shaped Guggenheim Museum in New York?",
+"o": [
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Mies van der Rohe",
+"Zaha Hadid"
+],
+"a": 1,
+"en": "Frank Lloyd Wright designed the building, which opened in 1959, six months after his death.",
+"tr": "Binayı Frank Lloyd Wright tasarladı; müze, onun ölümünden altı ay sonra, 1959'da açıldı.",
+"id": "1jq2xz4"
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Salvador Dalí, René Magritte and Max Ernst are all associated with which movement?",
+"o": [
+"Cubism",
+"Fauvism",
+"Pop Art",
+"Surrealism"
+],
+"a": 3,
+"en": "Surrealist artists drew on dreams and the unconscious mind to create strange, unexpected images.",
+"tr": "Gerçeküstücü sanatçılar tuhaf ve beklenmedik imgeler yaratmak için rüyalardan ve bilinçdışından yararlandı.",
+"id": "1fa7794"
+},
+{
+"l": 3,
+"cat": "Painting",
+"q": "Who painted “Wanderer above the Sea of Fog” (around 1818)?",
+"o": [
+"J. M. W. Turner",
+"Eugène Delacroix",
+"Caspar David Friedrich",
+"John Constable"
+],
+"a": 2,
+"en": "The German Romantic painter Caspar David Friedrich shows a man from behind, looking over misty mountains.",
+"tr": "Alman Romantik ressam Caspar David Friedrich, sisli dağlara bakan bir adamı arkadan gösterir.",
+"id": "u4gnrt"
+},
+{
+"l": 3,
+"cat": "Music",
+"q": "Which English composer wrote the “Enigma Variations” (1899)?",
+"o": [
+"Edward Elgar",
+"Benjamin Britten",
+"Gustav Holst",
+"Henry Purcell"
+],
+"a": 0,
+"en": "Elgar dedicated the work to “my friends pictured within”; “Nimrod” is its most famous variation.",
+"tr": "Elgar eseri “içinde resmedilen dostlarıma” ithaf etti; en ünlü çeşitlemesi “Nimrod”dur.",
+"id": "ekeqhu"
+},
+{
+"l": 3,
+"cat": "Awards",
+"q": "Who won the Booker Prize twice for novels about Thomas Cromwell?",
+"o": [
+"Margaret Atwood",
+"Hilary Mantel",
+"Iris Murdoch",
+"Pat Barker"
+],
+"a": 1,
+"en": "Hilary Mantel won with “Wolf Hall” (2009) and “Bring Up the Bodies” (2012).",
+"tr": "Hilary Mantel ödülü “Wolf Hall” (2009) ve “Bring Up the Bodies” (2012) ile kazandı.",
+"id": "kgeg9k"
 }
 ]

@@ -1545,5 +1545,146 @@
 "en": "They close the gap at 70 + 80 = 150 km/h; 300 ÷ 150 = 2 hours.",
 "tr": "Aradaki mesafeyi saatte 70 + 80 = 150 km kapatırlar; 300 ÷ 150 = 2 saat.",
 "id": "1u217c"
+},
+{
+"l": 1,
+"q": "What comes next? 50, 45, 40, 35, …",
+"o": [
+"25",
+"30",
+"32",
+"34"
+],
+"a": 1,
+"en": "Each number is 5 less than the one before: 35 − 5 = 30.",
+"tr": "Her sayı bir öncekinden 5 eksiktir: 35 − 5 = 30.",
+"id": "fh1ubf"
+},
+{
+"l": 1,
+"q": "Which is the odd one out? Chair, table, sofa, kitchen",
+"o": [
+"Chair",
+"Table",
+"Sofa",
+"Kitchen"
+],
+"a": 3,
+"en": "A kitchen is a room; the other three are pieces of furniture.",
+"tr": "Mutfak bir odadır; diğer üçü mobilyadır.",
+"id": "uk0cge"
+},
+{
+"l": 1,
+"c": "The swimming pool is closed every Thursday. Today is Thursday.",
+"q": "Statement: The pool is closed today.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "The pool is closed every Thursday and today is Thursday, so it must be closed.",
+"tr": "Havuz her perşembe kapalıdır ve bugün perşembedir; öyleyse bugün kapalıdır.",
+"id": "kelszr"
+},
+{
+"l": 2,
+"q": "A recipe for 4 people needs 300 g of flour. How much flour is needed for 10 people?",
+"o": [
+"600 g",
+"700 g",
+"750 g",
+"900 g"
+],
+"a": 2,
+"en": "300 ÷ 4 = 75 g per person; 75 × 10 = 750 g.",
+"tr": "300 ÷ 4 = kişi başı 75 g; 75 × 10 = 750 g.",
+"id": "1li569x"
+},
+{
+"l": 2,
+"q": "What comes next? 2, 3, 5, 9, 17, …",
+"o": [
+"33",
+"26",
+"31",
+"34"
+],
+"a": 0,
+"en": "The gaps double: +1, +2, +4, +8, so the next gap is +16. 17 + 16 = 33.",
+"tr": "Farklar ikiye katlanır: +1, +2, +4, +8; sıradaki fark +16'dır. 17 + 16 = 33.",
+"id": "1wsqew6"
+},
+{
+"l": 2,
+"c": "A job advert attracted 200 applicants. 30% were interviewed, and 15% of those interviewed were hired.",
+"q": "How many people were hired?",
+"o": [
+"6",
+"18",
+"30",
+"9"
+],
+"a": 3,
+"en": "30% of 200 = 60 interviewed; 15% of 60 = 9 hired.",
+"tr": "200'ün %30'u = 60 kişi görüşmeye çağrıldı; 60'ın %15'i = 9 kişi işe alındı.",
+"id": "oy01gj"
+},
+{
+"l": 2,
+"c": "Amy's team finished its project before Ben's team did. Ben's team finished two days before the shared deadline.",
+"q": "Statement: Amy's team missed the deadline.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 1,
+"en": "Amy's team finished before Ben's, and Ben's finished before the deadline, so Amy's team met the deadline too.",
+"tr": "Amy'nin ekibi Ben'inkinden, Ben'in ekibi de son teslim tarihinden önce bitirdi; demek ki Amy'nin ekibi de zamanında bitirdi.",
+"id": "b7ck7c"
+},
+{
+"l": 3,
+"q": "A tank is a quarter full. After 30 litres are added, it is two-thirds full. How much does the tank hold?",
+"o": [
+"60 litres",
+"72 litres",
+"80 litres",
+"90 litres"
+],
+"a": 1,
+"en": "2/3 − 1/4 = 5/12 of the tank is 30 litres, so 1/12 is 6 litres and the whole tank is 72 litres.",
+"tr": "2/3 − 1/4 = deponun 5/12'si 30 litredir; 1/12'si 6 litre, tamamı 72 litredir.",
+"id": "9bt2ab"
+},
+{
+"l": 3,
+"c": "Nobody who missed the safety induction may use the workshop. Chris attended the safety induction.",
+"q": "Statement: Chris may use the workshop.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "Attending the induction is necessary, but the text doesn't say it is enough — there may be other conditions.",
+"tr": "Eğitime katılmak gerekli, ama metin bunun yeterli olduğunu söylemiyor; başka koşullar da olabilir.",
+"id": "1exeixo"
+},
+{
+"l": 3,
+"q": "Five friends line up for a photo. Amy and Ben must stand next to each other. How many different line-ups are possible?",
+"o": [
+"24",
+"60",
+"48",
+"120"
+],
+"a": 2,
+"en": "Treat Amy and Ben as one block: 4 items can be arranged in 4! = 24 ways, and the pair can swap places, so 24 × 2 = 48.",
+"tr": "Amy ile Ben'i tek blok sayın: 4 öğe 4! = 24 şekilde dizilir; ikisi yer değiştirebildiği için 24 × 2 = 48.",
+"id": "1exnw0a"
 }
 ]

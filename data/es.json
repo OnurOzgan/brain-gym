@@ -698,5 +698,75 @@
 "en": "5,600 ÷ 300,000 ≈ 0.019 seconds — about one fiftieth of a second.",
 "tr": "5.600 ÷ 300.000 ≈ 0,019 saniye — yaklaşık saniyenin ellide biri.",
 "id": "r4p63w"
+},
+{
+"l": 1,
+"q": "If each step is about 75 cm, roughly how many steps does it take to walk 5 km?",
+"o": [
+"≈ 700",
+"≈ 7,000",
+"≈ 70,000",
+"≈ 700,000"
+],
+"a": 1,
+"en": "5,000 m ÷ 0.75 m ≈ 6,700 steps, so about 7,000.",
+"tr": "5.000 m ÷ 0,75 m ≈ 6.700 adım; yani yaklaşık 7.000.",
+"id": "xa2bbq"
+},
+{
+"l": 2,
+"q": "You hear thunder 6 seconds after you see the lightning. Roughly how far away is the storm?",
+"o": [
+"≈ 200 m",
+"≈ 20 km",
+"≈ 2 km",
+"≈ 200 km"
+],
+"a": 2,
+"en": "Sound travels at about 340 m per second, so 6 × 340 ≈ 2,000 m, or 2 km.",
+"tr": "Ses saniyede yaklaşık 340 m yol alır; 6 × 340 ≈ 2.000 m, yani 2 km.",
+"id": "1sovqkf"
+},
+{
+"l": 2,
+"q": "If you drink 2 litres a day, roughly how much do you drink in 80 years?",
+"o": [
+"≈ 600 litres",
+"≈ 6,000 litres",
+"≈ 600,000 litres",
+"≈ 60,000 litres"
+],
+"a": 3,
+"en": "2 × 365 = 730 litres a year; 730 × 80 ≈ 58,000 litres.",
+"tr": "2 × 365 = yılda 730 litre; 730 × 80 ≈ 58.000 litre.",
+"id": "10lra7z"
+},
+{
+"l": 3,
+"q": "Roughly how fast does a point on Earth's equator move because of the planet's daily spin?",
+"o": [
+"≈ 1,700 km/h",
+"≈ 170 km/h",
+"≈ 17 km/h",
+"≈ 17,000 km/h"
+],
+"a": 0,
+"en": "The equator is about 40,000 km long and Earth turns once in about 24 hours: 40,000 ÷ 24 ≈ 1,670 km/h.",
+"tr": "Ekvator yaklaşık 40.000 km uzunluğundadır ve Dünya yaklaşık 24 saatte bir döner: 40.000 ÷ 24 ≈ 1.670 km/sa.",
+"id": "1tcxm0p"
+},
+{
+"l": 3,
+"q": "10 mm of rain falls on a flat roof of 100 m². Roughly how much water lands on it?",
+"o": [
+"≈ 10 litres",
+"≈ 1,000 litres",
+"≈ 100 litres",
+"≈ 10,000 litres"
+],
+"a": 1,
+"en": "1 mm of rain on 1 m² is 1 litre, so 10 × 100 = 1,000 litres — about one tonne.",
+"tr": "1 m²'ye düşen 1 mm yağmur 1 litredir; 10 × 100 = 1.000 litre, yani yaklaşık bir ton.",
+"id": "pt00h5"
 }
 ]

@@ -2392,5 +2392,145 @@
 "en": "Equivocate = to use unclear language to avoid giving a direct answer. “When asked about the budget, the minister equivocated.”",
 "tr": "Equivocate = lafı dolandırmak, net cevap vermekten kaçınmak. Örnek: “When asked about the budget, the minister equivocated.”",
 "id": "181ve2w"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “setback”",
+"o": [
+"a problem that delays progress",
+"a quick reply",
+"a return journey",
+"a comfortable seat"
+],
+"a": 0,
+"en": "Setback = a problem that delays or reverses progress. “Losing the supplier was a setback, but we recovered.”",
+"tr": "Setback = aksilik, ilerlemeyi geciktiren engel. Örnek: “Losing the supplier was a setback, but we recovered.”",
+"id": "jjwma4"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “eager”",
+"o": [
+"angry about something",
+"tired of waiting",
+"keen to do something",
+"afraid to speak"
+],
+"a": 2,
+"en": "Eager = very keen to do or have something. “The new team members are eager to learn.”",
+"tr": "Eager = hevesli, istekli. Örnek: “The new team members are eager to learn.”",
+"id": "numi0t"
+},
+{
+"l": 1,
+"q": "If it ___ tomorrow, we'll move the picnic indoors.",
+"o": [
+"will rain",
+"rains",
+"rained",
+"would rain"
+],
+"a": 1,
+"en": "In first conditional sentences, the if-clause takes the present simple: if it rains, we'll…",
+"tr": "Birinci tip koşul cümlelerinde if'li bölümde geniş zaman kullanılır: if it rains, we'll…",
+"id": "imu9b9"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “to curtail”",
+"o": [
+"to hide from view",
+"to make longer",
+"to copy exactly",
+"to reduce or limit"
+],
+"a": 3,
+"en": "Curtail = to reduce or limit something. “The company curtailed travel spending after a weak quarter.”",
+"tr": "Curtail = kısıtlamak, azaltmak. Örnek: “The company curtailed travel spending after a weak quarter.”",
+"id": "1giqwmy"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “adamant”",
+"o": [
+"refusing to change your mind",
+"easily persuaded",
+"slightly confused",
+"deeply grateful"
+],
+"a": 0,
+"en": "Adamant = determined not to change your opinion or decision. “She was adamant that the figures were correct.”",
+"tr": "Adamant = kararlı, fikrinden dönmeyen. Örnek: “She was adamant that the figures were correct.”",
+"id": "19hde65"
+},
+{
+"l": 2,
+"q": "He regrets ___ down the job offer two years ago.",
+"o": [
+"to turn",
+"turn",
+"turning",
+"to have turn"
+],
+"a": 2,
+"en": "Use regret + -ing for something you did in the past and are now sorry about. “Regret to” is used to give bad news: We regret to inform you…",
+"tr": "Geçmişte yapılan ve pişman olunan bir şey için regret + -ing kullanılır. “Regret to” ise kötü haber verirken kullanılır: We regret to inform you…",
+"id": "r5gat5"
+},
+{
+"l": 2,
+"q": "It's no use ___ about the decision now — it's final.",
+"o": [
+"to complain",
+"complaining",
+"complain",
+"complained"
+],
+"a": 1,
+"en": "“It's no use” is followed by the -ing form: It's no use complaining.",
+"tr": "“It's no use” kalıbından sonra -ing'li biçim gelir: It's no use complaining.",
+"id": "n3rmzd"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “magnanimous”",
+"o": [
+"extremely large",
+"strongly attractive",
+"easily offended",
+"generous and forgiving"
+],
+"a": 3,
+"en": "Magnanimous = generous and forgiving, especially towards a rival or someone you have beaten. “She was magnanimous in victory.”",
+"tr": "Magnanimous = yüce gönüllü, bağışlayıcı. Örnek: “She was magnanimous in victory.”",
+"id": "1c5tcgk"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to capitulate”",
+"o": [
+"to stop resisting and give in",
+"to write in large letters",
+"to summarise briefly",
+"to invest money"
+],
+"a": 0,
+"en": "Capitulate = to stop resisting and accept defeat or demands. “After weeks of pressure, the board capitulated.”",
+"tr": "Capitulate = teslim olmak, boyun eğmek. Örnek: “After weeks of pressure, the board capitulated.”",
+"id": "1th7x3m"
+},
+{
+"l": 3,
+"q": "Were it not ___ your help, we would have missed the deadline.",
+"o": [
+"of",
+"with",
+"for",
+"by"
+],
+"a": 2,
+"en": "“Were it not for…” is a formal, inverted form of “If it weren't for…”, meaning “without”.",
+"tr": "“Were it not for…”, “If it weren't for…” kalıbının resmî ve devrik biçimidir; “… olmasaydı” anlamına gelir.",
+"id": "1pylmj"
 }
 ]

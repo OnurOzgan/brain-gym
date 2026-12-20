@@ -1,5 +1,8 @@
 # Monthly question checks
 
+## 2026-12-20 (reports)
+- No open "Reported questions" issues in OnurOzgan/brain-gym this week — nothing to fix.
+
 ## 2026-12-13 (reports)
 - No open "Reported questions" issues in OnurOzgan/brain-gym this week — nothing to fix.
 

@@ -2532,5 +2532,145 @@
 "en": "Robert Hooke described cork 'cells' in his book Micrographia (1665).",
 "tr": "Robert Hooke, Micrographia (1665) adlı kitabında mantardaki “hücreleri” tanımladı.",
 "id": "1tni22e"
+},
+{
+"l": 1,
+"q": "How many days are there in a leap year?",
+"o": [
+"364",
+"365",
+"366",
+"367"
+],
+"a": 2,
+"en": "A leap year has an extra day, 29 February, which makes 366 days.",
+"tr": "Artık yılda fazladan bir gün (29 Şubat) vardır; toplam 366 gün eder.",
+"id": "14qwu10"
+},
+{
+"l": 1,
+"q": "Which is the tallest living land animal?",
+"o": [
+"Giraffe",
+"Elephant",
+"Ostrich",
+"Camel"
+],
+"a": 0,
+"en": "Adult giraffes can be more than 5 metres tall, largely thanks to their long necks and legs.",
+"tr": "Yetişkin zürafalar, uzun boyunları ve bacakları sayesinde 5 metreyi aşabilir.",
+"id": "xy92fw"
+},
+{
+"l": 1,
+"q": "What is the capital of Norway?",
+"o": [
+"Stockholm",
+"Copenhagen",
+"Helsinki",
+"Oslo"
+],
+"a": 3,
+"en": "Oslo is Norway's capital. Stockholm, Copenhagen and Helsinki are the capitals of Sweden, Denmark and Finland.",
+"tr": "Norveç'in başkenti Oslo'dur. Stockholm İsveç'in, Kopenhag Danimarka'nın, Helsinki ise Finlandiya'nın başkentidir.",
+"id": "1rdiwrd"
+},
+{
+"l": 2,
+"q": "Which layer of gas high in the atmosphere absorbs most of the Sun's harmful ultraviolet light?",
+"o": [
+"The methane layer",
+"The ozone layer",
+"The argon layer",
+"The nitrogen layer"
+],
+"a": 1,
+"en": "The ozone layer lies in the stratosphere and absorbs most harmful UV radiation.",
+"tr": "Ozon tabakası stratosferde bulunur ve zararlı morötesi ışınların çoğunu soğurur.",
+"id": "qrkpty"
+},
+{
+"l": 2,
+"q": "The white terraces of Pamukkale, in south-west Turkey, are made mainly of which mineral?",
+"o": [
+"Calcium carbonate",
+"Sea salt",
+"Quartz",
+"Gypsum"
+],
+"a": 0,
+"en": "Hot spring water leaves behind calcium carbonate as it cools, building up the white travertine terraces.",
+"tr": "Sıcak kaynak suyu soğurken kalsiyum karbonat bırakır; beyaz traverten teraslar böyle oluşur.",
+"id": "r3a4yx"
+},
+{
+"l": 2,
+"q": "Which English king was executed in 1649, after the Civil War?",
+"o": [
+"James II",
+"Richard III",
+"Charles I",
+"George III"
+],
+"a": 2,
+"en": "Charles I was tried and beheaded in January 1649, and England then became a republic until 1660.",
+"tr": "I. Charles yargılanıp Ocak 1649'da idam edildi; İngiltere 1660'a kadar cumhuriyetle yönetildi.",
+"id": "1fdk08c"
+},
+{
+"l": 2,
+"q": "Which is the deepest lake in the world?",
+"o": [
+"Lake Superior",
+"Lake Victoria",
+"Lake Van",
+"Lake Baikal"
+],
+"a": 3,
+"en": "Lake Baikal in Siberia is about 1,640 metres deep and holds around a fifth of the world's unfrozen surface fresh water.",
+"tr": "Sibirya'daki Baykal Gölü yaklaşık 1.640 metre derinliğindedir ve dünyanın donmamış yüzey tatlı suyunun yaklaşık beşte birini barındırır.",
+"id": "1amddpq"
+},
+{
+"l": 3,
+"q": "Which economist is best known for the theory of comparative advantage in trade (1817)?",
+"o": [
+"Karl Marx",
+"David Ricardo",
+"Thomas Malthus",
+"Milton Friedman"
+],
+"a": 1,
+"en": "Ricardo showed that two countries can both gain from trade even if one of them makes everything more efficiently.",
+"tr": "Ricardo, bir ülke her şeyi daha verimli üretse bile iki ülkenin de ticaretten kazançlı çıkabileceğini gösterdi.",
+"id": "1u0qxgv"
+},
+{
+"l": 3,
+"q": "Which element takes its name from the Greek word for the Sun?",
+"o": [
+"Selenium",
+"Neon",
+"Helium",
+"Krypton"
+],
+"a": 2,
+"en": "Helium comes from “helios”; it was first detected in sunlight in 1868, before it was found on Earth.",
+"tr": "Helyum adı “helios”tan gelir; Dünya'da bulunmadan önce, 1868'de güneş ışığında saptandı.",
+"id": "cwtf70"
+},
+{
+"l": 3,
+"q": "Which secret agreement of 1916 set out British and French spheres of influence in Ottoman lands?",
+"o": [
+"The Sykes–Picot Agreement",
+"The Treaty of Sèvres",
+"The Balfour Declaration",
+"The Entente Cordiale"
+],
+"a": 0,
+"en": "Mark Sykes and François Georges-Picot negotiated the deal, with Russia's agreement, during the First World War.",
+"tr": "Anlaşmayı Birinci Dünya Savaşı sırasında, Rusya'nın onayıyla Mark Sykes ve François Georges-Picot müzakere etti.",
+"id": "148hcdd"
 }
 ]

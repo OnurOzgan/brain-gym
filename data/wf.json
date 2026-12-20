@@ -2042,5 +2042,145 @@
 "en": "Castigate = to criticise severely. Other options: castrate = to remove an animal's testicles; captivate = to attract and hold attention; cultivate = to grow crops, or to develop a skill or relationship.",
 "tr": "Castigate = sert biçimde eleştirmek, azarlamak. Diğer şıklar: castrate = hadım etmek; captivate = büyülemek, cezbetmek; cultivate = yetiştirmek, geliştirmek.",
 "id": "2105al"
+},
+{
+"l": 1,
+"q": "The money you pay to travel on a bus, train or plane",
+"o": [
+"fair",
+"fare",
+"fire",
+"fate"
+],
+"a": 1,
+"en": "Fare = the price of a journey. Other options: fair = a public event with rides, stalls or exhibitions; fire = burning flames; fate = the things that will happen to someone, seen as beyond their control.",
+"tr": "Fare = yol ücreti. Diğer şıklar: fair = panayır, fuar; fire = ateş, yangın; fate = kader.",
+"id": "3b531w"
+},
+{
+"l": 1,
+"q": "A person who lives next door to you or very near you",
+"o": [
+"neighbour",
+"harbour",
+"labour",
+"favour"
+],
+"a": 0,
+"en": "Neighbour = someone who lives near you. Other options: harbour = a sheltered place for ships; labour = work, especially physical work; favour = a kind act you do for someone.",
+"tr": "Neighbour = komşu. Diğer şıklar: harbour = liman; labour = emek, iş gücü; favour = iyilik.",
+"id": "3gy9la"
+},
+{
+"l": 1,
+"q": "To throw something away because you no longer need it",
+"o": [
+"discover",
+"discuss",
+"disturb",
+"discard"
+],
+"a": 3,
+"en": "Discard = to throw away. Other options: discover = to find something for the first time; discuss = to talk about something; disturb = to interrupt or upset someone.",
+"tr": "Discard = atmak, ıskartaya çıkarmak. Diğer şıklar: discover = keşfetmek; discuss = tartışmak, görüşmek; disturb = rahatsız etmek.",
+"id": "1tiql9x"
+},
+{
+"l": 2,
+"q": "Having the skill or knowledge to do something well",
+"o": [
+"complacent",
+"compatible",
+"competent",
+"compliant"
+],
+"a": 2,
+"en": "Competent = able to do something well. Other options: complacent = too satisfied to notice problems; compatible = able to exist or work together; compliant = obeying rules or requests.",
+"tr": "Competent = yetkin, ehil. Diğer şıklar: complacent = rehavete kapılmış; compatible = uyumlu, bağdaşan; compliant = kurallara uyan.",
+"id": "af24yy"
+},
+{
+"l": 2,
+"q": "To use up most or all of a supply of something",
+"o": [
+"deplete",
+"delete",
+"deploy",
+"deplore"
+],
+"a": 0,
+"en": "Deplete = to use up most or all of something. Other options: delete = to remove written or stored information; deploy = to move people or equipment into position for use; deplore = to strongly disapprove of something.",
+"tr": "Deplete = tüketmek, azaltmak. Diğer şıklar: delete = silmek; deploy = konuşlandırmak, devreye almak; deplore = şiddetle kınamak.",
+"id": "17nsoio"
+},
+{
+"l": 2,
+"q": "The story of a person's life, written by someone else",
+"o": [
+"bibliography",
+"autobiography",
+"choreography",
+"biography"
+],
+"a": 3,
+"en": "Biography = a person's life story written by another person. Other options: bibliography = a list of books and sources; autobiography = a person's own life story written by themselves; choreography = the steps and movements planned for a dance.",
+"tr": "Biography = biyografi, yaşam öyküsü. Diğer şıklar: bibliography = kaynakça; autobiography = otobiyografi, öz yaşam öyküsü; choreography = koreografi.",
+"id": "1yxwo92"
+},
+{
+"l": 2,
+"q": "Existing in very large amounts; more than enough",
+"o": [
+"redundant",
+"abundant",
+"abandoned",
+"abrupt"
+],
+"a": 1,
+"en": "Abundant = plentiful. Other options: redundant = no longer needed, or having lost your job because it no longer exists; abandoned = left behind and no longer used or cared for; abrupt = sudden and unexpected.",
+"tr": "Abundant = bol, bereketli. Diğer şıklar: redundant = gereksiz ya da işten çıkarılmış; abandoned = terk edilmiş; abrupt = ani, beklenmedik.",
+"id": "1afuszf"
+},
+{
+"l": 3,
+"q": "To forbid something by law or official rule",
+"o": [
+"prescribe",
+"ascribe",
+"proscribe",
+"transcribe"
+],
+"a": 2,
+"en": "Proscribe = to forbid officially. Other options: prescribe = to say officially what medicine or action is needed; ascribe = to say that something is caused by a particular thing; transcribe = to write down spoken words.",
+"tr": "Proscribe = yasaklamak. Diğer şıklar: prescribe = reçete yazmak, şart koşmak; ascribe = atfetmek, bağlamak; transcribe = yazıya dökmek.",
+"id": "1w7b67i"
+},
+{
+"l": 3,
+"q": "Easily made angry; quick-tempered",
+"o": [
+"irascible",
+"irresistible",
+"irreversible",
+"irreplaceable"
+],
+"a": 0,
+"en": "Irascible = easily made angry. Other options: irresistible = too attractive or strong to resist; irreversible = impossible to undo; irreplaceable = too special to be replaced.",
+"tr": "Irascible = çabuk öfkelenen, asabi. Diğer şıklar: irresistible = karşı konulmaz; irreversible = geri döndürülemez; irreplaceable = yeri doldurulamaz.",
+"id": "h2wqm4"
+},
+{
+"l": 3,
+"q": "Causing harm gradually, in a way that is hard to notice",
+"o": [
+"invidious",
+"industrious",
+"studious",
+"insidious"
+],
+"a": 3,
+"en": "Insidious = slowly and secretly harmful. Other options: invidious = unfair and likely to cause resentment; industrious = hard-working; studious = spending a lot of time studying.",
+"tr": "Insidious = sinsi, fark ettirmeden zarar veren. Diğer şıklar: invidious = haksız ve kırgınlık yaratan; industrious = çalışkan; studious = ders çalışmaya düşkün.",
+"id": "1np6z9r"
 }
 ]

@@ -466,5 +466,59 @@
 ],
 "a": "A coffin. The maker sells it, a relative buys it, and the person buried in it is no longer alive to know.",
 "atr": "Tabut. Yapan onu satar, bir yakın satın alır, içine konan kişi ise artık hayatta olmadığı için bunu bilmez."
+},
+{
+"id": "rd27",
+"l": 1,
+"q": "What gets bigger the more you take away from it?",
+"qtr": "İçinden ne kadar çok alırsan o kadar büyüyen şey nedir?",
+"h": [
+[
+"You can make one with a spade.",
+"Bir kürekle yapabilirsin."
+],
+[
+"Think of something that is empty inside.",
+"İçi boş bir şey düşün."
+]
+],
+"a": "A hole. The more earth you take out, the bigger the hole becomes.",
+"atr": "Bir çukur. Ne kadar çok toprak çıkarırsan çukur o kadar büyür."
+},
+{
+"id": "rd28",
+"l": 2,
+"q": "A man walks home in heavy rain with no umbrella, hat or hood. His clothes are soaked, but not a single hair on his head gets wet. How?",
+"qtr": "Bir adam şemsiyesiz, şapkasız ve kapüşonsuz olarak sağanak yağmurda eve yürüyor. Giysileri sırılsıklam oluyor ama başındaki tek bir saç teli bile ıslanmıyor. Nasıl?",
+"h": [
+[
+"His head does get wet.",
+"Başı aslında ıslanıyor."
+],
+[
+"Think about the man himself, not the weather.",
+"Havayı değil, adamın kendisini düşün."
+]
+],
+"a": "He is bald. His head gets wet, but he has no hair on it.",
+"atr": "Adam kel. Başı ıslanıyor ama üzerinde hiç saç yok."
+},
+{
+"id": "rd29",
+"l": 3,
+"q": "A lorry driver goes the wrong way down a one-way street and passes three police officers. None of them stops her, and she has broken no law. Why?",
+"qtr": "Bir kamyon şoförü tek yönlü bir sokakta ters yönde ilerliyor ve üç polis memurunun yanından geçiyor. Hiçbiri onu durdurmuyor; üstelik hiçbir yasayı da çiğnemiyor. Neden?",
+"h": [
+[
+"Is she working at that moment?",
+"O anda çalışıyor mu?"
+],
+[
+"The riddle never says she is in her lorry.",
+"Bilmece, kamyonunda olduğunu hiç söylemiyor."
+]
+],
+"a": "She is walking. “Lorry driver” is only her job, and one-way rules don't apply to people on foot.",
+"atr": "Yürüyor. “Kamyon şoförü” yalnızca mesleği; tek yön kuralı yayalar için geçerli değildir."
 }
 ]

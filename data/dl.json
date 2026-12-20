@@ -1479,5 +1479,207 @@
 }
 ]
 }
+},
+{
+"id": "medicine",
+"title": "The unaffordable medicine",
+"s": {
+"en": "Ben's wife is dying. One pharmacist sells the only medicine that could save her, at ten times what it costs to make. Ben has tried everything but can raise only half the price, and the pharmacist refuses to wait. Should Ben steal it?",
+"tr": "Ben'in eşi ölmek üzere. Onu kurtarabilecek tek ilacı, maliyetinin on katına satan bir eczacı var. Ben her yolu denedi ama paranın yalnızca yarısını bulabildi; eczacı da beklemeyi reddediyor. Ben ilacı çalmalı mı?"
+},
+"o": [
+{
+"t": "Yes — a life is worth more than the loss",
+"tr": "Evet — bir hayat bu kayıptan daha değerli",
+"k": "o"
+},
+{
+"t": "No — stealing is wrong, even here",
+"tr": "Hayır — bu durumda bile çalmak yanlış",
+"k": "p"
+},
+{
+"t": "Yes — he must stand by his wife",
+"tr": "Evet — eşinin yanında durmak zorunda",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A life saved seems to outweigh a pharmacist's lost income. But if everyone stole what they needed, fewer people might make or stock medicines.",
+"Kurtarılan bir hayat, eczacının kaybettiği paradan ağır basıyor gibi görünür. Ama herkes ihtiyacı olanı çalsaydı, ilaç üreten ya da bulunduran azalabilirdi."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Property rights and the law apply to everyone. Yet many people would say the duty to protect life ranks above the duty not to steal.",
+"Mülkiyet hakları ve yasalar herkes için geçerlidir. Yine de birçok kişi, yaşamı koruma ödevinin çalmama ödevinden önce geldiğini söyler."
+],
+[
+"Character",
+"Karakter",
+"What would a good person do here? You might admire Ben's courage — and also ask what kind of person the pharmacist is choosing to be.",
+"İyi bir insan burada ne yapardı? Ben'in cesaretine hayran kalabilir, eczacının nasıl biri olmayı seçtiğini de sorabilirsin."
+],
+[
+"Psychology",
+"Psikoloji",
+"The psychologist Lawrence Kohlberg used a story like this to study moral reasoning. He cared less about the answer than about the reasons people gave.",
+"Psikolog Lawrence Kohlberg ahlaki akıl yürütmeyi incelemek için buna benzer bir hikâye kullandı. Onu yanıttan çok, insanların gösterdiği gerekçeler ilgilendiriyordu."
+]
+],
+"tw": {
+"en": "The person who is dying is a stranger, not Ben's wife. Does your answer change?",
+"tr": "Ölmek üzere olan kişi Ben'in eşi değil, bir yabancı. Yanıtın değişir mi?",
+"o": [
+{
+"t": "Yes — a stranger is a different case",
+"tr": "Evet — bir yabancı için durum farklı",
+"ch": 1
+},
+{
+"t": "No — it's the same question either way",
+"tr": "Hayır — her iki durumda da soru aynı",
+"ch": 0
+}
+]
+}
+},
+{
+"id": "dent",
+"title": "The dented car",
+"s": {
+"en": "While parking, you scrape a stranger's expensive car and leave a small dent. Nobody saw you, there are no cameras, and paying for the repair would use up your holiday money. What do you do?",
+"tr": "Park ederken bir yabancının pahalı arabasını sürtüp küçük bir göçük bırakıyorsun. Kimse görmedi, kamera da yok; tamir masrafını ödersen tatil paran gidecek. Ne yaparsın?"
+},
+"o": [
+{
+"t": "Leave a note with my name and number",
+"tr": "Adımı ve numaramı yazdığım bir not bırakırım",
+"k": "p"
+},
+{
+"t": "Drive away — the harm is tiny",
+"tr": "Çekip giderim — zarar çok küçük",
+"k": "o"
+},
+{
+"t": "Wait to apologise to the owner in person",
+"tr": "Sahibinden yüz yüze özür dilemek için beklerim",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"A small dent may matter little to a wealthy owner and the cost matters a lot to you. But if everyone drove off, nobody could park with confidence.",
+"Küçük bir göçük varlıklı bir araç sahibi için önemsiz, masrafı ise senin için önemli olabilir. Ama herkes çekip gitseydi kimse gönül rahatlığıyla park edemezdi."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"You caused the damage, so you owe the repair — whether or not anyone saw. In many countries, leaving without giving your details is also against the law.",
+"Hasarı sen verdin; gören olsa da olmasa da tamir borcun. Birçok ülkede bilgilerini bırakmadan gitmek yasalara da aykırıdır."
+],
+[
+"Character",
+"Karakter",
+"How you act when nobody is watching says a lot about you. Would you be comfortable telling a friend what you did?",
+"Kimse bakmazken nasıl davrandığın, hakkında çok şey söyler. Yaptığını bir arkadaşına rahatça anlatabilir miydin?"
+],
+[
+"Psychology",
+"Psikoloji",
+"We are good at finding excuses that protect our self-image: “they can afford it”, “it was badly parked”. Noticing the excuse is half the battle.",
+"Kendimize dair iyi imajı koruyan bahaneler bulmakta ustayızdır: “parası var”, “kötü park etmiş”. Bahaneyi fark etmek işin yarısıdır."
+]
+],
+"tw": {
+"en": "You notice the car already has several older dents. Does that change what you do?",
+"tr": "Arabada zaten birkaç eski göçük olduğunu fark ediyorsun. Bu, yapacağın şeyi değiştirir mi?",
+"o": [
+{
+"t": "Yes — one more dent hardly matters",
+"tr": "Evet — bir göçük daha pek fark etmez",
+"ch": 1
+},
+{
+"t": "No — I'm still responsible for mine",
+"tr": "Hayır — kendi yaptığımdan yine sorumluyum",
+"ch": 0
+}
+]
+}
+},
+{
+"id": "gallery",
+"title": "The burning gallery",
+"s": {
+"en": "A small art gallery is on fire. You have time to carry out one thing safely: a world-famous painting that can never be replaced, or the caretaker's frightened old cat.",
+"tr": "Küçük bir sanat galerisi yanıyor. Güvenle yalnızca bir şeyi dışarı çıkaracak zamanın var: asla yerine konamayacak dünyaca ünlü bir tablo ya da görevlinin korkmuş yaşlı kedisi."
+},
+"o": [
+{
+"t": "The painting — millions could enjoy it",
+"tr": "Tablo — milyonlarca insan ondan keyif alabilir",
+"k": "o"
+},
+{
+"t": "The cat — a living being comes before objects",
+"tr": "Kedi — canlı bir varlık nesnelerden önce gelir",
+"k": "p"
+},
+{
+"t": "The cat — it's scared, and someone loves it",
+"tr": "Kedi — korkuyor ve onu seven biri var",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"The painting could move people for centuries, and selling it might save many animals. The cat may have only a few years left — but it can suffer, and a canvas cannot.",
+"Tablo yüzyıllarca insanları etkileyebilir; satılsa belki pek çok hayvan kurtarılır. Kedinin birkaç yılı kalmış olabilir — ama o acı çekebilir, tuval çekemez."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"One view is that we have duties only to beings that can feel. Another is that we also owe something to future generations, who would lose the painting for ever.",
+"Bir görüşe göre yalnızca hissedebilen varlıklara karşı ödevlerimiz vardır. Bir başkasına göre ise tabloyu sonsuza dek yitirecek gelecek kuşaklara da borçluyuz."
+],
+[
+"Character",
+"Karakter",
+"A compassionate person would hear the cat first. A person devoted to culture might feel just as strongly about the painting. Which trait do you value more?",
+"Merhametli biri önce kedinin sesini duyar. Kültüre bağlı biri tablo için aynı güçlü duyguyu hissedebilir. Sen hangi özelliğe daha çok değer verirsin?"
+],
+[
+"Psychology",
+"Psikoloji",
+"A frightened animal in front of us triggers instant empathy, while “future art lovers” are only an idea. Strong feelings aren't always wrong, but they do tilt the scales.",
+"Karşımızdaki korkmuş bir hayvan anında empati uyandırır; “geleceğin sanatseverleri” ise yalnızca bir fikirdir. Güçlü duygular her zaman yanlış değildir ama teraziyi etkiler."
+]
+],
+"tw": {
+"en": "Now it's a perfect copy of the painting, and the original is safe elsewhere. What do you carry out?",
+"tr": "Bu kez tablo kusursuz bir kopya, aslı ise başka yerde güvende. Dışarı neyi çıkarırsın?",
+"o": [
+{
+"t": "The copy — it's still a beautiful work",
+"tr": "Kopyayı — yine de güzel bir eser"
+},
+{
+"t": "The cat — nothing unique is lost now",
+"tr": "Kediyi — artık eşsiz bir şey kaybolmuyor"
+}
+]
+}
 }
 ]
