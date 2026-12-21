@@ -1208,5 +1208,60 @@
 "tr": "Diğer iki grubun odayı kullanabilmesi için toplantıyı çevrim içi yaptı."
 }
 ]
+},
+{
+"l": 2,
+"title": "Why we have leap years",
+"text": "A year on Earth, measured from one spring equinox to the next, lasts about 365.24 days, not a neat 365. If calendars ignored that extra quarter of a day, the seasons would slowly drift. The Julian calendar, introduced under Julius Caesar, solved most of the problem by adding a leap day every four years. However, this made the average year about eleven minutes too long, and by the sixteenth century the calendar had slipped roughly ten days behind the seasons. In 1582 Pope Gregory XIII introduced a corrected system. Ten days were dropped, and century years became leap years only if they could be divided by 400. That is why 1900 was not a leap year, but 2000 was.",
+"qs": [
+{
+"q": "Why did the Julian calendar slowly drift away from the seasons?",
+"o": [
+"It had no leap years at all",
+"Its average year was about eleven minutes too long",
+"It added a leap day every two years",
+"It started the year at the wrong equinox"
+],
+"a": 1,
+"en": "Adding a leap day every four years made the average year about eleven minutes longer than the real one.",
+"tr": "Her dört yılda bir artık gün eklemek, ortalama yılı gerçek yıldan yaklaşık on bir dakika uzun yapıyordu."
+},
+{
+"q": "Roughly how far behind the seasons was the calendar by the sixteenth century?",
+"o": [
+"Eleven minutes",
+"Four days",
+"Ten days",
+"A quarter of a day"
+],
+"a": 2,
+"en": "The passage says the calendar had slipped roughly ten days behind.",
+"tr": "Metin, takvimin yaklaşık on gün geride kaldığını söylüyor."
+},
+{
+"q": "Under the Gregorian rule, which of these years is a leap year?",
+"o": [
+"1700",
+"1800",
+"1900",
+"2000"
+],
+"a": 3,
+"en": "Century years are leap years only if divisible by 400, so 2000 qualifies but 1700, 1800 and 1900 do not.",
+"tr": "Yüzyıl yılları yalnızca 400'e bölünebiliyorsa artık yıldır; bu yüzden 2000 artık yıldır, 1700, 1800 ve 1900 değildir."
+},
+{
+"q": "What happened to the calendar in 1582 besides the new leap-year rule?",
+"o": [
+"Ten days were removed",
+"A thirteenth month was added",
+"The year was moved to start in spring",
+"Leap days were moved to December"
+],
+"a": 0,
+"en": "When the Gregorian system was introduced, ten days were dropped to bring the calendar back in line.",
+"tr": "Gregoryen sistem getirildiğinde takvimi yeniden uyumlu hale getirmek için on gün atlandı."
+}
+]
 }
 ]

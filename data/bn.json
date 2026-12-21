@@ -246,5 +246,67 @@
 "tr": "BM barış güçleri 1988'de Nobel Barış Ödülü'ne layık görüldü."
 }
 ]
+},
+{
+"id": "bn-impeachment-2026-12-21",
+"w": "Week of 14 December 2026",
+"d": "2026-12-14",
+"title": "How does impeachment work, and why is conviction so hard?",
+"hook": {
+"en": "Last week the Philippine Senate convicted Vice-President Sara Duterte in an impeachment trial, removing her from office and barring her from public office for life. Her case shows how impeachment splits the job between two chambers and sets a deliberately high bar for conviction.",
+"tr": "Geçen hafta Filipinler Senatosu, Başkan Yardımcısı Sara Duterte'yi bir azil yargılamasında mahkûm ederek görevden aldı ve ömür boyu kamu görevinden men etti. Bu dava, azil sürecinin işi iki meclis arasında nasıl böldüğünü ve mahkûmiyet için bilinçli olarak nasıl yüksek bir eşik koyduğunu gösteriyor."
+},
+"p": [
+[
+"Impeachment is a way for a legislature to remove a senior official, such as a president, vice-president or judge, before their term ends. In many systems it happens in two steps. First, the lower chamber acts like a prosecutor and formally charges the official. Then the upper chamber acts like a court, hears the evidence and decides whether to convict.",
+"Azil (impeachment), bir yasama organının cumhurbaşkanı, cumhurbaşkanı yardımcısı ya da yargıç gibi üst düzey bir yetkiliyi görev süresi dolmadan görevden almasının bir yoludur. Birçok sistemde iki aşamada gerçekleşir. Önce alt meclis bir savcı gibi davranarak yetkiliyi resmen suçlar. Ardından üst meclis bir mahkeme gibi kanıtları dinler ve mahkûmiyete karar verip vermeyeceğini belirler."
+],
+[
+"Conviction usually needs a supermajority, often two-thirds, rather than a simple majority. The idea is to stop a governing party from removing a rival just because it has slightly more votes. In the Philippines, the constitution requires a two-thirds vote in the Senate. In the United States, President Andrew Johnson survived his 1868 trial by a single vote.",
+"Mahkûmiyet genellikle basit çoğunluk yerine nitelikli çoğunluk, çoğu zaman üçte iki gerektirir. Amaç, iktidardaki bir partinin sırf biraz daha fazla oyu var diye bir rakibini görevden almasını engellemektir. Filipinler'de anayasa Senato'da üçte iki oy şartı arar. ABD'de ise Başkan Andrew Johnson 1868'deki yargılamadan tek bir oy farkla kurtulmuştu."
+],
+[
+"Impeachment is political rather than criminal. The punishment is limited to removal from office and, in some countries, a ban on holding office again. It does not send anyone to prison. In the Philippines, a convicted official can still face separate prosecution in the ordinary courts, where judges, not politicians, decide guilt and any sentence.",
+"Azil, cezai değil siyasi bir süreçtir. Yaptırım, görevden alma ve bazı ülkelerde yeniden görev yapma yasağıyla sınırlıdır. Kimseyi hapse göndermez. Filipinler'de mahkûm edilen bir yetkili, suçluluğa ve cezaya siyasetçilerin değil yargıçların karar verdiği olağan mahkemelerde ayrıca yargılanabilir."
+]
+],
+"qs": [
+{
+"q": "In a typical two-step impeachment, what does the upper chamber do?",
+"o": [
+"Brings the formal charges",
+"Acts as a court and decides whether to convict",
+"Chooses the official's replacement",
+"Sets the prison sentence"
+],
+"a": 1,
+"en": "The lower chamber charges the official; the upper chamber hears the evidence and decides on conviction.",
+"tr": "Alt meclis yetkiliyi suçlar; üst meclis kanıtları dinler ve mahkûmiyete karar verir."
+},
+{
+"q": "Why does conviction usually need a supermajority?",
+"o": [
+"To make trials shorter",
+"Because judges also vote",
+"So a narrow majority cannot easily remove a rival",
+"Because the constitution forbids simple majorities"
+],
+"a": 2,
+"en": "A high bar such as two-thirds stops a governing party removing opponents with just a few more votes.",
+"tr": "Üçte iki gibi yüksek bir eşik, iktidar partisinin birkaç fazla oyla rakiplerini görevden almasını engeller."
+},
+{
+"q": "What can an impeachment conviction NOT do on its own?",
+"o": [
+"Remove the official from office",
+"Ban them from future office in some countries",
+"End their current term early",
+"Send them to prison"
+],
+"a": 3,
+"en": "Impeachment is political: its penalties are removal and sometimes disqualification, while prison needs a separate criminal case.",
+"tr": "Azil siyasidir: yaptırımları görevden alma ve bazen görev yasağıdır; hapis için ayrı bir ceza davası gerekir."
+}
+]
 }
 ]

@@ -1,6 +1,181 @@
 [
 {
 "l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "How many police officers were hurt at Saturday's protest in Tel Aviv, according to police?",
+"o": [
+"13",
+"27",
+"43",
+"45"
+],
+"a": 2,
+"en": "Police said 43 officers were hurt; 45 is the number of people arrested.",
+"tr": "Polis 43 polisin yaralandığını söyledi; 45 ise gözaltına alınan kişi sayısı.",
+"id": "19lavz1"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "Why have dozens of people convicted over Brazil's 2023 riot had their sentences cut?",
+"o": [
+"A law upheld by the Supreme Court reduces such penalties",
+"President Lula issued a Christmas pardon",
+"Their convictions were overturned on appeal",
+"Brazil's Congress passed a general amnesty for them"
+],
+"a": 0,
+"en": "Justice Alexandre de Moraes is applying a law, upheld by the court this week, that reduces penalties for these crimes.",
+"tr": "Yargıç Alexandre de Moraes, mahkemenin bu hafta onayladığı ve bu suçların cezalarını indiren bir yasayı uyguluyor.",
+"id": "ige2bz"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "What share of normal traffic did Marco Rubio say had returned to the Strait of Hormuz?",
+"o": [
+"About 58%",
+"About 80%",
+"About 27%",
+"Almost 100%"
+],
+"a": 1,
+"en": "Rubio said traffic was back to about 80% of normal; Kpler's figure for oil flows was about 58% of pre-war levels.",
+"tr": "Rubio trafiğin normalin yaklaşık %80'ine döndüğünü söyledi; Kpler'in petrol akışı rakamı ise savaş öncesinin yaklaşık %58'iydi.",
+"id": "1e8n99h"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "What has Renfe asked its website users to do after the cyberattack?",
+"o": [
+"Cancel their train tickets",
+"Replace their bank cards",
+"Change their passwords",
+"Register again with a new email"
+],
+"a": 2,
+"en": "Renfe asked users to change their passwords and said there was no evidence card data was accessed.",
+"tr": "Renfe kullanıcılardan şifrelerini değiştirmelerini istedi ve kart bilgilerine erişildiğine dair kanıt olmadığını söyledi.",
+"id": "1yonzd2"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "What led to some preview screenings of Dune: Part Three being cancelled in China?",
+"o": [
+"A scene filmed in Tibet",
+"The director's comments about censorship",
+"A dispute over box-office revenue sharing",
+"A costume designer said a costume was inspired by the Dalai Lama"
+],
+"a": 3,
+"en": "Jacqueline West said one costume was inspired by an outfit the Dalai Lama wore, and some previews were then cancelled.",
+"tr": "Jacqueline West bir kostümün Dalai Lama'nın giydiği bir kıyafetten esinlendiğini söyledi; ardından bazı ön gösterimler iptal edildi.",
+"id": "lxcw08"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "What reform plan is behind the row over anonymous briefings against the King?",
+"o": [
+"Replacing the House of Lords with an elected Senate",
+"Cutting the royal household's budget",
+"Moving the King's Christmas broadcast",
+"Ending the monarch's role in opening Parliament"
+],
+"a": 0,
+"en": "The Palace had raised concerns about Andy Burnham's plan to replace the Lords with an elected Senate.",
+"tr": "Saray, Andy Burnham'ın Lordlar Kamarası'nı seçilmiş bir Senato ile değiştirme planı konusunda kaygılarını dile getirmişti.",
+"s": "uk",
+"id": "lmzoj9"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "What is the UK's highest recorded temperature for Christmas Day, which forecasters say could be approached this year?",
+"o": [
+"12.1C",
+"15.6C",
+"17.3C",
+"19.8C"
+],
+"a": 1,
+"en": "The 25 December record is 15.6C, set in Devon in 1920; highs of 14C or 15C are forecast.",
+"tr": "25 Aralık rekoru 1920'de Devon'da ölçülen 15,6°C; bu yıl 14-15°C bekleniyor.",
+"s": "uk",
+"id": "1gft2mw"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "Why will Birmingham New Street be closed to trains from 24 to 28 December?",
+"o": [
+"To build a new high-speed platform",
+"Because of a planned rail strike",
+"To replace old overhead power lines",
+"To repair flood damage"
+],
+"a": 2,
+"en": "Network Rail is starting a £13m project to replace overhead line equipment that dates largely from the 1960s.",
+"tr": "Network Rail, büyük kısmı 1960'lardan kalma havai hat donanımını yenilemek için 13 milyon sterlinlik bir projeye başlıyor.",
+"s": "uk",
+"id": "fetr"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "Under the government's 10-year plan, what could happen to water companies that fail customers or pollute?",
+"o": [
+"They could be split into regional firms",
+"They could be fined a year's profits",
+"They could lose the right to raise bills",
+"They could be taken into public ownership"
+],
+"a": 3,
+"en": "Firms that miss deadlines to improve could be transferred into public ownership; well-run private firms could carry on under tougher rules.",
+"tr": "İyileşme sürelerini kaçıran şirketler kamu mülkiyetine devredilebilir; iyi yönetilen özel şirketler daha sıkı kurallarla faaliyetini sürdürebilir.",
+"s": "uk",
+"id": "fkloy7"
+},
+{
+"l": 1,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-21",
+"q": "Who knocked third seed Gerwyn Price out of the World Darts Championship?",
+"o": [
+"Raymond Smith",
+"Joe Hunt",
+"Luke Humphries",
+"Owen Bates"
+],
+"a": 0,
+"en": "World No 158 Raymond Smith beat Price 3-2 in the first round; Joe Hunt beat Jonny Clayton.",
+"tr": "Dünya 158 numarası Raymond Smith, Price'ı ilk turda 3-2 yendi; Joe Hunt ise Jonny Clayton'ı yendi.",
+"s": "uk",
+"id": "1h8sgs2"
+},
+{
+"l": 2,
 "w": "Week of 14 December 2026",
 "d": "2026-12-14",
 "day": "2026-12-20",
@@ -3407,101 +3582,5 @@
 "en": "Ueda said the bank would make “appropriate” decisions in December, which markets read as signalling a rate rise.",
 "tr": "Ueda’nın Aralık’ta “uygun” kararlar alınacağını söylemesi, piyasalarca faiz artırımı sinyali olarak yorumlandı.",
 "id": "1urd6r1"
-},
-{
-"l": 2,
-"w": "Week of 23 November 2026",
-"d": "2026-11-23",
-"q": "Jess Wilson, set to become the first woman elected premier of the Australian state of Victoria, leads which party?",
-"o": [
-"The Liberal Party",
-"The Labor Party",
-"The Greens",
-"One Nation"
-],
-"a": 0,
-"en": "In Victoria’s state election on 28 November, the Liberal–National Coalition led by 36-year-old Jess Wilson won a landslide, ending 12 years of Labor government. Outgoing premier Ben Carroll conceded and lost his own seat.",
-"tr": "28 Kasım’daki Victoria eyalet seçiminde, 36 yaşındaki Jess Wilson liderliğindeki Liberal–Ulusal Koalisyon ezici bir zafer kazandı ve İşçi Partisi’nin 12 yıllık iktidarını sona erdirdi. Görevden ayrılan başbakan Ben Carroll yenilgiyi kabul etti ve kendi sandalyesini de kaybetti.",
-"id": "dymcdu"
-},
-{
-"l": 2,
-"w": "Week of 23 November 2026",
-"d": "2026-11-23",
-"q": "Which UK government department confirmed a “serious cyber incident” that took its online benefits and pensions services offline?",
-"o": [
-"HM Revenue and Customs",
-"The Home Office",
-"The Department for Work and Pensions",
-"The Department of Health and Social Care"
-],
-"a": 2,
-"en": "The Department for Work and Pensions confirmed that a cyberattack forced it to take online benefits and pensions services offline at the end of the week. It said regular benefit and pension payments would continue as normal.",
-"tr": "Çalışma ve Emeklilik Bakanlığı (DWP), hafta sonunda bir siber saldırı nedeniyle çevrim içi yardım ve emeklilik hizmetlerini kapatmak zorunda kaldığını doğruladı. Bakanlık, düzenli yardım ve emekli maaşı ödemelerinin normal şekilde süreceğini açıkladı.",
-"id": "g67aop"
-},
-{
-"l": 2,
-"w": "Week of 23 November 2026",
-"d": "2026-11-23",
-"q": "The International Tribunal for the Law of the Sea rejected Argentina’s request to halt an oil project near which islands?",
-"o": [
-"The Canary Islands",
-"The Falkland Islands",
-"The Faroe Islands",
-"The Shetland Islands"
-],
-"a": 1,
-"en": "On 28 November the tribunal voted 18 to 3 to reject Argentina’s bid to stop the Sea Lion oil project north of the Falklands (Malvinas). It said it lacked jurisdiction because the dispute depends on the question of territorial sovereignty.",
-"tr": "Uluslararası Deniz Hukuku Mahkemesi 28 Kasım’da 3’e karşı 18 oyla, Arjantin’in Falkland (Malvinas) Adaları’nın kuzeyindeki Sea Lion petrol projesini durdurma talebini reddetti. Mahkeme, anlaşmazlık toprak egemenliği sorusuna bağlı olduğu için yargı yetkisi bulunmadığını belirtti.",
-"id": "phyozj"
-},
-{
-"l": 2,
-"w": "Week of 23 November 2026",
-"d": "2026-11-23",
-"q": "In its second estimate, what annual growth rate did the US give for the economy in the third quarter of 2026?",
-"o": [
-"2.2%",
-"3.4%",
-"5.8%",
-"4.3%"
-],
-"a": 3,
-"en": "The US Bureau of Economic Analysis revised third-quarter GDP growth up to an annual rate of 4.3%, from a first estimate of 3.4%. That made it the fastest growth in three years, helped by stronger business spending on software.",
-"tr": "ABD Ekonomik Analiz Bürosu, üçüncü çeyrek büyüme tahminini ilk açıklanan yüzde 3,4’ten yıllık yüzde 4,3’e yükseltti. Bu, yazılıma yönelik güçlü şirket harcamalarının da etkisiyle son üç yılın en hızlı büyümesi oldu.",
-"id": "yvkrdx"
-},
-{
-"l": 2,
-"w": "Week of 23 November 2026",
-"d": "2026-11-23",
-"q": "Images from the European Space Agency’s Hera spacecraft revealed a stadium-sized crater on which asteroid?",
-"o": [
-"Dimorphos",
-"Bennu",
-"Ryugu",
-"Apophis"
-],
-"a": 0,
-"en": "Hera reached the Didymos–Dimorphos pair this month and found that NASA’s DART probe, which deliberately crashed into Dimorphos in 2022, left a crater almost as wide as the asteroid itself. The impact also freed hundreds of boulders.",
-"tr": "Hera bu ay Didymos–Dimorphos ikilisine ulaştı ve NASA’nın 2022’de bilerek Dimorphos’a çarptırdığı DART sondasının, neredeyse asteroidin kendisi kadar geniş bir krater bıraktığını tespit etti. Çarpışma ayrıca yüzlerce kayayı da yerinden kopardı.",
-"id": "1gpnrq"
-},
-{
-"l": 2,
-"w": "Week of 23 November 2026",
-"d": "2026-11-23",
-"q": "Why was the 100th Macy’s Thanksgiving Day Parade in New York moved from Thursday to Saturday?",
-"o": [
-"A shortage of helium for the balloons",
-"A public transport strike",
-"A forecast of strong winds and heavy rain",
-"A clash with a major football game"
-],
-"a": 2,
-"en": "Organisers postponed the 100th parade to Saturday 28 November because forecasts warned of gusts of up to 40 mph and heavy rain on Thanksgiving morning. It was described as the first weather postponement in the parade’s history.",
-"tr": "Organizatörler, Şükran Günü sabahı için saatte 40 mile varan rüzgâr ve şiddetli yağmur tahmin edildiğinden 100. geçit törenini 28 Kasım Cumartesi’ye erteledi. Bu, geçit töreni tarihinde hava koşulları nedeniyle yapılan ilk erteleme olarak nitelendirildi.",
-"id": "10ahdex"
 }
 ]
