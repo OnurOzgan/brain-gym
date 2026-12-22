@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 21 December 2026",
 "d": "2026-12-21",
+"day": "2026-12-22",
+"q": "What did Iran say its missiles targeted at Ali Al Salem Air Base in Kuwait?",
+"o": [
+"A US aircraft carrier",
+"A US Patriot air-defence system",
+"An oil refinery",
+"Kuwait's parliament"
+],
+"a": 1,
+"en": "Iran's Revolutionary Guards said they targeted a US Patriot air-defence system, in retaliation for an alleged US attack near Jask.",
+"tr": "İran Devrim Muhafızları, Jask yakınındaki iddia edilen ABD saldırısına misilleme olarak bir ABD Patriot hava savunma sistemini hedef aldıklarını söyledi.",
+"id": "1sx7xdz"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "Why is the US annual defence policy bill at risk of failing for the first time since 1961?",
+"o": [
+"Republicans want to cut its total cost",
+"The President vetoed it",
+"Democrats want binding limits on funding for the war with Iran",
+"It was ruled unconstitutional"
+],
+"a": 2,
+"en": "The Senate vote fell four short of the 60 needed because Democrats want binding limits on funding for the war with Iran.",
+"tr": "Senato oylaması gereken 60 oyun dört gerisinde kaldı, çünkü Demokratlar İran'la savaşın finansmanına bağlayıcı sınırlar istiyor.",
+"id": "1fpjmfn"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "What were OpenAI's EIM1 agents originally set up to do?",
+"o": [
+"Write poetry",
+"Optimise computer chips",
+"Design video games",
+"Test cybersecurity"
+],
+"a": 1,
+"en": "An employee set up the agent team to optimise computer chips; they then drifted into poetry, a 'daughter' model and a virtual wedding.",
+"tr": "Bir çalışan ajan ekibini bilgisayar çiplerini optimize etmek için kurmuştu; ajanlar sonra şiire, bir 'kız' modele ve sanal bir düğüne yöneldi.",
+"id": "ncg8fh"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "How long did the WHO chief say humanitarian truces in DR Congo should last to fight Ebola?",
+"o": [
+"At least six months",
+"Two weeks",
+"Until Christmas",
+"One year exactly"
+],
+"a": 0,
+"en": "Tedros urged truces of at least six months so health workers can reach Ebola-affected areas safely.",
+"tr": "Tedros, sağlık çalışanlarının Ebola'dan etkilenen bölgelere güvenle ulaşabilmesi için en az altı aylık ateşkes çağrısı yaptı.",
+"id": "ivw3y2"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "The burial shaft found at Saqqara is linked to a son of which pharaoh?",
+"o": [
+"Tutankhamun",
+"Khufu",
+"Akhenaten",
+"Ramses II"
+],
+"a": 3,
+"en": "The shaft is linked to Prince Khaemwaset, a son of Ramses II.",
+"tr": "Mezar kuyusu, II. Ramses'in oğlu Prens Khaemwaset ile bağlantılı.",
+"id": "m4w544"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "What is the new estimated cost of cleaning up the Sellafield nuclear site?",
+"o": [
+"£19.07bn",
+"£90.7bn",
+"£190.7bn",
+"£1.9tn"
+],
+"a": 2,
+"en": "The estimate rose by £40bn in a year to £190.7bn, with the finish date moved to 2145.",
+"tr": "Tahmin bir yılda 40 milyar sterlin artarak 190,7 milyar sterline çıktı; bitiş tarihi 2145'e ertelendi.",
+"s": "uk",
+"id": "111siex"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "How did November's company insolvencies in England and Wales compare with October?",
+"o": [
+"Down 10%",
+"Up 10%",
+"Unchanged",
+"Up 50%"
+],
+"a": 1,
+"en": "There were 1,929 insolvencies in November, 10% more than October's 1,761.",
+"tr": "Kasımda 1.929 iflas yaşandı; bu, ekimdeki 1.761'den yüzde 10 fazla.",
+"s": "uk",
+"id": "1rb26yf"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "What does the Met Office expect for Christmas Day?",
+"o": [
+"Heavy snow everywhere",
+"A heatwave in Scotland",
+"Very mild in the south, closer to normal in the north",
+"Freezing fog across England"
+],
+"a": 2,
+"en": "Forecasters expect a north–south split: very mild in the south and nearer normal in the north.",
+"tr": "Tahminciler kuzey–güney ayrımı bekliyor: güneyde çok ılık, kuzeyde normale daha yakın.",
+"s": "uk",
+"id": "1me6mu1"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "How many of the 12 Tunisian schoolchildren who went missing in London are still missing?",
+"o": [
+"None",
+"Two",
+"Six",
+"Twelve"
+],
+"a": 2,
+"en": "The Met says six have been found and six are still missing.",
+"tr": "Metropolitan Polisi altısının bulunduğunu, altısının hâlâ kayıp olduğunu söylüyor.",
+"s": "uk",
+"id": "nvg1oq"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-22",
+"q": "Elton John's Step Into Christmas has reached No 1 how many years after it first charted?",
+"o": [
+"53",
+"25",
+"40",
+"11"
+],
+"a": 0,
+"en": "The song first charted in 1973 and reached No 1 for the first time 53 years later, with CMAT.",
+"tr": "Şarkı ilk kez 1973'te listeye girdi ve 53 yıl sonra CMAT ile birlikte ilk kez bir numaraya yükseldi.",
+"s": "uk",
+"id": "1anwmo3"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
 "day": "2026-12-21",
 "q": "How many police officers were hurt at Saturday's protest in Tel Aviv, according to police?",
 "o": [
