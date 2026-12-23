@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 21 December 2026",
 "d": "2026-12-21",
+"day": "2026-12-23",
+"q": "For which two films did Clint Eastwood win his Oscars for directing and producing?",
+"o": [
+"Gran Torino and Mystic River",
+"Unforgiven and Million Dollar Baby",
+"Dirty Harry and Escape From Alcatraz",
+"Unforgiven and Gran Torino"
+],
+"a": 1,
+"en": "Eastwood won four Academy Awards, for directing and producing Unforgiven and Million Dollar Baby.",
+"tr": "Eastwood, Unforgiven ve Million Dollar Baby filmlerinin yönetmenliği ve yapımcılığıyla dört Oscar kazandı.",
+"id": "hobapk"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "Which former Lebanese prime minister is among more than 50 people accused over the 2020 Beirut port blast?",
+"o": [
+"Najib Mikati",
+"Saad Hariri",
+"Hassan Diab",
+"Fouad Siniora"
+],
+"a": 2,
+"en": "Judge Tarek Bitar's indictment accuses ex-PM Hassan Diab and more than 50 other former officials over the blast.",
+"tr": "Yargıç Tarek Bitar'ın iddianamesi, eski başbakan Hassan Diab ile 50'den fazla eski yetkiliyi patlamayla ilgili olarak suçluyor.",
+"id": "uahpr"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "What would the AI chip bill passed by the US Congress require exported chips to include?",
+"o": [
+"A government kill switch",
+"A US-made battery",
+"Location-verification measures",
+"A licence fee per chip"
+],
+"a": 2,
+"en": "The bill would require exported advanced chips to carry location-verification or similar measures and would raise penalties for violations.",
+"tr": "Tasarı, ihraç edilen gelişmiş çiplerin konum doğrulama veya benzeri önlemler taşımasını zorunlu kılıyor ve ihlal cezalarını artırıyor.",
+"id": "1akkk86"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "What is the main issue behind the 48-hour strike by Kaiser Permanente nurses in California?",
+"o": [
+"The use of artificial intelligence in care",
+"Hospital car-parking charges",
+"Mandatory flu vaccinations",
+"Moving to 12-hour night shifts"
+],
+"a": 0,
+"en": "The nurses' union wants safeguards on AI, including data protection and the right to opt out of AI tools they think are unsafe.",
+"tr": "Hemşire sendikası, veri koruması ve güvensiz bulunan yapay zekâ araçlarını reddetme hakkı dahil yapay zekâya ilişkin güvenceler istiyor.",
+"id": "1p9aagy"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "How long was Leopoldo Luque, Maradona's lead medical adviser, sentenced to in prison?",
+"o": [
+"3 years",
+"5 years",
+"15 years",
+"10 years"
+],
+"a": 3,
+"en": "An Argentine court sentenced Luque to 10 years in prison and a 10-year ban from practising medicine; the sentence is not yet final.",
+"tr": "Arjantin'de bir mahkeme Luque'yi 10 yıl hapis ve 10 yıl hekimlik yasağına çarptırdı; karar henüz kesinleşmedi.",
+"id": "nwnmbe"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "Roughly how many police forces could England and Wales have under the plan reported for Andy Burnham?",
+"o": [
+"About 10",
+"About 20",
+"About 30",
+"About 43"
+],
+"a": 1,
+"en": "Reports say the current 43 forces would be merged into a minimum of about 20, though the government called this speculative.",
+"tr": "Haberlere göre mevcut 43 teşkilat en az 20 civarında teşkilatta birleştirilecek; ancak hükümet bunu spekülasyon olarak nitelendirdi.",
+"s": "uk",
+"id": "c5t8uw"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "What is the revised figure for UK economic growth in July to September?",
+"o": [
+"0.6%",
+"0.4%",
+"0.7%",
+"1.0%"
+],
+"a": 0,
+"en": "The ONS revised third-quarter growth down to 0.6% from its first estimate of 0.7%.",
+"tr": "ONS üçüncü çeyrek büyümesini ilk tahmin olan %0,7'den %0,6'ya revize etti.",
+"s": "uk",
+"id": "17ue7ms"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "How many people's contact records were involved in the 2023 HMRC data incident?",
+"o": [
+"850,000",
+"3.5 million",
+"8.5 million",
+"25 million"
+],
+"a": 2,
+"en": "HMRC says records of 8.5 million people, limited to names, addresses and contact details, were accessed; no tax accounts were affected.",
+"tr": "HMRC, isim, adres ve iletişim bilgileriyle sınırlı 8,5 milyon kişinin kayıtlarına erişildiğini, hiçbir vergi hesabının etkilenmediğini söylüyor.",
+"s": "uk",
+"id": "lht6da"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "In the CBI survey, how did December's retail sales balance compare with November's?",
+"o": [
+"It rose from -16% to +9%",
+"It fell from +9% to -16%",
+"It stayed at +9%",
+"It fell from -16% to -35%"
+],
+"a": 1,
+"en": "The CBI balance dropped from +9% in November to -16% in December, and retailers expect -35% in January.",
+"tr": "CBI dengesi kasımdaki +%9'dan aralıkta -%16'ya düştü; perakendeciler ocakta -%35 bekliyor.",
+"s": "uk",
+"id": "1b3x2hz"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-23",
+"q": "Which honour did Jude Bellingham receive in his home area this week?",
+"o": [
+"A knighthood",
+"Freedom of the Borough of Dudley",
+"An honorary degree from Birmingham",
+"A statue in Stourbridge"
+],
+"a": 1,
+"en": "Bellingham received the Freedom of the Borough of Dudley at a ceremony at the Black Country Living Museum.",
+"tr": "Bellingham, Black Country Living Museum'daki bir törende Dudley İlçesi Fahri Hemşehriliği unvanını aldı.",
+"s": "uk",
+"id": "1l0hw3b"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
 "day": "2026-12-22",
 "q": "What did Iran say its missiles targeted at Ali Al Salem Air Base in Kuwait?",
 "o": [
