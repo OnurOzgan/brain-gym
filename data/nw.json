@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 21 December 2026",
 "d": "2026-12-21",
+"day": "2026-12-24",
+"q": "Roughly how many people were killed in Russian attacks across Ukraine in the day before the Christmas truce began?",
+"o": [
+"At least 2",
+"At least 20",
+"At least 200",
+"At least 2,000"
+],
+"a": 1,
+"en": "Nearly 24 hours of Russian strikes before the 48-hour truce killed at least 20 people across Ukraine.",
+"tr": "48 saatlik ateşkesten önceki yaklaşık 24 saatlik Rus saldırılarında Ukrayna genelinde en az 20 kişi öldü.",
+"id": "3ssd24"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "What would make Catherine Pollard's appointment at the UN a first?",
+"o": [
+"She would be the youngest UN chief",
+"She would be the first UN chief from the Caribbean region to serve twice",
+"She would be the first woman to lead the UN",
+"She would be the first UN chief chosen by the General Assembly alone"
+],
+"a": 2,
+"en": "If the General Assembly approves, Pollard will be the first woman to lead the United Nations, as caretaker for two months.",
+"tr": "Genel Kurul onaylarsa Pollard, iki aylık geçici görevle Birleşmiş Milletler'i yöneten ilk kadın olacak.",
+"id": "1w6iadg"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "Which company's chipmaking machines would the US bill further keep from China?",
+"o": [
+"Samsung",
+"TSMC",
+"Intel",
+"ASML"
+],
+"a": 3,
+"en": "The bill would further curb China's access to chipmaking equipment from the Dutch firm ASML.",
+"tr": "Tasarı, Çin'in Hollandalı ASML şirketinin çip üretim ekipmanlarına erişimini daha da kısıtlayacak.",
+"id": "1n7t2lx"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "How long without a new confirmed case did Kenya wait before declaring its Ebola outbreak over?",
+"o": [
+"42 days",
+"14 days",
+"21 days",
+"90 days"
+],
+"a": 0,
+"en": "Under WHO guidance, Kenya declared the outbreak over after 42 consecutive days with no new confirmed case; 90 days is the follow-up surveillance period.",
+"tr": "DSÖ yönergelerine göre Kenya, art arda 42 gün yeni doğrulanmış vaka görülmeyince salgının bittiğini ilan etti; 90 gün ise sonraki gözetim süresi.",
+"id": "fxt2qt"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "Why is December's full moon the biggest supermoon of 2026?",
+"o": [
+"It coincides with a total lunar eclipse",
+"It happens just hours before the Moon's closest approach to Earth",
+"It rises at the winter solstice",
+"It is the second full moon of the month"
+],
+"a": 1,
+"en": "The full moon comes only hours before the Moon reaches its closest point to Earth, making it the closest full moon in nearly nine years.",
+"tr": "Dolunay, Ay'ın Dünya'ya en yakın noktasına gelmesinden yalnızca saatler önce gerçekleşiyor ve bu onu yaklaşık dokuz yılın en yakın dolunayı yapıyor.",
+"id": "1knl82v"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "How much did the UK government borrow in November, according to the ONS?",
+"o": [
+"£0.6bn",
+"£8.7bn",
+"£17.1bn",
+"£117.1bn"
+],
+"a": 1,
+"en": "November borrowing was £8.7bn, below forecasts; £117.1bn is the total for the financial year so far.",
+"tr": "Kasım ayı borçlanması tahminlerin altında 8,7 milyar sterlin oldu; 117,1 milyar sterlin ise mali yılın şimdiye kadarki toplamı.",
+"s": "uk",
+"id": "gmv8s3"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "What did Stormont's leaders accept to end the budget stand-off?",
+"o": [
+"A UK Treasury offer of about £1.5bn over three years",
+"A new power to set income tax rates",
+"A loan from the Bank of England",
+"A one-year freeze on public sector pay"
+],
+"a": 0,
+"en": "The First and Deputy First Ministers accepted a UK Treasury offer worth about £1.5bn over three years.",
+"tr": "Başbakan ve Başbakan Yardımcısı, Birleşik Krallık Hazinesi'nin üç yılda yaklaşık 1,5 milyar sterlinlik teklifini kabul etti.",
+"s": "uk",
+"id": "d7ctvk"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "What got worse in NHS Wales in November, even as the waiting list fell?",
+"o": [
+"Diagnostic waiting times",
+"Delayed hospital discharges",
+"Four-hour A&E performance and ambulance responses",
+"The number of two-year waits"
+],
+"a": 2,
+"en": "The Welsh Government said performance worsened against the four-hour A&E target and for ambulance responses to the most seriously ill.",
+"tr": "Galler Hükümeti, dört saatlik acil servis hedefinde ve en ağır hastalara ambulans müdahalesinde performansın kötüleştiğini söyledi.",
+"s": "uk",
+"id": "9my1dn"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "Which London Underground line will have no trains from midday on New Year's Eve?",
+"o": [
+"Central line",
+"Northern line",
+"Victoria line",
+"Piccadilly line"
+],
+"a": 3,
+"en": "A 24-hour strike by TSSA control room staff means no Piccadilly line trains from midday on 31 December.",
+"tr": "TSSA üyesi kontrol odası çalışanlarının 24 saatlik grevi nedeniyle 31 Aralık öğleden itibaren Piccadilly hattında tren olmayacak.",
+"s": "uk",
+"id": "596ltp"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-24",
+"q": "Where was the King's Christmas message recorded this year, for the first time?",
+"o": [
+"Sandringham",
+"Highgrove",
+"Balmoral",
+"Windsor Castle"
+],
+"a": 1,
+"en": "The message was recorded at Highgrove, the King's private home near Tetbury in Gloucestershire, for the first time.",
+"tr": "Mesaj ilk kez Kral'ın Gloucestershire'daki Tetbury yakınlarındaki özel evi Highgrove'da kaydedildi.",
+"s": "uk",
+"id": "19jlxok"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
 "day": "2026-12-23",
 "q": "For which two films did Clint Eastwood win his Oscars for directing and producing?",
 "o": [
