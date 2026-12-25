@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 21 December 2026",
 "d": "2026-12-21",
+"day": "2026-12-25",
+"q": "Where did the suicide bombing that killed at least 27 people in Pakistan take place?",
+"o": [
+"At a funeral",
+"At a wedding party",
+"At a football match",
+"At a market"
+],
+"a": 0,
+"en": "The bomber struck during funeral prayers in Khyber district, north-west Pakistan.",
+"tr": "Saldırgan, Pakistan'ın kuzeybatısındaki Hayber bölgesinde cenaze namazı sırasında saldırdı.",
+"id": "133yzuc"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "Finland's air force chief said this was probably its first shot at a hostile target inside Finland since when?",
+"o": [
+"The end of the Cold War",
+"Joining the EU in 1995",
+"Joining NATO in 2023",
+"The Second World War"
+],
+"a": 3,
+"en": "The air force chief said it was believed to be the first time Finland had fired on a hostile target within its borders since the Second World War.",
+"tr": "Hava kuvvetleri komutanı, bunun İkinci Dünya Savaşı'ndan bu yana Finlandiya'nın kendi sınırları içinde düşman bir hedefe ilk ateş açışı olduğunu düşündüklerini söyledi.",
+"id": "boepur"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "Until what date did European leaders ask for a full Ukraine ceasefire to run?",
+"o": [
+"26 December",
+"8 January",
+"31 December",
+"24 February"
+],
+"a": 1,
+"en": "They called for one full ceasefire from 24 December to 8 January, with monitoring of violations.",
+"tr": "24 Aralık'tan 8 Ocak'a kadar, ihlallerin denetleneceği tek bir tam ateşkes çağrısında bulundular.",
+"id": "9xyzyt"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "Until when have the US and China extended their trade truce?",
+"o": [
+"10 January 2027",
+"10 March 2027",
+"10 July 2027",
+"31 December 2027"
+],
+"a": 2,
+"en": "The truce, which was due to end on 10 January, has been extended by six months to 10 July 2027.",
+"tr": "10 Ocak'ta sona erecek olan ateşkes altı ay uzatılarak 10 Temmuz 2027'ye kadar sürecek.",
+"id": "1i9jzha"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "Where in Syria were Christmas celebrations muted this year because of security worries?",
+"o": [
+"Aleppo",
+"Damascus",
+"Idlib",
+"The coast"
+],
+"a": 1,
+"en": "Celebrations were livelier in Aleppo, Idlib and on the coast, but muted in Damascus.",
+"tr": "Halep, İdlib ve kıyıda kutlamalar daha canlıydı; Şam'da ise sönük geçti.",
+"id": "122a1b3"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "Over how many RAF bases used by US forces did the UK declare no-fly zones?",
+"o": [
+"One",
+"Ten",
+"Fifty",
+"Three"
+],
+"a": 3,
+"en": "Alongside new anti-drone powers for soldiers, the UK declared no-fly zones over three RAF bases used by US forces.",
+"tr": "Askerlere verilen yeni İHA karşıtı yetkilerin yanında, İngiltere ABD kuvvetlerinin kullandığı üç RAF üssü üzerinde uçuşa yasak bölge ilan etti.",
+"s": "uk",
+"id": "1bwj1c9"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "By how much did the number of flu patients in English hospitals fall last week?",
+"o": [
+"About 9%",
+"About 2%",
+"About 25%",
+"About 50%"
+],
+"a": 0,
+"en": "The daily average fell 9% to 5,324, down from the previous week's record.",
+"tr": "Günlük ortalama, önceki haftanın rekorundan %9 düşerek 5.324'e indi.",
+"s": "uk",
+"id": "1bqh6e1"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "What did TfL agree to that led to the New Year's Eve Piccadilly line strike being called off?",
+"o": [
+"A pay rise for staff",
+"Free travel that night",
+"A meeting about its fraud team",
+"Rehiring all sacked staff"
+],
+"a": 2,
+"en": "The TSSA suspended the walkout after TfL agreed to meet about how its fraud and anti-corruption team operates.",
+"tr": "TSSA, TfL'nin dolandırıcılık ve yolsuzlukla mücadele ekibinin işleyişi hakkında toplantı yapmayı kabul etmesi üzerine grevi askıya aldı.",
+"s": "uk",
+"id": "16zu63v"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "What kind of handover of the Falklands did Javier Milei say he wants?",
+"o": [
+"A military takeover like 1982",
+"Shared rule with Chile",
+"A sale to the United States",
+"A Hong Kong-style handover"
+],
+"a": 3,
+"en": "Milei said he seeks a Hong Kong-style handover of sovereignty, not a repeat of the 1982 invasion.",
+"tr": "Milei, 1982 işgalinin tekrarını değil, Hong Kong tarzı bir egemenlik devrini istediğini söyledi.",
+"s": "uk",
+"id": "1izaqcc"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"day": "2026-12-25",
+"q": "What helped draw big Christmas Eve crowds to Oxford Street?",
+"o": [
+"Mild weather and its new traffic-free stretch",
+"Heavy snow",
+"A free Tube day",
+"A royal visit"
+],
+"a": 0,
+"en": "Mild weather and the car-free section introduced in October helped bring shoppers in.",
+"tr": "Ilık hava ve ekim ayında trafiğe kapatılan bölüm alışverişçileri çekti.",
+"s": "uk",
+"id": "1mji9fx"
+},
+{
+"l": 2,
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
 "day": "2026-12-24",
 "q": "Roughly how many people were killed in Russian attacks across Ukraine in the day before the Christmas truce began?",
 "o": [
