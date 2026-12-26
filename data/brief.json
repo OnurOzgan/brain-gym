@@ -1,77 +1,77 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "items": [
   {
-   "h": "Suicide bomber kills 27 at funeral in Pakistan",
-   "en": "A suicide attack during funeral prayers in Khyber district, north-west Pakistan, killed at least 27 people and injured 37. Police blamed the banned Pakistani Taliban (TTP), and Prime Minister Shehbaz Sharif ordered an inquiry.",
-   "tr": "Pakistan'ın kuzeybatısındaki Hayber bölgesinde cenaze namazı sırasında düzenlenen intihar saldırısında en az 27 kişi öldü, 37 kişi yaralandı. Polis saldırıdan yasaklı Pakistan Talibanı'nı (TTP) sorumlu tuttu; Başbakan Şahbaz Şerif soruşturma başlatılmasını emretti.",
-   "src": "Dawn",
-   "url": "https://www.dawn.com/news/2053455/at-least-27-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
-  },
-  {
-   "h": "Finland shoots down object that crossed from Russia",
-   "en": "Finnish fighter jets shot down a suspected drone or missile over central Finland after tracking it for more than 30 minutes from the Russian border. The air force chief said it was probably the first time Finland had fired on a hostile target inside its borders since the Second World War; no one was hurt.",
-   "tr": "Fin savaş uçakları, Rusya sınırından girdikten sonra 30 dakikadan uzun süre izledikleri ve İHA ya da füze olduğundan şüphelenilen bir cismi orta Finlandiya üzerinde düşürdü. Hava kuvvetleri komutanı, bunun muhtemelen İkinci Dünya Savaşı'ndan bu yana Finlandiya'nın kendi sınırları içinde düşman bir hedefe ilk ateş açışı olduğunu söyledi; yaralanan olmadı.",
+   "h": "Ukraine and Russia trade blame as Christmas truce nears its end",
+   "en": "A 48-hour Christmas ceasefire between Russia and Ukraine, the first of three US-brokered pauses, was due to end late on Friday. The Kremlin said it was holding, but Ukraine reported 101 clashes and more than 4,000 Russian kamikaze drones in a day, while Russia accused Ukraine of 3,210 violations.",
+   "tr": "Rusya ile Ukrayna arasında ABD aracılığıyla sağlanan üç ateşkesin ilki olan 48 saatlik Noel ateşkesinin cuma gecesi sona ermesi bekleniyordu. Kremlin ateşkesin sürdüğünü söyledi; ancak Ukrayna bir günde 101 çatışma ve 4.000'den fazla Rus kamikaze İHA'sı bildirirken, Rusya da Ukrayna'yı 3.210 ihlalle suçladı.",
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
   },
   {
-   "h": "European leaders urge a longer Ukraine ceasefire",
-   "en": "As a 48-hour Christmas pause in the Russia–Ukraine war began, European leaders including the UK, French, German and Italian heads of government called it a unique opportunity for peace. They asked for one full ceasefire from 24 December to 8 January, with monitoring to check violations, instead of three separate short pauses.",
-   "tr": "Rusya-Ukrayna savaşında 48 saatlik Noel arası başlarken, İngiltere, Fransa, Almanya ve İtalya hükümet başkanlarının da aralarında bulunduğu Avrupalı liderler bunu barış için eşsiz bir fırsat olarak nitelendirdi. Üç ayrı kısa ara yerine, ihlallerin denetleneceği, 24 Aralık'tan 8 Ocak'a kadar süren tek bir tam ateşkes istediler.",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-24/ukraine-christmas-ceasefire-chance-for-lasting-peace-say-european-leaders"
+   "h": "Air strike hits fuel ship at Yemen's Ras Isa port",
+   "en": "An air strike hit a vessel unloading fuel at Yemen's Ras Isa port on Friday; Houthi media blamed Saudi Arabia and reported two dead and ten wounded, while the Saudi-led coalition denied targeting civilians. Fighting around the city of Taiz has displaced more than 4,000 families in a single day.",
+   "tr": "Cuma günü Yemen'in Ras İsa limanında yakıt boşaltan bir gemi hava saldırısına uğradı; Husi medyası Suudi Arabistan'ı suçlayarak iki ölü ve on yaralı bildirdi, Suudi liderliğindeki koalisyon ise sivilleri hedef aldığını reddetti. Taiz kenti çevresindeki çatışmalar tek bir günde 4.000'den fazla aileyi yerinden etti.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
   },
   {
-   "h": "US and China extend their trade truce to July",
-   "en": "The United States and China agreed to extend their trade truce by six months, to 10 July 2027, keeping tariffs low and easing export limits such as those on Chinese rare earths. Tensions remain over a US bill that would further restrict China's access to advanced AI chips.",
-   "tr": "ABD ve Çin, ticaret ateşkesini altı ay uzatarak 10 Temmuz 2027'ye kadar sürdürme konusunda anlaştı; böylece gümrük vergileri düşük kalacak ve Çin'in nadir toprak elementleri gibi ihracat kısıtlamaları gevşetilecek. Çin'in gelişmiş yapay zekâ çiplerine erişimini daha da kısıtlayacak bir ABD yasa tasarısı nedeniyle gerginlik sürüyor.",
-   "src": "AP (via ABC News)",
-   "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+   "h": "Pope Leo urges the world to 'wake up' in Christmas message",
+   "en": "In his Christmas Day Urbi et Orbi blessing from St Peter's Basilica, Pope Leo XIV called on people to wake up from the 'slumber of reason and responsibility' behind many tragedies. He spoke of children suffering in Ukraine, Gaza and Sudan.",
+   "tr": "Papa 14. Leo, Noel günü Aziz Petrus Bazilikası'ndan verdiği Urbi et Orbi kutsamasında insanları pek çok trajedinin ardındaki 'akıl ve sorumluluk uykusundan' uyanmaya çağırdı. Ukrayna, Gazze ve Sudan'da acı çeken çocuklardan söz etti.",
+   "src": "Vatican News",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
   },
   {
-   "h": "Syria's Christians mark a third Christmas after Assad",
-   "en": "Syrian Christians celebrated their third Christmas since the fall of Bashar al-Assad, with livelier events in Aleppo, Idlib and on the coast. In Damascus celebrations were muted because of security worries, and one cathedral did not light its Christmas tree.",
-   "tr": "Suriyeli Hristiyanlar, Beşar Esad'ın düşüşünden bu yana üçüncü Noel'lerini kutladı; Halep, İdlib ve kıyı bölgelerinde kutlamalar daha canlıydı. Şam'da ise güvenlik kaygıları nedeniyle kutlamalar sönük geçti ve bir katedral Noel ağacını yakmadı.",
-   "src": "Euronews",
-   "url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall"
+   "h": "Storms snarl Christmas travel across the US",
+   "en": "Winter storms disrupted travel for many of the more than 121 million Americans on the move over Christmas, with over 10,000 flights delayed on the busiest day. Blizzard-like conditions caused hundreds of crashes in Iowa and Minnesota, and more than 260,000 customers lost power.",
+   "tr": "Kış fırtınaları, Noel döneminde yola çıkan 121 milyonu aşkın Amerikalının birçoğunun yolculuğunu aksattı; en yoğun günde 10.000'den fazla uçuş gecikti. Tipi benzeri koşullar Iowa ve Minnesota'da yüzlerce kazaya yol açtı ve 260.000'den fazla abone elektriksiz kaldı.",
+   "src": "AP",
+   "url": "https://www.opb.org/article/2026/12/24/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads"
+  },
+  {
+   "h": "Bethlehem celebrates Christmas with cautious hope",
+   "en": "Thousands gathered in Bethlehem's Manger Square for Christmas Eve after the town cancelled celebrations for the first two years of the Gaza war. Around 80% of residents depend on tourism, and about 140,000 Christian tourists are expected in December, up from 40,000 a year earlier.",
+   "tr": "Gazze savaşının ilk iki yılında kutlamaları iptal eden Beytüllahim'de binlerce kişi Noel arifesi için Beşik Meydanı'nda toplandı. Sakinlerin yaklaşık %80'i turizme bağımlı; aralık ayında bir yıl önceki 40.000'e karşılık yaklaşık 140.000 Hristiyan turist bekleniyor.",
+   "src": "AP",
+   "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
   }
  ],
  "uk": [
   {
-   "h": "New anti-drone powers for UK military bases",
-   "en": "The government approved new powers making it easier for British soldiers to shoot down drones over restricted military areas. It also declared no-fly zones over three RAF bases used by US forces.",
-   "tr": "Hükümet, İngiliz askerlerinin yasak askeri bölgeler üzerindeki İHA'ları düşürmesini kolaylaştıran yeni yetkileri onayladı. Ayrıca ABD kuvvetlerinin kullandığı üç RAF üssü üzerinde uçuşa yasak bölgeler ilan etti.",
-   "src": "Channel 4 News",
-   "url": "https://www.channel4.com/news/uk-government-approves-new-powers-for-military-drone-defence"
-  },
-  {
-   "h": "Flu patients in hospital fall from record high",
-   "en": "An average of 5,324 flu patients were in hospital beds in England each day last week, down 9% from the previous week's record. Ambulance handover delays got worse, and the health secretary announced £30 million to help hospitals discharge patients who are well enough to leave.",
-   "tr": "Geçen hafta İngiltere'de her gün ortalama 5.324 grip hastası hastanede yattı; bu, önceki haftanın rekorundan %9 daha az. Ambulans hasta teslim gecikmeleri ise kötüleşti ve sağlık bakanı, taburcu olabilecek durumdaki hastaların çıkarılmasına yardım için 30 milyon sterlin açıkladı.",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-24/number-of-flu-patients-in-hospital-falls-but-nhs-still-faces-significant-demand"
-  },
-  {
-   "h": "New Year's Eve Tube strike called off",
-   "en": "A planned New Year's Eve walkout on London's Piccadilly line has been called off after Transport for London agreed to a meeting about how its fraud and anti-corruption team works. The TSSA union had called the strike over a colleague's dismissal and says it could resume action if TfL goes back on its word.",
-   "tr": "Londra'daki Piccadilly hattında Yılbaşı gecesi planlanan grev, Londra Ulaşım İdaresi'nin (TfL) dolandırıcılık ve yolsuzlukla mücadele ekibinin çalışma biçimi hakkında bir toplantı yapmayı kabul etmesinin ardından iptal edildi. Grevi bir meslektaşlarının işten çıkarılması nedeniyle düzenleyen TSSA sendikası, TfL sözünden dönerse eyleme yeniden başlayabileceğini söylüyor.",
+   "h": "UK records its mildest Christmas night",
+   "en": "The Met Office logged a new UK record for the warmest Christmas Day minimum temperature: 12.8C at Abergwyngregyn in Gwynedd, North Wales, beating 12.4C from 2023. Northern Ireland also set its own record of 11.5C in County Down.",
+   "tr": "Met Office, Noel günü için İngiltere'nin en yüksek minimum sıcaklık rekorunu kaydetti: Kuzey Galler'in Gwynedd bölgesindeki Abergwyngregyn'de 12,8°C ölçüldü ve 2023'teki 12,4°C'lik rekor geride kaldı. Kuzey İrlanda da Down kontluğunda 11,5°C ile kendi rekorunu kırdı.",
    "src": "LBC",
-   "url": "https://www.lbc.co.uk/article/new-years-eve-tube-strike-called-off-union-confirms-5Hjdpsy_2/"
+   "url": "https://www.lbc.co.uk/article/uk-record-breaking-warm-temperatures-christmas-day-5Hjdptb_2/"
   },
   {
-   "h": "Milei says US ties could help Argentina win the Falklands",
-   "en": "Argentina's President Javier Milei said his close alignment with Donald Trump's White House could help Argentina recover the Falkland Islands, which he called the Malvinas, through a Hong Kong-style handover. The Foreign Office replied that the islanders have overwhelmingly said they want to stay British.",
-   "tr": "Arjantin Devlet Başkanı Javier Milei, Donald Trump yönetimiyle yakın ilişkisinin, Malvinas olarak andığı Falkland Adaları'nın Hong Kong tarzı bir devirle Arjantin'e geçmesine yardım edebileceğini söyledi. İngiltere Dışişleri Bakanlığı ise ada halkının İngiliz kalmak istediğini ezici bir çoğunlukla ifade ettiğini belirtti.",
-   "src": "KentOnline (PA)",
-   "url": "https://www.kentonline.co.uk/news/national/milei-claims-trump-s-us-could-help-argentina-take-falkland-islands-175893/"
+   "h": "Heavy rain warning for Scotland on Boxing Day",
+   "en": "The Met Office issued a yellow warning for heavy rain across central and southern Scotland from 3am to 2pm on Boxing Day, with 20–30mm widely and up to 40mm in places. Travel disruption and flooding are possible, and cooler, showery weather follows the mild Christmas.",
+   "tr": "Met Office, Boxing Day'de saat 03.00 ile 14.00 arasında İskoçya'nın orta ve güney kesimleri için sağanak yağış nedeniyle sarı uyarı verdi; birçok yerde 20–30 mm, bazı yerlerde 40 mm'ye kadar yağış bekleniyor. Ulaşımda aksama ve sel görülebilir; ılık Noel'in ardından daha serin ve sağanaklı bir hava geliyor.",
+   "src": "STV News",
+   "url": "https://news.stv.tv/scotland/met-office-issues-yellow-weather-warning-for-heavy-rain-on-boxing-day"
   },
   {
-   "h": "Christmas Eve crowds pack a car-free Oxford Street",
-   "en": "Last-minute shoppers filled London's Oxford Street on Christmas Eve, helped by mild weather and the traffic-free stretch introduced in October. West End business leaders said footfall had jumped since the pedestrianisation.",
-   "tr": "Son dakika alışverişçileri Noel arifesinde Londra'nın Oxford Caddesi'ni doldurdu; ılık hava ve ekim ayında trafiğe kapatılan bölüm buna yardımcı oldu. West End iş dünyası temsilcileri, yayalaştırmadan bu yana ziyaretçi sayısının belirgin şekilde arttığını söyledi.",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-24/crowds-swell-for-last-minute-christmas-shopping"
+   "h": "Boxing Day spending forecast to dip",
+   "en": "UK shoppers are forecast to spend £3.73bn on Boxing Day, down 2.1% on last year, though it should still be the biggest sales day between Christmas and New Year. Shops are expected to be busiest on 27 December as budgets remain stretched.",
+   "tr": "İngiltere'de alışveriş yapanların Boxing Day'de 3,73 milyar sterlin harcaması bekleniyor; bu geçen yıla göre %2,1 düşüş, ama yine de Noel ile Yılbaşı arasındaki en büyük satış günü olması öngörülüyor. Bütçeler zorlanmaya devam ederken mağazaların en yoğun gününün 27 Aralık olması bekleniyor.",
+   "src": "TheIndustry.fashion",
+   "url": "https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/"
+  },
+  {
+   "h": "King warns new technology can do 'great harm'",
+   "en": "In his Christmas message, filmed at Highgrove for the first time, King Charles said the potential of new technologies is almost limitless, for great good and also for great harm. He also recalled his US state visit for America's 250th anniversary and the Bayeux Tapestry's return to England.",
+   "tr": "İlk kez Highgrove'da çekilen Noel mesajında Kral Charles, yeni teknolojilerin potansiyelinin hem büyük iyilik hem de büyük zarar için neredeyse sınırsız olduğunu söyledi. Ayrıca Amerika'nın 250. yılı için yaptığı ABD devlet ziyaretini ve Bayeux Halısı'nın İngiltere'ye dönüşünü hatırlattı.",
+   "src": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
+  },
+  {
+   "h": "Year-end poll puts Labour seven points ahead",
+   "en": "Survation's final poll of 2026 has Labour on 29%, Reform UK on 22% and the Conservatives on 21%. In January Reform led Labour by eight points, and Labour has led every Survation tracker poll since late August.",
+   "tr": "Survation'ın 2026'daki son anketinde İşçi Partisi %29, Reform UK %22, Muhafazakârlar %21 oy aldı. Ocak ayında Reform İşçi Partisi'nin sekiz puan önündeydi; İşçi Partisi ise ağustos sonundan bu yana Survation'ın tüm izleme anketlerinde önde.",
+   "src": "Survation",
+   "url": "https://www.survation.com/voting-intention-december-2026-year-in-polls/"
   }
  ]
 }
