@@ -520,5 +520,59 @@
 ],
 "a": "She is walking. “Lorry driver” is only her job, and one-way rules don't apply to people on foot.",
 "atr": "Yürüyor. “Kamyon şoförü” yalnızca mesleği; tek yön kuralı yayalar için geçerli değildir."
+},
+{
+"id": "rd30",
+"l": 1,
+"q": "What can travel all around the world while staying in one corner?",
+"qtr": "Hangi şey bir köşede durduğu hâlde bütün dünyayı dolaşabilir?",
+"h": [
+[
+"Think about something you send, not something that moves by itself.",
+"Kendi kendine hareket eden bir şey değil, gönderdiğin bir şey düşün."
+],
+[
+"It is usually stuck in the top right of something.",
+"Genellikle bir şeyin sağ üst köşesine yapıştırılır."
+]
+],
+"a": "A postage stamp — it sits in the corner of an envelope that can go anywhere in the world.",
+"atr": "Pul — dünyanın her yerine gidebilen bir zarfın köşesinde durur."
+},
+{
+"id": "rd31",
+"l": 2,
+"q": "A man drives home with his headlights off. There is no moon and the street lights are out. A woman in dark clothes crosses the road in front of him, and he stops in time. How did he see her?",
+"qtr": "Bir adam farları kapalı şekilde eve gidiyor. Ay yok ve sokak lambaları yanmıyor. Koyu renk giysili bir kadın önünden yolu geçiyor ve adam zamanında duruyor. Kadını nasıl gördü?",
+"h": [
+[
+"Nobody said it was dark.",
+"Kimse havanın karanlık olduğunu söylemedi."
+],
+[
+"When would you not need headlights or street lights?",
+"Ne zaman farlara ya da sokak lambalarına ihtiyacın olmaz?"
+]
+],
+"a": "It was daytime, so he could see her perfectly well.",
+"atr": "Gündüzdü; bu yüzden kadını gayet iyi görebiliyordu."
+},
+{
+"id": "rd32",
+"l": 3,
+"q": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+"qtr": "(İngilizce bilmece) “Once in a minute, twice in a moment, but never in a thousand years” — dakikada bir, anda iki kez görülen ama bin yılda hiç görülmeyen nedir?",
+"h": [
+[
+"Don't think about time — look at the words themselves.",
+"Zamanı düşünme — kelimelerin kendisine bak."
+],
+[
+"Count the letters.",
+"Harfleri say."
+]
+],
+"a": "The letter M: it appears once in “minute”, twice in “moment” and not at all in “a thousand years”.",
+"atr": "M harfi: “minute” kelimesinde bir, “moment” kelimesinde iki kez geçer, “a thousand years” ifadesinde hiç geçmez."
 }
 ]

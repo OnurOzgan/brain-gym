@@ -1168,5 +1168,95 @@
 ]
 }
 ]
+},
+{
+"id": "wg27",
+"g": [
+{
+"n": "Bodies of water",
+"tr": "Su kütleleri",
+"w": [
+"LAKE",
+"POND",
+"LAGOON",
+"RESERVOIR"
+]
+},
+{
+"n": "Office items",
+"tr": "Ofis eşyaları",
+"w": [
+"STAPLER",
+"PRINTER",
+"DESK",
+"FOLDER"
+]
+},
+{
+"n": "Rainbow colours",
+"tr": "Gökkuşağı renkleri",
+"w": [
+"RED",
+"ORANGE",
+"YELLOW",
+"VIOLET"
+]
+},
+{
+"n": "___berry",
+"tr": "___berry (meyveler)",
+"w": [
+"STRAW",
+"BLUE",
+"RASP",
+"GOOSE"
+]
+}
+]
+},
+{
+"id": "wg28",
+"g": [
+{
+"n": "Winter sports",
+"tr": "Kış sporları",
+"w": [
+"SKIING",
+"CURLING",
+"BOBSLEIGH",
+"LUGE"
+]
+},
+{
+"n": "Hairstyles",
+"tr": "Saç modelleri",
+"w": [
+"BOB",
+"BUN",
+"PLAIT",
+"MULLET"
+]
+},
+{
+"n": "James Bond films",
+"tr": "James Bond filmleri",
+"w": [
+"SKYFALL",
+"SPECTRE",
+"GOLDFINGER",
+"MOONRAKER"
+]
+},
+{
+"n": "Hidden trees",
+"tr": "Gizli ağaçlar",
+"w": [
+"HELMET",
+"CLOAK",
+"SPINE",
+"WASHER"
+]
+}
+]
 }
 ]

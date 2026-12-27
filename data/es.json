@@ -768,5 +768,75 @@
 "en": "1 mm of rain on 1 m² is 1 litre, so 10 × 100 = 1,000 litres — about one tonne.",
 "tr": "1 m²'ye düşen 1 mm yağmur 1 litredir; 10 × 100 = 1.000 litre, yani yaklaşık bir ton.",
 "id": "pt00h5"
+},
+{
+"l": 1,
+"q": "A car travels at 60 mph for 2.5 hours. Roughly how far does it go?",
+"o": [
+"≈ 15 miles",
+"≈ 60 miles",
+"≈ 150 miles",
+"≈ 1,500 miles"
+],
+"a": 2,
+"en": "Distance = speed × time = 60 × 2.5 = 150 miles.",
+"tr": "Mesafe = hız × zaman = 60 × 2,5 = 150 mil.",
+"id": "1qhpz95"
+},
+{
+"l": 1,
+"q": "A bus holds about 50 people. Roughly how many buses would carry 60,000 football fans?",
+"o": [
+"≈ 12",
+"≈ 120",
+"≈ 1,200",
+"≈ 12,000"
+],
+"a": 2,
+"en": "60,000 ÷ 50 = 1,200 buses.",
+"tr": "60.000 ÷ 50 = 1.200 otobüs.",
+"id": "1fjv1q5"
+},
+{
+"l": 2,
+"q": "Roughly how many minutes are there in a year?",
+"o": [
+"≈ 5,000",
+"≈ 50,000",
+"≈ 500,000",
+"≈ 5 million"
+],
+"a": 2,
+"en": "60 × 24 × 365 = 525,600 minutes.",
+"tr": "60 × 24 × 365 = 525.600 dakika.",
+"id": "1si00ko"
+},
+{
+"l": 3,
+"q": "A phone charger draws 5 watts and is left plugged in all year. Roughly how much energy does it use?",
+"o": [
+"≈ 4 kWh",
+"≈ 40 kWh",
+"≈ 400 kWh",
+"≈ 4,000 kWh"
+],
+"a": 1,
+"en": "5 W × 8,760 hours ≈ 43,800 Wh ≈ 44 kWh.",
+"tr": "5 W × 8.760 saat ≈ 43.800 Wh ≈ 44 kWh.",
+"id": "1337bvo"
+},
+{
+"l": 3,
+"q": "A town's population grows by 2% a year. Roughly how long until it doubles?",
+"o": [
+"≈ 5 years",
+"≈ 15 years",
+"≈ 35 years",
+"≈ 100 years"
+],
+"a": 2,
+"en": "By the “rule of 70”, doubling time ≈ 70 ÷ growth rate = 70 ÷ 2 ≈ 35 years.",
+"tr": "“70 kuralı”na göre ikiye katlanma süresi ≈ 70 ÷ büyüme oranı = 70 ÷ 2 ≈ 35 yıl.",
+"id": "aqm12w"
 }
 ]

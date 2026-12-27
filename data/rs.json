@@ -1686,5 +1686,145 @@
 "en": "Treat Amy and Ben as one block: 4 items can be arranged in 4! = 24 ways, and the pair can swap places, so 24 × 2 = 48.",
 "tr": "Amy ile Ben'i tek blok sayın: 4 öğe 4! = 24 şekilde dizilir; ikisi yer değiştirebildiği için 24 × 2 = 48.",
 "id": "1exnw0a"
+},
+{
+"l": 1,
+"q": "A £60 jacket is reduced by 15%. What is the new price?",
+"o": [
+"£45",
+"£51",
+"£54",
+"£50"
+],
+"a": 1,
+"en": "15% of £60 is £9, so the new price is £60 − £9 = £51.",
+"tr": "60 sterlinin %15'i 9 sterlindir; yeni fiyat 60 − 9 = 51 sterlin.",
+"id": "1w9vd81"
+},
+{
+"l": 1,
+"q": "What comes next: 2, 6, 18, 54, …?",
+"o": [
+"108",
+"158",
+"162",
+"216"
+],
+"a": 2,
+"en": "Each number is three times the one before: 54 × 3 = 162.",
+"tr": "Her sayı bir öncekinin üç katı: 54 × 3 = 162.",
+"id": "3hkaep"
+},
+{
+"l": 1,
+"c": "All the meeting rooms on the third floor have projectors. Room 3B is a meeting room on the third floor.",
+"q": "Statement: Room 3B has a projector.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 0,
+"en": "All third-floor meeting rooms have projectors, and Room 3B is one of them, so the statement must be true.",
+"tr": "Üçüncü kattaki tüm toplantı odalarında projektör var ve 3B de bu katta; dolayısıyla ifade doğru.",
+"id": "1pchycd"
+},
+{
+"l": 2,
+"q": "A train leaves at 13:40 and the journey takes 2 hours 35 minutes. When does it arrive?",
+"o": [
+"16:05",
+"16:15",
+"15:15",
+"16:25"
+],
+"a": 1,
+"en": "13:40 + 2 h = 15:40; + 35 min = 16:15.",
+"tr": "13:40 + 2 saat = 15:40; + 35 dakika = 16:15.",
+"id": "of49em"
+},
+{
+"l": 2,
+"q": "Three workers can paint a fence in 6 hours. Working at the same rate, how long would two workers take?",
+"o": [
+"4 hours",
+"8 hours",
+"9 hours",
+"12 hours"
+],
+"a": 2,
+"en": "The job takes 3 × 6 = 18 worker-hours; 18 ÷ 2 = 9 hours.",
+"tr": "İş 3 × 6 = 18 kişi-saat sürer; 18 ÷ 2 = 9 saat.",
+"id": "18pwjok"
+},
+{
+"l": 2,
+"c": "Compared with the quarter before, sales rose in every quarter of last year except the third, when they fell slightly.",
+"q": "Statement: Sales in the fourth quarter were higher than in the first quarter.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "We know Q2 > Q1, Q3 slightly < Q2 and Q4 > Q3, but nothing tells us how Q4 compares with Q1.",
+"tr": "Q2 > Q1, Q3 biraz < Q2 ve Q4 > Q3 olduğunu biliyoruz; ama Q4'ün Q1 ile karşılaştırması hakkında bilgi yok.",
+"id": "syy4g8"
+},
+{
+"l": 2,
+"q": "Amy finished the race before Ben but after Chris. Dan finished after Ben. Who finished third?",
+"o": [
+"Amy",
+"Ben",
+"Chris",
+"Dan"
+],
+"a": 1,
+"en": "The order is Chris, Amy, Ben, Dan, so Ben was third.",
+"tr": "Sıralama Chris, Amy, Ben, Dan; yani üçüncü Ben.",
+"id": "1ev2lbp"
+},
+{
+"l": 3,
+"q": "An investment grows by 10% in the first year and by 10% again in the second. What is the total growth over two years?",
+"o": [
+"20%",
+"21%",
+"22%",
+"11%"
+],
+"a": 1,
+"en": "1.10 × 1.10 = 1.21, so the total growth is 21% — the second 10% is earned on a bigger amount.",
+"tr": "1,10 × 1,10 = 1,21; toplam büyüme %21 olur, çünkü ikinci %10 daha büyük bir tutar üzerinden kazanılır.",
+"id": "1oe57rx"
+},
+{
+"l": 3,
+"q": "You toss a fair coin three times. What is the probability of getting at least one head?",
+"o": [
+"1/2",
+"3/4",
+"7/8",
+"2/3"
+],
+"a": 2,
+"en": "The only way to get no heads is TTT, with probability 1/8, so at least one head is 1 − 1/8 = 7/8.",
+"tr": "Hiç yazı gelmemesinin tek yolu TTT'dir (olasılık 1/8); en az bir yazı olasılığı 1 − 1/8 = 7/8.",
+"id": "tim5hu"
+},
+{
+"l": 3,
+"c": "Every manager in the firm has completed leadership training. Some people in the firm who have completed leadership training work part-time.",
+"q": "Statement: Some managers in the firm work part-time.",
+"o": [
+"True",
+"False",
+"Cannot say"
+],
+"a": 2,
+"en": "The part-time people who did the training might all be non-managers, so we cannot tell.",
+"tr": "Eğitimi tamamlayan yarı zamanlı çalışanların hepsi yönetici olmayanlar olabilir; bu yüzden bilemeyiz.",
+"id": "d8ogda"
 }
 ]

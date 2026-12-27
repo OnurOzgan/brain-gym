@@ -673,5 +673,80 @@
 "en": "Outcome bias: Chris judges the decision by its lucky result, not by how risky it was when he made it.",
 "tr": "Sonuç yanlılığı: Chris kararı, verildiği andaki riskine göre değil, şans eseri iyi çıkan sonucuna göre değerlendiriyor.",
 "id": "4l2vmx"
+},
+{
+"l": 1,
+"c": "Ben paid for a year of an expensive gym membership. He hates going and hasn't been in months, but won't cancel because “I've already paid so much for it”.",
+"q": "Which thinking trap is this?",
+"o": [
+"Sunk cost fallacy",
+"Bandwagon effect",
+"Halo effect",
+"Anchoring"
+],
+"a": 0,
+"en": "Sunk cost fallacy: Ben lets money he can't get back decide what he does next, instead of asking whether the membership is worth it from now on.",
+"tr": "Batık maliyet yanılgısı: Ben, geri alamayacağı parayı sonraki kararının ölçütü yapıyor; üyeliğin bundan sonra işe yarayıp yaramayacağına bakmıyor.",
+"id": "1n8bo3m"
+},
+{
+"l": 1,
+"c": "“We've always shut the office on Fridays in August, so it must be the best approach.”",
+"q": "Which thinking trap is this?",
+"o": [
+"Appeal to tradition",
+"Survivorship bias",
+"Anchoring",
+"Straw man"
+],
+"a": 0,
+"en": "Appeal to tradition: the claim treats “we've always done it this way” as proof that it is right.",
+"tr": "Geleneğe başvurma: “Hep böyle yaptık” demek, bunun doğru olduğunun kanıtı gibi sunuluyor.",
+"id": "1ud4ru9"
+},
+{
+"l": 2,
+"c": "Because Ben is charming and always well dressed, his manager assumes his reports must be accurate and stops checking them.",
+"q": "Which thinking trap is this?",
+"o": [
+"Halo effect",
+"Gambler's fallacy",
+"Sunk cost fallacy",
+"Straw man"
+],
+"a": 0,
+"en": "Halo effect: one good trait (Ben's charm) makes his manager assume his work is good too.",
+"tr": "Hale etkisi: tek bir olumlu özellik (Ben'in çekiciliği), yöneticinin onun işinin de iyi olduğunu varsaymasına yol açıyor.",
+"id": "1j8ekf4"
+},
+{
+"l": 2,
+"c": "Chris spilled coffee on his shirt before a meeting and was sure everyone was staring at it all day. Afterwards, nobody even remembered it.",
+"q": "Which thinking trap is this?",
+"o": [
+"Spotlight effect",
+"Planning fallacy",
+"Gambler's fallacy",
+"Appeal to tradition"
+],
+"a": 0,
+"en": "Spotlight effect: Chris overestimates how much other people notice him.",
+"tr": "Spot ışığı etkisi: Chris, başkalarının kendisini ne kadar fark ettiğini abartıyor.",
+"id": "ryem30"
+},
+{
+"l": 3,
+"c": "A test flags faulty parts with 95% accuracy, but only 1 part in 1,000 is actually faulty. When a part is flagged, Amy assumes there's a 95% chance it is faulty.",
+"q": "Which thinking trap is this?",
+"o": [
+"Base rate neglect",
+"Sunk cost fallacy",
+"Halo effect",
+"Straw man"
+],
+"a": 0,
+"en": "Base rate neglect: with only 1 faulty part in 1,000, most flagged parts are false alarms, so the real chance is far below 95%.",
+"tr": "Taban oranı ihmali: 1.000 parçadan yalnızca 1'i kusurlu olduğunda işaretlenen parçaların çoğu yanlış alarmdır; gerçek olasılık %95'in çok altındadır.",
+"id": "efitd1"
 }
 ]

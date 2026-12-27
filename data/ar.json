@@ -2113,5 +2113,155 @@
 "en": "Hilary Mantel won with “Wolf Hall” (2009) and “Bring Up the Bodies” (2012).",
 "tr": "Hilary Mantel ödülü “Wolf Hall” (2009) ve “Bring Up the Bodies” (2012) ile kazandı.",
 "id": "kgeg9k"
+},
+{
+"l": 1,
+"cat": "Film",
+"q": "Who directed the thriller “Psycho” (1960)?",
+"o": [
+"Alfred Hitchcock",
+"Orson Welles",
+"Billy Wilder",
+"Stanley Kubrick"
+],
+"a": 0,
+"en": "Alfred Hitchcock made “Psycho”, famous for its shower scene and Bernard Herrmann's screeching strings.",
+"tr": "“Psycho”yu, duş sahnesi ve Bernard Herrmann'ın çığlık gibi yaylı müziğiyle ünlü filmi Alfred Hitchcock çekti.",
+"id": "1k94pps"
+},
+{
+"l": 1,
+"cat": "Music",
+"q": "Which composer wrote the oratorio “Messiah” (1741), with its famous “Hallelujah” chorus?",
+"o": [
+"Johann Sebastian Bach",
+"George Frideric Handel",
+"Joseph Haydn",
+"Antonio Vivaldi"
+],
+"a": 1,
+"en": "Handel composed “Messiah” in about three weeks in 1741; it was first performed in Dublin in 1742.",
+"tr": "Handel “Messiah”yı 1741'de yaklaşık üç haftada besteledi; eser ilk kez 1742'de Dublin'de seslendirildi.",
+"id": "z9fnbw"
+},
+{
+"l": 1,
+"cat": "Painting",
+"q": "Rembrandt was a painter from which country?",
+"o": [
+"Belgium",
+"Spain",
+"The Netherlands",
+"Italy"
+],
+"a": 2,
+"en": "Rembrandt van Rijn (1606–1669) was the leading painter of the Dutch Golden Age, working mainly in Amsterdam.",
+"tr": "Rembrandt van Rijn (1606–1669), çoğunlukla Amsterdam'da çalışan Hollanda Altın Çağı'nın önde gelen ressamıydı.",
+"id": "1wuo53y"
+},
+{
+"l": 2,
+"cat": "Literature",
+"q": "Who wrote the novel “Mrs Dalloway” (1925)?",
+"o": [
+"Virginia Woolf",
+"E. M. Forster",
+"Katherine Mansfield",
+"Edith Wharton"
+],
+"a": 0,
+"en": "Virginia Woolf's novel follows Clarissa Dalloway through a single June day in London, told through the characters' streams of thought.",
+"tr": "Virginia Woolf'un romanı, Clarissa Dalloway'i Londra'da tek bir haziran gününde, karakterlerin bilinç akışıyla izler.",
+"id": "cihmvf"
+},
+{
+"l": 2,
+"cat": "Architecture",
+"q": "Which architect designed the glass pyramid at the Louvre in Paris?",
+"o": [
+"Renzo Piano",
+"I. M. Pei",
+"Norman Foster",
+"Jean Nouvel"
+],
+"a": 1,
+"en": "I. M. Pei's pyramid entrance opened in 1989 and was controversial at first before becoming a Paris landmark.",
+"tr": "I. M. Pei'nin cam piramit girişi 1989'da açıldı; başta tartışma yaratsa da zamanla Paris'in simgelerinden biri oldu.",
+"id": "61b6y"
+},
+{
+"l": 2,
+"cat": "Painting",
+"q": "Which French Impressionist painted “Luncheon of the Boating Party” (1881)?",
+"o": [
+"Edgar Degas",
+"Camille Pissarro",
+"Pierre-Auguste Renoir",
+"Paul Gauguin"
+],
+"a": 2,
+"en": "Renoir painted his friends relaxing on a balcony by the Seine; the picture is now in the Phillips Collection in Washington.",
+"tr": "Renoir, Seine kıyısındaki bir balkonda dinlenen arkadaşlarını resmetti; tablo bugün Washington'daki Phillips Collection'da.",
+"id": "1c6c64"
+},
+{
+"l": 2,
+"cat": "Film",
+"q": "Which director made the French film “Amélie” (2001)?",
+"o": [
+"Luc Besson",
+"Jean-Pierre Jeunet",
+"François Ozon",
+"Jacques Audiard"
+],
+"a": 1,
+"en": "Jean-Pierre Jeunet directed “Amélie”, starring Audrey Tautou as a shy Paris waitress who secretly helps the people around her.",
+"tr": "“Amélie”yi Jean-Pierre Jeunet yönetti; Audrey Tautou, çevresindeki insanlara gizlice yardım eden utangaç bir Parisli garsonu oynar.",
+"id": "1nfi0vm"
+},
+{
+"l": 3,
+"cat": "Music",
+"q": "Which Turkish composer wrote the oratorio “Yunus Emre” (1942)?",
+"o": [
+"Ulvi Cemal Erkin",
+"Cemal Reşit Rey",
+"Ahmed Adnan Saygun",
+"Necil Kâzım Akses"
+],
+"a": 2,
+"en": "Ahmed Adnan Saygun, one of the “Turkish Five”, set the poems of Yunus Emre; the oratorio was later performed in Paris and New York.",
+"tr": "“Türk Beşleri”nden Ahmed Adnan Saygun, Yunus Emre'nin şiirlerini besteledi; oratoryo daha sonra Paris ve New York'ta da seslendirildi.",
+"id": "1up29f4"
+},
+{
+"l": 3,
+"cat": "Literature",
+"q": "Who wrote the novel “Things Fall Apart” (1958)?",
+"o": [
+"Wole Soyinka",
+"Chinua Achebe",
+"Ngũgĩ wa Thiong'o",
+"Ben Okri"
+],
+"a": 1,
+"en": "Nigerian writer Chinua Achebe's first novel tells of Okonkwo and the impact of colonial rule on an Igbo community.",
+"tr": "Nijeryalı yazar Chinua Achebe'nin ilk romanı, Okonkwo'yu ve sömürge yönetiminin bir İgbo topluluğu üzerindeki etkisini anlatır.",
+"id": "1h3nm94"
+},
+{
+"l": 3,
+"cat": "Architecture",
+"q": "Which architect designed the Villa Savoye (1931) near Paris?",
+"o": [
+"Le Corbusier",
+"Ludwig Mies van der Rohe",
+"Walter Gropius",
+"Alvar Aalto"
+],
+"a": 0,
+"en": "Le Corbusier's Villa Savoye shows his “five points” of modern architecture, such as pillars (pilotis), a free plan and a roof garden.",
+"tr": "Le Corbusier'nin Villa Savoye'u, kolonlar (pilotis), serbest plan ve çatı bahçesi gibi modern mimarinin “beş ilkesini” yansıtır.",
+"id": "1ngvb3y"
 }
 ]

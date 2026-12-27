@@ -2672,5 +2672,145 @@
 "en": "Mark Sykes and François Georges-Picot negotiated the deal, with Russia's agreement, during the First World War.",
 "tr": "Anlaşmayı Birinci Dünya Savaşı sırasında, Rusya'nın onayıyla Mark Sykes ve François Georges-Picot müzakere etti.",
 "id": "148hcdd"
+},
+{
+"l": 1,
+"q": "Which planet is often called the “Morning Star” or “Evening Star”?",
+"o": [
+"Mars",
+"Venus",
+"Jupiter",
+"Mercury"
+],
+"a": 1,
+"en": "Venus is the brightest planet in our sky and is often seen shining just before sunrise or just after sunset.",
+"tr": "Venüs gökyüzündeki en parlak gezegendir ve genellikle gün doğmadan hemen önce ya da gün batımından hemen sonra parlarken görülür; bu yüzden “Çoban Yıldızı” da denir.",
+"id": "1opy35"
+},
+{
+"l": 1,
+"q": "What is the capital of Ireland?",
+"o": [
+"Cork",
+"Belfast",
+"Dublin",
+"Galway"
+],
+"a": 2,
+"en": "Dublin is the capital of the Republic of Ireland; Belfast is the capital of Northern Ireland, which is part of the UK.",
+"tr": "Dublin İrlanda Cumhuriyeti'nin başkentidir; Belfast ise Birleşik Krallık'ın parçası olan Kuzey İrlanda'nın başkentidir.",
+"id": "bfs8ow"
+},
+{
+"l": 1,
+"q": "Which is the longest river in Africa?",
+"o": [
+"The Congo",
+"The Niger",
+"The Zambezi",
+"The Nile"
+],
+"a": 3,
+"en": "The Nile, at roughly 6,650 km, is Africa's longest river and is usually counted as the longest in the world.",
+"tr": "Yaklaşık 6.650 km uzunluğundaki Nil, Afrika'nın en uzun nehridir ve genellikle dünyanın en uzun nehri sayılır.",
+"id": "v49b92"
+},
+{
+"l": 2,
+"q": "Which Acts of 1707 joined the kingdoms of England and Scotland into Great Britain?",
+"o": [
+"The Acts of Union",
+"The Bill of Rights",
+"The Act of Settlement",
+"The Reform Acts"
+],
+"a": 0,
+"en": "The Acts of Union, passed by both the English and Scottish parliaments, created the Kingdom of Great Britain on 1 May 1707.",
+"tr": "Hem İngiliz hem İskoç parlamentolarınca kabul edilen Birlik Yasaları (Acts of Union), 1 Mayıs 1707'de Büyük Britanya Krallığı'nı kurdu.",
+"id": "hw420o"
+},
+{
+"l": 2,
+"q": "Which element has the chemical symbol “Ag”?",
+"o": [
+"Gold",
+"Aluminium",
+"Silver",
+"Argon"
+],
+"a": 2,
+"en": "Ag comes from argentum, the Latin word for silver; gold is Au and argon is Ar.",
+"tr": "Ag, gümüşün Latince adı argentum'dan gelir; altın Au, argon ise Ar'dır.",
+"id": "1m9bg1a"
+},
+{
+"l": 2,
+"q": "Which Turkish city on the Black Sea was known as Trebizond?",
+"o": [
+"Samsun",
+"Trabzon",
+"Sinop",
+"Rize"
+],
+"a": 1,
+"en": "Trabzon was the Greek Trapezus and later Trebizond, capital of the Empire of Trebizond until the Ottomans took it in 1461.",
+"tr": "Trabzon, Yunanca Trapezus, sonra Trebizond adıyla anılırdı ve 1461'de Osmanlılar alana kadar Trabzon İmparatorluğu'nun başkentiydi.",
+"id": "rqblzo"
+},
+{
+"l": 2,
+"q": "In economics, what does “fiscal policy” mean?",
+"o": [
+"A central bank setting interest rates",
+"Government decisions on tax and public spending",
+"Rules on foreign exchange trading",
+"Controls on company mergers"
+],
+"a": 1,
+"en": "Fiscal policy is how a government uses taxes and spending; setting interest rates is monetary policy, usually run by a central bank.",
+"tr": "Maliye politikası, hükümetin vergi ve harcamaları nasıl kullandığıdır; faiz oranlarını belirlemek ise genellikle merkez bankasının yürüttüğü para politikasıdır.",
+"id": "sxlod"
+},
+{
+"l": 3,
+"q": "The Phillips curve describes a relationship between which two things?",
+"o": [
+"Inflation and unemployment",
+"Interest rates and house prices",
+"Exports and the exchange rate",
+"Taxes and tax revenue"
+],
+"a": 0,
+"en": "A.W. Phillips (1958) found that lower unemployment tended to go with faster wage and price growth; the link is weaker in the long run.",
+"tr": "A.W. Phillips (1958), düşük işsizliğin genellikle daha hızlı ücret ve fiyat artışıyla birlikte görüldüğünü buldu; bu ilişki uzun vadede zayıflar.",
+"id": "1n3xqo1"
+},
+{
+"l": 3,
+"q": "Which physicist discovered the electron in 1897?",
+"o": [
+"Ernest Rutherford",
+"Niels Bohr",
+"J. J. Thomson",
+"James Chadwick"
+],
+"a": 2,
+"en": "J. J. Thomson identified the electron in cathode-ray experiments at Cambridge in 1897; Rutherford found the nucleus and Chadwick the neutron.",
+"tr": "J. J. Thomson elektronu 1897'de Cambridge'deki katot ışını deneylerinde keşfetti; Rutherford çekirdeği, Chadwick ise nötronu buldu.",
+"id": "1q48sez"
+},
+{
+"l": 3,
+"q": "The Treaty of Kadesh, often called the oldest known peace treaty, was made between Egypt and which empire?",
+"o": [
+"The Assyrians",
+"The Persians",
+"The Hittites",
+"The Babylonians"
+],
+"a": 2,
+"en": "Ramesses II of Egypt and Hattusili III of the Hittites agreed it around 1259 BC, years after the Battle of Kadesh; a copy is displayed at the UN.",
+"tr": "Mısır firavunu II. Ramses ile Hitit kralı III. Hattuşili, Kadeş Savaşı'ndan yıllar sonra MÖ 1259 civarında bu antlaşmayı yaptı; bir kopyası BM'de sergilenir.",
+"id": "1xu9ms0"
 }
 ]

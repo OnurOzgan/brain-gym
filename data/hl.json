@@ -59,6 +59,10 @@
 {
 "n": "Mount Kosciuszko",
 "v": 2228
+},
+{
+"n": "Yr Wyddfa (Snowdon)",
+"v": 1085
 }
 ]
 },
@@ -236,6 +240,10 @@
 {
 "n": "Argentina",
 "v": 2780400
+},
+{
+"n": "Poland",
+"v": 312700
 }
 ]
 },
@@ -283,6 +291,10 @@
 {
 "n": "Pluto",
 "v": 2377
+},
+{
+"n": "Ganymede (Jupiter's moon)",
+"v": 5268
 }
 ]
 }

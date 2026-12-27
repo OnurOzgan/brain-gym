@@ -2532,5 +2532,145 @@
 "en": "“Were it not for…” is a formal, inverted form of “If it weren't for…”, meaning “without”.",
 "tr": "“Were it not for…”, “If it weren't for…” kalıbının resmî ve devrik biçimidir; “… olmasaydı” anlamına gelir.",
 "id": "1pylmj"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “versatile”",
+"o": [
+"able to do many different things well",
+"easily broken",
+"very old-fashioned",
+"always in a hurry"
+],
+"a": 0,
+"en": "Versatile = able to adapt to many uses or skills. “She's a versatile player who can defend or attack.”",
+"tr": "Versatile = çok yönlü. Örnek: “She's a versatile player who can defend or attack.”",
+"id": "7dugs6"
+},
+{
+"l": 1,
+"q": "Choose the closest meaning: “to procrastinate”",
+"o": [
+"to plan carefully",
+"to keep delaying something you should do",
+"to work very fast",
+"to complain loudly"
+],
+"a": 1,
+"en": "Procrastinate = keep putting off a task. “I always procrastinate when I have a report to write.”",
+"tr": "Procrastinate = bir işi sürekli ertelemek. Örnek: “I always procrastinate when I have a report to write.”",
+"id": "9oyt1f"
+},
+{
+"l": 1,
+"q": "She's very good ___ solving problems.",
+"o": [
+"in",
+"at",
+"on",
+"for"
+],
+"a": 1,
+"en": "We say “good at” + noun or -ing form for skills: good at maths, good at solving problems.",
+"tr": "Beceriler için “good at” + isim ya da -ing kullanılır: good at maths, good at solving problems.",
+"id": "p6pp3s"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “tenuous”",
+"o": [
+"very strong and certain",
+"weak or slight",
+"extremely boring",
+"carefully hidden"
+],
+"a": 1,
+"en": "Tenuous = very weak or thin, especially a link or argument. “The link between the two events is tenuous at best.”",
+"tr": "Tenuous = zayıf, pamuk ipliğine bağlı. Örnek: “The link between the two events is tenuous at best.”",
+"id": "19tyrls"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “trepidation”",
+"o": [
+"great excitement",
+"fear or worry about what may happen",
+"deep respect",
+"a feeling of relief"
+],
+"a": 1,
+"en": "Trepidation = nervous fear about something coming. “She opened the results with some trepidation.”",
+"tr": "Trepidation = kaygı, tedirginlik. Örnek: “She opened the results with some trepidation.”",
+"id": "ax1lwk"
+},
+{
+"l": 2,
+"q": "Choose the closest meaning: “intrinsic”",
+"o": [
+"belonging naturally to something; essential",
+"added from outside",
+"temporary",
+"expensive"
+],
+"a": 0,
+"en": "Intrinsic = part of the basic nature of something. “Curiosity is intrinsic to good research.”",
+"tr": "Intrinsic = özünde var olan, içsel. Örnek: “Curiosity is intrinsic to good research.”",
+"id": "14d96z4"
+},
+{
+"l": 2,
+"q": "I'd prefer ___ the report by email, if that's all right.",
+"o": [
+"receive",
+"to receive",
+"receiving",
+"received"
+],
+"a": 1,
+"en": "“Would prefer” is followed by the to-infinitive: I'd prefer to receive it by email. (With plain “prefer”, -ing is also possible.)",
+"tr": "“Would prefer” kalıbından sonra to + fiil gelir: I'd prefer to receive it by email. (Yalnızca “prefer” ile -ing de kullanılabilir.)",
+"id": "umvm5k"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “pernicious”",
+"o": [
+"harmful in a gradual or hidden way",
+"extremely generous",
+"easy to understand",
+"proud and boastful"
+],
+"a": 0,
+"en": "Pernicious = causing serious harm, often slowly or subtly. “Gossip can have a pernicious effect on team morale.”",
+"tr": "Pernicious = sinsi biçimde zararlı. Örnek: “Gossip can have a pernicious effect on team morale.”",
+"id": "hc0yom"
+},
+{
+"l": 3,
+"q": "Choose the closest meaning: “to ameliorate”",
+"o": [
+"to make something worse",
+"to make something better",
+"to measure exactly",
+"to delay"
+],
+"a": 1,
+"en": "Ameliorate = improve a bad situation. “The new rota ameliorated the staffing problems.”",
+"tr": "Ameliorate = kötü bir durumu iyileştirmek. Örnek: “The new rota ameliorated the staffing problems.”",
+"id": "1gv9hef"
+},
+{
+"l": 3,
+"q": "Rarely ___ such a strong set of results.",
+"o": [
+"we have seen",
+"have we seen",
+"we saw",
+"did we saw"
+],
+"a": 1,
+"en": "After a negative adverb such as “rarely” at the start of a sentence, the subject and auxiliary are inverted: Rarely have we seen…",
+"tr": "Cümle başında “rarely” gibi olumsuz bir zarf varsa özne ile yardımcı fiil yer değiştirir: Rarely have we seen…",
+"id": "1kcc8cg"
 }
 ]

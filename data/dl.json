@@ -1681,5 +1681,213 @@
 }
 ]
 }
+},
+{
+"id": "leak",
+"title": "The leaked answers",
+"s": {
+"en": "The night before an important professional exam, a friend sends you a file that appears to contain the real answers. Nobody knows you've seen it.",
+"tr": "Önemli bir mesleki sınavdan önceki gece bir arkadaşın sana gerçek cevapları içerdiği anlaşılan bir dosya gönderiyor. Onu gördüğünü kimse bilmiyor."
+},
+"o": [
+{
+"t": "Report it so the exam can be made fair",
+"tr": "Sınav adil olsun diye durumu bildiririm",
+"k": "p"
+},
+{
+"t": "Delete it and say nothing — my friend would be in trouble",
+"tr": "Silerim ve bir şey demem — arkadaşımın başı belaya girer",
+"k": "c"
+},
+{
+"t": "Ignore it — reporting would just delay the exam for everyone",
+"tr": "Görmezden gelirim — bildirmek sınavı herkes için ertelemekten başka işe yaramaz",
+"k": "o"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"If the answers are spreading, the results will be worthless and honest candidates will be ranked below cheaters. Reporting may cause a delay, but keeping quiet lets an unfair result stand.",
+"Cevaplar yayılıyorsa sonuçlar değersizleşir ve dürüst adaylar kopya çekenlerin gerisinde kalır. Bildirmek gecikmeye yol açabilir, ama susmak adaletsiz bir sonucun geçerli kalmasına izin verir."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Exams depend on everyone sitting them on the same terms. Many professions also expect members to report misconduct, even when it is awkward or personal.",
+"Sınavlar herkesin aynı koşullarda girmesine dayanır. Pek çok meslek de üyelerinden, zor ya da kişisel olsa bile usulsüzlüğü bildirmelerini bekler."
+],
+[
+"Character",
+"Karakter",
+"An honest person might delete the file and still feel uneasy about what they know. A loyal friend might first want to warn their friend before doing anything else.",
+"Dürüst biri dosyayı silse bile bildiği şey yüzünden huzursuz olabilir. Sadık bir arkadaş ise bir şey yapmadan önce arkadaşını uyarmak isteyebilir."
+],
+[
+"Psychology",
+"Psikoloji",
+"When a rule-break comes from someone close, we tend to judge it more gently. We also tell ourselves “everyone does it” to make staying silent feel normal.",
+"Kural ihlali yakın birinden geldiğinde onu daha yumuşak yargılarız. Susmayı normal göstermek için kendimize “herkes yapıyor” da deriz."
+]
+],
+"tw": {
+"en": "Your friend says they have already sent the file to half the class. What do you do?",
+"tr": "Arkadaşın dosyayı sınıfın yarısına zaten gönderdiğini söylüyor. Ne yaparsın?",
+"o": [
+{
+"t": "Report it straight away",
+"tr": "Hemen bildiririm"
+},
+{
+"t": "Talk to my friend before anything else",
+"tr": "Her şeyden önce arkadaşımla konuşurum"
+},
+{
+"t": "Stay out of it entirely",
+"tr": "Tamamen uzak dururum"
+}
+]
+}
+},
+{
+"id": "commons",
+"title": "The shared lake",
+"s": {
+"en": "Ten families fish the same lake. If everyone takes as much as they like, the fish will run out within a few years. Some families are already taking more than their share.",
+"tr": "On aile aynı gölde balık tutuyor. Herkes dilediği kadar avlarsa balıklar birkaç yıl içinde tükenecek. Bazı aileler şimdiden paylarından fazlasını alıyor."
+},
+"o": [
+{
+"t": "Fish less, even if others don't",
+"tr": "Başkaları yapmasa da daha az avlarım",
+"k": "p"
+},
+{
+"t": "Fish like the others — my restraint changes nothing",
+"tr": "Diğerleri gibi avlarım — benim kendimi tutmam bir şey değiştirmez",
+"k": "o"
+},
+{
+"t": "Fish enough to feed my family and help a struggling neighbour",
+"tr": "Ailemi doyuracak ve zorlanan bir komşuma yetecek kadar avlarım",
+"k": "c"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"One family cutting back barely slows the decline if the others carry on. But if nobody cuts back, everyone loses the lake. The question is whether your choice can start a change.",
+"Diğerleri devam ederse tek bir ailenin azaltması düşüşü pek yavaşlatmaz. Ama kimse azaltmazsa herkes gölü kaybeder. Soru, senin seçiminin bir değişimi başlatıp başlatamayacağı."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Fairness suggests taking only your share of something everyone depends on. Some argue that this duty holds whatever others do; others say it only binds when everyone plays by the same rules.",
+"Adalet, herkesin bağlı olduğu bir şeyden yalnızca payını almayı öğütler. Bazıları bu ödevin başkaları ne yaparsa yapsın geçerli olduğunu, bazıları ise yalnızca herkes aynı kurala uyduğunda bağlayıcı olduğunu savunur."
+],
+[
+"Character",
+"Karakter",
+"Restraint and fairness are virtues, but so is looking after your own family. A good neighbour might also try to bring the families together rather than just act alone.",
+"Ölçülülük ve adalet erdemdir, ama kendi aileni gözetmek de öyledir. İyi bir komşu tek başına davranmak yerine aileleri bir araya getirmeye de çalışabilir."
+],
+[
+"Psychology",
+"Psikoloji",
+"This is the “tragedy of the commons”: what is sensible for each person can ruin things for the group. People cooperate more when they can see what others take and talk to each other.",
+"Bu “ortak malların trajedisi”dir: her birey için mantıklı olan, grup için yıkıcı olabilir. İnsanlar başkalarının ne aldığını görebildiklerinde ve birbirleriyle konuşabildiklerinde daha çok iş birliği yapar."
+]
+],
+"tw": {
+"en": "A neighbour proposes a strict quota for every family, with fines for breaking it. How do you vote?",
+"tr": "Bir komşu her aileye katı bir kota ve kotayı aşanlara para cezası öneriyor. Nasıl oy verirsin?",
+"o": [
+{
+"t": "For it — clear rules protect us all",
+"tr": "Lehte — açık kurallar hepimizi korur"
+},
+{
+"t": "Against it — I'd rather trust people",
+"tr": "Aleyhte — insanlara güvenmeyi tercih ederim"
+},
+{
+"t": "For it, but only with a lower fine",
+"tr": "Lehte, ama daha düşük bir cezayla"
+}
+]
+}
+},
+{
+"id": "donation",
+"title": "Where to give",
+"s": {
+"en": "You have £500 to give to charity. The local hospice that cared for your grandfather is asking for help. A well-researched charity abroad says the same money could protect dozens of children from malaria.",
+"tr": "Bağışlayacak 500 sterlinin var. Büyükbabana bakmış olan yerel bakımevi yardım istiyor. Yurt dışında, etkisi iyi araştırılmış bir yardım kuruluşu ise aynı paranın onlarca çocuğu sıtmadan koruyabileceğini söylüyor."
+},
+"o": [
+{
+"t": "The charity abroad — it helps the most people",
+"tr": "Yurt dışındaki kuruluşa — en çok insana yardım ediyor",
+"k": "o"
+},
+{
+"t": "The hospice — it cared for my family",
+"tr": "Bakımevine — ailemle ilgilendi",
+"k": "c"
+},
+{
+"t": "Split it — I owe something to both",
+"tr": "Bölerim — ikisine de bir borcum var",
+"k": "p"
+}
+],
+"poll": null,
+"p": [
+[
+"Consequences",
+"Sonuçlar",
+"If one gift does far more good than another, the outcome view says to choose it, wherever the people are. Distance doesn't make a child's life matter less.",
+"Bir bağış diğerinden çok daha fazla iyilik yapıyorsa, sonuççu görüş insanlar nerede olursa olsun onu seçmeyi söyler. Uzaklık, bir çocuğun hayatını daha az önemli kılmaz."
+],
+[
+"Rules & duties",
+"Kurallar ve ödevler",
+"Some duties come from relationships and gratitude: the hospice helped your family, and returning that kindness may be a real obligation, not just a feeling.",
+"Bazı ödevler ilişkilerden ve minnetten doğar: bakımevi ailene yardım etti ve bu iyiliğe karşılık vermek yalnızca bir duygu değil, gerçek bir yükümlülük olabilir."
+],
+[
+"Character",
+"Karakter",
+"A generous person can be both grateful and fair-minded. What matters may be giving thoughtfully and regularly, rather than getting a single choice exactly right.",
+"Cömert biri hem minnettar hem de adil olabilir. Önemli olan tek bir seçimi kusursuz yapmaktan çok, düşünerek ve düzenli biçimde vermek olabilir."
+],
+[
+"Psychology",
+"Psikoloji",
+"We feel more for causes close to us and for a single story than for large numbers of distant people. Knowing this doesn't decide the answer, but it helps us see why it feels hard.",
+"Bize yakın davalara ve tek bir hikâyeye, uzaktaki kalabalıklara göre daha çok duygu besleriz. Bunu bilmek cevabı belirlemez, ama neden zor geldiğini görmemize yardım eder."
+]
+],
+"tw": {
+"en": "The hospice tells you it will have to close a bed this winter without more donations. Does your answer change?",
+"tr": "Bakımevi, daha fazla bağış gelmezse bu kış bir yatağı kapatmak zorunda kalacağını söylüyor. Cevabın değişir mi?",
+"o": [
+{
+"t": "Yes — I'd give more to the hospice now",
+"tr": "Evet — artık bakımevine daha çok veririm",
+"ch": 1
+},
+{
+"t": "No — I'd stick with my first choice",
+"tr": "Hayır — ilk seçimimde kalırım",
+"ch": 0
+}
+]
+}
 }
 ]

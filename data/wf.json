@@ -2182,5 +2182,145 @@
 "en": "Insidious = slowly and secretly harmful. Other options: invidious = unfair and likely to cause resentment; industrious = hard-working; studious = spending a lot of time studying.",
 "tr": "Insidious = sinsi, fark ettirmeden zarar veren. Diğer şıklar: invidious = haksız ve kırgınlık yaratan; industrious = çalışkan; studious = ders çalışmaya düşkün.",
 "id": "1np6z9r"
+},
+{
+"l": 1,
+"q": "Not able to be seen",
+"o": [
+"invincible",
+"invisible",
+"indivisible",
+"inedible"
+],
+"a": 1,
+"en": "Invisible = impossible to see. Other options: invincible = too strong to be defeated; indivisible = unable to be divided; inedible = not fit to be eaten.",
+"tr": "Invisible = görünmez. Diğer şıklar: invincible = yenilmez; indivisible = bölünemez; inedible = yenmez, yenilemez.",
+"id": "mq8yi4"
+},
+{
+"l": 1,
+"q": "To look at something very quickly",
+"o": [
+"glare",
+"glean",
+"gloat",
+"glance"
+],
+"a": 3,
+"en": "Glance = take a quick look. Other options: glare = stare angrily; glean = gather information bit by bit; gloat = show pleasure at your own success or others' failure.",
+"tr": "Glance = göz atmak. Diğer şıklar: glare = öfkeyle bakmak; glean = bilgiyi azar azar toplamak; gloat = başkasının başarısızlığına ya da kendi başarına böbürlenerek sevinmek.",
+"id": "1t8890n"
+},
+{
+"l": 1,
+"q": "A list of things to be discussed at a meeting",
+"o": [
+"agenda",
+"addenda",
+"agent",
+"legend"
+],
+"a": 0,
+"en": "Agenda = list of items for a meeting. Other options: addenda = things added at the end of a document; agent = a person who acts for others; legend = a traditional story, or a key to a map.",
+"tr": "Agenda = gündem. Diğer şıklar: addenda = bir belgenin sonuna eklenenler, ekler; agent = başkası adına iş gören kişi, temsilci; legend = efsane ya da harita açıklaması.",
+"id": "bthfnh"
+},
+{
+"l": 2,
+"q": "Active at night rather than during the day",
+"o": [
+"nautical",
+"nocturnal",
+"notional",
+"natural"
+],
+"a": 1,
+"en": "Nocturnal = active at night. Other options: nautical = relating to ships and sailing; notional = existing only as an idea; natural = existing in nature, not made by people.",
+"tr": "Nocturnal = gece aktif olan. Diğer şıklar: nautical = denizcilikle ilgili; notional = yalnızca fikir olarak var olan, kuramsal; natural = doğal.",
+"id": "1mmw4jc"
+},
+{
+"l": 2,
+"q": "To use up money, time or energy",
+"o": [
+"expand",
+"extend",
+"expend",
+"expound"
+],
+"a": 2,
+"en": "Expend = spend or use up. Other options: expand = become larger; extend = make longer; expound = explain in detail.",
+"tr": "Expend = harcamak, tüketmek. Diğer şıklar: expand = genişlemek; extend = uzatmak; expound = ayrıntılı açıklamak.",
+"id": "iqosnz"
+},
+{
+"l": 2,
+"q": "Showing great attention to detail; very thorough",
+"o": [
+"miraculous",
+"meticulous",
+"ridiculous",
+"mellifluous"
+],
+"a": 1,
+"en": "Meticulous = extremely careful about details. Other options: miraculous = like a miracle; ridiculous = absurd; mellifluous = sweet and smooth to hear.",
+"tr": "Meticulous = titiz. Diğer şıklar: miraculous = mucizevi; ridiculous = gülünç; mellifluous = kulağa tatlı ve akıcı gelen.",
+"id": "1gyfiql"
+},
+{
+"l": 2,
+"q": "To make someone feel less worried by telling them things are fine",
+"o": [
+"reassess",
+"reassert",
+"reassign",
+"reassure"
+],
+"a": 3,
+"en": "Reassure = calm someone's fears. Other options: reassess = think again about something; reassert = state or show again firmly; reassign = give a new task or place.",
+"tr": "Reassure = içini rahatlatmak, güven vermek. Diğer şıklar: reassess = yeniden değerlendirmek; reassert = yeniden ve kararlılıkla ortaya koymak; reassign = yeni bir görev ya da yer vermek.",
+"id": "jcuokd"
+},
+{
+"l": 3,
+"q": "Impossible to correct or reform, often said humorously of a habit",
+"o": [
+"incorruptible",
+"incomparable",
+"incorrigible",
+"indelible"
+],
+"a": 2,
+"en": "Incorrigible = unable to be changed or improved. Other options: incorruptible = impossible to bribe; incomparable = better than anything else; indelible = impossible to remove or forget.",
+"tr": "Incorrigible = adam olmaz, düzeltilemez. Diğer şıklar: incorruptible = rüşvet almaz, dürüst; incomparable = eşsiz; indelible = silinmez, unutulmaz.",
+"id": "1a2ifbk"
+},
+{
+"l": 3,
+"q": "Claiming standards or beliefs that you don't actually follow",
+"o": [
+"hypercritical",
+"hypothetical",
+"hysterical",
+"hypocritical"
+],
+"a": 3,
+"en": "Hypocritical = pretending to have beliefs you don't live by. Other options: hypercritical = too quick to criticise; hypothetical = based on an imagined situation; hysterical = wildly emotional.",
+"tr": "Hypocritical = ikiyüzlü. Diğer şıklar: hypercritical = aşırı eleştirel; hypothetical = varsayımsal; hysterical = aşırı duygusal, isterik.",
+"id": "kd8gpf"
+},
+{
+"l": 3,
+"q": "Seeming reasonable or true, but actually false",
+"o": [
+"specious",
+"spacious",
+"gracious",
+"precious"
+],
+"a": 0,
+"en": "Specious = plausible-looking but wrong. Other options: spacious = having a lot of space; gracious = kind and polite; precious = very valuable.",
+"tr": "Specious = aldatıcı, görünüşte doğru. Diğer şıklar: spacious = geniş, ferah; gracious = nazik, zarif; precious = değerli.",
+"id": "1y1xwcy"
 }
 ]
