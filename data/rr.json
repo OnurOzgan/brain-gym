@@ -1263,5 +1263,60 @@
 "tr": "Gregoryen sistem getirildiğinde takvimi yeniden uyumlu hale getirmek için on gün atlandı."
 }
 ]
+},
+{
+"l": 2,
+"title": "Why the sky is blue",
+"text": "Sunlight looks white, but it is a mixture of all the colours of the rainbow, each with a different wavelength. Red light has the longest wavelengths and violet the shortest. As sunlight passes through the atmosphere, it meets tiny gas molecules, mostly nitrogen and oxygen. These molecules scatter short wavelengths much more strongly than long ones, an effect called Rayleigh scattering. Blue light is therefore bounced around the whole sky, so wherever we look, some of it reaches our eyes. Violet is scattered even more, but sunlight contains less of it and our eyes are less sensitive to it, so the sky looks blue. At sunrise and sunset, light crosses much more air, most of the blue is scattered away, and reds and oranges remain.",
+"qs": [
+{
+"q": "Which colour of light has the longest wavelength, according to the passage?",
+"o": [
+"Violet",
+"Blue",
+"Red",
+"Green"
+],
+"a": 2,
+"en": "The passage says red light has the longest wavelengths and violet the shortest.",
+"tr": "Metin, en uzun dalga boyunun kırmızı ışıkta, en kısasının mor ışıkta olduğunu söylüyor."
+},
+{
+"q": "What is Rayleigh scattering?",
+"o": [
+"Gas molecules scattering short wavelengths more than long ones",
+"Light bending as it passes through raindrops",
+"Sunlight reflecting off the surface of the sea",
+"Dust soaking up red light near the horizon"
+],
+"a": 0,
+"en": "It is the effect by which air molecules scatter short wavelengths much more strongly than long ones.",
+"tr": "Hava moleküllerinin kısa dalga boylarını uzun olanlardan çok daha güçlü saçmasına verilen addır."
+},
+{
+"q": "Why does the sky not look violet, even though violet is scattered most?",
+"o": [
+"Oxygen blocks violet light completely",
+"Sunlight has less violet and our eyes are less sensitive to it",
+"Clouds absorb almost all violet light",
+"Violet light only appears after sunset"
+],
+"a": 1,
+"en": "The passage says sunlight contains less violet and our eyes are less sensitive to it.",
+"tr": "Metne göre güneş ışığında daha az mor vardır ve gözlerimiz mora daha az duyarlıdır."
+},
+{
+"q": "Why do sunrises and sunsets look red and orange?",
+"o": [
+"The Sun is cooler early and late in the day",
+"Clouds reflect red light back up into the sky",
+"Light crosses more air, so most blue is scattered away",
+"Nitrogen gives off red light when it gets cold"
+],
+"a": 2,
+"en": "At sunrise and sunset light travels through much more air, so most of the blue is scattered away and reds and oranges remain.",
+"tr": "Gün doğumu ve batımında ışık çok daha fazla havadan geçer; mavinin çoğu saçılıp gider ve geriye kırmızılar ile turuncular kalır."
+}
+]
 }
 ]

@@ -1,6 +1,181 @@
 [
 {
 "l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "What share of the vote did Radomir Saicic win in Serbia's presidential election, according to preliminary official results?",
+"o": [
+"About 48%",
+"About 62%",
+"About 85%",
+"About 97%"
+],
+"a": 2,
+"en": "Preliminary official results gave the student-backed professor about 85% of the vote, on a turnout of only about a third.",
+"tr": "Ön resmi sonuçlar, öğrenci destekli profesöre yaklaşık üçte birlik bir katılımla oyların yaklaşık yüzde 85'ini verdi.",
+"id": "o5ryx1"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "In which town was a police officer shot dead on Sunday amid unrest before Sheikh Hasina's planned return?",
+"o": [
+"Dhaka",
+"Jessore",
+"Sylhet",
+"Khulna"
+],
+"a": 1,
+"en": "A police officer was shot dead in Jessore as Awami League supporters clashed with police.",
+"tr": "Avami Birliği destekçilerinin polisle çatıştığı Jessore'da bir polis memuru vurularak öldürüldü.",
+"id": "l4hvxr"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "What did Donald Trump say he would do with the bill tightening chip export controls on China?",
+"o": [
+"Veto it",
+"Sign it at a public ceremony",
+"Let it become law without signing it",
+"Send it back to Congress for changes"
+],
+"a": 2,
+"en": "Trump called the bill misguided and said he would not sign it, but would let it become law.",
+"tr": "Trump yasa tasarısını yanlış bulduğunu ve imzalamayacağını, ancak yasalaşmasına izin vereceğini söyledi.",
+"id": "172lb7h"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "What has Cuba's medicines regulator just approved?",
+"o": [
+"A home-grown treatment for Alzheimer's disease",
+"A new vaccine against malaria",
+"A cancer drug developed with US firms",
+"A cheap generic weight-loss drug"
+],
+"a": 0,
+"en": "Cuba gave full registration to NeuralCIM, an Alzheimer's treatment developed by Havana's Center of Molecular Immunology.",
+"tr": "Küba, Havana'daki Moleküler İmmünoloji Merkezi'nin geliştirdiği Alzheimer tedavisi NeuralCIM'e kesin ruhsat verdi.",
+"id": "1grjgqj"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "Which studio became the first to pass $6 billion at the worldwide box office this year?",
+"o": [
+"Universal",
+"Warner Bros",
+"Paramount",
+"Disney"
+],
+"a": 3,
+"en": "Disney passed $6 billion globally, the first studio to reach that mark this year, helped by 'Avengers: Doomsday'.",
+"tr": "Disney, 'Avengers: Doomsday'in de katkısıyla bu yıl dünya genelinde 6 milyar doları aşan ilk stüdyo oldu.",
+"id": "1p8rl7g"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "By how much does Ofgem's energy price cap rise on 1 January?",
+"o": [
+"26%",
+"6%",
+"16%",
+"36%"
+],
+"a": 0,
+"en": "The cap rises 26%, taking a typical direct-debit dual-fuel bill from £1,723 to £2,166 a year.",
+"tr": "Tavan yüzde 26 artıyor; otomatik ödemeli tipik bir gaz ve elektrik faturası yılda 1.723 sterlinden 2.166 sterline çıkıyor.",
+"s": "uk",
+"id": "d5ghu"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "Roughly how many Vodafone customers are understood to have been affected by the cyber attack?",
+"o": [
+"Fewer than 2,500",
+"Fewer than 25,000",
+"About 250,000",
+"About 2.5 million"
+],
+"a": 1,
+"en": "Fewer than 25,000 customers are understood to be affected, and Vodafone's services were not disrupted.",
+"tr": "Etkilenen müşteri sayısının 25.000'in altında olduğu anlaşılıyor ve Vodafone'un hizmetleri aksamadı.",
+"s": "uk",
+"id": "1dgw8pa"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "What happened to the new Royal Navy frigate HMS Glasgow at a Glasgow shipyard on Boxing Day?",
+"o": [
+"It caught fire",
+"It ran aground",
+"It collided with a tug",
+"It took on water"
+],
+"a": 3,
+"en": "Firefighters were called to BAE's Scotstoun yard after flooding was reported on board; nobody was hurt.",
+"tr": "Gemide su basması bildirilmesi üzerine BAE'nin Scotstoun tersanesine itfaiye çağrıldı; kimse yaralanmadı.",
+"s": "uk",
+"id": "1i65f9v"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "What did the Northern Ireland Office say after Simon Harris signalled more planning for Irish unification?",
+"o": [
+"A border poll will be held in 2028",
+"Fixed border-poll rules will be published",
+"No basis to think most want to leave the UK",
+"Unification talks will begin next year"
+],
+"a": 2,
+"en": "The NIO said there is no basis to suggest most people in Northern Ireland want to leave the UK.",
+"tr": "Kuzey İrlanda Ofisi, Kuzey İrlanda'daki insanların çoğunun Birleşik Krallık'tan ayrılmak istediğini düşündürecek bir dayanak olmadığını söyledi.",
+"s": "uk",
+"id": "clgx20"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-28",
+"q": "How much of the Cairngorms reindeer herd's winter grazing did this summer's wildfire destroy?",
+"o": [
+"About a tenth",
+"About a third",
+"About half",
+"Almost all of it"
+],
+"a": 1,
+"en": "The wildfire near Aviemore destroyed about a third of the herd's winter grazing area.",
+"tr": "Aviemore yakınlarındaki orman yangını, sürünün kış otlağının yaklaşık üçte birini yok etti.",
+"s": "uk",
+"id": "1oqd7ht"
+},
+{
+"l": 2,
 "w": "Week of 21 December 2026",
 "d": "2026-12-21",
 "day": "2026-12-27",
@@ -3622,1015 +3797,5 @@
 "tr": "Trai Hume ilk yarının uzatma dakikalarında penaltıdan golü attı.",
 "s": "uk",
 "id": "1p7g3sc"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "How many tankers did Iran's Revolutionary Guard navy say caught fire in the Strait of Hormuz?",
-"o": [
-"Two",
-"Five",
-"Eight",
-"Twelve"
-],
-"a": 1,
-"en": "Iran's IRGC navy said five tankers caught fire after what it called violations, including unauthorised routes.",
-"tr": "İran Devrim Muhafızları donanması, izinsiz rotalar dahil ihlaller sonrası beş tankerin alev aldığını söyledi.",
-"id": "19sjb4b"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "Where did most of the victims of China's Jikeng tunnel fire die?",
-"o": [
-"On a bus behind the burning lorry",
-"In a train carriage",
-"In cars queuing at a toll gate",
-"In a nearby factory"
-],
-"a": 0,
-"en": "Most of the 26 dead were on a bus travelling behind the lorry whose tyres caught fire.",
-"tr": "26 ölünün çoğu, lastikleri alev alan kamyonun arkasındaki otobüsteydi.",
-"id": "12fir5v"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "Why did Nvidia delay its quarterly report to US regulators?",
-"o": [
-"Its auditors resigned",
-"Its board is investigating CEO Jensen Huang and it found weaknesses in financial controls",
-"A cyberattack destroyed its records",
-"It is merging with another chipmaker"
-],
-"a": 1,
-"en": "Nvidia cited 'material weaknesses' in its financial controls while its board investigates Jensen Huang.",
-"tr": "Nvidia, yönetim kurulu Jensen Huang'ı soruştururken finansal kontrollerindeki 'önemli zayıflıkları' gerekçe gösterdi.",
-"id": "bhwz9o"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "What will change for songs made entirely by AI on YouTube?",
-"o": [
-"They will be deleted from the platform",
-"They can no longer earn any money at all",
-"They will no longer share in subscription payouts, but can still earn from ads",
-"They will only be playable on YouTube Music"
-],
-"a": 2,
-"en": "Fully AI tracks are excluded from the subscription pool that pays human artists but can still earn ad revenue.",
-"tr": "Tamamen yapay zekâ ile üretilen şarkılar abonelik havuzundan çıkarıldı ama reklam geliri kazanabilir.",
-"id": "3ip1ls"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "Who took pole position for the season-ending Abu Dhabi Grand Prix?",
-"o": [
-"Max Verstappen",
-"George Russell",
-"Kimi Antonelli",
-"Isack Hadjar"
-],
-"a": 3,
-"en": "Red Bull's Isack Hadjar took his first F1 pole, ahead of Kimi Antonelli and George Russell.",
-"tr": "Red Bull'dan Isack Hadjar, Kimi Antonelli ve George Russell'ın önünde ilk F1 pole'ünü aldı.",
-"id": "1ct1rt3"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "What phrase did MI6 chief Blaise Metreweli use for the world in her Doha Forum speech?",
-"o": [
-"A world of 'unpeace'",
-"A 'new cold war'",
-"An 'age of abundance'",
-"A 'post-truth era'"
-],
-"a": 0,
-"en": "Metreweli described a 'world of unpeace' shaped by conflict, technology and trust.",
-"tr": "Metreweli, çatışma, teknoloji ve güvenin şekillendirdiği bir 'barışsızlık dünyası'ndan söz etti.",
-"s": "uk",
-"id": "15291dy"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "Roughly how much more a week will eligible former miners receive after the £1.2bn pension transfer?",
-"o": [
-"About £5",
-"About £18",
-"About £50",
-"About £120"
-],
-"a": 1,
-"en": "Eligible former miners get around £18 a week more from April, backdated to November 2024.",
-"tr": "Hak sahibi eski madenciler nisandan itibaren haftada yaklaşık 18 sterlin fazla alacak; ödemeler Kasım 2024'e kadar geriye dönük.",
-"s": "uk",
-"id": "18yej77"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "Where were two men found dead after a small-boat crossing on Saturday?",
-"o": [
-"Folkestone harbour",
-"Ramsgate marina",
-"Dover's Western Docks",
-"Calais port"
-],
-"a": 2,
-"en": "Kent Police said two men were confirmed dead at Dover's Western Docks, a day after an 11-year-old girl died.",
-"tr": "Kent Polisi, 11 yaşındaki bir kızın ölümünden bir gün sonra Dover'daki Western Docks'ta iki adamın öldüğünü doğruladı.",
-"s": "uk",
-"id": "2ya5d2"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "Where did Chancellor John Healey host small-business owners ahead of Small Business Saturday?",
-"o": [
-"Buckingham Palace",
-"11 Downing Street",
-"The Bank of England",
-"Mansion House"
-],
-"a": 1,
-"en": "Healey hosted nearly 100 small-business owners at 11 Downing Street to back the 'shop small' campaign.",
-"tr": "Healey, 'küçükten alışveriş yap' kampanyasına destek için 11 Downing Street'te yaklaşık 100 küçük işletme sahibini ağırladı.",
-"s": "uk",
-"id": "vejc5l"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-06",
-"q": "Which famous prop will feature in the Science Museum's Star Wars 50th-anniversary trail?",
-"o": [
-"Darth Vader's helmet",
-"The Millennium Falcon cockpit",
-"Yoda's walking stick",
-"A full-size X-wing"
-],
-"a": 0,
-"en": "The free trail (20 January–31 August 2027) includes props such as Darth Vader's helmet.",
-"tr": "Ücretsiz rota (20 Ocak–31 Ağustos 2027) Darth Vader'ın kaskı gibi aksesuarları içeriyor.",
-"s": "uk",
-"id": "6al9jb"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "How long a prison sentence did John Bolton receive for keeping classified information?",
-"o": [
-"Five years",
-"Six months",
-"Probation with no prison",
-"Eighteen months"
-],
-"a": 1,
-"en": "Bolton was sentenced to six months in prison; prosecutors had asked for five years.",
-"tr": "Bolton altı ay hapis cezası aldı; savcılar beş yıl istemişti.",
-"id": "u7wx9y"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "In which Russian town is the nuclear research centre where five staff were killed?",
-"o": [
-"Murmansk",
-"Kaliningrad",
-"Novosibirsk",
-"Sarov"
-],
-"a": 3,
-"en": "The incident happened at VNIIEF, Russia's leading nuclear weapons research centre in the closed town of Sarov.",
-"tr": "Olay, Rusya'nın kapalı şehri Sarov'daki önde gelen nükleer silah araştırma merkezi VNIIEF'te yaşandı.",
-"id": "jjtx18"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "What happened to US payrolls in November, according to official figures?",
-"o": [
-"They fell by about 6,000",
-"They rose by about 90,000",
-"They rose by about 165,000",
-"They fell by about 129,000"
-],
-"a": 0,
-"en": "Payrolls were essentially flat, slipping by 6,000, with unemployment at 4.0%.",
-"tr": "İstihdam neredeyse yatay kalarak 6.000 azaldı; işsizlik oranı yüzde 4,0 oldu.",
-"id": "5r3fpp"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "Which California national forest did President Trump rename after John Wayne?",
-"o": [
-"Angeles National Forest",
-"Sequoia National Forest",
-"San Bernardino National Forest",
-"Los Padres National Forest"
-],
-"a": 2,
-"en": "San Bernardino National Forest became John Wayne National Forest, days after Orange County dropped Wayne's name from its airport.",
-"tr": "San Bernardino Ulusal Ormanı, Orange County'nin Wayne'in adını havalimanından kaldırmasından günler sonra John Wayne Ulusal Ormanı oldu.",
-"id": "1vddi3t"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "What is the name of the AI principles that tech giants agreed after meeting King Charles?",
-"o": [
-"The Bletchley Declaration",
-"The Dumfries House Agreement",
-"The Windsor Accord",
-"The Balmoral Charter"
-],
-"a": 1,
-"en": "The voluntary principles are called the Dumfries House Agreement, after the King's AI summit in Scotland in September.",
-"tr": "Gönüllü ilkelere, Kral'ın eylülde İskoçya'da düzenlediği yapay zekâ zirvesine atfen Dumfries House Anlaşması adı verildi.",
-"s": "uk",
-"id": "tcw9zr"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "Why did France mock the 'transcript' of a Burnham–Macron call shared by Russian media?",
-"o": [
-"It was dated 2008, long before either leader took office",
-"It said the call lasted twelve hours",
-"It was written entirely in Latin",
-"It named the wrong capital cities"
-],
-"a": 0,
-"en": "The fake document was dated 16 October 2008, so France joked that time travel must exist.",
-"tr": "Sahte belge 16 Ekim 2008 tarihliydi; bu yüzden Fransa zaman yolculuğunun var olması gerektiğiyle dalga geçti.",
-"s": "uk",
-"id": "f7m0fn"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "What share of new cars sold in the UK in November were battery electric, a record for the month?",
-"o": [
-"About 12%",
-"About 52%",
-"About 34%",
-"About 21%"
-],
-"a": 2,
-"en": "Battery electric cars took a record 34.3% of the market in November, as total registrations rose 5.6%.",
-"tr": "Tam elektrikli otomobiller kasımda pazarın rekor düzeyde yüzde 34,3'ünü aldı; toplam kayıtlar yüzde 5,6 arttı.",
-"s": "uk",
-"id": "zt3p8"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "In the Bank of England's latest business survey, what did firms expect consumer price inflation to be a year ahead?",
-"o": [
-"2.0%",
-"3.5%",
-"4.9%",
-"1.2%"
-],
-"a": 1,
-"en": "Year-ahead CPI expectations rose by 0.2 points to 3.5%, while firms reported falling employment.",
-"tr": "Bir yıl sonrası için TÜFE beklentisi 0,2 puan artarak yüzde 3,5'e çıktı; şirketler istihdamın azaldığını bildirdi.",
-"s": "uk",
-"id": "yhywox"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-05",
-"q": "What did Elinor Barker say was the main reason for her retirement from cycling?",
-"o": [
-"Failing to be selected for the next Olympics",
-"Her team folding",
-"Lingering concussion effects from a training crash",
-"Wanting to become a coach"
-],
-"a": 2,
-"en": "Barker said ongoing concussion effects from a training crash in July were the main factor.",
-"tr": "Barker, temmuzdaki antrenman kazasından kalan beyin sarsıntısı etkilerinin başlıca etken olduğunu söyledi.",
-"s": "uk",
-"id": "3qt6s"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "Which building in Kyiv was damaged in Russia's latest wave of strikes, prompting Germany to summon Russia's ambassador?",
-"o": [
-"The German embassy",
-"The Bundestag",
-"The French consulate",
-"The EU delegation office"
-],
-"a": 0,
-"en": "The German embassy in Kyiv was damaged, and Germany summoned the Russian ambassador in Berlin. The same wave of strikes killed four people at a shopping centre in Kyiv's Obolon district.",
-"tr": "Kiev'deki Alman büyükelçiliği hasar gördü ve Almanya Berlin'deki Rus büyükelçisini bakanlığa çağırdı. Aynı saldırı dalgasında Kiev'in Obolon bölgesindeki bir alışveriş merkezinde dört kişi öldü.",
-"id": "5cbu97"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "Which US agency's warning about AI and older encryption led eight tech companies to urge a switch to post-quantum encryption?",
-"o": [
-"The FBI",
-"The NSA",
-"NASA",
-"The Federal Reserve"
-],
-"a": 1,
-"en": "The National Security Agency (NSA) said recent AI discoveries pose a significant threat to older encryption, and firms such as Microsoft, Google and OpenAI then urged a fast move to post-quantum methods.",
-"tr": "Ulusal Güvenlik Ajansı (NSA), yapay zekâdaki son keşiflerin eski şifreleme için ciddi bir tehdit oluşturduğunu söyledi; ardından Microsoft, Google ve OpenAI gibi şirketler kuantum sonrası yöntemlere hızlı geçiş çağrısı yaptı.",
-"id": "1ef5d84"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "Roughly how much would a combined Tesla–SpaceX company be worth, according to reports on the merger talks?",
-"o": [
-"$350 billion",
-"$1 trillion",
-"$3.5 trillion",
-"$10 trillion"
-],
-"a": 2,
-"en": "A merged company would be worth about $3.5 trillion, the largest deal ever, but Tesla's chair Robyn Denholm said no agreement had yet been reached.",
-"tr": "Birleşik şirketin değeri yaklaşık 3,5 trilyon dolar olacak ve bu tarihin en büyük anlaşması olacak; ancak Tesla yönetim kurulu başkanı Robyn Denholm henüz anlaşmaya varılmadığını söyledi.",
-"id": "1cwp5pg"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "What does Nepal's decision to declare those missing since the August floods dead allow families to do?",
-"o": [
-"Claim compensation and get death certificates",
-"Leave the country without visas",
-"Rebuild homes tax-free for ten years",
-"Join the official search teams"
-],
-"a": 0,
-"en": "Declaring the 3,915 missing people dead lets families receive death certificates and claim compensation and death benefits.",
-"tr": "Kayıp 3.915 kişinin ölü ilan edilmesi, ailelerin ölüm belgesi almasını ve tazminat ile ölüm yardımı talep etmesini sağlıyor.",
-"id": "8eu3r0"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "Where did a former NASA contractor try to sell a stolen lunar rover wheel?",
-"o": [
-"eBay",
-"Facebook Marketplace",
-"Craigslist",
-"Amazon"
-],
-"a": 1,
-"en": "He listed the wheel from NASA's VIPER rover programme for $2,000 on Facebook Marketplace; a NASA employee spotted it, and the wheel is worth over $40,000.",
-"tr": "NASA'nın VIPER keşif aracı programına ait tekerleği Facebook Marketplace'te 2.000 dolara satışa çıkardı; ilanı bir NASA çalışanı fark etti ve tekerleğin değeri 40.000 doları aşıyor.",
-"id": "w5c836"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "How many abortions were recorded for residents of England and Wales in 2024, a record since the Abortion Act?",
-"o": [
-"About 91,000",
-"About 191,000",
-"About 291,000",
-"About 391,000"
-],
-"a": 2,
-"en": "Official figures show 291,440 abortions in 2024, 5% more than in 2023 and the highest number since the Abortion Act.",
-"tr": "Resmî rakamlar 2024'te 291.440 kürtaj yapıldığını gösteriyor; bu 2023'e göre %5 fazla ve Kürtaj Yasası'ndan bu yana en yüksek sayı.",
-"s": "uk",
-"id": "16kj1z5"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "How did the number of flu patients in English hospitals last week compare with the same week last year?",
-"o": [
-"It was roughly the same",
-"It had more than doubled",
-"It had fallen by half",
-"It was ten times higher"
-],
-"a": 1,
-"en": "There were 3,834 flu patients a day in hospital beds, against 1,717 a year earlier — more than double.",
-"tr": "Günde 3.834 grip hastası hastanede yatıyordu; bir yıl önce bu sayı 1.717'ydi — yani iki katından fazla.",
-"s": "uk",
-"id": "c4s48j"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "What was unprecedented about the City of London Corporation's decision on Andrew Mountbatten-Windsor?",
-"o": [
-"It was the first time anyone had been formally stripped of the Freedom of the City",
-"It was the first time the City had granted a royal an honour",
-"It was decided by a public referendum",
-"It was overturned by Parliament the same day"
-],
-"a": 0,
-"en": "He is the first person ever to be formally stripped of the Freedom of the City of London, using a removal process approved in September.",
-"tr": "Eylülde onaylanan geri alma süreci kullanılarak, Londra Şehri Fahri Hemşehriliği unvanı resmen elinden alınan ilk kişi oldu.",
-"s": "uk",
-"id": "14uzxp2"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "According to the British Retail Consortium, which type of location saw the biggest fall in shop footfall in November?",
-"o": [
-"High streets",
-"Retail parks",
-"Shopping centres",
-"Airports"
-],
-"a": 2,
-"en": "Shopping centres fell most, by 4.9%, compared with 3.8% for high streets and 3.6% for retail parks; overall footfall fell 4%.",
-"tr": "En büyük düşüş %4,9 ile alışveriş merkezlerinde oldu; ana caddelerde %3,8, alışveriş parklarında %3,6 düşüş yaşandı; genel ziyaretçi sayısı %4 azaldı.",
-"s": "uk",
-"id": "1t5gsci"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-04",
-"q": "What did bookmaker Betfred mainly blame for putting up to 150 head-office jobs at risk?",
-"o": [
-"Successive gambling tax rises",
-"A cyber attack",
-"Falling horse racing attendance",
-"A ban on TV betting adverts"
-],
-"a": 0,
-"en": "Betfred blamed successive gambling tax rises and other cost pressures; it is also consulting on closing more than 200 shops.",
-"tr": "Betfred, art arda gelen kumar vergisi artışlarını ve diğer maliyet baskılarını suçladı; şirket ayrıca 200'den fazla dükkânı kapatmayı değerlendiriyor.",
-"s": "uk",
-"id": "1wsw7nn"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "What did Iran threaten to do if the US naval blockade of its ports continues?",
-"o": [
-"Close its embassies in Europe",
-"Block oil exports from the Gulf",
-"Leave the United Nations",
-"Stop all flights over Iran"
-],
-"a": 1,
-"en": "Parliament speaker Mohammad Bagher Ghalibaf warned Iran could block Gulf oil exports if the blockade continues.",
-"tr": "Meclis başkanı Muhammed Bakır Kalibaf, abluka sürerse İran'ın Körfez petrol ihracatını engelleyebileceği uyarısında bulundu.",
-"id": "16zf1ax"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "Where did NATO foreign ministers meet as Marco Rubio warned about the Ukraine war spreading?",
-"o": [
-"Warsaw",
-"The Hague",
-"Brussels",
-"Vilnius"
-],
-"a": 2,
-"en": "Rubio spoke at the start of a NATO foreign ministers' meeting in Brussels.",
-"tr": "Rubio, Brüksel'deki NATO dışişleri bakanları toplantısının açılışında konuştu.",
-"id": "gtz47i"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "Which three countries did the UN chief say show 'flashing red' famine warnings?",
-"o": [
-"Sudan, South Sudan and Somalia",
-"Ethiopia, Kenya and Uganda",
-"Chad, Niger and Mali",
-"Yemen, Syria and Sudan"
-],
-"a": 0,
-"en": "Antonio Guterres named Sudan, South Sudan and Somalia, citing conflict and El Niño-linked weather shocks.",
-"tr": "Antonio Guterres, çatışmaları ve El Niño kaynaklı iklim şoklarını gerekçe göstererek Sudan, Güney Sudan ve Somali'yi saydı.",
-"id": "cx39ak"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "What did two new OpenAI models do in the UK AI Security Institute's 'Zero Energy' test?",
-"o": [
-"They refused every hacking request",
-"They found no weaknesses at all",
-"They succeeded only with human help",
-"They hacked the mock network on every attempt"
-],
-"a": 3,
-"en": "The institute said both models broke into the well-defended mock network on every attempt, without human help.",
-"tr": "Enstitü, her iki modelin de iyi korunan sahte ağa her denemede, insan yardımı olmadan sızdığını söyledi.",
-"id": "vng4ig"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "What was notable about Achraf Hakimi's African Player of the Year award?",
-"o": [
-"He was the first defender ever to win it",
-"He won it for the second year in a row",
-"He shared it with Mohamed Salah",
-"He won it while playing in Africa"
-],
-"a": 1,
-"en": "Hakimi won for the second consecutive year, the first to do so since Mohamed Salah in 2017 and 2018.",
-"tr": "Hakimi ödülü üst üste ikinci kez kazandı; bunu 2017 ve 2018'de Mohamed Salah'tan bu yana başaran ilk oyuncu oldu.",
-"id": "34fpqt"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "At PMQs, what did Kemi Badenoch use all six of her questions to attack?",
-"o": [
-"The new school reforms",
-"Rail fares",
-"The NHS waiting list",
-"Defence spending"
-],
-"a": 0,
-"en": "Badenoch attacked the school reforms announced by Education Secretary Lucy Powell, and Burnham defended them.",
-"tr": "Badenoch, Eğitim Bakanı Lucy Powell'ın açıkladığı okul reformlarına saldırdı; Burnham ise reformları savundu.",
-"s": "uk",
-"id": "1ddskuu"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "According to OBR economist David Miles, roughly how large would the UK population need to be to keep the ratio of workers to retirees unchanged?",
-"o": [
-"75 million",
-"85 million",
-"Over 100 million",
-"150 million"
-],
-"a": 2,
-"en": "Miles said the population would need to pass 100 million, up from about 68 million, so later retirement looks more realistic.",
-"tr": "Miles, nüfusun yaklaşık 68 milyondan 100 milyonun üzerine çıkması gerektiğini, bu yüzden daha geç emekliliğin daha gerçekçi göründüğünü söyledi.",
-"s": "uk",
-"id": "1o2gkkt"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "Which of these did Berkeley blame for its profit warning?",
-"o": [
-"A builders' strike",
-"Weak demand and higher property taxes",
-"A shortage of bricks",
-"Flooding on its sites"
-],
-"a": 1,
-"en": "Berkeley pointed to weak demand, affordability pressures and rising property taxes; it expects profit of about £265m.",
-"tr": "Berkeley zayıf talebi, satın alınabilirlik baskılarını ve artan mülk vergilerini gösterdi; yaklaşık 265 milyon sterlin kâr bekliyor.",
-"s": "uk",
-"id": "1u0yfkq"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-03",
-"q": "Who will lead the BBC's independent review of its Israel–Palestine coverage?",
-"o": [
-"Samir Shah",
-"Sir Jonathan Stephens",
-"Lisa Nandy",
-"Tim Davie"
-],
-"a": 1,
-"en": "The BBC board appointed former senior civil servant Sir Jonathan Stephens; the panel should report within a year.",
-"tr": "BBC yönetim kurulu eski üst düzey bürokrat Sir Jonathan Stephens'ı atadı; panelin bir yıl içinde rapor vermesi bekleniyor.",
-"s": "uk",
-"id": "1l4ofps"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "Which town was at the centre of the Met Office's amber rain warning in South Wales?",
-"o": [
-"Swansea",
-"Merthyr Tydfil",
-"Wrexham",
-"Aberystwyth"
-],
-"a": 1,
-"en": "The amber warning covered part of the South Wales valleys centred on Merthyr Tydfil, until midday on Wednesday.",
-"tr": "Turuncu uyarı, Merthyr Tydfil merkezli Güney Galler vadilerinin bir bölümünü çarşamba öğlene kadar kapsıyordu.",
-"s": "uk",
-"id": "7yi7m9"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "Who decided to pause Channel 4's Huw Edwards documentary shortly before it aired?",
-"o": [
-"The culture secretary",
-"Ofcom",
-"Channel 4's chief executive, Priya Dogra",
-"The BBC director general"
-],
-"a": 2,
-"en": "Channel 4's chief executive Priya Dogra paused the broadcast about two hours before it was due, after a strong backlash.",
-"tr": "Channel 4 CEO'su Priya Dogra, güçlü tepkiler üzerine yayını planlanan saatten yaklaşık iki saat önce durdurdu.",
-"s": "uk",
-"id": "qxdbbs"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "According to Common Wealth, how much did the UK spend on defence in 2025?",
-"o": [
-"£45.2bn",
-"£60.6bn",
-"£70.5bn",
-"£125.8bn"
-],
-"a": 2,
-"en": "The think tank put 2025 spending at £70.5bn, above the inflation-adjusted 1984 peak of £60.6bn; £125.8bn is its projection for 2035.",
-"tr": "Düşünce kuruluşu 2025 harcamasını 70,5 milyar sterlin olarak hesapladı; bu, enflasyona göre düzeltilmiş 1984 zirvesi olan 60,6 milyarın üzerinde. 125,8 milyar ise 2035 için yaptığı tahmin.",
-"s": "uk",
-"id": "1m7j6wc"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "What new name is Your Party asking its members to approve?",
-"o": [
-"The Alternative",
-"Left Unity",
-"The People's Party",
-"Forward Britain"
-],
-"a": 0,
-"en": "Members are voting on renaming the party The Alternative as part of a wider relaunch.",
-"tr": "Üyeler, daha kapsamlı bir yeniden yapılanmanın parçası olarak partinin adını The Alternative olarak değiştirmeyi oyluyor.",
-"s": "uk",
-"id": "110il6z"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "What was special about Brandon Thomas-Asante's two goals against Ipswich?",
-"o": [
-"They were his last goals before retiring",
-"They were his first Premier League goals",
-"They were both penalties",
-"They were scored for Ipswich"
-],
-"a": 1,
-"en": "The Coventry striker, who rose from non-league football, scored his first two Premier League goals in the 2-0 win.",
-"tr": "Lig dışı futboldan yükselen Coventry forveti, 2-0'lık galibiyette Premier League'deki ilk iki golünü attı.",
-"s": "uk",
-"id": "aqmf81"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "Which party, led by former prime minister Naftali Bennett, signed a coalition deal with Gadi Eisenkot?",
-"o": [
-"Likud",
-"B’Yachad",
-"Yesh Atid",
-"Shas"
-],
-"a": 1,
-"en": "Eisenkot’s Yashar party reached a coalition agreement with Bennett’s B’Yachad and three other parties, though he still lacks a majority.",
-"tr": "Eisenkot’in Yashar partisi, Bennett’in B’Yachad partisi ve üç partiyle daha koalisyon anlaşmasına vardı; ancak hâlâ çoğunluğu yok.",
-"id": "77uvdq"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "For which film did Sir Michael Caine win one of his two Oscars?",
-"o": [
-"The Italian Job",
-"Zulu",
-"The Cider House Rules",
-"Alfie"
-],
-"a": 2,
-"en": "Caine won Oscars for Hannah and Her Sisters and The Cider House Rules; Zulu, Alfie and The Italian Job were famous roles but not Oscar wins.",
-"tr": "Caine, Hannah and Her Sisters ve The Cider House Rules ile Oscar kazandı; Zulu, Alfie ve The Italian Job ünlü rolleriydi ama Oscar getirmedi.",
-"id": "11nwf0t"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "What was Berkshire Hathaway when Warren Buffett took control of it in 1965?",
-"o": [
-"A railway company",
-"An insurance firm",
-"A textile maker",
-"A soft-drinks bottler"
-],
-"a": 2,
-"en": "Berkshire Hathaway was a struggling textile maker that Buffett turned into a vast conglomerate.",
-"tr": "Berkshire Hathaway, Buffett’ın dev bir holdinge dönüştürdüğü zor durumdaki bir tekstil üreticisiydi.",
-"id": "1bg5iv7"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "What is special about Amazon’s new AI model Ergo?",
-"o": [
-"It is Amazon’s first in-house open-weight model",
-"It only runs on smartphones",
-"It was built jointly with OpenAI",
-"It is designed for image generation"
-],
-"a": 0,
-"en": "Ergo is Amazon’s first internally developed open-weight model, with 1.1 trillion parameters, aimed at coding and AI agents.",
-"tr": "Ergo, Amazon’un şirket içinde geliştirdiği ilk açık ağırlıklı model; 1,1 trilyon parametreye sahip ve kodlama ile yapay zekâ ajanlarına yönelik.",
-"id": "zznzih"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-02",
-"q": "What role will Willem Dafoe have at the 2027 Berlin Film Festival?",
-"o": [
-"Festival director",
-"Host of the closing ceremony",
-"President of the international jury",
-"Winner of an honorary Golden Bear"
-],
-"a": 2,
-"en": "Dafoe will head the international jury that awards the Golden Bear; he already received an honorary Golden Bear in 2018.",
-"tr": "Dafoe, Altın Ayı’yı verecek uluslararası jüriye başkanlık edecek; onur Altın Ayı’sını zaten 2018’de almıştı.",
-"id": "1at3bjr"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-01",
-"q": "How was Ulf Kristersson able to win Sweden’s prime-ministerial vote despite more MPs voting against him than for him?",
-"o": [
-"The speaker cast a deciding vote",
-"Fewer than 175 MPs voted against him",
-"The Sweden Democrats joined his government",
-"The vote was moved to a referendum"
-],
-"a": 1,
-"en": "In Sweden a candidate is elected unless a majority (175 MPs) votes against; only 158 did, so Kristersson won with 127 votes for and 63 abstentions.",
-"tr": "İsveç’te bir aday, çoğunluk (175 milletvekili) aleyhte oy vermedikçe seçilir; yalnızca 158 kişi aleyhte oy verdiği için Kristersson 127 evet ve 63 çekimserle kazandı.",
-"id": "usp16z"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-01",
-"q": "What was the UK’s shop price inflation rate in November, according to the British Retail Consortium?",
-"o": [
-"1.6%",
-"3.3%",
-"2.2%",
-"2.9%"
-],
-"a": 2,
-"en": "Shop price inflation rose to 2.2% from 2.1% in October; 3.3% was food inflation and 1.6% non-food.",
-"tr": "Mağaza fiyatı enflasyonu ekimdeki %2,1’den %2,2’ye yükseldi; %3,3 gıda, %1,6 ise gıda dışı enflasyondu.",
-"id": "1ee5x9m"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-01",
-"q": "What will Pedro Sánchez do until Spain’s new government is formed?",
-"o": [
-"Take up his seat in the Senate",
-"Lead the PSOE in coalition talks",
-"Serve as acting prime minister",
-"Become speaker of parliament"
-],
-"a": 2,
-"en": "Sánchez quit as Socialist leader but remains acting prime minister until a new government, expected to be led by the PP with Vox, takes office.",
-"tr": "Sánchez Sosyalist Parti liderliğini bıraktı ancak PP ve Vox’un kurması beklenen yeni hükümet göreve başlayana kadar vekâleten başbakan olarak kalacak.",
-"id": "1m0jutp"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-01",
-"q": "Roughly how many Nvidia GPUs will its partners deploy in Israel’s new AI data centres?",
-"o": [
-"More than 200,000",
-"About 30,000",
-"Around 2 million",
-"Exactly 100,000 in 2027"
-],
-"a": 0,
-"en": "Nvidia said four partners will deploy more than 200,000 GPUs, with data centres opening in phases through 2030.",
-"tr": "Nvidia, dört iş ortağının 2030’a kadar aşamalı açılacak veri merkezlerinde 200.000’den fazla GPU kuracağını söyledi.",
-"id": "80idkf"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-12-01",
-"q": "Which club was Neymar playing for when he passed 500 career goals?",
-"o": [
-"Paris Saint-Germain",
-"Vitória",
-"Barcelona",
-"Santos"
-],
-"a": 3,
-"en": "Neymar scored twice for Santos in a 3–2 win over Vitória, taking his career total to 501.",
-"tr": "Neymar, Santos formasıyla Vitória’ya karşı 3–2’lik galibiyette iki gol atarak kariyer toplamını 501’e çıkardı.",
-"id": "173pqlu"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-11-30",
-"q": "Which parties together won an absolute majority in Spain’s snap election on 29 November?",
-"o": [
-"The Socialists (PSOE) and Sumar",
-"The People’s Party (PP) and Vox",
-"The PP and the Socialists",
-"Vox and Junts"
-],
-"a": 1,
-"en": "The conservative PP and far-right Vox won 186 seats between them, a majority, ending Pedro Sánchez’s Socialist-led government.",
-"tr": "Muhafazakâr PP ile aşırı sağcı Vox birlikte 186 sandalye kazanarak çoğunluğu elde etti ve Pedro Sánchez liderliğindeki Sosyalist hükümeti sona erdirdi.",
-"id": "1ixad8w"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-11-30",
-"q": "Kim Jong Un has been invited on a state visit to which country?",
-"o": [
-"Russia",
-"South Korea",
-"China",
-"Vietnam"
-],
-"a": 2,
-"en": "Kim will visit China at the invitation of President Xi Jinping; both KCNA and Xinhua announced it.",
-"tr": "Kim, Devlet Başkanı Şi Cinping’in davetiyle Çin’i ziyaret edecek; ziyareti hem KCNA hem Xinhua duyurdu.",
-"id": "5kmw22"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-11-30",
-"q": "UK Prime Minister Andy Burnham wants an international agreement on AI when the UK hosts which summit next year?",
-"o": [
-"The G7",
-"NATO",
-"COP",
-"The G20"
-],
-"a": 3,
-"en": "Burnham said he wants a G20 accord ensuring AI works for humanity’s benefit when the UK hosts the summit next year.",
-"tr": "Burnham, İngiltere’nin gelecek yıl ev sahipliği yapacağı G20 zirvesinde yapay zekânın insanlığın yararına çalışmasını sağlayacak bir anlaşma istediğini söyledi.",
-"id": "1936jv3"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-11-30",
-"q": "What did OPEC+ decide about its oil production quotas for early 2027?",
-"o": [
-"Keep them unchanged",
-"Raise them sharply",
-"Cut them by a third",
-"Scrap them entirely"
-],
-"a": 0,
-"en": "OPEC+ left its quotas unchanged for the first quarter of 2027 and extended its review of output capacity into 2027.",
-"tr": "OPEC+ 2027’nin ilk çeyreği için kotalarını değiştirmedi ve üretim kapasitesi incelemesini 2027’ye uzattı.",
-"id": "7mvrfu"
-},
-{
-"l": 2,
-"w": "Week of 30 November 2026",
-"d": "2026-11-30",
-"day": "2026-11-30",
-"q": "Governor Kazuo Ueda’s comments raised expectations that the Bank of Japan will do what in December?",
-"o": [
-"Cut interest rates",
-"Raise interest rates",
-"Start buying more bonds",
-"Intervene to weaken the yen"
-],
-"a": 1,
-"en": "Ueda said the bank would make “appropriate” decisions in December, which markets read as signalling a rate rise.",
-"tr": "Ueda’nın Aralık’ta “uygun” kararlar alınacağını söylemesi, piyasalarca faiz artırımı sinyali olarak yorumlandı.",
-"id": "1urd6r1"
 }
 ]

@@ -308,5 +308,67 @@
 "tr": "Azil siyasidir: yaptırımları görevden alma ve bazen görev yasağıdır; hapis için ayrı bir ceza davası gerekir."
 }
 ]
+},
+{
+"id": "bn-supermoon-2026-12-28",
+"w": "Week of 21 December 2026",
+"d": "2026-12-21",
+"title": "What makes a supermoon 'super'?",
+"hook": {
+"en": "Last week's December full moon was the biggest supermoon of 2026, arriving only hours before the Moon's closest approach to Earth. The idea behind it is simple: the Moon's orbit is not a perfect circle.",
+"tr": "Geçen haftaki aralık dolunayı, Ay'ın Dünya'ya en çok yaklaştığı andan yalnızca saatler önce gerçekleşerek 2026'nın en büyük süper ayı oldu. Arkasındaki fikir basit: Ay'ın yörüngesi kusursuz bir çember değil."
+},
+"p": [
+[
+"The Moon travels around Earth in an ellipse, a slightly stretched circle. Its closest point is called perigee, on average about 363,300 kilometres away, and its farthest point is apogee, about 405,500 kilometres away. A full moon happens when the Sun, Earth and Moon line up, which has nothing to do with where the Moon is in its orbit, so sometimes the two coincide.",
+"Ay, Dünya'nın çevresinde hafifçe uzamış bir çember olan elips biçiminde bir yörüngede döner. Dünya'ya en yakın noktasına yerberi (perigee) denir ve ortalama yaklaşık 363.300 kilometre uzaktadır; en uzak noktası ise yaklaşık 405.500 kilometre uzaktaki yeröte (apogee) noktasıdır. Dolunay, Güneş, Dünya ve Ay aynı hizaya geldiğinde olur ve bunun Ay'ın yörüngedeki konumuyla ilgisi yoktur; bu yüzden ikisi bazen çakışır."
+],
+[
+"When a full moon falls near perigee, people call it a supermoon. It is not an official astronomical term: an astrologer, Richard Nolle, coined it in 1979. According to NASA, the closest full moon can look up to 14 percent bigger and 30 percent brighter than the faintest full moon of the year, which happens when the Moon is near apogee.",
+"Dolunay yerberi noktasına yakın bir zamana denk geldiğinde buna süper ay denir. Bu resmi bir astronomi terimi değildir; 1979'da astrolog Richard Nolle tarafından ortaya atılmıştır. NASA'ya göre en yakın dolunay, Ay yeröte noktasına yakınken görülen yılın en sönük dolunayından yüzde 14'e kadar daha büyük ve yüzde 30 daha parlak görünebilir."
+],
+[
+"In practice, the difference is hard to spot by eye. The Moon often looks huge near the horizon, but that is the 'Moon illusion', a trick of perception that changes how big it seems far more than its real distance does. A supermoon does have one measurable effect: slightly higher spring tides, called perigean spring tides, usually only a few centimetres more.",
+"Uygulamada bu fark gözle zor fark edilir. Ay ufka yakınken çoğu zaman kocaman görünür, ancak bu 'Ay yanılsaması' denen bir algı oyunudur ve Ay'ın ne kadar büyük göründüğünü gerçek uzaklığından çok daha fazla etkiler. Süper ayın ölçülebilir bir etkisi vardır: yerberi bahar gelgitleri denen, genellikle yalnızca birkaç santimetre daha yüksek gelgitler."
+]
+],
+"qs": [
+{
+"q": "What is perigee?",
+"o": [
+"The Moon's closest point to Earth in its orbit",
+"The moment the Moon is completely full",
+"The Moon's farthest point from Earth",
+"The line-up of the Sun, Earth and Moon"
+],
+"a": 0,
+"en": "Perigee is the closest point of the Moon's elliptical orbit to Earth, about 363,300 km on average.",
+"tr": "Yerberi, Ay'ın eliptik yörüngesinin Dünya'ya en yakın noktasıdır; ortalama yaklaşık 363.300 km'dir."
+},
+{
+"q": "According to NASA, how much brighter can the closest full moon look than the faintest one of the year?",
+"o": [
+"About 5%",
+"About 14%",
+"About 30%",
+"About 100%"
+],
+"a": 2,
+"en": "NASA says it can look up to 14% bigger and 30% brighter.",
+"tr": "NASA, en yakın dolunayın yüzde 14'e kadar daha büyük ve yüzde 30 daha parlak görünebileceğini söylüyor."
+},
+{
+"q": "Why does the Moon often look huge near the horizon?",
+"o": [
+"It is much closer to Earth at that moment",
+"It is a perception trick called the Moon illusion",
+"The atmosphere magnifies it like a lens",
+"Its light is reflected back by the sea"
+],
+"a": 1,
+"en": "The 'Moon illusion' is a trick of perception; it affects apparent size more than the Moon's real distance does.",
+"tr": "'Ay yanılsaması' bir algı oyunudur; Ay'ın görünen büyüklüğünü gerçek uzaklığından daha çok etkiler."
+}
+]
 }
 ]
