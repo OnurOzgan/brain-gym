@@ -3,6 +3,164 @@
 "l": 2,
 "w": "Week of 28 December 2026",
 "d": "2026-12-28",
+"day": "2026-12-29",
+"q": "What happened when Sheikh Hasina tried to return to Bangladesh from India?",
+"o": [
+"She was arrested at Dhaka airport",
+"She crossed the border and held a rally",
+"She was refused entry at the border crossing",
+"She was flown to the UK instead"
+],
+"a": 2,
+"en": "Hasina was refused entry at the Petrapole–Benapole crossing, and at least seven people died in clashes.",
+"tr": "Hasina'nın Petrapole–Benapole sınır kapısından girişine izin verilmedi ve çatışmalarda en az yedi kişi öldü.",
+"id": "1h0tngu"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "How did Vladimir Putin explain the Russian missile that entered Finnish airspace?",
+"o": [
+"As a deliberate warning to NATO",
+"As a Ukrainian missile, not a Russian one",
+"As part of a training exercise agreed with Finland",
+"As a technical malfunction"
+],
+"a": 3,
+"en": "Putin told President Stubb the incursion was unintentional and caused by a technical malfunction.",
+"tr": "Putin, Cumhurbaşkanı Stubb'a girişin kasıtsız olduğunu ve teknik bir arızadan kaynaklandığını söyledi.",
+"id": "1nsu2k0"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "What did astronauts Joshua Kutryk and Anil Menon replace during their spacewalk?",
+"o": [
+"A solar panel",
+"A docking port",
+"A failed cooling pump",
+"A communications antenna"
+],
+"a": 2,
+"en": "They removed a failed cooling pump from the space station and installed a spare.",
+"tr": "Uzay istasyonundaki arızalı bir soğutma pompasını söküp yerine yedeğini taktılar.",
+"id": "1621q6c"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "In which year did the Paris department store BHV, which has now closed for good, first open?",
+"o": [
+"1789",
+"1856",
+"1907",
+"1968"
+],
+"a": 1,
+"en": "The BHV opened in 1856 and closed after 170 years.",
+"tr": "BHV 1856'da açılmıştı ve 170 yıl sonra kapandı.",
+"id": "1pggkkd"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "What did the UK government say in response to the US strike on Cuba?",
+"o": [
+"It was concerned and stressed upholding international law",
+"It fully supported the strike",
+"It expelled the US ambassador",
+"It said it had helped plan the strike"
+],
+"a": 0,
+"en": "The government said it was concerned and that it was vital to uphold international law and avoid escalation.",
+"tr": "Hükümet endişe duyduğunu, uluslararası hukuka uyulmasının ve tırmanmadan kaçınılmasının hayati olduğunu söyledi.",
+"s": "uk",
+"id": "1c1vz1f"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "Roughly how many jobs are at risk as Poundstretcher nears administration?",
+"o": [
+"About 300",
+"About 3,000",
+"About 11,000",
+"About 30,000"
+],
+"a": 1,
+"en": "About 3,000 jobs and 300 shops are at risk.",
+"tr": "Yaklaşık 3.000 iş ve 300 mağaza risk altında.",
+"s": "uk",
+"id": "1vtt2al"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "What new service have the Liberal Democrats called for to tackle the lack of NHS dentists?",
+"o": [
+"Free dental care for all adults",
+"Dentists in every pharmacy",
+"Online video dental check-ups",
+"A walk-in 'dental A&E' in every area"
+],
+"a": 3,
+"en": "The Lib Dems want a walk-in emergency dental service in every area.",
+"tr": "Liberal Demokratlar her bölgede randevusuz başvurulabilen bir acil diş hizmeti istiyor.",
+"s": "uk",
+"id": "1e1zjep"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "Why has the deal to end Birmingham's bin strike not yet taken effect?",
+"o": [
+"It is on hold while outside auditors examine it",
+"Unite members voted it down",
+"The council ran out of money to pay it",
+"The government blocked it in court"
+],
+"a": 0,
+"en": "Unite and the council agreed a deal earlier this year, but it is waiting for outside auditors to examine it.",
+"tr": "Unite ile belediye bu yıl bir anlaşmaya vardı, ancak anlaşma dış denetçilerin incelemesini bekliyor.",
+"s": "uk",
+"id": "upcsl4"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-29",
+"q": "How much did the first edition of The Hobbit donated to an Oxfam shop sell for?",
+"o": [
+"£520",
+"£900",
+"£5,200",
+"£52,000"
+],
+"a": 2,
+"en": "The 1942 first edition sold at Bonhams for £5,200.",
+"tr": "1942 tarihli ilk baskı Bonhams'ta 5.200 sterline satıldı.",
+"s": "uk",
+"id": "111pf0l"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
 "day": "2026-12-28",
 "q": "What share of the vote did Radomir Saicic win in Serbia's presidential election, according to preliminary official results?",
 "o": [
