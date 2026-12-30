@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 28 December 2026",
 "d": "2026-12-28",
+"day": "2026-12-30",
+"q": "What did the UN Security Council do at its emergency meeting on the US strike on Cuba?",
+"o": [
+"It passed a resolution condemning the strike",
+"It ended without taking any action",
+"It voted to send peacekeepers to Cuba",
+"It suspended the US from the council"
+],
+"a": 1,
+"en": "The meeting ended with no action; the US, as a permanent member, holds a veto.",
+"tr": "Toplantı hiçbir karar alınmadan sona erdi; ABD daimi üye olarak veto hakkına sahip.",
+"id": "zl5kjl"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "Roughly how many missiles did Zelensky say Russia had ready for an attack before the New Year ceasefire?",
+"o": [
+"About 20",
+"About 200",
+"About 70",
+"About 700"
+],
+"a": 2,
+"en": "Citing Ukrainian intelligence, Zelensky said Russia had about 70 missiles ready.",
+"tr": "Zelenski, Ukrayna istihbaratına dayanarak Rusya'nın yaklaşık 70 füzeyi hazır tuttuğunu söyledi.",
+"id": "1sn3hvh"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "How much cryptocurrency does South Korea's spy agency say North Korea stole in 2026?",
+"o": [
+"About $1.5bn",
+"About $7bn",
+"About $700m",
+"About $70bn"
+],
+"a": 1,
+"en": "The NIS says a record $7bn was stolen, including about $6.3bn from Binance.",
+"tr": "Güney Kore istihbaratı, Binance'tan çalınan yaklaşık 6,3 milyar dolar dahil rekor 7 milyar dolar çalındığını söylüyor.",
+"id": "vqasbj"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "What is SpaceX's proposed network of 605 satellites designed for?",
+"o": [
+"Broadband internet over Antarctica",
+"Tracking space debris around Earth",
+"Communications relay around the Moon",
+"Weather forecasting over oceans"
+],
+"a": 2,
+"en": "SpaceX applied to the FCC for a lunar relay network, with 288 satellites orbiting the Moon.",
+"tr": "SpaceX, 288'i Ay yörüngesinde olacak bir Ay iletişim aktarma ağı için FCC'ye başvurdu.",
+"id": "xzuo3f"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "What kind of animal is Max, the newest member of Pope Leo XIV's household?",
+"o": [
+"A chow chow puppy",
+"An Arabian horse",
+"A white cat",
+"A parrot"
+],
+"a": 0,
+"en": "Max is a white chow chow puppy given as an anonymous gift; staff care for him.",
+"tr": "Max, anonim bir hediye olarak verilen beyaz bir chow chow yavrusu; ona personel bakıyor.",
+"id": "8spbyc"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "By roughly how much did small boat arrivals to the UK fall in 2026 compared with 2025?",
+"o": [
+"About 10%",
+"About 25%",
+"About 38%",
+"About 60%"
+],
+"a": 2,
+"en": "Arrivals fell 38%, from 41,472 in 2025 to 25,636 by 28 December 2026 — a six-year low.",
+"tr": "Gelişler %38 düşerek 2025'teki 41.472'den 28 Aralık 2026'ya kadar 25.636'ya indi; bu altı yılın en düşük seviyesi.",
+"s": "uk",
+"id": "m3kvzn"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "According to the Royal College of Emergency Medicine, how many fewer beds did the NHS in England have going into this winter?",
+"o": [
+"About 100",
+"About 1,000",
+"About 5,000",
+"About 10,000"
+],
+"a": 1,
+"en": "Its president said the NHS in England entered winter with 1,000 fewer beds than last year.",
+"tr": "Başkan, İngiltere'deki NHS'in kışa geçen yıldan 1.000 daha az yatakla girdiğini söyledi.",
+"s": "uk",
+"id": "ulrfol"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "What has the Financial Conduct Authority warned people not to share with AI agents?",
+"o": [
+"Their medical records",
+"Their banking passwords and login details",
+"Their home address",
+"Their social media photos"
+],
+"a": 1,
+"en": "The FCA warned against giving AI agents banking passwords or logins; HSBC has banned such access.",
+"tr": "FCA, yapay zekâ ajanlarına banka şifrelerinin veya giriş bilgilerinin verilmemesi uyarısında bulundu; HSBC böyle erişimi yasakladı.",
+"s": "uk",
+"id": "1sqskgh"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "Which part of the UK is covered by the Met Office's yellow snow and ice warning before New Year's Eve?",
+"o": [
+"Most of Scotland",
+"South-west England",
+"Northern Ireland",
+"London and the South East"
+],
+"a": 0,
+"en": "The warning covers most of Scotland, from Glasgow to the north coast.",
+"tr": "Uyarı, Glasgow'dan kuzey kıyısına kadar İskoçya'nın büyük bölümünü kapsıyor.",
+"s": "uk",
+"id": "urvqgk"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-30",
+"q": "Roughly how many torch-carriers took part in Edinburgh's Hogmanay Torchlit Procession?",
+"o": [
+"About 1,500",
+"About 5,000",
+"About 15,000",
+"About 50,000"
+],
+"a": 2,
+"en": "About 15,000 people carried torches from the Meadows to Castle Terrace.",
+"tr": "Yaklaşık 15.000 kişi Meadows'tan Castle Terrace'a meşale taşıdı.",
+"s": "uk",
+"id": "o6ic7x"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
 "day": "2026-12-29",
 "q": "What happened when Sheikh Hasina tried to return to Bangladesh from India?",
 "o": [
