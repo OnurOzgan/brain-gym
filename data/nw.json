@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 28 December 2026",
 "d": "2026-12-28",
+"day": "2026-12-31",
+"q": "What did Pope Leo XIV call for after the US strikes on Cuba?",
+"o": [
+"A UN peacekeeping force for Cuba",
+"Urgent dialogue between the US and Cuba",
+"New sanctions on Cuba",
+"A papal visit to Washington"
+],
+"a": 1,
+"en": "The pope called for urgent US–Cuba dialogue, putting the welfare of the Cuban people first and respecting Cuba's sovereignty.",
+"tr": "Papa, Küba halkının refahını ön planda tutarak ve Küba'nın egemenliğine saygı göstererek ABD ile Küba arasında acil diyalog çağrısı yaptı.",
+"id": "2pi1i"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "By which year does the Pentagon report say China wants to be able to win a war over Taiwan?",
+"o": [
+"2030",
+"2035",
+"2027",
+"2049"
+],
+"a": 2,
+"en": "The report says Beijing aims to have that capability by 2027, even if the US intervenes.",
+"tr": "Rapor, Pekin'in ABD müdahale etse bile bu kapasiteye 2027'ye kadar ulaşmayı hedeflediğini söylüyor.",
+"id": "1lm7ywz"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "What do the minutes of the Fed's December meeting suggest?",
+"o": [
+"Interest rates will be cut in early 2027",
+"Almost all officials expect further rate rises",
+"The Fed will stop meeting until mid-2027",
+"Rates will stay frozen for two years"
+],
+"a": 1,
+"en": "Almost all officials judged that further rate increases would likely be appropriate; a couple even backed a bigger half-point move.",
+"tr": "Yetkililerin neredeyse tamamı yeni faiz artışlarının uygun olacağını düşündü; birkaçı daha büyük, yarım puanlık bir artışı bile destekledi.",
+"id": "1aciti5"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "Why did Kering boss Luca de Meo apologise?",
+"o": [
+"For closing Gucci shops in Italy",
+"For a leaked remark that big-spending clients were milked 'like cows'",
+"For a data breach affecting customers",
+"For cutting thousands of Gucci jobs"
+],
+"a": 1,
+"en": "A leaked video showed him telling Gucci staff that top clients had been milked 'like cows'; he said his remarks went too far.",
+"tr": "Sızdırılan bir video, Gucci çalışanlarına en iyi müşterilerin 'inek gibi sağıldığını' söylediğini gösterdi; sözlerinin aşırıya kaçtığını söyledi.",
+"id": "1fgqoel"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "Where will NASA's ADAPT balloon experiment fly?",
+"o": [
+"Over the Sahara",
+"Over the Arctic Ocean",
+"Over Antarctica",
+"Over the Pacific Ocean"
+],
+"a": 2,
+"en": "ADAPT is part of NASA's Antarctic long-duration balloon campaign and will fly high above Antarctica.",
+"tr": "ADAPT, NASA'nın Antarktika uzun süreli balon kampanyasının bir parçası ve Antarktika'nın çok yukarılarında uçacak.",
+"id": "pilpgi"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "What did Defence Secretary Wes Streeting call for after reports of a Russian nuclear-capable satellite?",
+"o": [
+"Shooting the satellite down",
+"A 'cool, calm, level-headed' approach",
+"Leaving NATO's space programme",
+"Expelling Russian diplomats"
+],
+"a": 1,
+"en": "Streeting said deterring nuclear weapons in space is a priority but urged a cool, calm, level-headed response.",
+"tr": "Streeting, uzayda nükleer silahları caydırmanın öncelik olduğunu söyledi ancak soğukkanlı, sakin ve aklıbaşında bir tepki çağrısında bulundu.",
+"s": "uk",
+"id": "oz2qh3"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "How much does Nationwide expect UK house prices to rise in 2027?",
+"o": [
+"About 1%",
+"About 5%",
+"About 10%",
+"They expect a 5% fall"
+],
+"a": 0,
+"en": "Nationwide's chief economist Robert Gardner expects a modest 1% rise in 2027 after growth stalled this year.",
+"tr": "Nationwide baş ekonomisti Robert Gardner, bu yıl durma noktasına gelen artışın ardından 2027'de mütevazı bir yüzde 1 artış bekliyor.",
+"s": "uk",
+"id": "1vijap0"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "According to NHS England, how much higher are heart attack and cardiac arrest admissions on 30–31 December than on an average day?",
+"o": [
+"About 5%",
+"About 19%",
+"About 50%",
+"About 100%"
+],
+"a": 1,
+"en": "NHS England data from the past two years show admissions about 19% higher on those two days.",
+"tr": "NHS England'ın son iki yıla ait verileri, bu iki günde yatışların yaklaşık yüzde 19 daha yüksek olduğunu gösteriyor.",
+"s": "uk",
+"id": "7un54b"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "What name has France's weather service given the system bringing snow and wind on New Year's Day?",
+"o": [
+"Storm Eric",
+"Storm Bert",
+"Storm Clara",
+"Storm Darragh"
+],
+"a": 0,
+"en": "Météo-France named the system Storm Eric; the Met Office has a yellow snow warning for Wales and southern and central England.",
+"tr": "Météo-France sisteme Eric Fırtınası adını verdi; Met Office Galler ile güney ve orta İngiltere için sarı kar uyarısı yayımladı.",
+"s": "uk",
+"id": "9pkrot"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2026-12-31",
+"q": "Which animator was knighted in the 2027 New Year Honours?",
+"o": [
+"Hayao Miyazaki",
+"Nick Park",
+"Peter Lord",
+"Richard Williams"
+],
+"a": 1,
+"en": "Nick Park, creator of Wallace and Gromit, was knighted; Lando Norris and Shirley Ballas received MBEs.",
+"tr": "Wallace ve Gromit'in yaratıcısı Nick Park şövalye unvanı aldı; Lando Norris ve Shirley Ballas MBE nişanı aldı.",
+"s": "uk",
+"id": "1vt800q"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
 "day": "2026-12-30",
 "q": "What did the UN Security Council do at its emergency meeting on the US strike on Cuba?",
 "o": [
