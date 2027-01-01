@@ -3,6 +3,181 @@
 "l": 2,
 "w": "Week of 28 December 2026",
 "d": "2026-12-28",
+"day": "2027-01-01",
+"q": "What tariff has Donald Trump ordered on Canadian passenger vehicles and auto parts?",
+"o": [
+"15%",
+"25%",
+"35%",
+"50%"
+],
+"a": 2,
+"en": "An executive order signed on 31 December raises the tariff on Canadian cars and car parts to 35%, up from 25%.",
+"tr": "31 Aralık'ta imzalanan kararname, Kanada otomobilleri ve parçalarına uygulanan vergiyi %25'ten %35'e çıkarıyor.",
+"id": "1gilo4t"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "In which valley did an avalanche bury homes in the village of G G Sheikh?",
+"o": [
+"Gurez",
+"Ladakh",
+"Kullu",
+"Spiti"
+],
+"a": 0,
+"en": "The avalanche hit G G Sheikh in the Gurez valley of north Kashmir, with at least 60 people feared trapped.",
+"tr": "Çığ, Kuzey Keşmir'in Gurez vadisindeki G G Sheikh köyünü vurdu; en az 60 kişinin mahsur kaldığından korkuluyor.",
+"id": "1o75uqe"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "How many people died in the Leverkusen apartment building collapse?",
+"o": [
+"Three",
+"Five",
+"Eight",
+"Sixteen"
+],
+"a": 2,
+"en": "Eight people died when the four-storey building collapsed after an explosion on 28 December.",
+"tr": "Dört katlı bina 28 Aralık'taki patlamanın ardından çöktü ve sekiz kişi hayatını kaybetti.",
+"id": "mqs8am"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "Where was the tanker MT Al Faya heading when it was struck by a projectile?",
+"o": [
+"Basra",
+"Fujairah",
+"Mumbai",
+"Karachi"
+],
+"a": 1,
+"en": "The Liberia-flagged tanker was on its way to Fujairah when it was hit near the Strait of Hormuz.",
+"tr": "Liberya bayraklı tanker, Hürmüz Boğazı yakınında vurulduğunda Fujairah'a gidiyordu.",
+"id": "1x1zrb"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "How long was Hong Kong's record New Year's Eve fireworks show planned to last?",
+"o": [
+"5 minutes",
+"10 minutes",
+"15 minutes",
+"30 minutes"
+],
+"a": 2,
+"en": "The show over Victoria Harbour was planned to last 15 minutes, with more than 50,000 fireworks from 23 vessels.",
+"tr": "Victoria Limanı üzerindeki gösterinin 23 tekneden atılan 50.000'den fazla havai fişekle 15 dakika sürmesi planlanmıştı.",
+"id": "57yd2x"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "From 1 January 2027, how long must an employee work before they can claim ordinary unfair dismissal?",
+"o": [
+"One month",
+"Six months",
+"One year",
+"Two years"
+],
+"a": 1,
+"en": "The Employment Rights Act 2025 cuts the qualifying period from two years to six months from 1 January 2027.",
+"tr": "2025 İstihdam Hakları Yasası, 1 Ocak 2027'den itibaren hak kazanma süresini iki yıldan altı aya indiriyor.",
+"s": "uk",
+"id": "1h8gc5x"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "About how many flu patients were in English hospital beds each day last week?",
+"o": [
+"About 2,100",
+"About 4,700",
+"About 7,900",
+"About 12,000"
+],
+"a": 1,
+"en": "An average of 4,711 flu patients a day were in hospital, down from 5,324 the week before.",
+"tr": "Hastanelerde günde ortalama 4.711 grip hastası vardı; önceki hafta bu sayı 5.324'tü.",
+"s": "uk",
+"id": "4ue59p"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "Which city will host the G20 summit that Andy Burnham convenes in autumn 2027?",
+"o": [
+"London",
+"Edinburgh",
+"Birmingham",
+"Manchester"
+],
+"a": 3,
+"en": "Burnham will bring world leaders to Manchester for the G20 summit, hoping to agree safeguards for AI.",
+"tr": "Burnham, yapay zekâ için güvenceler üzerinde uzlaşı umuduyla dünya liderlerini G20 zirvesi için Manchester'da bir araya getirecek.",
+"s": "uk",
+"id": "1haqev9"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "Where will the new French police unit targeting 'taxi boats' be based?",
+"o": [
+"Calais",
+"Dunkirk",
+"Normandy",
+"Brittany"
+],
+"a": 2,
+"en": "The unit is based in Normandy because officials fear smugglers are moving west from Calais and Dunkirk.",
+"tr": "Birim Normandiya'da konuşlu; çünkü yetkililer kaçakçıların Calais ve Dunkirk'ten batıya kaydığından endişe ediyor.",
+"s": "uk",
+"id": "1u71crn"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
+"day": "2027-01-01",
+"q": "What milestone did the FTSE 100 reach for the first time in 2026?",
+"o": [
+"9,000 points",
+"10,000 points",
+"11,000 points",
+"12,000 points"
+],
+"a": 2,
+"en": "The index of London's biggest listed companies passed 11,000 points for the first time in its history.",
+"tr": "Londra'nın en büyük şirketlerinden oluşan endeks tarihinde ilk kez 11.000 puanı aştı.",
+"s": "uk",
+"id": "4a3t27"
+},
+{
+"l": 2,
+"w": "Week of 28 December 2026",
+"d": "2026-12-28",
 "day": "2026-12-31",
 "q": "What did Pope Leo XIV call for after the US strikes on Cuba?",
 "o": [
