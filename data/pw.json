@@ -61,7 +61,7 @@
 "o": [
 "The questions with the lowest scores",
 "The items most strongly linked to an outcome",
-"The items that changed most since last year",
+"The items that changed the most since last year",
 "The items with the widest spread of answers"
 ],
 "a": 1,
@@ -173,7 +173,7 @@
 "o": [
 "Motivators that build lasting satisfaction",
 "Hygiene factors that prevent dissatisfaction",
-"Intrinsic rewards linked to the work itself",
+"Intrinsic rewards that are linked to the work itself",
 "Growth factors that drive high performance"
 ],
 "a": 1,
@@ -427,7 +427,7 @@
 "Share the result with HR leadership as an early red flag",
 "Talk with the manager about what changed, before concluding",
 "Re-run the survey for that team next month to confirm it",
-"Compare the team with the company average and set a target"
+"Compare the team with the company average and set a new target"
 ],
 "a": 1,
 "en": "With n = 5, one or two people moving changes the score a lot, so treat it as a signal, not a verdict. Start with a conversation about context (new joiners, workload, a re-org) and then agree a small action with the team.",
@@ -576,10 +576,10 @@
 "o": [
 "Ignore it, because one comment is not data",
 "Treat it as a signal and look for related evidence",
-"Remove it so the team’s results are not distorted",
+"Remove it so the team’s overall results are not distorted",
 "Ask the manager to find out who wrote it"
 ],
-"a": 2,
+"a": 1,
 "en": "High scores can sometimes reflect fear rather than satisfaction. One comment isn’t proof, but check speak-up and psychological safety items and other signals before deciding.",
 "tr": "Yüksek skorlar bazen memnuniyetten değil korkudan kaynaklanabilir. Tek yorum kanıt değildir ama karar vermeden önce söz alma ve psikolojik güvenlik maddelerine ve diğer sinyallere bak.",
 "id": "2rtmcr"
@@ -979,12 +979,12 @@
 "c": "Engagement in a division is 71%. The company is 68% and the external benchmark is 74%.",
 "q": "How would you best summarise the division?",
 "o": [
-"Excellent — clearly ahead of the company",
+"Excellent — clearly ahead of the whole company",
 "Above the company but below the benchmark",
 "Poor — clearly behind the benchmark",
 "Exactly in line with the company"
 ],
-"a": 2,
+"a": 1,
 "en": "Give both comparisons so leaders see the full picture: ahead internally, with room to grow against the market. Choosing only one comparison can make the story too rosy or too harsh.",
 "tr": "Liderlerin tam tabloyu görmesi için iki karşılaştırmayı da ver: şirket içinde önde, pazara göre gelişim alanı var. Tek bir karşılaştırma seçmek hikâyeyi fazla iyimser ya da fazla sert gösterebilir.",
 "id": "10w3ypz"
@@ -1096,16 +1096,16 @@
 },
 {
 "k": "pl",
-"q": "Under the Employment Rights Act 2025, what is the new qualifying period for ordinary unfair dismissal claims?",
+"q": "Since 1 January 2027, what is the qualifying period for ordinary unfair dismissal claims in Great Britain?",
 "o": [
 "Day one",
 "Six months",
 "One year",
-"Two years (unchanged)"
+"Two years"
 ],
 "a": 1,
-"en": "The qualifying period falls from two years to six months, for dismissals from 1 January 2027. An earlier plan for a day-one right was dropped during the bill’s passage.",
-"tr": "Haksız fesih için gereken çalışma süresi iki yıldan altı aya iniyor; 1 Ocak 2027’den itibaren yapılan fesihler için geçerli. Yasa sürecinde ilk gündeki ‘ilk günden itibaren’ planından vazgeçildi.",
+"en": "The Employment Rights Act 2025 cut the qualifying period from two years to six months for dismissals with an effective date of termination on or after 1 January 2027. An earlier plan for a day-one right was dropped during the bill’s passage.",
+"tr": "Employment Rights Act 2025, fesih tarihi (effective date of termination) 1 Ocak 2027 veya sonrası olan fesihlerde gereken çalışma süresini iki yıldan altı aya indirdi. Yasa sürecinde ‘ilk günden itibaren’ koruma planından vazgeçildi.",
 "id": "7makol"
 },
 {
@@ -1166,16 +1166,16 @@
 },
 {
 "k": "pl",
-"q": "What happens to the cap on compensatory awards for unfair dismissal under the Employment Rights Act 2025?",
+"q": "What happened to the cap on compensatory awards for unfair dismissal under the Employment Rights Act 2025?",
 "o": [
-"It stays the same",
-"It is removed from 1 January 2027",
-"It doubles",
-"It is replaced by a fixed payment"
+"It stayed the same",
+"It was removed from 1 January 2027",
+"It doubled",
+"It was replaced by a fixed payment"
 ],
 "a": 1,
-"en": "Alongside the shorter qualifying period, the cap on the compensatory award for unfair dismissal is removed from 1 January 2027, which raises the stakes of getting dismissals right.",
-"tr": "Kısalan çalışma süresiyle birlikte, haksız fesihte tazminat tavanı da 1 Ocak 2027’den itibaren kaldırılıyor; bu da fesihleri doğru yönetmenin önemini artırıyor.",
+"en": "The cap on the compensatory award (previously the lower of £123,543 or 52 weeks’ pay) was removed for dismissals with an effective date of termination on or after 1 January 2027. Together with the shorter qualifying period, this raises the stakes of getting dismissals right.",
+"tr": "Tazminat tavanı (önceden 123.543 sterlin veya 52 haftalık ücretten düşük olanı), fesih tarihi 1 Ocak 2027 veya sonrası olan fesihler için kaldırıldı. Kısalan çalışma süresiyle birlikte bu, fesihleri doğru yönetmenin önemini artırıyor.",
 "id": "121q64p"
 },
 {
@@ -1188,22 +1188,22 @@
 "NDAs can now last for a maximum of two years only"
 ],
 "a": 1,
-"en": "Clauses that try to prevent workers from disclosing harassment or discrimination become void (expected by January 2027). Ordinary confidentiality, such as trade secrets, is not affected.",
-"tr": "Çalışanların taciz veya ayrımcılığı anlatmasını engellemeye çalışan maddeler geçersiz hâle geliyor (Ocak 2027’ye kadar bekleniyor). Ticari sırlar gibi normal gizlilik maddeleri etkilenmiyor.",
+"en": "Clauses that try to stop workers disclosing or alleging work-related harassment or discrimination become void, from 31 January 2027 under the latest timetable. Ordinary confidentiality, such as trade secrets, is not affected.",
+"tr": "Çalışanların işle ilgili taciz veya ayrımcılığı bildirmesini ya da dile getirmesini engellemeye çalışan maddeler geçersiz hâle geliyor; son takvime göre 31 Ocak 2027’den itibaren. Ticari sırlar gibi normal gizlilik maddeleri etkilenmiyor.",
 "id": "xb3q8o"
 },
 {
 "k": "pl",
-"q": "When do gender equality and menopause action plans become mandatory for large private-sector employers?",
+"q": "Gender equality and menopause action plans for employers with 250+ staff became possible on a voluntary basis in April 2026. What is the plan for making them mandatory?",
 "o": [
-"April 2026",
-"April 2027",
-"October 2027",
-"They stay voluntary"
+"They became mandatory straight away in April 2026",
+"Planned for 2027, with no date yet in law",
+"Planned for 2030, after a review",
+"They will always stay voluntary"
 ],
 "a": 1,
-"en": "They were voluntary from April 2026 and become mandatory for private and voluntary sector employers in April 2027, aligned with gender pay gap reporting (250+ employees).",
-"tr": "Nisan 2026’dan itibaren gönüllüydü; Nisan 2027’de özel ve gönüllü sektör işverenleri için zorunlu hâle geliyor ve cinsiyete dayalı ücret farkı raporlamasıyla (250+ çalışan) uyumlu.",
+"en": "Voluntary plans started in April 2026. The government plans to make them mandatory in 2027, in line with gender pay gap reporting for employers with 250+ staff, but no commencement date had been set in law by late 2026.",
+"tr": "Gönüllü planlar Nisan 2026’da başladı. Hükümet bunları 2027’de, 250+ çalışanlı işverenlerin cinsiyete dayalı ücret farkı raporlamasıyla uyumlu olarak zorunlu yapmayı planlıyor; ancak 2026 sonu itibarıyla yasada bir yürürlük tarihi belirlenmemişti.",
 "id": "rxnb09"
 },
 {
@@ -1404,7 +1404,7 @@
 },
 {
 "k": "pl",
-"q": "When do the Employment Rights Act’s new restrictions on ‘fire and rehire’ take effect?",
+"q": "When were the Employment Rights Act’s new restrictions on ‘fire and rehire’ scheduled to take effect, in the latest timetable?",
 "o": [
 "April 2026, with the first wave",
 "March 2027, after being pushed back",
@@ -1412,8 +1412,8 @@
 "Not before 2030, after a consultation"
 ],
 "a": 1,
-"en": "Originally expected in October 2026, the fire-and-rehire protections were moved back and are now scheduled for March 2027 in the government’s timeline.",
-"tr": "İlk olarak Ekim 2026’da beklenen ‘fire and rehire’ (çıkar-yeniden işe al) korumaları ertelendi; hükümetin takviminde artık Mart 2027’ye planlanıyor.",
+"en": "Originally expected in October 2026 and then January 2027, the fire-and-rehire protections were pushed back again in the government’s October 2026 timetable update and are expected from 22 March 2027.",
+"tr": "İlk olarak Ekim 2026’da, sonra Ocak 2027’de beklenen ‘fire and rehire’ (çıkar-yeniden işe al) korumaları, hükümetin Ekim 2026 takvim güncellemesinde yeniden ertelendi; 22 Mart 2027’den itibaren bekleniyor.",
 "id": "1yiz3kd"
 },
 {
@@ -2511,5 +2511,253 @@
 "en": "In 2025, about 20% were engaged, 64% not engaged and 16% actively disengaged. ‘Not engaged’ is the largest group — people doing what is required but without strong attachment. Source: Gallup, State of the Global Workplace 2026.",
 "tr": "2025’te yaklaşık %20 bağlı, %64 bağlı değil ve %16 aktif olarak bağlılıktan uzaktı. En büyük grup ‘bağlı değil’: gerekeni yapan ama güçlü bir bağ hissetmeyen kişiler. Kaynak: Gallup, State of the Global Workplace 2026.",
 "id": "1dyxs8d"
+},
+{
+"k": "pc",
+"q": "What does ‘regretted turnover’ count?",
+"o": [
+"Leavers the business wanted to keep",
+"Leavers who later regret their move",
+"Leavers dismissed for poor performance",
+"Leavers who join a direct competitor"
+],
+"a": 0,
+"en": "Regretted turnover counts leavers the organisation would have liked to keep, such as strong performers or people in hard-to-fill roles. It is often a more useful retention measure than total turnover, because some turnover is healthy.",
+"tr": "Pişmanlık duyulan ayrılma (regretted turnover), kurumun elinde tutmak isteyeceği ayrılanları sayar; örneğin güçlü performans gösterenler veya doldurulması zor rollerdekiler. Bazı ayrılmalar sağlıklı olduğu için, toplam ayrılma oranından genelde daha faydalı bir elde tutma ölçüsüdür.",
+"id": "wshm9b"
+},
+{
+"k": "pc",
+"q": "What is social desirability bias in an employee survey?",
+"o": [
+"Answering in the way that looks good to others",
+"Agreeing with every statement regardless of content",
+"Choosing the middle option to avoid giving a view",
+"Copying the answers that close colleagues give"
+],
+"a": 0,
+"en": "People may over-report good behaviour (‘I always speak up’) or under-report views that feel risky. Strong confidentiality, neutral wording and asking about observed behaviour rather than self-image all help reduce it.",
+"tr": "İnsanlar iyi davranışları abartabilir (‘Her zaman fikrimi söylerim’) veya riskli hissettiren görüşleri az bildirebilir. Güçlü gizlilik, tarafsız ifadeler ve kişinin kendi imajı yerine gözlemlenen davranışı sormak bu yanlılığı azaltır.",
+"id": "1wcmjkq"
+},
+{
+"k": "ps",
+"c": "During a confidential survey, a manager asks you for the names of team members who haven’t responded yet, so he can chase them personally.",
+"q": "What is the best response?",
+"o": [
+"Share the names so he can send them friendly reminders",
+"Decline, and share his team’s response rate instead",
+"Share the names, but only after the survey closes",
+"Ask each employee for consent to share their name"
+],
+"a": 1,
+"en": "Knowing who hasn’t responded breaks the promise of confidentiality and can feel like pressure. Give managers their team’s live response rate and tips to encourage everyone, while the system sends reminders only to non-respondents.",
+"tr": "Kimin yanıt vermediğini bilmek gizlilik sözünü bozar ve baskı gibi hissettirebilir. Yöneticilere ekiplerinin anlık yanıt oranını ve herkesi teşvik etmek için ipuçları ver; hatırlatmaları yalnızca yanıt vermeyenlere sistem göndersin.",
+"id": "1me684s"
+},
+{
+"k": "ps",
+"c": "Since January 2027, employees in Great Britain gain unfair dismissal protection after six months’ service. A hiring manager asks what this means for new starters.",
+"q": "What is the best advice?",
+"o": [
+"Set clear goals early and review fit before month six",
+"Extend every probation period to a full twelve months",
+"Hold back all formal feedback until month six has passed",
+"Only hire people on fixed-term contracts from now on"
+],
+"a": 0,
+"en": "The first six months now matter more. Clear expectations, regular check-ins and honest early feedback help new starters succeed, and give a fair, documented basis for decisions if things are not working out.",
+"tr": "İlk altı ay artık daha önemli. Net beklentiler, düzenli görüşmeler ve erken dürüst geri bildirim yeni çalışanların başarılı olmasına yardım eder; işler yolunda gitmezse kararlar için adil ve belgelenmiş bir temel sağlar.",
+"id": "1qbguau"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th></th><th>Promoters</th><th>Passives</th><th>Detractors</th></tr><tr><td>Last year</td><td>40%</td><td>45%</td><td>15%</td></tr><tr><td>This year</td><td>45%</td><td>30%</td><td>25%</td></tr></table>",
+"q": "How did the eNPS change?",
+"o": [
+"It rose by 5 points",
+"It fell by 5 points",
+"It rose by 10 points",
+"It did not change"
+],
+"a": 1,
+"en": "Last year: 40 − 15 = +25. This year: 45 − 25 = +20, so eNPS fell by 5 points even though promoters rose. Many passives became detractors — look at both ends, not just the promoters.",
+"tr": "Geçen yıl: 40 − 15 = +25. Bu yıl: 45 − 25 = +20; yani destekçiler artmasına rağmen eNPS 5 puan düştü. Pasiflerin çoğu eleştirmene dönüştü; sadece destekçilere değil iki uca da bak.",
+"id": "lzmyli"
+},
+{
+"k": "pd",
+"c": "<table class=\"dt\"><tr><th>Team</th><th>Leavers</th><th>Average headcount</th></tr><tr><td>A</td><td>12</td><td>80</td></tr><tr><td>B</td><td>9</td><td>45</td></tr></table>",
+"q": "Which team has the higher turnover rate?",
+"o": [
+"Team B: 20% against 15%",
+"Team A: 15% against 11%",
+"Team A, with 12 leavers against 9",
+"Neither: both are about 17%"
+],
+"a": 0,
+"en": "Team A: 12 ÷ 80 = 15%. Team B: 9 ÷ 45 = 20%. Team A has more leavers, but Team B loses a bigger share of its people. Always compare rates, not raw counts.",
+"tr": "A ekibi: 12 ÷ 80 = %15. B ekibi: 9 ÷ 45 = %20. A ekibinde daha çok ayrılan var ama B ekibi çalışanlarının daha büyük bir kısmını kaybediyor. Her zaman ham sayıları değil oranları karşılaştır.",
+"id": "1gbniex"
+},
+{
+"k": "pa",
+"c": "Mean hourly pay is £24.00 for men and £21.00 for women.",
+"q": "What is the mean gender pay gap, as UK reports express it?",
+"o": [
+"12.5%",
+"14.3%",
+"3%",
+"87.5%"
+],
+"a": 0,
+"en": "UK reporting expresses the gap as a share of men’s pay: (24 − 21) ÷ 24 = 12.5%. Dividing by women’s pay (3 ÷ 21 ≈ 14.3%) uses the wrong base, and £3 is the gap in pounds, not a percentage.",
+"tr": "Birleşik Krallık raporlaması farkı erkeklerin ücretinin yüzdesi olarak ifade eder: (24 − 21) ÷ 24 = %12,5. Kadınların ücretine bölmek (3 ÷ 21 ≈ %14,3) yanlış tabanı kullanır; 3 sterlin ise yüzde değil, sterlin cinsinden farktır.",
+"id": "1k2rjz6"
+},
+{
+"k": "pa",
+"c": "A firm loses 40 regretted leavers a year, at an estimated £12,000 each to replace. A £150,000 retention programme is expected to cut regretted leavers by 25%.",
+"q": "What is the expected first-year financial result?",
+"o": [
+"A net cost of about £30,000",
+"A net saving of about £120,000",
+"A net saving of about £30,000",
+"A net saving of about £330,000"
+],
+"a": 0,
+"en": "25% of 40 = 10 fewer leavers × £12,000 = £120,000 saved, minus the £150,000 cost = a net cost of about £30,000. The case may still stand on other benefits or later years, but say so honestly rather than quoting the gross saving.",
+"tr": "40’ın %25’i = 10 kişi daha az ayrılır × 12.000 sterlin = 120.000 sterlin tasarruf; 150.000 sterlinlik maliyet düşülünce yaklaşık 30.000 sterlin net maliyet çıkar. Program diğer faydalar veya sonraki yıllar nedeniyle yine de mantıklı olabilir, ama brüt tasarrufu söylemek yerine bunu dürüstçe belirt.",
+"id": "1qnbm7n"
+},
+{
+"k": "pt",
+"q": "Perceptyx research published in December 2026 asked employees whether their organisation had clearly explained how AI will or won’t affect their role. What share agreed?",
+"o": [
+"39%",
+"62%",
+"25%",
+"71%"
+],
+"a": 0,
+"en": "Just 39% said it had been clearly communicated — 62% of executives but only 25% of individual contributors. The gap suggests AI change messages reach the top far better than the front line. Source: Perceptyx Workforce Panel, 2,426 employees, October 2026 (published 8 December 2026).",
+"tr": "Yalnızca %39’u bunun açıkça anlatıldığını söyledi; yöneticilerde (executive) bu oran %62, bireysel çalışanlarda ise sadece %25. Bu fark, yapay zekâ değişikliği mesajlarının üst kademeye ön saflardan çok daha iyi ulaştığını gösteriyor. Kaynak: Perceptyx Workforce Panel, 2.426 çalışan, Ekim 2026 (8 Aralık 2026’da yayımlandı).",
+"id": "78djqn"
+},
+{
+"k": "pt",
+"q": "In Perceptyx’s December 2026 research, how engaged were AI users who had meaningful input into how the time saved by AI is used, compared with those who had none?",
+"o": [
+"67% fully engaged vs 28%",
+"28% fully engaged vs 67%",
+"About 50% in both groups",
+"90% fully engaged vs 10%"
+],
+"a": 0,
+"en": "67% of AI users with a say in how saved time is used were fully engaged, against 28% without that input. Involving people in how AI gains are shared looks far more powerful than the tools alone. Source: Perceptyx, published 8 December 2026.",
+"tr": "Yapay zekâyla kazanılan zamanın nasıl kullanılacağı konusunda söz hakkı olan kullanıcıların %67’si tam bağlılık gösterirken, bu söz hakkı olmayanlarda oran %28’di. İnsanları yapay zekâ kazanımlarının nasıl paylaşılacağına dahil etmek, araçların kendisinden çok daha etkili görünüyor. Kaynak: Perceptyx, 8 Aralık 2026.",
+"id": "tzsw09"
+},
+{
+"k": "pt",
+"q": "The CIPD Good Work Index 2026 asked UK employees how their work affects their mental health. What share reported a negative impact, compared with 25% in the 2025 edition?",
+"o": [
+"25% — unchanged from 2025",
+"15% — down 10 points",
+"35% — up 10 points",
+"50% — double the 2025 level"
+],
+"a": 0,
+"en": "25% reported a negative impact on their mental health, the same share as in 2025, while 37% said work had a positive impact. 30% said their workload is too high. Source: CIPD Good Work Index 2026 (July 2026, 5,074 UK workers).",
+"tr": "Çalışanların %25’i işin ruh sağlıklarını olumsuz etkilediğini söyledi; bu oran 2025 ile aynı. %37’si ise olumlu etki bildirdi. %30’u iş yükünün çok fazla olduğunu söyledi. Kaynak: CIPD Good Work Index 2026 (Temmuz 2026, 5.074 Birleşik Krallık çalışanı).",
+"id": "5xestr"
+},
+{
+"k": "pt",
+"q": "According to the CIPD Good Work Index 2026, what share of UK employees use generative AI in their role at least once a month?",
+"o": [
+"34%; two-thirds of them had no AI training",
+"34%; nearly all of them had formal training",
+"70%; two-thirds of them had no AI training",
+"12%; most of them had formal AI training"
+],
+"a": 0,
+"en": "34% use generative AI at least monthly, but about two-thirds of them have had no AI training at all, and 45% do not trust its output to be accurate. Source: CIPD Good Work Index 2026 (July 2026).",
+"tr": "Çalışanların %34’ü üretken yapay zekâyı en az ayda bir kullanıyor; ancak bunların yaklaşık üçte ikisi hiç yapay zekâ eğitimi almamış ve %45’i çıktısının doğruluğuna güvenmiyor. Kaynak: CIPD Good Work Index 2026 (Temmuz 2026).",
+"id": "1g7iufo"
+},
+{
+"k": "pl",
+"q": "From 1 January 2027, what must employers give new starters under the Employment Rights Act 2025?",
+"o": [
+"A statement of their right to join a trade union",
+"A copy of the latest gender pay gap report",
+"A list of all the employer’s open vacancies",
+"A summary of the company’s policy on using AI at work"
+],
+"a": 0,
+"en": "New starters must receive a written statement of their right to join a trade union alongside their written particulars. Existing workers must receive it by 5 April 2027, with regular reminders after that. Sources: Hill Dickinson (21 December 2026), Norton Rose Fulbright (31 December 2026).",
+"tr": "Yeni başlayanlara, yazılı iş koşullarıyla birlikte sendikaya katılma haklarını anlatan yazılı bir bildirim verilmeli. Mevcut çalışanlar bunu 5 Nisan 2027’ye kadar almalı, sonrasında düzenli hatırlatmalar yapılmalı. Kaynaklar: Hill Dickinson (21 Aralık 2026), Norton Rose Fulbright (31 Aralık 2026).",
+"id": "x49mde"
+},
+{
+"k": "pl",
+"q": "The revised statutory Code of Practice on tipping came into force on 1 January 2027. What must employers now do before setting a written tipping policy?",
+"o": [
+"Consult workers and review it every three years",
+"Get the policy approved by the Fair Work Agency first",
+"Pay all tips to workers only once a year",
+"Publish the policy in their annual accounts"
+],
+"a": 0,
+"en": "Under the Employment Rights Act 2025 changes, employers must consult workers (or their representatives) before drawing up a written tipping policy and review it at least every three years. Sources: Hill Dickinson (21 December 2026), Norton Rose Fulbright (31 December 2026).",
+"tr": "Employment Rights Act 2025 değişiklikleriyle işverenler, yazılı bahşiş politikası oluşturmadan önce çalışanlara (veya temsilcilerine) danışmalı ve politikayı en az üç yılda bir gözden geçirmeli. Kaynaklar: Hill Dickinson (21 Aralık 2026), Norton Rose Fulbright (31 Aralık 2026).",
+"id": "195g1a6"
+},
+{
+"k": "pv",
+"q": "How can employee listening help an employer show it takes ‘all reasonable steps’ to prevent sexual harassment?",
+"pts": [
+{
+"en": "Ask specific, safe questions about witnessing or experiencing harassment, including from customers.",
+"tr": "Müşterilerden gelenler dahil, taciz görme veya yaşama hakkında net ve güvenli sorular sor."
+},
+{
+"en": "Check whether people know how to report it and trust what happens next.",
+"tr": "İnsanların nasıl bildirim yapacağını bilip bilmediğini ve sonrasına güvenip güvenmediğini kontrol et."
+},
+{
+"en": "Look for hot spots by site, shift or role, while protecting small groups.",
+"tr": "Küçük grupları koruyarak lokasyon, vardiya veya role göre sorunlu alanları ara."
+},
+{
+"en": "Feed results into the risk assessment and report the actions taken.",
+"tr": "Sonuçları risk değerlendirmesine aktar ve alınan aksiyonları raporla."
+}
+],
+"id": "tfjvz1"
+},
+{
+"k": "pv",
+"q": "How do you make sure AI used in people analytics is fair and trusted?",
+"pts": [
+{
+"en": "Start with a clear purpose and a privacy impact assessment.",
+"tr": "Net bir amaç ve gizlilik etki değerlendirmesiyle (DPIA) başla."
+},
+{
+"en": "Test for bias across groups and check accuracy before and after launch.",
+"tr": "Yayına almadan önce ve sonra gruplar arasında yanlılık ve doğruluk testi yap."
+},
+{
+"en": "Be open with employees about what data is used and why.",
+"tr": "Hangi verinin neden kullanıldığı konusunda çalışanlara açık ol."
+},
+{
+"en": "Keep people accountable for decisions, with AI as support, not judge.",
+"tr": "Kararlarda sorumluluğu insanlarda tut; yapay zekâ yargıç değil destek olsun."
+}
+],
+"id": "1uzrwcx"
 }
 ]

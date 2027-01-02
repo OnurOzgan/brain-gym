@@ -2,7 +2,7 @@
 {
 "l": 1,
 "title": "Office move",
-"text": "From Monday, the London team will move to the fourth floor of Harbour House. Desks will no longer be assigned; instead, staff can book one of 120 desks through the Workspace app up to two weeks in advance. Quiet zones are on the east side, while the west side has six meeting rooms, the largest seating twelve people. Lockers are available on a first-come, first-served basis, so please bring your own padlock. The café on the ground floor opens at 7:30 and offers a 20% discount to employees who show their staff pass. If you have accessibility needs, please contact Priya in Facilities before Friday so arrangements can be made.",
+"text": "From Monday, the London team will move to the fourth floor of Harbour House. Desks will no longer be assigned; instead, staff can book one of 120 desks through the Workspace app up to two weeks in advance. Quiet zones are on the east side, while the west side has six meeting rooms, the largest seating twelve people. Lockers are available on a first-come, first-served basis, so please bring your own padlock. The café on the ground floor opens at 7:30 and offers a 20% discount to employees who show their staff pass. If you have accessibility needs, please contact Rachel in Facilities before Friday so arrangements can be made.",
 "qs": [
 {
 "q": "Which floor is the team moving to?",
@@ -43,14 +43,14 @@
 {
 "q": "Who should you contact about accessibility needs?",
 "o": [
-"Priya in Facilities",
+"Rachel in Facilities",
 "Your line manager",
 "The café team",
 "HR, before Monday"
 ],
 "a": 0,
-"en": "Contact Priya in Facilities, before Friday.",
-"tr": "Cuma’dan önce Facilities’ten Priya ile iletişime geçmek gerekiyor."
+"en": "Contact Rachel in Facilities, before Friday.",
+"tr": "Cuma’dan önce Facilities’ten Rachel ile iletişime geçmek gerekiyor."
 }
 ]
 },
@@ -772,10 +772,10 @@
 {
 "l": 2,
 "title": "The library volunteer rota",
-"text": "Priya had run the Elmfield community library’s volunteer rota on paper for three years, but missed shifts were becoming common. In March she moved the rota to a shared online calendar. Each of the twenty-two volunteers could now swap shifts directly, as long as they found a replacement first. Priya also added an automatic reminder sent two days before each shift. During the first month, only one shift went uncovered, compared with seven the previous March. Not everyone was happy: Gerald, the oldest volunteer, did not use email, so Priya agreed to phone him every Sunday evening with his times for the week. By summer, two new volunteers had joined, saying the online calendar made it easy to see where help was needed.",
+"text": "Rachel had run the Elmfield community library’s volunteer rota on paper for three years, but missed shifts were becoming common. In March she moved the rota to a shared online calendar. Each of the twenty-two volunteers could now swap shifts directly, as long as they found a replacement first. Rachel also added an automatic reminder sent two days before each shift. During the first month, only one shift went uncovered, compared with seven the previous March. Not everyone was happy: Gerald, the oldest volunteer, did not use email, so Rachel agreed to phone him every Sunday evening with his times for the week. By summer, two new volunteers had joined, saying the online calendar made it easy to see where help was needed.",
 "qs": [
 {
-"q": "How long had Priya managed the rota on paper?",
+"q": "How long had Rachel managed the rota on paper?",
 "o": [
 "One year",
 "Two years",
@@ -795,8 +795,8 @@
 "One week before each shift"
 ],
 "a": 1,
-"en": "Priya added a reminder sent two days before each shift.",
-"tr": "Priya, her nöbetten iki gün önce gönderilen bir hatırlatma ekledi."
+"en": "Rachel added a reminder sent two days before each shift.",
+"tr": "Rachel, her nöbetten iki gün önce gönderilen bir hatırlatma ekledi."
 },
 {
 "q": "How many shifts went uncovered in the previous March?",
@@ -811,7 +811,7 @@
 "tr": "İlk ayda yalnızca bir nöbet boş kaldı; önceki mart ayında bu sayı yediydi."
 },
 {
-"q": "How did Priya help Gerald?",
+"q": "How did Rachel help Gerald?",
 "o": [
 "She phoned him every Sunday evening with his times",
 "She printed the calendar for him each month",
@@ -819,8 +819,8 @@
 "She let him skip the rota"
 ],
 "a": 0,
-"en": "Because Gerald did not use email, Priya agreed to phone him each Sunday evening with his shift times.",
-"tr": "Gerald e-posta kullanmadığı için Priya her pazar akşamı onu arayıp nöbet saatlerini bildirmeyi kabul etti."
+"en": "Because Gerald did not use email, Rachel agreed to phone him each Sunday evening with his shift times.",
+"tr": "Gerald e-posta kullanmadığı için Rachel her pazar akşamı onu arayıp nöbet saatlerini bildirmeyi kabul etti."
 }
 ]
 },

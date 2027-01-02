@@ -721,18 +721,18 @@
 },
 {
 "l": 2,
-"c": "Chris spilled coffee on his shirt before a meeting and was sure everyone was staring at it all day. Afterwards, nobody even remembered it.",
+"c": "At the start of a project, Emma backed the new supplier. When the project failed, she told everyone she had “known all along” it would go wrong.",
 "q": "Which thinking trap is this?",
 "o": [
-"Spotlight effect",
+"Hindsight bias",
+"Confirmation bias",
 "Planning fallacy",
-"Gambler's fallacy",
-"Appeal to tradition"
+"Spotlight effect"
 ],
 "a": 0,
-"en": "Spotlight effect: Chris overestimates how much other people notice him.",
-"tr": "Spot ışığı etkisi: Chris, başkalarının kendisini ne kadar fark ettiğini abartıyor.",
-"id": "ryem30"
+"en": "Hindsight bias: once we know the outcome, it feels as if we predicted it, even when we didn't. Emma's view at the start shows she didn't expect the failure.",
+"tr": "Geri görüş yanlılığı (hindsight bias): Sonucu öğrendikten sonra onu öngörmüşüz gibi hissederiz, öngörmemiş olsak bile. Emma'nın baştaki tutumu başarısızlığı beklemediğini gösteriyor.",
+"id": "1kizxa2"
 },
 {
 "l": 3,

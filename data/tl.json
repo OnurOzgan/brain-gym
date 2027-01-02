@@ -35,6 +35,11 @@
 "tr": "Julius Caesar suikaste kurban gider"
 },
 {
+"y": -27,
+"e": "Augustus becomes the first Roman emperor",
+"tr": "Augustus ilk Roma imparatoru olur"
+},
+{
 "y": 79,
 "e": "Mount Vesuvius destroys Pompeii",
 "tr": "Vezüv Yanardağı Pompeii’yi yok eder"
@@ -70,6 +75,11 @@
 "tr": "Şarlman imparator olarak taç giyer"
 },
 {
+"y": 1054,
+"e": "The Great Schism divides the Eastern and Western Churches",
+"tr": "Büyük Bölünme, Doğu ve Batı Kiliselerini ayırır"
+},
+{
 "y": 1066,
 "e": "The Norman conquest of England (Battle of Hastings)",
 "tr": "İngiltere’nin Norman fethi (Hastings Savaşı)"
@@ -103,6 +113,16 @@
 "y": 1347,
 "e": "The Black Death reaches Europe",
 "tr": "Kara Ölüm (veba) Avrupa’ya ulaşır"
+},
+{
+"y": 1381,
+"e": "The Peasants' Revolt in England",
+"tr": "İngiltere'de Köylü Ayaklanması"
+},
+{
+"y": 1415,
+"e": "Henry V's English army wins the Battle of Agincourt",
+"tr": "V. Henry'nin İngiliz ordusu Agincourt Muharebesi'ni kazanır"
 },
 {
 "y": 1440,
@@ -150,9 +170,19 @@
 "tr": "William Shakespeare doğar"
 },
 {
+"y": 1571,
+"e": "The Holy League defeats the Ottoman fleet at the Battle of Lepanto",
+"tr": "Kutsal İttifak, İnebahtı Deniz Savaşı'nda Osmanlı donanmasını yener"
+},
+{
 "y": 1588,
 "e": "The Spanish Armada is defeated",
 "tr": "İspanyol Armadası yenilir"
+},
+{
+"y": 1605,
+"e": "The Gunpowder Plot to blow up Parliament is foiled",
+"tr": "Parlamentoyu havaya uçurmayı amaçlayan Barut Komplosu engellenir"
 },
 {
 "y": 1609,
@@ -180,14 +210,29 @@
 "tr": "Newton Principia’yı yayımlar"
 },
 {
+"y": 1688,
+"e": "The Glorious Revolution: James II is replaced by William and Mary",
+"tr": "Şanlı Devrim: II. James'in yerine William ve Mary geçer"
+},
+{
 "y": 1707,
 "e": "England and Scotland unite as Great Britain",
 "tr": "İngiltere ve İskoçya Büyük Britanya olarak birleşir"
 },
 {
+"y": 1755,
+"e": "A great earthquake destroys much of Lisbon",
+"tr": "Büyük bir deprem Lizbon'un büyük kısmını yıkar"
+},
+{
 "y": 1769,
 "e": "James Watt patents his improved steam engine",
 "tr": "James Watt geliştirdiği buhar makinesinin patentini alır"
+},
+{
+"y": 1773,
+"e": "The Boston Tea Party protest against British tea tax",
+"tr": "İngiliz çay vergisine karşı Boston Çay Partisi protestosu"
 },
 {
 "y": 1776,
@@ -215,6 +260,11 @@
 "tr": "İngiltere’de ilk halka açık buharlı demiryolu açılır"
 },
 {
+"y": 1833,
+"e": "Britain passes the Slavery Abolition Act",
+"tr": "Britanya Köleliğin Kaldırılması Yasası'nı kabul eder"
+},
+{
 "y": 1837,
 "e": "Queen Victoria begins her reign",
 "tr": "Kraliçe Victoria tahta çıkar"
@@ -223,6 +273,11 @@
 "y": 1839,
 "e": "The Ottoman Tanzimat reforms are announced",
 "tr": "Osmanlı’da Tanzimat Fermanı ilan edilir"
+},
+{
+"y": 1851,
+"e": "The Great Exhibition opens in London's Crystal Palace",
+"tr": "Büyük Sergi Londra'daki Kristal Saray'da açılır"
 },
 {
 "y": 1859,
@@ -235,9 +290,19 @@
 "tr": "Londra Metrosu açılır"
 },
 {
+"y": 1865,
+"e": "US President Abraham Lincoln is assassinated",
+"tr": "ABD Başkanı Abraham Lincoln suikastle öldürülür"
+},
+{
 "y": 1869,
 "e": "The Suez Canal opens",
 "tr": "Süveyş Kanalı açılır"
+},
+{
+"y": 1871,
+"e": "The German Empire is proclaimed at Versailles",
+"tr": "Alman İmparatorluğu Versailles'da ilan edilir"
 },
 {
 "y": 1876,
@@ -250,9 +315,24 @@
 "tr": "Edison kullanışlı bir ampulü tanıtır"
 },
 {
+"y": 1883,
+"e": "The Krakatoa volcano erupts in present-day Indonesia",
+"tr": "Bugünkü Endonezya'daki Krakatoa yanardağı patlar"
+},
+{
 "y": 1889,
 "e": "The Eiffel Tower opens",
 "tr": "Eyfel Kulesi açılır"
+},
+{
+"y": 1896,
+"e": "The first modern Olympic Games are held in Athens",
+"tr": "İlk modern Olimpiyat Oyunları Atina'da yapılır"
+},
+{
+"y": 1901,
+"e": "The first Nobel Prizes are awarded",
+"tr": "İlk Nobel Ödülleri verilir"
 },
 {
 "y": 1903,
@@ -285,6 +365,11 @@
 "tr": "Atatürk Samsun’a çıkar"
 },
 {
+"y": 1920,
+"e": "The Grand National Assembly of Turkey opens in Ankara",
+"tr": "Türkiye Büyük Millet Meclisi Ankara'da açılır"
+},
+{
 "y": 1923,
 "e": "The Republic of Turkey is proclaimed",
 "tr": "Türkiye Cumhuriyeti ilan edilir"
@@ -315,6 +400,11 @@
 "tr": "Birleşmiş Milletler kurulur"
 },
 {
+"y": 1947,
+"e": "India and Pakistan become independent from Britain",
+"tr": "Hindistan ve Pakistan Britanya'dan bağımsızlığını kazanır"
+},
+{
 "y": 1948,
 "e": "The NHS is founded in the UK",
 "tr": "İngiltere’de NHS (ulusal sağlık sistemi) kurulur"
@@ -328,6 +418,11 @@
 "y": 1953,
 "e": "The structure of DNA is described",
 "tr": "DNA’nın yapısı tanımlanır"
+},
+{
+"y": 1955,
+"e": "Rosa Parks refuses to give up her bus seat in Alabama",
+"tr": "Rosa Parks, Alabama'da otobüsteki yerini vermeyi reddeder"
 },
 {
 "y": 1957,
@@ -345,6 +440,11 @@
 "tr": "Martin Luther King “Bir Hayalim Var” konuşmasını yapar"
 },
 {
+"y": 1967,
+"e": "The first human heart transplant is performed in Cape Town",
+"tr": "İlk insandan insana kalp nakli Cape Town'da yapılır"
+},
+{
 "y": 1969,
 "e": "Apollo 11 lands on the Moon",
 "tr": "Apollo 11 Ay’a iner"
@@ -355,9 +455,24 @@
 "tr": "İstanbul’da Boğaziçi Köprüsü açılır"
 },
 {
+"y": 1982,
+"e": "The Falklands War is fought between Argentina and the UK",
+"tr": "Arjantin ile Birleşik Krallık arasında Falkland Savaşı yaşanır"
+},
+{
+"y": 1986,
+"e": "The Chernobyl nuclear disaster",
+"tr": "Çernobil nükleer felaketi"
+},
+{
 "y": 1989,
 "e": "The Berlin Wall falls",
 "tr": "Berlin Duvarı yıkılır"
+},
+{
+"y": 1990,
+"e": "Nelson Mandela is released from prison",
+"tr": "Nelson Mandela hapisten çıkar"
 },
 {
 "y": 1991,
@@ -390,6 +505,11 @@
 "tr": "İlk iPhone piyasaya çıkar"
 },
 {
+"y": 2008,
+"e": "Lehman Brothers collapses in the global financial crisis",
+"tr": "Küresel finans krizinde Lehman Brothers çöker"
+},
+{
 "y": 2012,
 "e": "London hosts the Olympic Games",
 "tr": "Londra Olimpiyat Oyunları’na ev sahipliği yapar"
@@ -408,125 +528,5 @@
 "y": 2022,
 "e": "ChatGPT is released",
 "tr": "ChatGPT kullanıma sunulur"
-},
-{
-"y": -27,
-"e": "Augustus becomes the first Roman emperor",
-"tr": "Augustus ilk Roma imparatoru olur"
-},
-{
-"y": 1415,
-"e": "Henry V's English army wins the Battle of Agincourt",
-"tr": "V. Henry'nin İngiliz ordusu Agincourt Muharebesi'ni kazanır"
-},
-{
-"y": 1605,
-"e": "The Gunpowder Plot to blow up Parliament is foiled",
-"tr": "Parlamentoyu havaya uçurmayı amaçlayan Barut Komplosu engellenir"
-},
-{
-"y": 1851,
-"e": "The Great Exhibition opens in London's Crystal Palace",
-"tr": "Büyük Sergi Londra'daki Kristal Saray'da açılır"
-},
-{
-"y": 1986,
-"e": "The Chernobyl nuclear disaster",
-"tr": "Çernobil nükleer felaketi"
-},
-{
-"y": 1990,
-"e": "Nelson Mandela is released from prison",
-"tr": "Nelson Mandela hapisten çıkar"
-},
-{
-"y": 1381,
-"e": "The Peasants' Revolt in England",
-"tr": "İngiltere'de Köylü Ayaklanması"
-},
-{
-"y": 1755,
-"e": "A great earthquake destroys much of Lisbon",
-"tr": "Büyük bir deprem Lizbon'un büyük kısmını yıkar"
-},
-{
-"y": 1865,
-"e": "US President Abraham Lincoln is assassinated",
-"tr": "ABD Başkanı Abraham Lincoln suikastle öldürülür"
-},
-{
-"y": 1896,
-"e": "The first modern Olympic Games are held in Athens",
-"tr": "İlk modern Olimpiyat Oyunları Atina'da yapılır"
-},
-{
-"y": 1920,
-"e": "The Grand National Assembly of Turkey opens in Ankara",
-"tr": "Türkiye Büyük Millet Meclisi Ankara'da açılır"
-},
-{
-"y": 2008,
-"e": "Lehman Brothers collapses in the global financial crisis",
-"tr": "Küresel finans krizinde Lehman Brothers çöker"
-},
-{
-"y": 1054,
-"e": "The Great Schism divides the Eastern and Western Churches",
-"tr": "Büyük Bölünme, Doğu ve Batı Kiliselerini ayırır"
-},
-{
-"y": 1773,
-"e": "The Boston Tea Party protest against British tea tax",
-"tr": "İngiliz çay vergisine karşı Boston Çay Partisi protestosu"
-},
-{
-"y": 1833,
-"e": "Britain passes the Slavery Abolition Act",
-"tr": "Britanya Köleliğin Kaldırılması Yasası'nı kabul eder"
-},
-{
-"y": 1901,
-"e": "The first Nobel Prizes are awarded",
-"tr": "İlk Nobel Ödülleri verilir"
-},
-{
-"y": 1955,
-"e": "Rosa Parks refuses to give up her bus seat in Alabama",
-"tr": "Rosa Parks, Alabama'da otobüsteki yerini vermeyi reddeder"
-},
-{
-"y": 1967,
-"e": "The first human heart transplant is performed in Cape Town",
-"tr": "İlk insandan insana kalp nakli Cape Town'da yapılır"
-},
-{
-"y": 1571,
-"e": "The Holy League defeats the Ottoman fleet at the Battle of Lepanto",
-"tr": "Kutsal İttifak, İnebahtı Deniz Savaşı'nda Osmanlı donanmasını yener"
-},
-{
-"y": 1688,
-"e": "The Glorious Revolution: James II is replaced by William and Mary",
-"tr": "Şanlı Devrim: II. James'in yerine William ve Mary geçer"
-},
-{
-"y": 1871,
-"e": "The German Empire is proclaimed at Versailles",
-"tr": "Alman İmparatorluğu Versailles'da ilan edilir"
-},
-{
-"y": 1883,
-"e": "The Krakatoa volcano erupts in present-day Indonesia",
-"tr": "Bugünkü Endonezya'daki Krakatoa yanardağı patlar"
-},
-{
-"y": 1947,
-"e": "India and Pakistan become independent from Britain",
-"tr": "Hindistan ve Pakistan Britanya'dan bağımsızlığını kazanır"
-},
-{
-"y": 1982,
-"e": "The Falklands War is fought between Argentina and the UK",
-"tr": "Arjantin ile Birleşik Krallık arasında Falkland Savaşı yaşanır"
 }
 ]

@@ -453,16 +453,16 @@
 },
 {
 "l": 1,
-"c": "Every employee in the finance team works from the office on Tuesdays. Leila is in the finance team.",
-"q": "Statement: Leila works from the office on Tuesdays.",
+"c": "Every employee in the finance team works from the office on Tuesdays. Lucy is in the finance team.",
+"q": "Statement: Lucy works from the office on Tuesdays.",
 "o": [
 "True",
 "False",
 "Cannot say"
 ],
 "a": 0,
-"en": "The rule covers every finance team member, and Leila is one.",
-"tr": "Kural finans ekibindeki herkesi kapsıyor ve Leila da bu ekipte.",
+"en": "The rule covers every finance team member, and Lucy is one.",
+"tr": "Kural finans ekibindeki herkesi kapsıyor ve Lucy de bu ekipte.",
 "id": "p7z5u4"
 },
 {
@@ -607,16 +607,16 @@
 },
 {
 "l": 1,
-"q": "Ann is older than Ben. Cara is younger than Ben. Dev is older than Ann. Who is the youngest?",
+"q": "Ann is older than Ben. Cara is younger than Ben. Dan is older than Ann. Who is the youngest?",
 "o": [
 "Ann",
 "Ben",
 "Cara",
-"Dev"
+"Dan"
 ],
 "a": 2,
-"en": "Oldest to youngest: Dev, Ann, Ben, Cara.",
-"tr": "Büyükten küçüğe: Dev, Ann, Ben, Cara.",
+"en": "Oldest to youngest: Dan, Ann, Ben, Cara.",
+"tr": "Büyükten küçüğe: Dan, Ann, Ben, Cara.",
 "id": "froqm4"
 },
 {
